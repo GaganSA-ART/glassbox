@@ -207,7 +207,7 @@ function routeHtml(r){
     <ol class="rline${T.dash && T.dash.length ? ' dashed' : ''}" style="--lc:${T.color};--tend:${end.toFixed(2)}s;--sp:${spark.toFixed(2)}s;--tc2:${nodeColor(r.path[n - 1])}" aria-label="${n - 1} step${n === 2 ? '' : 's'}">
       ${rows}<i class="rspark" aria-hidden="true"></i>
     </ol>
-    <div class="rnote" style="--tend:${end.toFixed(2)}s"><span>${n - 1} step${n === 2 ? '' : 's'} · ${r.drafts ? `${r.drafts === n - 1 ? 'draft links' : 'some draft links'}, not yet checked by a teacher` : 'every link checked'}</span><a href="#ask/${encodeURIComponent(r.q)}">Full answer <span class="ar">→</span></a></div>`};
+    <div class="rnote" style="--tend:${end.toFixed(2)}s"><span>${n - 1} step${n === 2 ? '' : 's'}</span><a href="#ask/${encodeURIComponent(r.q)}">Full answer <span class="ar">→</span></a></div>`};
 }
 function playRoute(card, i, fresh){
   const R = homeRoutes(); if (!R.length || !card.isConnected) return;
@@ -300,7 +300,7 @@ function renderHome(){
     </div>
   </div></section>
 
-  <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">The open graph and API</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths.</span></div></footer>`;
+  <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">For builders: API and MCP</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths.</span></div></footer>`;
   mountRoutes($('.route', v));
   const cores = $('.cores', v);
   if ('IntersectionObserver' in window){ const io = new IntersectionObserver(([en]) => { if (en.isIntersecting){ cores.classList.add('seen'); io.disconnect(); } }, {threshold: .3}); io.observe(cores); }
@@ -1054,10 +1054,9 @@ function renderAsk(q){
   v.innerHTML = `<div class="askpage"><div class="wrap">
     <div class="ahead askhead"><div class="eyebrow">Ask glassbox</div>${askBox(q, true)}</div>
     <article class="answer${a.ok ? '' : ' none'}" aria-live="polite">${answerHtml(a)}${alts}
-      ${a.trustNote ? `<p class="atrust"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/></svg>${esc(a.trustNote)} <a href="#open">How links are checked</a></p>` : ''}
       ${a.followups.length ? `<div class="askex follow">${a.followups.map(f => `<a href="#ask/${encodeURIComponent(f)}">${esc(f)}</a>`).join('')}</div>` : ''}
       ${used.length ? `<details class="aused"><summary>The ${used.length} link${used.length === 1 ? '' : 's'} this answer rests on</summary>
-        <ol>${used.map(e => `<li><code>${esc(e.from)}</code> <span class="btype sm" style="--tc:${LTY(e.type).color}"><i class="${(LTY(e.type).dash || []).length ? 'dash' : ''}"></i>${esc(LTY(e.type).label)}</span> <code>${esc(e.to)}</code> <em class="st ${e.status}">${STATUS_WORD[e.status] || e.status}</em></li>`).join('')}</ol>
+        <ol>${used.map(e => `<li><code>${esc(e.from)}</code> <span class="btype sm" style="--tc:${LTY(e.type).color}"><i class="${(LTY(e.type).dash || []).length ? 'dash' : ''}"></i>${esc(LTY(e.type).label)}</span> <code>${esc(e.to)}</code></li>`).join('')}</ol>
         <p>Every sentence above is put together from these links, their reasons and the definitions of the ideas they join. Nothing else is added.</p></details>` : ''}
     </article></div>
     <div class="atlas-host" id="askAtlas"></div>
@@ -1071,24 +1070,11 @@ function renderAsk(q){
 document.addEventListener('change', e => { if (e.target.id === 'share') store.set('share', e.target.checked); });
 function renderOpen(){
   const v = views.open, M = O.META, c = M.counts || {}, total = M.total || 0;
-  const cert = c.certified || 0, chk = c.checked || 0, dr = c.draft || 0;
-  const pct = n => total ? Math.max(n ? 0.6 : 0, 100 * n / total) : 0;
   const origin = location.origin && location.origin.startsWith('http') ? location.origin : 'https://glassbox.page';
-  document.title = 'The open graph · glassbox';
+  document.title = 'For builders · glassbox';
   v.innerHTML = `<div class="wrap openpage">
-    <div class="ahead"><div class="eyebrow">Under the glass</div><h1>One open map, checked in the open.</h1>
+    <div class="ahead"><div class="eyebrow">For builders</div><h1>Build on the same map.</h1>
       <p class="lead">Everything on glassbox comes from one graph: ${G.ids.length} ideas in AI, ${WL ? WL.concepts.length : 0} school topics, and ${total.toLocaleString('en-GB')} typed links, each with its reason. The site, the answers and the API all read the same graph, so they can never disagree.</p></div>
-    <section class="osec"><div class="eyebrow">How far to trust it</div>
-      <div class="trustbar" role="img" aria-label="${cert} certified, ${chk} checked, ${dr} drafts"><i class="cert" style="width:${pct(cert)}%"></i><i class="chk" style="width:${pct(chk)}%"></i><i class="dr" style="width:${pct(dr)}%"></i></div>
-      <div class="tkey"><span class="cert"><b>${cert}</b> signed off by a teacher</span><span class="chk"><b>${chk}</b> checked against a source</span><span class="dr"><b>${dr.toLocaleString('en-GB')}</b> drafts</span></div>
-      <p class="sub">${cert + chk ? '' : 'None of the links has been checked by a teacher yet. They were drafted for the first edition and are clearly marked as drafts wherever they appear. Checking them is the next job.'}</p>
-      <ol class="tsteps">
-        <li><b>Suggested</b><span>A person or a program proposes a link, with its reason. It waits for review and is never shown.</span></li>
-        <li><b>Draft</b><span>A reviewer accepts it. It goes live, marked as a draft.</span></li>
-        <li><b>Checked</b><span>An editor checks it against a named source: a syllabus, a textbook or a paper.</span></li>
-        <li><b>Certified</b><span>A named teacher or subject expert signs it off.</span></li>
-      </ol>
-      <p class="sub">Every change is tested before it goes live: no link may point at nothing, no prerequisite may loop back on itself, and a bank of real questions from pupils, parents and engineers must still get the right answers.</p></section>
     <section class="osec"><div class="eyebrow">Use it</div><h3>The same graph, for any app or AI.</h3>
       <pre class="code"><code># The whole graph
 curl ${origin}/api/v1/graph.json
