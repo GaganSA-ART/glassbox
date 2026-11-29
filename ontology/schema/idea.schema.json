@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://glassbox.page/schema/idea.json",
+  "title": "An idea in the AI genome",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "title",
+    "kind",
+    "sentence",
+    "turn",
+    "base"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "maxLength": 48,
+      "description": "Stable forever. Used in URLs and by every link."
+    },
+    "type": {
+      "const": "idea"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "aka": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Other names people use: \"neural network\" for Deep neural network."
+    },
+    "kind": {
+      "enum": [
+        "idea",
+        "maths",
+        "computing",
+        "method",
+        "system",
+        "risk",
+        "practice"
+      ]
+    },
+    "sentence": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 300,
+      "description": "One plain sentence a twelve-year-old can follow."
+    },
+    "turn": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^t[1-8]$",
+      "description": "Null for maths and computing backbone ideas: their turn is where something first needs them."
+    },
+    "base": {
+      "enum": [
+        "D",
+        "R",
+        "O",
+        "L",
+        "P",
+        "M",
+        "E",
+        "C",
+        "math",
+        "comp"
+      ]
+    },
+    "question": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^src-"
+      }
+    },
+    "ext": {
+      "type": "object",
+      "description": "Identifiers in other systems, such as {\"wikidata\": \"Q\u2026\"}.",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

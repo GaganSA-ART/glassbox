@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://glassbox.page/schema/source.json",
+  "title": "A source",
+  "type": "object",
+  "required": ["id", "kind", "title"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^src-[a-z0-9-]+$"},
+    "kind": {"enum": ["curriculum", "school", "paper", "book", "web", "dataset"]},
+    "title": {"type": "string"},
+    "publisher": {"type": "string"},
+    "year": {"type": "integer"},
+    "url": {"type": "string", "format": "uri"},
+    "code": {"type": "string", "description": "A syllabus code, ISBN or DOI."},
+    "note": {"type": "string"}
+  }
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "rlhf",
+    "name": "Chatbots like ChatGPT",
+    "spine": [
+      "training-loop",
+      "pretraining",
+      "fine-tuning",
+      "instruction-tuning",
+      "rlhf"
+    ],
+    "aka": [
+      "chatgpt",
+      "chatbots",
+      "chatbot",
+      "ai chatbots",
+      "claude",
+      "gemini",
+      "ai assistants"
+    ]
+  },
+  {
+    "id": "agent",
+    "name": "AI agents that do tasks for you",
+    "spine": [
+      "prompt",
+      "tool-use",
+      "agent"
+    ],
+    "aka": [
+      "ai agents",
+      "agents"
+    ]
+  },
+  {
+    "id": "text-to-image",
+    "name": "AI that draws pictures",
+    "spine": [
+      "training-loop",
+      "diffusion",
+      "text-to-image"
+    ],
+    "aka": [
+      "ai art",
+      "dall e",
+      "midjourney"
+    ]
+  },
+  {
+    "id": "vision",
+    "name": "Face unlock and photo search",
+    "spine": [
+      "training-loop",
+      "vision"
+    ],
+    "aka": [
+      "face unlock",
+      "face id",
+      "photo search"
+    ]
+  },
+  {
+    "id": "recommenders",
+    "name": "What YouTube shows you next",
+    "spine": [
+      "gradient-descent",
+      "recommenders"
+    ],
+    "aka": [
+      "youtube",
+      "tiktok",
+      "netflix recommendations"
+    ]
+  },
+  {
+    "id": "speech",
+    "name": "Voice assistants",
+    "spine": [
+      "training-loop",
+      "speech"
+    ],
+    "aka": [
+      "siri",
+      "alexa",
+      "voice assistants"
+    ]
+  },
+  {
+    "id": "robotics",
+    "name": "Robots and self-driving",
+    "spine": [
+      "training-loop",
+      "vision",
+      "robotics"
+    ],
+    "aka": [
+      "self driving cars",
+      "self driving",
+      "driverless cars",
+      "robots"
+    ]
+  },
+  {
+    "id": "mcts",
+    "name": "Game champions like AlphaGo",
+    "spine": [
+      "network",
+      "deep-rl",
+      "mcts"
+    ],
+    "aka": [
+      "alphago",
+      "game playing ai"
+    ]
+  },
+  {
+    "id": "rag",
+    "name": "AI that answers from documents",
+    "spine": [
+      "embedding",
+      "vector-search",
+      "rag"
+    ],
+    "aka": [
+      "chat with your documents"
+    ]
+  },
+  {
+    "id": "serving-engines",
+    "name": "Serving AI to millions at once",
+    "spine": [
+      "attention",
+      "kv-cache",
+      "paged-attention",
+      "serving-engines"
+    ],
+    "aka": [
+      "serving ai at scale"
+    ]
+  }
+]

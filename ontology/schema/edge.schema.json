@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://glassbox.page/schema/edge.json",
+  "title": "A typed link",
+  "type": "object",
+  "required": ["from", "type", "to", "status", "by"],
+  "additionalProperties": false,
+  "properties": {
+    "from": {"type": "string"},
+    "type": {"type": "string", "description": "One of the ids in vocab/link-types.json."},
+    "to": {"type": "string"},
+    "why": {"type": "string", "minLength": 10, "maxLength": 400, "description": "The reason, in one sentence a pupil can follow. Required for school bridges."},
+    "status": {"enum": ["proposed", "draft", "checked", "certified"]},
+    "by": {"type": "string", "description": "Reviewer id from reviewers.json who wrote or accepted it."},
+    "sources": {"type": "array", "items": {"type": "string", "pattern": "^src-"}},
+    "checked_by": {"type": "string"}, "checked_at": {"type": "string", "format": "date"},
+    "certified_by": {"type": "string"}, "certified_at": {"type": "string", "format": "date"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "For proposals: how sure the proposer was."},
+    "note": {"type": "string"}
+  }
+}

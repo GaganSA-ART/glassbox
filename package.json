@@ -1,0 +1,31 @@
+{
+  "name": "glassbox",
+  "version": "2.0.0",
+  "private": true,
+  "description": "glassbox: an open map of how school subjects and AI ideas connect, with the engine that serves it.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node tools/ontology/validate.mjs",
+    "compile": "node tools/ontology/compile.mjs",
+    "eval": "node tools/ontology/eval.mjs",
+    "check": "node tools/ontology/validate.mjs --store && node tools/ontology/compile.mjs && node tools/ontology/validate.mjs && node tools/ontology/eval.mjs",
+    "content": "python3 tools/build-content.py",
+    "mcp": "node mcp/server.mjs",
+    "discover": "node tools/discover/discover.mjs",
+    "review": "node tools/discover/review.mjs",
+    "build:site": "node tools/build-site.mjs",
+    "test:mcp": "node mcp/selftest.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.0",
+    "esbuild": "^0.24.0"
+  }
+}

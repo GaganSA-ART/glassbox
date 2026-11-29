@@ -1,0 +1,40 @@
+// Real questions the graph must answer correctly, run on every change (tools/ontology/eval.mjs).
+// expect: intent, focus (first thing the answer is about), mentions (ids that must appear),
+// path [from, to] and max_steps, says (a pattern the plain-text answer must contain), ok (false = must admit it does not know).
+// gap: true marks a known hole in the graph. While it is a hole the answer must admit it; once filled, the run says so and passes.
+{"id":"q01","who":"Year 6 pupil","q":"I'm learning the periodic table, where does it fit?","expect":{"intent":"fit","focus":"ch-periodic-table","mentions":["tables","prediction","transistors","materials-discovery"]}}
+{"id":"q02","who":"Year 10 pupil","q":"We are doing vectors in maths. Why does it matter?","expect":{"focus":"ma-vectors","mentions":["vector"]}}
+{"id":"q03","who":"Year 11 pupil","q":"How is displacement connected to gradient descent?","expect":{"intent":"connect","path":["ph-displacement","gradient-descent"],"max_steps":4}}
+{"id":"q04","who":"Year 12 pupil","q":"Is attention in psychology the same as attention in AI?","expect":{"intent":"connect","mentions":["ps-attention","attention"],"says":"^No\\.","edge_types":["false-friend"]}}
+{"id":"q05","who":"Engineer","q":"What do I need before backprop?","expect":{"intent":"before","focus":"backprop","mentions":["chain-rule","gradient-descent"]}}
+{"id":"q06","who":"Year 8 pupil","q":"where does binary fit","expect":{"intent":"fit","focus":"cs-binary","mentions":["bits"]}}
+{"id":"q07","who":"Year 5 pupil","q":"how is the periodic table connected to chatgpt","expect":{"intent":"connect","path":["ch-periodic-table","rlhf"],"max_steps":9}}
+{"id":"q08","who":"Parent","q":"what is a transformer","expect":{"intent":"what","focus":"transformer","mentions":["attention"]}}
+{"id":"q09","who":"Year 9 pupil","q":"what connects coordinates to chatgpt","expect":{"intent":"connect","path":["ma-coordinates","rlhf"],"mentions":["vector"]}}
+{"id":"q10","who":"Year 7 pupil","q":"how are neurons in biology related to neural networks","expect":{"intent":"connect","path":["bi-neurons","network"],"max_steps":3}}
+{"id":"q11","who":"Teacher","q":"what does physics connect to","expect":{"intent":"subject"}}
+{"id":"q12","who":"Year 4 pupil","q":"photosynthesis","gap":true,"expect":{"ok":false}}
+{"id":"q13","who":"Anyone","q":"what is a flibbertigibbet","expect":{"ok":false}}
+{"id":"q14","who":"Year 10 pupil","q":"I'm studying differentiation","expect":{"intent":"fit","focus":"ma-differentiation","mentions":["derivative"]}}
+{"id":"q15","who":"Year 13 pupil","q":"What do I need to know before transformers?","expect":{"intent":"before","focus":"transformer","mentions":["attention"]}}
+{"id":"q16","who":"Engineer","q":"how is the kv cache related to attention","expect":{"intent":"connect","path":["kv-cache","attention"],"max_steps":2}}
+{"id":"q17","who":"Year 3 pupil","q":"times tables","expect":{"focus":"ma-multiplication","mentions":["neuron"]}}
+{"id":"q18","who":"Year 9 pupil","q":"What does probability lead to?","expect":{"intent":"after","focus":"probability"}}
+{"id":"q19","who":"Year 12 pupil","q":"where does the normal distribution fit","expect":{"intent":"fit","mentions":["gaussian"]}}
+{"id":"q20","who":"Year 11 pupil","q":"How is DNA connected to tokens?","expect":{"intent":"connect","mentions":["tokens"],"max_steps":4}}
+{"id":"q21","who":"Engineer","q":"What does CI/CD lead to?","expect":{"intent":"after","focus":"ci-cd"}}
+{"id":"q22","who":"Year 10 pupil","q":"I'm doing the history of codebreaking","expect":{"intent":"fit","focus":"hi-codebreaking"}}
+{"id":"q23","who":"Year 8 pupil","q":"Is a neural network the same as the brain?","expect":{"intent":"connect","mentions":["network"]}}
+{"id":"q24","who":"Year 12 pupil","q":"where does theory of knowledge fit in AI","expect":{"intent":"subject"}}
+{"id":"q25","who":"Engineer","q":"how does rag relate to embeddings","expect":{"intent":"connect","path":["rag","embedding"],"max_steps":3}}
+{"id":"q26","who":"Year 6 pupil","q":"averages","expect":{"focus":"ma-averages","mentions":["average","baseline"]}}
+{"id":"q27","who":"Year 11 pupil","q":"What is overfitting?","expect":{"intent":"what","focus":"overfitting"}}
+{"id":"q28","who":"Year 7 pupil","q":"how is music connected to ai","expect":{"intent":"subject"}}
+{"id":"q29","who":"Year 10 pupil","q":"why should I learn the chain rule","expect":{"mentions":["chain-rule","backprop"]}}
+{"id":"q30","who":"Engineer","q":"What do I need before kubernetes?","expect":{"intent":"before","focus":"kubernetes","mentions":["docker"]}}
+{"id":"q31","who":"Year 9 pupil","q":"How is evolution connected to AI?","expect":{"mentions":["bi-evolution"]}}
+{"id":"q32","who":"Year 13 pupil","q":"Is a vector in physics the same as a vector in AI?","expect":{"intent":"connect","says":"^Yes|Not exactly"}}
+{"id":"q33","who":"Year 5 pupil","q":"where does place value fit","expect":{"intent":"fit","focus":"ma-place-value","mentions":["bits"]}}
+{"id":"q34","who":"Teacher","q":"What is the link between the stock market and reinforcement learning?","expect":{"ok":true}}
+{"id":"q35","who":"Year 12 pupil","q":"What connects supply and demand to recommendation systems?","expect":{"intent":"connect","mentions":["recommenders"]}}
+{"id":"q36","who":"Engineer","q":"what is a gpu made of","expect":{"focus":"gpu"}}

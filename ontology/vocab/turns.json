@@ -1,0 +1,84 @@
+[
+  {
+    "n": 1,
+    "id": "t1",
+    "color": "#9fd9ec",
+    "title": "The whole game, small",
+    "q": "Can a machine learn something real, on your own laptop, today?",
+    "project": "Predict house prices from a spreadsheet, end to end.",
+    "intro": "One complete system at the smallest possible size: data in a file, a straight-line model, a measure of wrongness, a loop that improves it, and a saved model you can use. Every idea in the rest of the genome is a bigger version of something here.",
+    "walk": {
+      "D": "Gather a few thousand past sales: size, rooms, distance to the centre, price. Look at them before you trust them.",
+      "P": "Keep them as a table and clean the mess: one unit for size, no duplicate sales, a decision about every gap.",
+      "R": "Choose the shape of the answer. Price is a weighted sum of the features; the weights are the parameters to learn.",
+      "O": "Decide what counts as good: mean squared error, measured against a lazy baseline that always guesses the average price.",
+      "L": "Let gradient descent nudge every weight a little downhill, again and again, until the error stops falling.",
+      "C": "All of it runs in a notebook on your laptop, with arrays doing the arithmetic in one go.",
+      "M": "Save the fitted model to a file, then load it and price a house it has never seen.",
+      "E": "Judge it on houses held back from training, read its worst mistakes, and make sure anyone can rerun it."
+    }
+  },
+  {
+    "n": 2,
+    "id": "t2",
+    "color": "#a5b4fc",
+    "title": "Machines that reason",
+    "q": "How can a machine solve a problem by thinking it through, before any learning?",
+    "project": "A route planner and a timetable solver.",
+    "intro": "The older half of AI, still running inside maps, schedulers, chip design and every agent’s planner: searching through possibilities, reasoning with logic, weighing evidence with probability, and choosing actions by their expected value. On the systems side: graph data, rule engines, solvers and proofs that a system can never do certain things."
+  },
+  {
+    "n": 3,
+    "id": "t3",
+    "color": "#6ee7b7",
+    "title": "Learning in the real world",
+    "q": "What does it take for a model to work for real customers, every day?",
+    "project": "Ship a fraud detector: from data pipeline to a monitored API.",
+    "intro": "Classical machine learning as a product. Labels, trees and metrics on the science side; pipelines, containers, CI/CD and monitoring on the systems side. This is where most AI in companies still lives."
+  },
+  {
+    "n": 4,
+    "id": "t4",
+    "color": "#fcd34d",
+    "title": "Networks that learn",
+    "q": "How do stacked layers of arithmetic learn to see?",
+    "project": "Train a photo tagger on a GPU.",
+    "intro": "Neurons, layers and backpropagation, and the hardware that made them practical: GPUs, frameworks that compute gradients for you, mixed precision and training across many chips."
+  },
+  {
+    "n": 5,
+    "id": "t5",
+    "color": "#fb923c",
+    "title": "Machines that write and create",
+    "q": "How does predicting the next word become a model that writes, and noise become a picture?",
+    "project": "Train a tiny language model, then serve it.",
+    "intro": "Tokens, attention and the transformer; pretraining at internet scale and the post-training that turns a text predictor into an assistant; and the generative models, from GANs to diffusion, that make images. On the systems side: clusters, Kubernetes, the KV cache and the engines that serve millions of users."
+  },
+  {
+    "n": 6,
+    "id": "t6",
+    "color": "#f472b6",
+    "title": "Putting models to work",
+    "q": "How do you get dependable answers from a model, on your own data?",
+    "project": "An assistant that answers from your company’s documents.",
+    "intro": "Prompts, retrieval, fine-tuning and evaluation; vector databases, gateways, caching, tracing and the cost of every answer."
+  },
+  {
+    "n": 7,
+    "id": "t7",
+    "color": "#ff2e7e",
+    "title": "Machines that act",
+    "q": "How does a model go from answering to doing?",
+    "project": "An agent that completes a real task end to end, safely.",
+    "intro": "Tools, the agent loop, planning and memory; runtimes, sandboxes, durable workflows and identities for software that acts on someone’s behalf."
+  },
+  {
+    "n": 8,
+    "id": "t8",
+    "color": "#c4b5fd",
+    "title": "Trust",
+    "q": "How do you make AI safe enough to give to everyone?",
+    "project": "Prepare a system for public release.",
+    "intro": "Alignment, fairness, privacy and interpretability; red-teaming, governance, incident response and the energy and supply chains underneath it all."
+  }
+]

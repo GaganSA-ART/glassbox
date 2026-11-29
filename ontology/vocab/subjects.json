@@ -1,0 +1,208 @@
+[
+  {
+    "id": "ma",
+    "name": "Mathematics",
+    "short": "Maths",
+    "field": "natural",
+    "band": "sci",
+    "from": "English National Curriculum, Edexcel IGCSE Mathematics A and Further Pure, IB Mathematics",
+    "sources": [
+      "src-nc-england",
+      "src-edexcel-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "ph",
+    "name": "Physics",
+    "short": "Physics",
+    "field": "natural",
+    "band": "sci",
+    "from": "Primary and Key Stage 3 science, Edexcel International GCSE Physics, IB Physics",
+    "sources": [
+      "src-nc-england",
+      "src-edexcel-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "ch",
+    "name": "Chemistry",
+    "short": "Chemistry",
+    "field": "natural",
+    "band": "sci",
+    "from": "Primary and Key Stage 3 science, IGCSE Chemistry, IB Chemistry",
+    "sources": [
+      "src-nc-england",
+      "src-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "bi",
+    "name": "Biology",
+    "short": "Biology",
+    "field": "natural",
+    "band": "sci",
+    "from": "Primary and Key Stage 3 science, IGCSE Biology, IB Biology",
+    "sources": [
+      "src-nc-england",
+      "src-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "cs",
+    "name": "Computing",
+    "short": "Computing",
+    "field": "engineering",
+    "band": "sci",
+    "from": "National Curriculum Computing, Cambridge IGCSE Computer Science, Edexcel ICT, IB Computer Science",
+    "sources": [
+      "src-nc-england",
+      "src-cambridge-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "es",
+    "name": "Environmental systems",
+    "short": "Environment",
+    "field": "natural",
+    "band": "sci",
+    "from": "IB Environmental Systems and Societies, with Geography and Biology",
+    "sources": [
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "pe",
+    "name": "PE and sports science",
+    "short": "PE",
+    "field": "health",
+    "band": "sci",
+    "from": "PE in every year, GCSE PE, IB Sports, Exercise and Health Science",
+    "sources": [
+      "src-nc-england",
+      "src-gcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "ps",
+    "name": "Psychology",
+    "short": "Psychology",
+    "field": "social",
+    "band": "hum",
+    "from": "Edexcel GCSE Psychology, IB Psychology",
+    "sources": [
+      "src-edexcel-gcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "gg",
+    "name": "Geography",
+    "short": "Geography",
+    "field": "social",
+    "band": "hum",
+    "from": "English National Curriculum, Cambridge IGCSE Geography, IB Geography",
+    "sources": [
+      "src-nc-england",
+      "src-cambridge-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "ec",
+    "name": "Economics and business",
+    "short": "Economics",
+    "field": "social",
+    "band": "hum",
+    "from": "Edexcel IGCSE Economics, Cambridge IGCSE Business Studies, IB Economics and Business Management, BTEC Business",
+    "sources": [
+      "src-cambridge-igcse",
+      "src-edexcel-igcse",
+      "src-ib-dp",
+      "src-btec",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "hi",
+    "name": "History",
+    "short": "History",
+    "field": "humanities",
+    "band": "hum",
+    "from": "English National Curriculum, Cambridge IGCSE History, IB History",
+    "sources": [
+      "src-nc-england",
+      "src-cambridge-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "en",
+    "name": "English and languages",
+    "short": "Languages",
+    "field": "humanities",
+    "band": "hum",
+    "from": "English, IGCSE English Language and Literature, French, Spanish, German and Arabic, IB Language A and B",
+    "sources": [
+      "src-igcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "ar",
+    "name": "Art and design",
+    "short": "Art",
+    "field": "humanities",
+    "band": "hum",
+    "from": "English National Curriculum, GCSE Art and Design, IB Visual Arts",
+    "sources": [
+      "src-nc-england",
+      "src-gcse",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "mu",
+    "name": "Music and drama",
+    "short": "Music",
+    "field": "humanities",
+    "band": "hum",
+    "from": "English National Curriculum, Cambridge IGCSE Music, GCSE Drama",
+    "sources": [
+      "src-nc-england",
+      "src-cambridge-igcse",
+      "src-gcse",
+      "src-bisad"
+    ]
+  },
+  {
+    "id": "tk",
+    "name": "Knowledge and ethics",
+    "short": "Ethics",
+    "field": "humanities",
+    "band": "hum",
+    "from": "PSHE and moral education, IB Theory of Knowledge",
+    "sources": [
+      "src-nc-england",
+      "src-ib-dp",
+      "src-bisad"
+    ]
+  }
+]

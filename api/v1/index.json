@@ -1,0 +1,29 @@
+{
+ "name": "glassbox open graph",
+ "version": "2026.11.28",
+ "generated": "2026-11-28",
+ "license": {
+  "content": "CC BY-SA 4.0",
+  "code": "MIT"
+ },
+ "homepage": "https://glassbox.page",
+ "counts": {
+  "ideas": 692,
+  "topics": 169,
+  "subjects": 15,
+  "links": 1737,
+  "derivedMentions": 421,
+  "sources": 23,
+  "byStatus": {
+   "draft": 1737
+  }
+ },
+ "endpoints": {
+  "graph": "/api/v1/graph.json",
+  "jsonld": "/api/v1/graph.jsonld",
+  "linkTypes": "/api/v1/link-types.json",
+  "node": "/api/v1/nodes/{id}.json",
+  "mcp": "/mcp"
+ },
+ "docs": "https://glassbox.page/#about"
+}

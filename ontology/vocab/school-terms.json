@@ -1,0 +1,612 @@
+[
+  {
+    "subject": "Maths",
+    "terms": [
+      "vectors",
+      "vector",
+      "column vectors",
+      "magnitude of a vector"
+    ],
+    "ids": [
+      "vector"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "vector calculus",
+      "gradient of a function",
+      "multivariable calculus",
+      "gradient vector"
+    ],
+    "ids": [
+      "gradient",
+      "partial-derivative"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "matrices",
+      "matrix",
+      "matrix multiplication",
+      "transformations"
+    ],
+    "ids": [
+      "matrix"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "differentiation",
+      "derivatives",
+      "calculus",
+      "rates of change",
+      "gradient of a curve",
+      "tangents"
+    ],
+    "ids": [
+      "derivative"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "chain rule",
+      "composite functions"
+    ],
+    "ids": [
+      "chain-rule"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "partial differentiation",
+      "partial derivatives"
+    ],
+    "ids": [
+      "partial-derivative"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "integration",
+      "area under a curve",
+      "integrals"
+    ],
+    "ids": [
+      "integrals"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "probability",
+      "chance",
+      "tree diagrams",
+      "likelihood"
+    ],
+    "ids": [
+      "probability"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "conditional probability",
+      "venn diagrams"
+    ],
+    "ids": [
+      "conditional"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "bayes",
+      "bayes' theorem",
+      "bayes theorem"
+    ],
+    "ids": [
+      "bayes"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "averages",
+      "range",
+      "standard deviation",
+      "spread"
+    ],
+    "ids": [
+      "average"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "normal distribution",
+      "bell curve"
+    ],
+    "ids": [
+      "gaussian"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "correlation",
+      "scatter graphs",
+      "line of best fit",
+      "scatter plots"
+    ],
+    "ids": [
+      "correlation",
+      "fitting"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "straight line graphs",
+      "y = mx + c",
+      "linear equations",
+      "slope",
+      "coordinates",
+      "linear graphs"
+    ],
+    "ids": [
+      "line"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "functions",
+      "function machines",
+      "inputs and outputs"
+    ],
+    "ids": [
+      "function"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "logarithms",
+      "exponentials",
+      "indices",
+      "powers",
+      "exponential growth"
+    ],
+    "ids": [
+      "exp-log"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "eigenvalues",
+      "eigenvectors"
+    ],
+    "ids": [
+      "eigen"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "graph theory",
+      "networks and nodes",
+      "shortest path"
+    ],
+    "ids": [
+      "graphs",
+      "search"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "logic",
+      "truth tables",
+      "boolean logic",
+      "logic gates"
+    ],
+    "ids": [
+      "propositional",
+      "logic"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "game theory"
+    ],
+    "ids": [
+      "game-theory"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "dot product",
+      "scalar product",
+      "angle between vectors",
+      "cosine"
+    ],
+    "ids": [
+      "similarity"
+    ]
+  },
+  {
+    "subject": "Maths",
+    "terms": [
+      "sequences",
+      "iteration",
+      "recurrence"
+    ],
+    "ids": [
+      "gradient-descent"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "algorithms",
+      "flowcharts",
+      "pseudocode",
+      "sorting",
+      "searching algorithms"
+    ],
+    "ids": [
+      "algorithm"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "binary",
+      "number bases",
+      "bits and bytes",
+      "hexadecimal"
+    ],
+    "ids": [
+      "bits"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "programming",
+      "coding",
+      "python",
+      "scratch",
+      "loops",
+      "variables"
+    ],
+    "ids": [
+      "python"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "data structures",
+      "lists",
+      "arrays",
+      "stacks and queues"
+    ],
+    "ids": [
+      "data-structures",
+      "arrays"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "networks",
+      "the internet",
+      "protocols",
+      "packets"
+    ],
+    "ids": [
+      "networks"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "databases",
+      "sql",
+      "records and fields"
+    ],
+    "ids": [
+      "databases",
+      "sql"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "cybersecurity",
+      "hacking",
+      "phishing",
+      "online safety"
+    ],
+    "ids": [
+      "web-security",
+      "prompt-injection"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "encryption",
+      "ciphers",
+      "caesar cipher",
+      "hashing"
+    ],
+    "ids": [
+      "crypto"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "cpu",
+      "processor",
+      "fetch decode execute",
+      "computer hardware"
+    ],
+    "ids": [
+      "cpu",
+      "computer"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "memory and storage",
+      "ram",
+      "hard drives",
+      "storage"
+    ],
+    "ids": [
+      "memory-hierarchy"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "operating systems"
+    ],
+    "ids": [
+      "os-processes"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "web pages",
+      "html",
+      "css",
+      "javascript",
+      "websites"
+    ],
+    "ids": [
+      "web-basics"
+    ]
+  },
+  {
+    "subject": "Computing",
+    "terms": [
+      "spreadsheets",
+      "tables",
+      "data handling",
+      "excel"
+    ],
+    "ids": [
+      "tables",
+      "eda"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "neurons",
+      "the nervous system",
+      "the brain",
+      "nerve cells"
+    ],
+    "ids": [
+      "neuron"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "evolution",
+      "natural selection",
+      "genetics",
+      "dna"
+    ],
+    "ids": [
+      "genetic"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "energy",
+      "electricity",
+      "power stations",
+      "climate change"
+    ],
+    "ids": [
+      "energy"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "fair test",
+      "experiments",
+      "variables in experiments",
+      "scientific method",
+      "hypothesis"
+    ],
+    "ids": [
+      "ab-test",
+      "test-set"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "light",
+      "cameras",
+      "the eye",
+      "lenses",
+      "pixels"
+    ],
+    "ids": [
+      "images",
+      "vision"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "sound",
+      "sound waves",
+      "hearing"
+    ],
+    "ids": [
+      "speech"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "forces",
+      "motion",
+      "robots"
+    ],
+    "ids": [
+      "robotics"
+    ]
+  },
+  {
+    "subject": "Science",
+    "terms": [
+      "weather",
+      "forecasting",
+      "climate"
+    ],
+    "ids": [
+      "prediction"
+    ]
+  },
+  {
+    "subject": "English and languages",
+    "terms": [
+      "grammar",
+      "sentences",
+      "vocabulary",
+      "reading",
+      "writing",
+      "languages",
+      "translation"
+    ],
+    "ids": [
+      "tokens",
+      "language-model"
+    ]
+  },
+  {
+    "subject": "Geography",
+    "terms": [
+      "maps",
+      "routes",
+      "navigation",
+      "gps"
+    ],
+    "ids": [
+      "search",
+      "graph-data"
+    ]
+  },
+  {
+    "subject": "Economics and business",
+    "terms": [
+      "supply and demand",
+      "decision making",
+      "cost and benefit",
+      "economics"
+    ],
+    "ids": [
+      "utility"
+    ]
+  },
+  {
+    "subject": "Citizenship and ethics",
+    "terms": [
+      "ethics",
+      "philosophy",
+      "right and wrong",
+      "fairness",
+      "bias"
+    ],
+    "ids": [
+      "ethics",
+      "fairness"
+    ]
+  },
+  {
+    "subject": "Citizenship and ethics",
+    "terms": [
+      "privacy",
+      "personal data",
+      "social media"
+    ],
+    "ids": [
+      "privacy",
+      "personal-data"
+    ]
+  },
+  {
+    "subject": "Art and design",
+    "terms": [
+      "art",
+      "drawing",
+      "painting",
+      "design"
+    ],
+    "ids": [
+      "text-to-image",
+      "diffusion"
+    ]
+  },
+  {
+    "subject": "Games and puzzles",
+    "terms": [
+      "chess",
+      "games",
+      "puzzles",
+      "sudoku"
+    ],
+    "ids": [
+      "game-search",
+      "csp"
+    ]
+  }
+]

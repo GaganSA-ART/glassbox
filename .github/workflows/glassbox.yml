@@ -1,0 +1,50 @@
+# Every change to glassbox is checked before it can go live.
+name: check
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      # The writing (content/*.md) and the ontology (ontology/) both compile into data/.
+      - run: python3 tools/build-content.py
+      # Store valid, compile, compiled graph valid, every question in the bank answered correctly.
+      - run: npm run check
+      # The MCP server answers a real MCP client.
+      - run: npm run test:mcp
+      # Generated files must be committed with the change that produced them.
+      - name: Generated files are up to date
+        run: git diff --exit-code -- data api || (echo "Run npm run check and commit data/ and api/." && exit 1)
+
+  # Goes live on its own: only from main, only after every check above passes, and only once
+  # two repository secrets exist (Settings → Secrets and variables → Actions):
+  # CLOUDFLARE_API_TOKEN (a token with "Cloudflare Pages: Edit") and CLOUDFLARE_ACCOUNT_ID.
+  # Until then this job skips the upload, and drag and drop still works.
+  deploy:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build:site
+      - name: Deploy to Cloudflare Pages
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: npx wrangler@4 pages deploy dist --project-name glassbox --branch main

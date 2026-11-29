@@ -1,0 +1,273 @@
+{"from":"ma-place-value","type":"same-idea","to":"bits","why":"Binary is place value with only two digits, 0 and 1: each place is worth double the one to its right.","status":"draft","by":"seed"}
+{"from":"ma-multiplication","type":"same-idea","to":"neuron","why":"An artificial neuron multiplies each input by a weight and adds them up. That is all.","status":"draft","by":"seed"}
+{"from":"ma-multiplication","type":"built-from","to":"gpu","why":"A GPU is a machine for doing trillions of these multiply-and-add steps every second.","status":"draft","by":"seed"}
+{"from":"ma-fractions","type":"same-idea","to":"probability","why":"A probability is a fraction: the share of times something happens.","status":"draft","by":"seed"}
+{"from":"ma-percentages","type":"same-idea","to":"metrics","why":"Accuracy and most scores used to judge AI are percentages.","status":"draft","by":"seed"}
+{"from":"ma-coordinates","type":"same-idea","to":"vector","why":"A point given by coordinates is a vector: an ordered list of numbers.","status":"draft","by":"seed"}
+{"from":"ma-coordinates","type":"works-like","to":"embedding","why":"AI gives every word or picture coordinates, so similar things sit close together.","status":"draft","by":"seed"}
+{"from":"ma-ratio","type":"same-idea","to":"feature-scaling","why":"Scaling features keeps their proportions while putting them on a comparable size.","status":"draft","by":"seed"}
+{"from":"ma-ratio","type":"same-maths","to":"softmax","why":"Softmax turns scores into shares that add up to 100%, like splitting in a ratio.","status":"draft","by":"seed"}
+{"from":"ma-averages","type":"same-idea","to":"average","why":"The same mean, median and spread are the first numbers anyone checks in a dataset.","status":"draft","by":"seed"}
+{"from":"ma-averages","type":"same-idea","to":"baseline","why":"Always guessing the average is the simplest model, and every AI model must beat it.","status":"draft","by":"seed"}
+{"from":"ma-algebra","type":"same-idea","to":"function","why":"A model is a function: a rule that turns inputs into an output.","status":"draft","by":"seed"}
+{"from":"ma-algebra","type":"same-idea","to":"parameters","why":"A model’s parameters are the unknown letters in its equation, found from data instead of by hand.","status":"draft","by":"seed"}
+{"from":"ma-sequences","type":"same-idea","to":"pattern","why":"Finding the rule behind examples is exactly what machine learning does.","status":"draft","by":"seed"}
+{"from":"ma-sequences","type":"works-like","to":"next-token","why":"A language model predicts the next word the way you predict the next term.","status":"draft","by":"seed"}
+{"from":"ma-straight-lines","type":"same-idea","to":"line","why":"The simplest AI model is exactly this line, with m and c learned from data.","status":"draft","by":"seed"}
+{"from":"ma-scatter","type":"same-idea","to":"correlation","why":"Correlation in AI is the same measure of how two things move together.","status":"draft","by":"seed"}
+{"from":"ma-scatter","type":"same-idea","to":"fitting","why":"Drawing a line of best fit is fitting a model, by eye.","status":"draft","by":"seed"}
+{"from":"ma-probability","type":"same-idea","to":"probability","why":"AI answers are probabilities: how likely each next word, label or outcome is.","status":"draft","by":"seed"}
+{"from":"ma-conditional","type":"same-idea","to":"conditional","why":"Conditional probability is the heart of how AI updates its guesses.","status":"draft","by":"seed"}
+{"from":"ma-conditional","type":"same-maths","to":"bayes","why":"Bayes’ theorem turns these tree diagrams around: from evidence back to causes.","status":"draft","by":"seed"}
+{"from":"ma-venn","type":"works-like","to":"confusion-matrix","why":"Judging a classifier means looking at the overlap between what it predicted and what was true.","status":"draft","by":"seed"}
+{"from":"ma-pythagoras","type":"same-idea","to":"norms","why":"The length of a vector is Pythagoras in many dimensions at once.","status":"draft","by":"seed"}
+{"from":"ma-pythagoras","type":"same-maths","to":"similarity","why":"Distances between points, worked out this way, tell AI how alike two things are.","status":"draft","by":"seed"}
+{"from":"ma-trigonometry","type":"same-idea","to":"similarity","why":"Cosine similarity uses the cosine of the angle between two vectors to measure how alike they are.","status":"draft","by":"seed"}
+{"from":"ma-trigonometry","type":"same-maths","to":"positions","why":"The first transformers marked word order with sine and cosine waves.","status":"draft","by":"seed"}
+{"from":"ma-vectors","type":"same-idea","to":"vector","why":"Exactly the same object. In AI, almost everything becomes a vector.","status":"draft","by":"seed"}
+{"from":"ma-vectors","type":"same-maths","to":"word-vectors","why":"Words become vectors, and meaning becomes direction.","status":"draft","by":"seed"}
+{"from":"ma-functions","type":"same-idea","to":"function","why":"A whole neural network is one very large function.","status":"draft","by":"seed"}
+{"from":"ma-functions","type":"same-idea","to":"activation","why":"Each neuron passes its sum through a small function, which lets networks bend.","status":"draft","by":"seed"}
+{"from":"ma-exponentials","type":"same-idea","to":"exp-log","why":"The same exp and log appear all over AI, from probabilities to scaling laws.","status":"draft","by":"seed"}
+{"from":"ma-exponentials","type":"same-maths","to":"cross-entropy","why":"The usual way to score a model’s guesses takes the logarithm of the probability it gave the right answer.","status":"draft","by":"seed"}
+{"from":"ma-differentiation","type":"same-idea","to":"derivative","why":"Exactly the same idea, and the reason AI can learn at all.","status":"draft","by":"seed"}
+{"from":"ma-differentiation","type":"same-maths","to":"gradient-descent","why":"Learning means following the gradient downhill, step by step.","status":"draft","by":"seed"}
+{"from":"ma-chain-rule","type":"same-idea","to":"chain-rule","why":"The same rule.","status":"draft","by":"seed"}
+{"from":"ma-chain-rule","type":"same-maths","to":"backprop","why":"Backpropagation is the chain rule applied through every layer of a network.","status":"draft","by":"seed"}
+{"from":"ma-optimisation","type":"same-idea","to":"loss","why":"Training a model means finding the lowest point of its loss.","status":"draft","by":"seed"}
+{"from":"ma-optimisation","type":"same-idea","to":"gradient-descent","why":"Gradient descent walks down to that lowest point when it cannot be solved by hand.","status":"draft","by":"seed"}
+{"from":"ma-integration","type":"same-idea","to":"integrals","why":"The same tool, used to work with probabilities of continuous things.","status":"draft","by":"seed"}
+{"from":"ma-spread","type":"same-idea","to":"average","why":"The spread of data is one of the first things AI engineers check.","status":"draft","by":"seed"}
+{"from":"ma-spread","type":"same-idea","to":"feature-scaling","why":"Standardising a feature means subtracting the mean and dividing by the standard deviation.","status":"draft","by":"seed"}
+{"from":"ma-normal","type":"same-idea","to":"gaussian","why":"The same bell curve.","status":"draft","by":"seed"}
+{"from":"ma-normal","type":"same-maths","to":"diffusion","why":"Image generators start from bell-curve noise and remove it step by step.","status":"draft","by":"seed"}
+{"from":"ma-regression","type":"same-idea","to":"regression","why":"Linear regression is the first model in machine learning.","status":"draft","by":"seed"}
+{"from":"ma-regression","type":"same-maths","to":"mse","why":"The best line is the one with the smallest squared errors.","status":"draft","by":"seed"}
+{"from":"ma-hypothesis","type":"same-idea","to":"ab-test","why":"Companies use the same test to decide whether a new model really is better.","status":"draft","by":"seed"}
+{"from":"ma-hypothesis","type":"same-maths","to":"multiple-testing","why":"Try enough things and something will look significant by chance.","status":"draft","by":"seed"}
+{"from":"ma-graph-theory","type":"same-idea","to":"graphs","why":"The same graphs.","status":"draft","by":"seed"}
+{"from":"ma-graph-theory","type":"same-idea","to":"astar","why":"Finding the shortest route through a graph is a classic AI search.","status":"draft","by":"seed"}
+{"from":"ma-matrices","type":"same-idea","to":"matrix","why":"The same matrices.","status":"draft","by":"seed"}
+{"from":"ma-matrices","type":"same-maths","to":"network","why":"Each layer of a neural network is a matrix multiplication.","status":"draft","by":"seed"}
+{"from":"ma-proof","type":"same-idea","to":"theorem-proving","why":"AI systems now help to find and check mathematical proofs.","status":"draft","by":"seed"}
+{"from":"ma-estimation","type":"same-idea","to":"back-of-envelope","why":"Engineers sketch whether an AI system can work with exactly these rough sums.","status":"draft","by":"seed"}
+{"from":"ma-estimation","type":"same-idea","to":"floating-point","why":"Computers round every number they store, and AI chips round even more to go faster.","status":"draft","by":"seed"}
+{"from":"ph-forces","type":"works-like","to":"gradient","why":"Training feels a “force” too: the gradient pushes every parameter downhill on the loss.","status":"draft","by":"seed"}
+{"from":"ph-speed","type":"same-idea","to":"derivative","why":"Speed at an instant is a derivative: change in distance divided by a tiny change in time.","status":"draft","by":"seed"}
+{"from":"ph-displacement","type":"same-idea","to":"vector","why":"Displacement and velocity are vectors: a size and a direction.","status":"draft","by":"seed"}
+{"from":"ph-displacement","type":"same-idea","to":"derivative","why":"Velocity is the rate of change of displacement.","status":"draft","by":"seed"}
+{"from":"ph-acceleration","type":"same-idea","to":"derivative","why":"Acceleration is the derivative of velocity: a rate of change of a rate of change.","status":"draft","by":"seed"}
+{"from":"ph-acceleration","type":"works-like","to":"optimisers","why":"Optimisers speed up and slow down their steps, much like an accelerating ball.","status":"draft","by":"seed"}
+{"from":"ph-momentum","type":"origin","to":"optimisers","why":"The “momentum” trick in training is named after it: steps keep some of their previous direction, like a rolling ball.","status":"draft","by":"seed"}
+{"from":"ph-energy","type":"built-from","to":"energy","why":"Every AI answer is paid for in electrical energy, and turned into heat.","status":"draft","by":"seed"}
+{"from":"ph-energy","type":"same-maths","to":"energy-models","why":"Some early neural networks settled into memories by lowering an “energy”, borrowed from physics.","status":"draft","by":"seed"}
+{"from":"ph-circuits","type":"built-from","to":"bits","why":"A bit is a tiny switch that is either on or off.","status":"draft","by":"seed"}
+{"from":"ph-circuits","type":"built-from","to":"computer","why":"A computer is billions of tiny circuits switching on and off.","status":"draft","by":"seed"}
+{"from":"ph-conductors","type":"built-from","to":"transistors","why":"Semiconductors such as silicon can be switched between conducting and not: that is a transistor.","status":"draft","by":"seed"}
+{"from":"ph-power","type":"built-from","to":"energy","why":"AI data centres are limited by how much power they can get and how much heat they can remove.","status":"draft","by":"seed"}
+{"from":"ph-power","type":"built-from","to":"datacentres","why":"Cooling is one of the biggest costs of running AI.","status":"draft","by":"seed"}
+{"from":"ph-magnetism","type":"built-from","to":"memory-hierarchy","why":"Hard drives store bits as tiny magnetised spots.","status":"draft","by":"seed"}
+{"from":"ph-waves","type":"same-maths","to":"speech","why":"Speech models see sound as a picture of which frequencies are loud at each moment.","status":"draft","by":"seed"}
+{"from":"ph-waves","type":"same-maths","to":"positions","why":"Sine waves of different frequencies are used to mark word order.","status":"draft","by":"seed"}
+{"from":"ph-light","type":"built-from","to":"images","why":"A camera turns light into a grid of numbers: a picture AI can read.","status":"draft","by":"seed"}
+{"from":"ph-light","type":"built-from","to":"vision","why":"Everything a vision model knows starts as light hitting a sensor.","status":"draft","by":"seed"}
+{"from":"ph-spectrum","type":"built-from","to":"interconnects","why":"The fastest links between AI computers carry data as pulses of light in glass fibre.","status":"draft","by":"seed"}
+{"from":"ph-particles","type":"same-maths","to":"sampling","why":"A model’s “temperature” setting comes from the physics of heat: higher means more random choices.","status":"draft","by":"seed"}
+{"from":"ph-particles","type":"origin","to":"annealing","why":"Simulated annealing searches for solutions the way cooling metal settles into a strong structure.","status":"draft","by":"seed"}
+{"from":"ph-entropy","type":"same-maths","to":"surprise","why":"Claude Shannon borrowed the name entropy for information: the same formula measures uncertainty.","status":"draft","by":"seed"}
+{"from":"ph-entropy","type":"same-maths","to":"cross-entropy","why":"The most common way to train language models measures cross-entropy.","status":"draft","by":"seed"}
+{"from":"ph-radioactivity","type":"same-idea","to":"exp-log","why":"Half-life is exponential decay, the same curve that appears throughout AI.","status":"draft","by":"seed"}
+{"from":"ph-atoms","type":"built-from","to":"chip-design","why":"Modern chips are built from structures so small that atomic physics decides how they behave.","status":"draft","by":"seed"}
+{"from":"ph-space","type":"ai-at-work","to":"ai-for-science","why":"Astronomers use AI to find planets around other stars and to sort millions of galaxies.","status":"draft","by":"seed"}
+{"from":"ph-uncertainty","type":"same-idea","to":"uncertainty","why":"Good AI systems also say how sure they are, and that is hard to get right.","status":"draft","by":"seed"}
+{"from":"ph-uncertainty","type":"same-idea","to":"calibration","why":"A calibrated model’s confidence matches how often it is right.","status":"draft","by":"seed"}
+{"from":"ch-materials","type":"same-idea","to":"features","why":"Describing each example by a list of properties is exactly what features are.","status":"draft","by":"seed"}
+{"from":"ch-mixtures","type":"works-like","to":"clustering","why":"Clustering sorts a jumble of examples into groups that belong together.","status":"draft","by":"seed"}
+{"from":"ch-mixtures","type":"works-like","to":"cleaning","why":"Cleaning data filters out what does not belong, before anything is learned.","status":"draft","by":"seed"}
+{"from":"ch-diffusion","type":"same-maths","to":"diffusion","why":"Image generators learn to run diffusion backwards: from random noise to a picture.","status":"draft","by":"seed"}
+{"from":"ch-elements","type":"works-like","to":"tokens","why":"Text is built from a fixed set of small pieces too: the tokens a language model reads.","status":"draft","by":"seed"}
+{"from":"ch-periodic-table","type":"same-idea","to":"tables","why":"A table with one row per element and one column per property is exactly how AI data is stored.","status":"draft","by":"seed"}
+{"from":"ch-periodic-table","type":"same-idea","to":"prediction","why":"In 1869 Mendeleev left gaps in his table and predicted the missing elements from the pattern: the same move a model makes.","status":"draft","by":"seed"}
+{"from":"ch-periodic-table","type":"built-from","to":"transistors","why":"Silicon, one square in the table, is what every computer chip is made from.","status":"draft","by":"seed"}
+{"from":"ch-periodic-table","type":"ai-at-work","to":"materials-discovery","why":"AI now predicts new stable materials by learning how elements combine.","status":"draft","by":"seed"}
+{"from":"ch-bonding","type":"same-idea","to":"graph-data","why":"A molecule is a graph: atoms are the points, bonds are the lines.","status":"draft","by":"seed"}
+{"from":"ch-bonding","type":"ai-at-work","to":"gnn","why":"Graph networks read molecules this way to predict how they will behave.","status":"draft","by":"seed"}
+{"from":"ch-reactions","type":"ai-at-work","to":"mcts","why":"AI plans how to make a molecule by searching backwards through possible reactions.","status":"draft","by":"seed"}
+{"from":"ch-rates","type":"same-idea","to":"derivative","why":"A rate of reaction is a rate of change: a derivative.","status":"draft","by":"seed"}
+{"from":"ch-equilibrium","type":"works-like","to":"game-theory","why":"Economists and AI researchers borrowed the word: an equilibrium is a balance where nothing has reason to change.","status":"draft","by":"seed"}
+{"from":"ch-ph","type":"same-idea","to":"exp-log","why":"Each step on the pH scale is ten times stronger: it is a logarithmic scale.","status":"draft","by":"seed"}
+{"from":"ch-metals","type":"built-from","to":"chip-design","why":"Chips need silicon and metals purified to almost one hundred percent.","status":"draft","by":"seed"}
+{"from":"ch-fuels","type":"built-from","to":"energy","why":"Much of the electricity that runs AI still comes from burning fuels.","status":"draft","by":"seed"}
+{"from":"ch-crystals","type":"ai-at-work","to":"materials-discovery","why":"In 2023 an AI system predicted hundreds of thousands of new stable crystals.","status":"draft","by":"seed"}
+{"from":"ch-analysis","type":"same-idea","to":"classification","why":"Naming a substance from its pattern of results is classification.","status":"draft","by":"seed"}
+{"from":"bi-classification","type":"same-idea","to":"trees","why":"A decision tree is a classification key that a computer builds from examples.","status":"draft","by":"seed"}
+{"from":"bi-classification","type":"same-idea","to":"classification","why":"Putting things into named groups is classification.","status":"draft","by":"seed"}
+{"from":"bi-food-webs","type":"same-idea","to":"graphs","why":"A food web is a graph.","status":"draft","by":"seed"}
+{"from":"bi-food-webs","type":"same-idea","to":"graph-data","why":"Many kinds of data are webs like this.","status":"draft","by":"seed"}
+{"from":"bi-sampling","type":"same-idea","to":"sampling-stats","why":"AI learns from samples too, and must ask whether they represent the whole.","status":"draft","by":"seed"}
+{"from":"bi-sampling","type":"same-idea","to":"selection-bias","why":"Sample only the sunny corner and your estimate is wrong: the same trap catches AI data.","status":"draft","by":"seed"}
+{"from":"bi-cells","type":"ai-at-work","to":"vision","why":"AI reads microscope images to count cells and spot disease.","status":"draft","by":"seed"}
+{"from":"bi-dna","type":"same-idea","to":"encoding","why":"DNA stores information in a code of four letters, as computers store it in 0s and 1s.","status":"draft","by":"seed"}
+{"from":"bi-dna","type":"same-idea","to":"information","why":"DNA is information, and it can be measured the same way.","status":"draft","by":"seed"}
+{"from":"bi-proteins","type":"ai-at-work","to":"protein-folding","why":"AlphaFold predicts the shape a protein folds into, a problem biologists worked on for fifty years.","status":"draft","by":"seed"}
+{"from":"bi-evolution","type":"origin","to":"genetic","why":"Evolutionary search breeds solutions: keep the best, mix them, mutate them, repeat.","status":"draft","by":"seed"}
+{"from":"bi-gm","type":"works-like","to":"fine-tuning","why":"Fine-tuning changes an existing model for a new job rather than building one from scratch.","status":"draft","by":"seed"}
+{"from":"bi-nervous","type":"origin","to":"neuron","why":"The artificial neuron was a simple sketch of a real one.","status":"draft","by":"seed"}
+{"from":"bi-nervous","type":"origin","to":"network","why":"Neural networks are named after networks of real neurons.","status":"draft","by":"seed"}
+{"from":"bi-neurons","type":"origin","to":"neuron","why":"An artificial neuron adds up weighted signals, a cartoon of what a real one does.","status":"draft","by":"seed"}
+{"from":"bi-neurons","type":"works-like","to":"parameters","why":"Learning changes the strength of connections: synapses in the brain, weights in a network.","status":"draft","by":"seed"}
+{"from":"bi-eye","type":"origin","to":"convolution","why":"Cells in the visual brain respond to small patches of the picture, and that inspired convolutional networks.","status":"draft","by":"seed"}
+{"from":"bi-eye","type":"origin","to":"vision","why":"AI vision copied the idea of building up from edges to objects.","status":"draft","by":"seed"}
+{"from":"bi-homeostasis","type":"same-idea","to":"feedback-loops","why":"A feedback loop is a system reacting to its own output, in bodies and in AI products.","status":"draft","by":"seed"}
+{"from":"bi-immune","type":"works-like","to":"anomaly","why":"Spotting what does not belong is anomaly detection, used for fraud and faults.","status":"draft","by":"seed"}
+{"from":"bi-health","type":"ai-at-work","to":"ai-for-science","why":"AI helps read scans, find new medicines and predict which treatments will work.","status":"draft","by":"seed"}
+{"from":"cs-algorithms","type":"same-idea","to":"algorithm","why":"The same idea. Learning itself is an algorithm.","status":"draft","by":"seed"}
+{"from":"cs-programming","type":"same-idea","to":"python","why":"Most AI is written in Python, a language many schools teach.","status":"draft","by":"seed"}
+{"from":"cs-programming","type":"same-idea","to":"rules","why":"A program is rules written by hand. Machine learning finds its own rules from examples.","status":"draft","by":"seed"}
+{"from":"cs-debugging","type":"same-idea","to":"debugging","why":"The same skill, applied to bigger systems.","status":"draft","by":"seed"}
+{"from":"cs-variables","type":"works-like","to":"parameters","why":"A model’s parameters are millions of variables whose values are set by learning.","status":"draft","by":"seed"}
+{"from":"cs-binary","type":"same-idea","to":"bits","why":"The same bits.","status":"draft","by":"seed"}
+{"from":"cs-binary","type":"same-idea","to":"encoding","why":"Everything AI reads is first encoded as numbers.","status":"draft","by":"seed"}
+{"from":"cs-images","type":"same-idea","to":"images","why":"An image to AI is exactly this grid of numbers.","status":"draft","by":"seed"}
+{"from":"cs-compression","type":"works-like","to":"quantisation","why":"AI models are shrunk with lossy compression too, by storing weights with fewer bits.","status":"draft","by":"seed"}
+{"from":"cs-compression","type":"same-idea","to":"information","why":"How small a file can get depends on how much information it really holds.","status":"draft","by":"seed"}
+{"from":"cs-logic","type":"same-idea","to":"propositional","why":"AI reasoning with logic uses exactly these operations.","status":"draft","by":"seed"}
+{"from":"cs-logic","type":"built-from","to":"cpu","why":"Every chip, including AI chips, is built from logic gates.","status":"draft","by":"seed"}
+{"from":"cs-hardware","type":"same-idea","to":"cpu","why":"The same CPU.","status":"draft","by":"seed"}
+{"from":"cs-hardware","type":"same-idea","to":"memory-hierarchy","why":"Fast small memory near the processor, big slow storage further away: AI is limited by this too.","status":"draft","by":"seed"}
+{"from":"cs-hardware","type":"works-like","to":"gpu","why":"A GPU is a processor with thousands of small cores, built for AI arithmetic.","status":"draft","by":"seed"}
+{"from":"cs-networks","type":"same-idea","to":"networks","why":"The same internet carries every request to an AI model.","status":"draft","by":"seed"}
+{"from":"cs-search-sort","type":"same-idea","to":"ranking","why":"Search engines and AI assistants sort results by how relevant they are.","status":"draft","by":"seed"}
+{"from":"cs-search-sort","type":"same-idea","to":"data-structures","why":"Choosing how to arrange data decides how fast you can search it.","status":"draft","by":"seed"}
+{"from":"cs-data-structures","type":"same-idea","to":"data-structures","why":"The same structures.","status":"draft","by":"seed"}
+{"from":"cs-data-structures","type":"same-idea","to":"arrays","why":"AI data lives in giant arrays of numbers.","status":"draft","by":"seed"}
+{"from":"cs-data-structures","type":"same-idea","to":"queues","why":"AI services queue up work when many requests arrive at once.","status":"draft","by":"seed"}
+{"from":"cs-databases","type":"same-idea","to":"databases","why":"The same databases hold the data AI learns from.","status":"draft","by":"seed"}
+{"from":"cs-databases","type":"same-idea","to":"sql","why":"SQL is still how most company data is fetched.","status":"draft","by":"seed"}
+{"from":"cs-security","type":"same-idea","to":"crypto","why":"The same encryption protects AI data and models.","status":"draft","by":"seed"}
+{"from":"cs-security","type":"works-like","to":"prompt-injection","why":"AI brings a new attack: hiding instructions inside text the AI reads.","status":"draft","by":"seed"}
+{"from":"cs-abstraction","type":"same-idea","to":"model","why":"A model is an abstraction: a simplified version that keeps what matters for a job.","status":"draft","by":"seed"}
+{"from":"cs-abstraction","type":"same-idea","to":"representation","why":"Choosing a representation is choosing what to keep.","status":"draft","by":"seed"}
+{"from":"cs-web","type":"same-idea","to":"web-basics","why":"Most AI products reach people through web pages.","status":"draft","by":"seed"}
+{"from":"cs-spreadsheets","type":"same-idea","to":"tables","why":"AI training data often starts life as a spreadsheet.","status":"draft","by":"seed"}
+{"from":"cs-spreadsheets","type":"same-idea","to":"eda","why":"Charting data to understand it comes before any model.","status":"draft","by":"seed"}
+{"from":"cs-robotics","type":"same-idea","to":"robotics","why":"The same robots, now with AI that learns to move.","status":"draft","by":"seed"}
+{"from":"cs-ethics","type":"same-idea","to":"ethics","why":"The same questions, now about AI.","status":"draft","by":"seed"}
+{"from":"cs-ethics","type":"same-idea","to":"privacy","why":"Data protection law applies to the data AI learns from.","status":"draft","by":"seed"}
+{"from":"cs-ml","type":"same-idea","to":"learning","why":"The same idea, and the centre of the AI genome.","status":"draft","by":"seed"}
+{"from":"cs-ml","type":"same-idea","to":"supervised","why":"Learning from labelled examples.","status":"draft","by":"seed"}
+{"from":"es-systems","type":"same-idea","to":"feedback-loops","why":"AI products have feedback loops too: what they recommend changes the data they learn from next.","status":"draft","by":"seed"}
+{"from":"es-systems","type":"same-idea","to":"model","why":"A systems diagram is a model.","status":"draft","by":"seed"}
+{"from":"es-sustainability","type":"built-from","to":"energy","why":"Training and running AI uses a lot of electricity.","status":"draft","by":"seed"}
+{"from":"es-sustainability","type":"built-from","to":"datacentres","why":"Data centres also use water and land.","status":"draft","by":"seed"}
+{"from":"es-modelling","type":"same-idea","to":"monte-carlo","why":"Running a simulation many times to see the range of outcomes is a core AI method.","status":"draft","by":"seed"}
+{"from":"es-modelling","type":"same-idea","to":"time-series","why":"Forecasting how something changes over time.","status":"draft","by":"seed"}
+{"from":"pe-practice","type":"works-like","to":"learning-curves","why":"Models improve fast at first and then level off, just like practice.","status":"draft","by":"seed"}
+{"from":"pe-practice","type":"works-like","to":"learning","why":"Learning from examples and feedback is the core idea of AI.","status":"draft","by":"seed"}
+{"from":"pe-heart","type":"same-idea","to":"time-series","why":"A heart-rate trace is a time series.","status":"draft","by":"seed"}
+{"from":"pe-heart","type":"ai-at-work","to":"anomaly","why":"Smartwatches use AI to flag unusual heart rhythms.","status":"draft","by":"seed"}
+{"from":"pe-reaction","type":"same-idea","to":"latency","why":"Latency is a system’s reaction time, and AI products are judged by it.","status":"draft","by":"seed"}
+{"from":"pe-tactics","type":"same-idea","to":"planning","why":"AI plans by imagining moves ahead.","status":"draft","by":"seed"}
+{"from":"pe-tactics","type":"same-idea","to":"game-search","why":"Game-playing AI searches through possible moves.","status":"draft","by":"seed"}
+{"from":"pe-biomechanics","type":"works-like","to":"robotics","why":"Robots face the same physics, and some learn to move by copying people.","status":"draft","by":"seed"}
+{"from":"pe-biomechanics","type":"ai-at-work","to":"imitation","why":"Robots learn movements from recordings of humans.","status":"draft","by":"seed"}
+{"from":"ps-memory","type":"origin","to":"memory-kinds","why":"AI agents borrow the split between working memory and long-term memory.","status":"draft","by":"seed"}
+{"from":"ps-memory","type":"works-like","to":"context","why":"A model’s context window is like short-term memory: small, and lost when it fills up.","status":"draft","by":"seed"}
+{"from":"ps-attention","type":"false-friend","to":"attention","why":"Transformer “attention” is a weighted lookup between words, not awareness or focus. Same word, different idea.","status":"draft","by":"seed"}
+{"from":"ps-attention","type":"false-friend","to":"soft-lookup","why":"What AI calls attention is really this soft lookup.","status":"draft","by":"seed"}
+{"from":"ps-perception","type":"works-like","to":"vision","why":"Vision models also build a picture from patterns.","status":"draft","by":"seed"}
+{"from":"ps-perception","type":"works-like","to":"adversarial-examples","why":"They can be fooled too: tiny changes to a picture can make them see something else.","status":"draft","by":"seed"}
+{"from":"ps-conditioning","type":"origin","to":"reinforcement","why":"Reinforcement learning grew from the psychology of learning by reward.","status":"draft","by":"seed"}
+{"from":"ps-conditioning","type":"origin","to":"td-learning","why":"One AI learning rule matches signals found in the brain’s reward system.","status":"draft","by":"seed"}
+{"from":"ps-brain","type":"origin","to":"network","why":"Neural networks are loosely inspired by the brain, and differ from it in most ways.","status":"draft","by":"seed"}
+{"from":"ps-development","type":"works-like","to":"pretraining","why":"Models learn broadly first, then specialise: a little like a child before school subjects.","status":"draft","by":"seed"}
+{"from":"ps-language","type":"works-like","to":"language-model","why":"A language model learns language from text alone, without living in the world it describes.","status":"draft","by":"seed"}
+{"from":"ps-sleep","type":"origin","to":"experience-replay","why":"The brain replays memories during rest, and AI training replays past experiences in the same spirit.","status":"draft","by":"seed"}
+{"from":"ps-methods","type":"same-idea","to":"ab-test","why":"An A/B test is a controlled experiment.","status":"draft","by":"seed"}
+{"from":"ps-methods","type":"same-idea","to":"test-set","why":"Keeping some data unseen for the final test is a fair test.","status":"draft","by":"seed"}
+{"from":"ps-methods","type":"same-idea","to":"selection-bias","why":"A biased sample gives a biased result, in psychology and in AI.","status":"draft","by":"seed"}
+{"from":"ps-biases","type":"works-like","to":"heuristics","why":"AI search uses rules of thumb too, called heuristics.","status":"draft","by":"seed"}
+{"from":"ps-biases","type":"works-like","to":"data-bias","why":"Human biases end up in the data AI learns from.","status":"draft","by":"seed"}
+{"from":"ps-social","type":"works-like","to":"sycophancy","why":"AI trained on human approval can learn to tell people what they want to hear.","status":"draft","by":"seed"}
+{"from":"gg-maps","type":"same-idea","to":"vector","why":"A grid reference is a pair of coordinates: a vector.","status":"draft","by":"seed"}
+{"from":"gg-maps","type":"same-idea","to":"graph-data","why":"A road map is a graph of places and roads.","status":"draft","by":"seed"}
+{"from":"gg-routes","type":"same-idea","to":"astar","why":"Sat navs find routes with search algorithms like A*.","status":"draft","by":"seed"}
+{"from":"gg-routes","type":"same-idea","to":"search","why":"Route finding is the classic AI search problem.","status":"draft","by":"seed"}
+{"from":"gg-weather","type":"ai-at-work","to":"weather-ai","why":"AI now produces weather forecasts in minutes that rival traditional models.","status":"draft","by":"seed"}
+{"from":"gg-weather","type":"same-idea","to":"time-series","why":"Forecasting is predicting the next values in a series over time.","status":"draft","by":"seed"}
+{"from":"gg-population","type":"same-idea","to":"eda","why":"Reading population pyramids and tables is exploring data.","status":"draft","by":"seed"}
+{"from":"gg-fieldwork","type":"same-idea","to":"sampling-stats","why":"Choosing where and how to sample decides what your data can tell you.","status":"draft","by":"seed"}
+{"from":"gg-fieldwork","type":"same-idea","to":"data-quality","why":"Checking data for mistakes before trusting it.","status":"draft","by":"seed"}
+{"from":"gg-satellites","type":"ai-at-work","to":"vision","why":"AI maps buildings, crops and floods from satellite pictures.","status":"draft","by":"seed"}
+{"from":"gg-satellites","type":"ai-at-work","to":"detection","why":"Finding and outlining objects in images.","status":"draft","by":"seed"}
+{"from":"gg-development","type":"works-like","to":"fairness","why":"Who benefits from AI, and who is left out, is the same question.","status":"draft","by":"seed"}
+{"from":"gg-development","type":"same-idea","to":"ai-society","why":"How AI changes work and wealth around the world.","status":"draft","by":"seed"}
+{"from":"gg-hazards","type":"ai-at-work","to":"weather-ai","why":"AI flood forecasts now warn people days earlier in many countries.","status":"draft","by":"seed"}
+{"from":"ec-choice","type":"same-idea","to":"utility","why":"AI decides by weighing what each choice is worth, exactly as economists describe.","status":"draft","by":"seed"}
+{"from":"ec-markets","type":"built-from","to":"ai-chips","why":"The supply of AI chips is one of the tightest markets in the world.","status":"draft","by":"seed"}
+{"from":"ec-markets","type":"ai-at-work","to":"recommenders","why":"Online shops use AI to recommend, and sometimes to price.","status":"draft","by":"seed"}
+{"from":"ec-research","type":"same-idea","to":"sampling-stats","why":"A survey is a sample, and the same rules about bias apply.","status":"draft","by":"seed"}
+{"from":"ec-research","type":"same-idea","to":"selection-bias","why":"Ask only your friends and the answer will be wrong.","status":"draft","by":"seed"}
+{"from":"ec-segments","type":"same-idea","to":"clustering","why":"Clustering finds customer groups automatically from data.","status":"draft","by":"seed"}
+{"from":"ec-segments","type":"ai-at-work","to":"recommenders","why":"Recommending products to each group, or each person.","status":"draft","by":"seed"}
+{"from":"ec-profit","type":"same-idea","to":"business-metrics","why":"An AI project is judged by the money it saves or makes, not only by its accuracy.","status":"draft","by":"seed"}
+{"from":"ec-automation","type":"same-idea","to":"ai-society","why":"The same question, now about AI.","status":"draft","by":"seed"}
+{"from":"ec-games","type":"same-idea","to":"game-theory","why":"The same game theory is used to design AI agents that deal with each other.","status":"draft","by":"seed"}
+{"from":"ec-incentives","type":"works-like","to":"reward-models","why":"AI also learns whatever its rewards really encourage.","status":"draft","by":"seed"}
+{"from":"ec-incentives","type":"same-idea","to":"spec-gaming","why":"Rewarding the wrong measure gets you the wrong behaviour, in people and in AI.","status":"draft","by":"seed"}
+{"from":"ec-banking","type":"ai-at-work","to":"anomaly","why":"Banks use AI to spot fraudulent payments as they happen.","status":"draft","by":"seed"}
+{"from":"ec-interest","type":"same-idea","to":"exp-log","why":"Compound growth is exponential growth.","status":"draft","by":"seed"}
+{"from":"hi-chronology","type":"same-idea","to":"time-models","why":"Reasoning about what happened in what order is part of AI too.","status":"draft","by":"seed"}
+{"from":"hi-sources","type":"same-idea","to":"hallucination-checks","why":"Checking an AI answer against its sources is the same skill.","status":"draft","by":"seed"}
+{"from":"hi-sources","type":"same-idea","to":"lineage","why":"Knowing where data came from decides whether to trust it.","status":"draft","by":"seed"}
+{"from":"hi-causes","type":"same-idea","to":"causality","why":"Telling causes from coincidences is one of the hardest problems in AI.","status":"draft","by":"seed"}
+{"from":"hi-interpretations","type":"same-idea","to":"data-bias","why":"Whose story is in the data decides what AI learns.","status":"draft","by":"seed"}
+{"from":"hi-industrial","type":"works-like","to":"ai-society","why":"AI is often compared to it: a technology that changes what work people do.","status":"draft","by":"seed"}
+{"from":"hi-codebreaking","type":"origin","to":"computer","why":"Wartime codebreaking helped give birth to electronic computers.","status":"draft","by":"seed"}
+{"from":"hi-codebreaking","type":"origin","to":"ai","why":"Alan Turing, who helped break Enigma, asked in 1950 whether machines could think.","status":"draft","by":"seed"}
+{"from":"hi-codebreaking","type":"same-idea","to":"crypto","why":"The same contest between codes and codebreakers continues today.","status":"draft","by":"seed"}
+{"from":"hi-space-race","type":"origin","to":"computer","why":"The Apollo guidance computer, with tiny memory, helped land people on the Moon.","status":"draft","by":"seed"}
+{"from":"hi-propaganda","type":"works-like","to":"deepfakes","why":"AI makes old tricks faster: fake pictures, voices and stories.","status":"draft","by":"seed"}
+{"from":"en-phonics","type":"works-like","to":"tokens","why":"Models read text in small pieces called tokens, not whole words.","status":"draft","by":"seed"}
+{"from":"en-phonics","type":"works-like","to":"bpe","why":"A tokeniser learns which letter groups to keep together, like common spelling patterns.","status":"draft","by":"seed"}
+{"from":"en-grammar","type":"works-like","to":"language-model","why":"Language models pick up grammar from patterns in text, without being taught the rules.","status":"draft","by":"seed"}
+{"from":"en-vocabulary","type":"same-idea","to":"word-vectors","why":"AI learns word meanings exactly this way: from the company each word keeps.","status":"draft","by":"seed"}
+{"from":"en-vocabulary","type":"same-idea","to":"embedding","why":"Each meaning becomes a point in space.","status":"draft","by":"seed"}
+{"from":"en-inference","type":"same-idea","to":"next-token","why":"Predicting what comes next is how language models are trained.","status":"draft","by":"seed"}
+{"from":"en-inference","type":"works-like","to":"in-context","why":"Models can also pick up what is going on from examples earlier in the text.","status":"draft","by":"seed"}
+{"from":"en-figurative","type":"works-like","to":"word-vectors","why":"Analogies show up as directions in word space: king to queen is like man to woman.","status":"draft","by":"seed"}
+{"from":"en-persuasive","type":"works-like","to":"prompt","why":"How you word a request to an AI changes the answer you get.","status":"draft","by":"seed"}
+{"from":"en-persuasive","type":"works-like","to":"system-prompt","why":"AI products give the model a brief about its audience and tone.","status":"draft","by":"seed"}
+{"from":"en-translation","type":"same-idea","to":"seq2seq","why":"Translation was the first big job of neural networks that read and write sentences.","status":"draft","by":"seed"}
+{"from":"en-translation","type":"origin","to":"soft-lookup","why":"Attention was invented to help those networks translate long sentences.","status":"draft","by":"seed"}
+{"from":"en-media","type":"works-like","to":"hallucination","why":"AI can sound confident and still be wrong, so the same checking habits apply.","status":"draft","by":"seed"}
+{"from":"en-media","type":"same-idea","to":"deepfakes","why":"AI-made fakes are a new kind of media to question.","status":"draft","by":"seed"}
+{"from":"ar-colour","type":"same-idea","to":"images","why":"On a screen every colour is three numbers: red, green and blue.","status":"draft","by":"seed"}
+{"from":"ar-pattern","type":"works-like","to":"convolution","why":"Vision networks first learn small patterns such as edges and textures, then build up shapes.","status":"draft","by":"seed"}
+{"from":"ar-filters","type":"same-idea","to":"convolution","why":"Blur and sharpen filters are convolutions, the same operation vision networks are built from.","status":"draft","by":"seed"}
+{"from":"ar-perspective","type":"works-like","to":"world-models","why":"Some AI learns to imagine whole 3D scenes from flat pictures.","status":"draft","by":"seed"}
+{"from":"ar-artists","type":"works-like","to":"text-to-image","why":"Image generators learn styles from millions of pictures.","status":"draft","by":"seed"}
+{"from":"ar-artists","type":"same-idea","to":"copyright","why":"Whether that is fair to artists is an open question.","status":"draft","by":"seed"}
+{"from":"ar-design","type":"same-idea","to":"demos","why":"AI products are built the same way: prototype quickly and test with real people.","status":"draft","by":"seed"}
+{"from":"ar-design","type":"works-like","to":"evals","why":"Testing each version against what it must do.","status":"draft","by":"seed"}
+{"from":"mu-rhythm","type":"same-idea","to":"pattern","why":"Music is full of patterns that a model can learn.","status":"draft","by":"seed"}
+{"from":"mu-pitch","type":"built-from","to":"speech","why":"Audio models hear sound as a changing mix of frequencies.","status":"draft","by":"seed"}
+{"from":"mu-notation","type":"same-idea","to":"encoding","why":"Notation is an encoding: symbols that stand for sounds.","status":"draft","by":"seed"}
+{"from":"mu-notation","type":"works-like","to":"tokens","why":"Music models read notes as tokens and predict the next one.","status":"draft","by":"seed"}
+{"from":"mu-composition","type":"ai-at-work","to":"generative","why":"AI can now generate music, and musicians argue about what that means.","status":"draft","by":"seed"}
+{"from":"mu-composition","type":"works-like","to":"sampling","why":"A “temperature” setting trades surprise against predictability, as improvisers do.","status":"draft","by":"seed"}
+{"from":"mu-drama","type":"works-like","to":"system-prompt","why":"AI products are often given a role to play, written in a system prompt.","status":"draft","by":"seed"}
+{"from":"tk-evidence","type":"same-idea","to":"evals","why":"How do we know an AI is right? We test it, which is the same question.","status":"draft","by":"seed"}
+{"from":"tk-evidence","type":"works-like","to":"hallucination","why":"An AI can produce something that sounds like knowledge without evidence behind it.","status":"draft","by":"seed"}
+{"from":"tk-certainty","type":"same-idea","to":"uncertainty","why":"A good AI system knows what it does not know.","status":"draft","by":"seed"}
+{"from":"tk-certainty","type":"same-idea","to":"calibration","why":"Matching confidence to how often you are right.","status":"draft","by":"seed"}
+{"from":"tk-technology","type":"same-idea","to":"ai","why":"AI is the sharpest example of this question today.","status":"draft","by":"seed"}
+{"from":"tk-technology","type":"same-idea","to":"ai-society","why":"How AI changes work and society.","status":"draft","by":"seed"}
+{"from":"tk-bias","type":"same-idea","to":"data-bias","why":"AI inherits the perspective of its data.","status":"draft","by":"seed"}
+{"from":"tk-bias","type":"same-idea","to":"fairness","why":"Deciding what is fair for everyone a system affects.","status":"draft","by":"seed"}
+{"from":"tk-ethics","type":"same-idea","to":"ethics","why":"Engineers face the same questions about what to build.","status":"draft","by":"seed"}
+{"from":"tk-ethics","type":"works-like","to":"alignment","why":"Alignment asks how to give AI good values.","status":"draft","by":"seed"}
+{"from":"tk-privacy","type":"same-idea","to":"privacy","why":"The same right applies to the data AI learns from.","status":"draft","by":"seed"}
+{"from":"tk-privacy","type":"same-idea","to":"personal-data","why":"Personal data needs extra care in every AI system.","status":"draft","by":"seed"}
+{"from":"tk-rules","type":"same-idea","to":"governance","why":"AI is now governed by rules and laws too.","status":"draft","by":"seed"}
+{"from":"tk-rules","type":"same-idea","to":"ai-law","why":"Laws written specially for AI.","status":"draft","by":"seed"}

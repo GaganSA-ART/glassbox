@@ -1,0 +1,80 @@
+{
+  "D": {
+    "strand": "science",
+    "name": "Data",
+    "short": "Data",
+    "q": "What does it learn from?",
+    "pair": "P",
+    "color": "#38bdf8"
+  },
+  "R": {
+    "strand": "science",
+    "name": "Representation",
+    "short": "Shape",
+    "q": "What shape does knowledge take inside?",
+    "pair": "M",
+    "color": "#a78bfa"
+  },
+  "O": {
+    "strand": "science",
+    "name": "Objective",
+    "short": "Goal",
+    "q": "What counts as good?",
+    "pair": "E",
+    "color": "#fbbf24"
+  },
+  "L": {
+    "strand": "science",
+    "name": "Learning",
+    "short": "Learning",
+    "q": "How does it get better?",
+    "pair": "C",
+    "color": "#34d399"
+  },
+  "P": {
+    "strand": "systems",
+    "name": "Pipelines",
+    "short": "Pipelines",
+    "q": "How is data gathered, moved and kept?",
+    "pair": "D",
+    "color": "#0ea5e9"
+  },
+  "M": {
+    "strand": "systems",
+    "name": "Serving & memory",
+    "short": "Serving",
+    "q": "Where does the model live and answer?",
+    "pair": "R",
+    "color": "#8b5cf6"
+  },
+  "E": {
+    "strand": "systems",
+    "name": "Evaluation & operations",
+    "short": "Ops",
+    "q": "How do you know it still works?",
+    "pair": "O",
+    "color": "#f59e0b"
+  },
+  "C": {
+    "strand": "systems",
+    "name": "Compute",
+    "short": "Compute",
+    "q": "What machines run it?",
+    "pair": "L",
+    "color": "#10b981"
+  },
+  "math": {
+    "strand": "science",
+    "name": "Maths backbone",
+    "short": "Maths",
+    "q": "The language of patterns.",
+    "color": "#cbd5e1"
+  },
+  "comp": {
+    "strand": "systems",
+    "name": "Computing backbone",
+    "short": "Computing",
+    "q": "How machines hold and move information.",
+    "color": "#94a3b8"
+  }
+}

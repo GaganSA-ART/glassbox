@@ -1,0 +1,14 @@
+# Illustrative sample, written for testing the discovery pipeline.
+# It is in the style of a Key Stage 3 biology scheme of work. It is NOT an official syllabus.
+Biology, Years 7 to 9
+
+B1 Cells: plant and animal cells, and how to use a microscope
+B2 Photosynthesis: how plants use light energy to make glucose
+B3 Respiration: releasing energy from glucose in every cell
+B4 Inheritance: DNA, genes and chromosomes carry information between generations
+B5 Variation and natural selection
+B6 Food webs: how energy passes through an ecosystem
+B7 Digestion: breaking food into molecules the body can absorb
+B8 Microorganisms: bacteria, viruses and fungi, and how disease spreads
+B9 Breathing and gas exchange in the lungs
+B10 Classification: sorting living things into groups using keys

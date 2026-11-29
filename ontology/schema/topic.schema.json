@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://glassbox.page/schema/topic.json",
+  "title": "A school topic",
+  "type": "object",
+  "required": ["id", "type", "subject", "title", "years", "sentence"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z]{2}-[a-z0-9-]+$", "description": "Subject prefix, then a slug: ch-periodic-table."},
+    "type": {"const": "topic"},
+    "subject": {"type": "string", "pattern": "^[a-z]{2}$"},
+    "title": {"type": "string", "minLength": 2, "maxLength": 80},
+    "years": {"type": "array", "prefixItems": [{"type": "integer", "minimum": 1, "maximum": 13}, {"type": "integer", "minimum": 1, "maximum": 13}], "minItems": 2, "maxItems": 2, "description": "First and last school year (England, Years 1 to 13) the topic is taught."},
+    "sentence": {"type": "string", "minLength": 10, "maxLength": 300},
+    "aka": {"type": "array", "items": {"type": "string"}, "description": "Other names, in the words pupils and syllabuses use."},
+    "sources": {"type": "array", "items": {"type": "string", "pattern": "^src-"}},
+    "curricula": {"type": "array", "description": "Where this topic appears in a named curriculum.", "items": {"type": "object", "required": ["source"], "properties": {"source": {"type": "string", "pattern": "^src-"}, "code": {"type": "string"}, "years": {"type": "array"}, "note": {"type": "string"}}, "additionalProperties": false}},
+    "ext": {"type": "object", "additionalProperties": {"type": "string"}}
+  }
+}

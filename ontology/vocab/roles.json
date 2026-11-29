@@ -1,0 +1,12 @@
+{
+  "D": "Data scientists",
+  "P": "Data engineers",
+  "R": "Machine learning researchers",
+  "M": "Platform and ML engineers",
+  "O": "Product and evaluation teams",
+  "E": "Reliability and operations engineers",
+  "L": "Machine learning engineers",
+  "C": "Infrastructure and hardware engineers",
+  "math": "Mathematicians and researchers",
+  "comp": "Software engineers"
+}

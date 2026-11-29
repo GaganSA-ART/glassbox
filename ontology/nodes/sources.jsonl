@@ -1,0 +1,23 @@
+{"id":"src-nc-england","kind":"curriculum","title":"The national curriculum in England (Key Stages 1 to 4)","publisher":"Department for Education","year":2014}
+{"id":"src-cambridge-igcse","kind":"curriculum","title":"Cambridge IGCSE syllabuses","publisher":"Cambridge International Education"}
+{"id":"src-edexcel-igcse","kind":"curriculum","title":"Pearson Edexcel International GCSE specifications","publisher":"Pearson"}
+{"id":"src-edexcel-gcse","kind":"curriculum","title":"Pearson Edexcel GCSE specifications","publisher":"Pearson"}
+{"id":"src-igcse","kind":"curriculum","title":"IGCSE specifications","publisher":"The exam board the school uses","note":"Board not yet confirmed"}
+{"id":"src-gcse","kind":"curriculum","title":"GCSE specifications","publisher":"The exam board the school uses","note":"Board not yet confirmed"}
+{"id":"src-ib-dp","kind":"curriculum","title":"IB Diploma Programme subject guides","publisher":"International Baccalaureate Organization"}
+{"id":"src-btec","kind":"curriculum","title":"BTEC qualifications","publisher":"Pearson"}
+{"id":"src-bisad","kind":"school","title":"BISAD curriculum pages and IGCSE options booklet","publisher":"The British International School Abu Dhabi"}
+{"id":"src-sequence-nets-paper","kind":"paper","title":"Elman (1990), on finding structure in time","year":1990,"note":"Named on the From memory to attention trail"}
+{"id":"src-vanishing-paper","kind":"paper","title":"Hochreiter (1991); Bengio, Simard and Frasconi (1994)","year":1991,"note":"Named on the From memory to attention trail"}
+{"id":"src-lstm-paper","kind":"paper","title":"Hochreiter and Schmidhuber (1997); forget gate by Gers, Schmidhuber and Cummins (2000)","year":1997,"note":"Named on the From memory to attention trail"}
+{"id":"src-memory-networks-paper","kind":"paper","title":"Weston, Chopra and Bordes (2014); Graves, Wayne and Danihelka (2014)","year":2014,"note":"Named on the From memory to attention trail"}
+{"id":"src-seq2seq-paper","kind":"paper","title":"Sutskever, Vinyals and Le (2014); Cho and colleagues (2014)","year":2014,"note":"Named on the From memory to attention trail"}
+{"id":"src-soft-lookup-paper","kind":"paper","title":"Bahdanau, Cho and Bengio (2014, published at ICLR 2015)","year":2014,"note":"Named on the From memory to attention trail"}
+{"id":"src-qkv-paper","kind":"paper","title":"Miller and colleagues (2016); Vaswani and colleagues (2017)","year":2016,"note":"Named on the From memory to attention trail"}
+{"id":"src-attention-paper","kind":"paper","title":"Vaswani and colleagues (2017), the paper that introduced the transformer","year":2017,"note":"Named on the From memory to attention trail"}
+{"id":"src-multi-head-paper","kind":"paper","title":"Vaswani and colleagues (2017); induction heads, Olsson and colleagues (2022)","year":2017,"note":"Named on the From memory to attention trail"}
+{"id":"src-hopfield-attention-paper","kind":"paper","title":"Hopfield (1982); Ramsauer and colleagues (2020)","year":1982,"note":"Named on the From memory to attention trail"}
+{"id":"src-kv-cache-paper","kind":"paper","title":"Standard practice in transformer decoding; sizes analysed in serving work such as Pope and colleagues (2022)","year":2019,"note":"Named on the From memory to attention trail"}
+{"id":"src-long-context-paper","kind":"paper","title":"Liu and colleagues (2023), on getting lost in the middle","year":2018,"note":"Named on the From memory to attention trail"}
+{"id":"src-flash-attention-paper","kind":"paper","title":"Dao and colleagues (2022); Kwon and colleagues (2023)","year":2022,"note":"Named on the From memory to attention trail"}
+{"id":"src-memory-paper","kind":"paper","title":"Lewis and colleagues (2020); Tulving (1972)","year":2020,"note":"Named on the From memory to attention trail"}

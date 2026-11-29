@@ -1,0 +1,287 @@
+[
+ {
+  "id": "needs",
+  "family": "genome",
+  "label": "Builds on",
+  "inverse": "Opens the way to",
+  "color": "#ffffff",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "acyclic": true,
+  "verb": "builds on",
+  "verbInverse": "opens the way to",
+  "weight": 1
+ },
+ {
+  "id": "made-real-by",
+  "family": "genome",
+  "label": "Made real by",
+  "inverse": "Makes real",
+  "color": "#7dd3fc",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "verb": "is made real by",
+  "verbInverse": "makes real",
+  "weight": 1.3
+ },
+ {
+  "id": "part-of",
+  "family": "genome",
+  "label": "Part of",
+  "inverse": "Made of",
+  "color": "#9fd9ec",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "verb": "is part of",
+  "verbInverse": "includes",
+  "weight": 1
+ },
+ {
+  "id": "kind-of",
+  "family": "genome",
+  "label": "A kind of",
+  "inverse": "Kinds include",
+  "color": "#c4b5fd",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "verb": "is a kind of",
+  "verbInverse": "has a kind called",
+  "weight": 1
+ },
+ {
+  "id": "uses",
+  "family": "genome",
+  "label": "Uses",
+  "inverse": "Used by",
+  "color": "#a5b4fc",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "verb": "uses",
+  "verbInverse": "is used by",
+  "weight": 1.3
+ },
+ {
+  "id": "confused-with",
+  "family": "genome",
+  "label": "Often confused with",
+  "inverse": "Often confused with",
+  "color": "#a78bfa",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "symmetric": true,
+  "verb": "is often confused with",
+  "verbInverse": "is often confused with",
+  "weight": 4
+ },
+ {
+  "id": "protects-against",
+  "family": "genome",
+  "label": "Protects against",
+  "inverse": "Protected by",
+  "color": "#34d399",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "verb": "protects against",
+  "verbInverse": "is guarded against by",
+  "weight": 1.6
+ },
+ {
+  "id": "mentions",
+  "family": "genome",
+  "label": "Mentions",
+  "inverse": "Mentioned in",
+  "color": "#64748b",
+  "from": [
+   "idea"
+  ],
+  "to": [
+   "idea"
+  ],
+  "derived": true,
+  "verb": "mentions",
+  "verbInverse": "is mentioned in",
+  "weight": 2.5
+ },
+ {
+  "id": "same-idea",
+  "family": "bridge",
+  "label": "Same idea",
+  "inverse": "Same idea as",
+  "short": "Same idea",
+  "color": "#f4f7f8",
+  "dash": [],
+  "blurb": "It is literally the same concept, under another name.",
+  "from": [
+   "topic"
+  ],
+  "to": [
+   "idea",
+   "topic"
+  ],
+  "symmetric": true,
+  "verb": "is the same idea as",
+  "verbInverse": "is the same idea as",
+  "weight": 0.7
+ },
+ {
+  "id": "same-maths",
+  "family": "bridge",
+  "label": "Same maths",
+  "inverse": "Same maths as",
+  "short": "Same maths",
+  "color": "#67e8f9",
+  "dash": [],
+  "blurb": "A different world, but the same equations.",
+  "from": [
+   "topic"
+  ],
+  "to": [
+   "idea",
+   "topic"
+  ],
+  "symmetric": true,
+  "verb": "uses the same maths as",
+  "verbInverse": "uses the same maths as",
+  "weight": 0.9
+ },
+ {
+  "id": "works-like",
+  "family": "bridge",
+  "label": "Works like",
+  "inverse": "Works like",
+  "short": "Works like",
+  "color": "#94a3b8",
+  "dash": [
+   6,
+   5
+  ],
+  "blurb": "A helpful comparison, not the same thing.",
+  "from": [
+   "topic"
+  ],
+  "to": [
+   "idea",
+   "topic"
+  ],
+  "symmetric": true,
+  "verb": "works like",
+  "verbInverse": "works like",
+  "weight": 1.8
+ },
+ {
+  "id": "origin",
+  "family": "bridge",
+  "label": "Where it came from",
+  "inverse": "Gave AI the idea for",
+  "short": "Origin",
+  "color": "#fbbf24",
+  "dash": [
+   2,
+   4
+  ],
+  "blurb": "AI borrowed the idea from here, or grew out of it.",
+  "from": [
+   "topic"
+  ],
+  "to": [
+   "idea",
+   "topic"
+  ],
+  "verb": "gave AI the idea for",
+  "verbInverse": "grew out of",
+  "weight": 1.4
+ },
+ {
+  "id": "built-from",
+  "family": "bridge",
+  "label": "Built from",
+  "inverse": "Is built from",
+  "short": "Built from",
+  "color": "#fb923c",
+  "dash": [],
+  "blurb": "AI physically depends on this.",
+  "from": [
+   "topic"
+  ],
+  "to": [
+   "idea",
+   "topic"
+  ],
+  "verb": "is built into",
+  "verbInverse": "is built from",
+  "weight": 1.2
+ },
+ {
+  "id": "ai-at-work",
+  "family": "bridge",
+  "label": "AI at work here",
+  "inverse": "Where AI is used in",
+  "short": "AI at work",
+  "color": "#4ade80",
+  "dash": [],
+  "blurb": "AI is used in this subject today.",
+  "from": [
+   "topic"
+  ],
+  "to": [
+   "idea",
+   "topic"
+  ],
+  "verb": "has AI at work in",
+  "verbInverse": "is AI at work in",
+  "weight": 1.4
+ },
+ {
+  "id": "false-friend",
+  "family": "bridge",
+  "label": "False friend",
+  "inverse": "A false friend of",
+  "short": "False friend",
+  "color": "#f87171",
+  "dash": [
+   3,
+   3
+  ],
+  "blurb": "Same word, different meaning. Worth knowing.",
+  "from": [
+   "topic"
+  ],
+  "to": [
+   "idea",
+   "topic"
+  ],
+  "traverse": false,
+  "symmetric": true,
+  "verb": "only shares a name with",
+  "verbInverse": "only shares a name with",
+  "weight": 99
+ }
+]

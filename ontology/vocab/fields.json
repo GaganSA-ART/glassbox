@@ -1,0 +1,22 @@
+{
+  "natural": {
+    "name": "Natural sciences",
+    "color": "#2dd4bf"
+  },
+  "engineering": {
+    "name": "Engineering and technology",
+    "color": "#60a5fa"
+  },
+  "health": {
+    "name": "Medical and health sciences",
+    "color": "#f472b6"
+  },
+  "social": {
+    "name": "Social sciences",
+    "color": "#a78bfa"
+  },
+  "humanities": {
+    "name": "Humanities and the arts",
+    "color": "#e7c59a"
+  }
+}

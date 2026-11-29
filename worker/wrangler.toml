@@ -1,0 +1,26 @@
+# glassbox engine on Cloudflare Workers.
+#   npm run build:site   (copies the static site into dist/)
+#   cd worker && npx wrangler deploy
+# Serves /mcp, /api/ask and /api/signal, and the static site from dist/.
+name = "glassbox"
+main = "src/index.mjs"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "../dist"
+binding = "ASSETS"
+run_worker_first = ["/mcp", "/api/ask", "/api/signal"]
+
+# Optional: anonymous learning signals. Create the database with
+#   npx wrangler d1 create glassbox-signals
+#   npx wrangler d1 execute glassbox-signals --remote --file schema.sql
+# then uncomment this block and paste the database id.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "glassbox-signals"
+# database_id = ""
+
+# Optional: let /api/ask?style=young reword answers with a model. Keep the key secret:
+#   npx wrangler secret put ANTHROPIC_API_KEY
+[vars]
+GLASSBOX_MODEL = "claude-haiku-5-5"

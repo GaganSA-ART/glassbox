@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Primary",
+    "from": 1,
+    "to": 6,
+    "note": "Key Stages 1 and 2"
+  },
+  {
+    "name": "Lower secondary",
+    "from": 7,
+    "to": 9,
+    "note": "Key Stage 3"
+  },
+  {
+    "name": "IGCSE",
+    "from": 10,
+    "to": 11,
+    "note": "Key Stage 4"
+  },
+  {
+    "name": "IB Diploma",
+    "from": 12,
+    "to": 13,
+    "note": "Sixth form"
+  }
+]

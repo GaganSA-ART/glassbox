@@ -1,0 +1,23 @@
+{
+  "idea": {
+    "label": "Idea"
+  },
+  "maths": {
+    "label": "Maths"
+  },
+  "computing": {
+    "label": "Computing"
+  },
+  "method": {
+    "label": "Method"
+  },
+  "system": {
+    "label": "System"
+  },
+  "risk": {
+    "label": "Risk"
+  },
+  "practice": {
+    "label": "Practice"
+  }
+}

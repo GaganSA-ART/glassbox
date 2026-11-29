@@ -1,0 +1,37 @@
+[
+  {
+    "n": 1,
+    "key": "picture",
+    "name": "Picture it",
+    "who": "Anyone · no jargon",
+    "hint": "A story or picture you could explain to a twelve-year-old."
+  },
+  {
+    "n": 2,
+    "key": "plain",
+    "name": "Say it plainly",
+    "who": "Any adult",
+    "hint": "An exact definition in everyday words, and why it matters."
+  },
+  {
+    "n": 3,
+    "key": "how",
+    "name": "How it works",
+    "who": "Student",
+    "hint": "The mechanism, with a small worked example you can follow by hand."
+  },
+  {
+    "n": 4,
+    "key": "deep",
+    "name": "Under the hood",
+    "who": "Engineer",
+    "hint": "The maths, the code and the trade-offs a practitioner needs."
+  },
+  {
+    "n": 5,
+    "key": "edge",
+    "name": "The frontier",
+    "who": "Researcher",
+    "hint": "The formal view, the landmark papers and the questions still open."
+  }
+]

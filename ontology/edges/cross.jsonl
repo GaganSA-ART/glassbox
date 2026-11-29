@@ -1,0 +1,25 @@
+{"from":"ma-straight-lines","type":"same-maths","to":"ph-speed","why":"A distance–time graph is a straight line whose gradient is the speed.","status":"draft","by":"seed"}
+{"from":"ma-venn","type":"same-idea","to":"cs-logic","why":"AND and OR in logic are the overlap and the union of two sets.","status":"draft","by":"seed"}
+{"from":"ma-vectors","type":"same-idea","to":"ph-displacement","why":"Displacement is a vector: how far, and in which direction.","status":"draft","by":"seed"}
+{"from":"ma-exponentials","type":"same-maths","to":"ph-radioactivity","why":"Half-life is exponential decay.","status":"draft","by":"seed"}
+{"from":"ma-exponentials","type":"same-idea","to":"ch-ph","why":"The pH scale is a logarithm.","status":"draft","by":"seed"}
+{"from":"ma-exponentials","type":"same-maths","to":"ec-interest","why":"Compound interest is exponential growth.","status":"draft","by":"seed"}
+{"from":"ma-differentiation","type":"same-idea","to":"ph-speed","why":"Speed is the rate of change of distance: a derivative.","status":"draft","by":"seed"}
+{"from":"ma-differentiation","type":"same-idea","to":"ph-acceleration","why":"Acceleration is the rate of change of velocity.","status":"draft","by":"seed"}
+{"from":"ma-hypothesis","type":"same-idea","to":"ps-methods","why":"Psychology experiments are judged with the same tests.","status":"draft","by":"seed"}
+{"from":"ph-waves","type":"same-maths","to":"ma-trigonometry","why":"A wave is a sine curve.","status":"draft","by":"seed"}
+{"from":"ph-waves","type":"same-idea","to":"mu-pitch","why":"Pitch is frequency.","status":"draft","by":"seed"}
+{"from":"ch-diffusion","type":"same-idea","to":"ph-particles","why":"Diffusion happens because particles move randomly.","status":"draft","by":"seed"}
+{"from":"ch-periodic-table","type":"same-idea","to":"ph-atoms","why":"The table is ordered by the number of protons in each atom.","status":"draft","by":"seed"}
+{"from":"ch-bonding","type":"same-idea","to":"ma-graph-theory","why":"Chemists draw molecules as graphs.","status":"draft","by":"seed"}
+{"from":"bi-food-webs","type":"same-idea","to":"ma-graph-theory","why":"A food web is a directed graph.","status":"draft","by":"seed"}
+{"from":"bi-neurons","type":"same-idea","to":"ps-brain","why":"Psychology studies the same neurons from the side of behaviour.","status":"draft","by":"seed"}
+{"from":"bi-eye","type":"same-idea","to":"ph-light","why":"The eye is a lens forming an image.","status":"draft","by":"seed"}
+{"from":"bi-homeostasis","type":"same-idea","to":"es-systems","why":"Ecosystems and climates are kept steady, or not, by feedback.","status":"draft","by":"seed"}
+{"from":"cs-binary","type":"same-idea","to":"ma-place-value","why":"Binary is place value in base 2.","status":"draft","by":"seed"}
+{"from":"cs-images","type":"same-idea","to":"ar-filters","why":"Photo filters do arithmetic on these pixel numbers.","status":"draft","by":"seed"}
+{"from":"ps-conditioning","type":"works-like","to":"ec-incentives","why":"Incentives in economics work by the same logic.","status":"draft","by":"seed"}
+{"from":"gg-maps","type":"same-idea","to":"ma-coordinates","why":"Grid references are coordinates.","status":"draft","by":"seed"}
+{"from":"gg-routes","type":"same-idea","to":"ma-graph-theory","why":"Shortest routes are found on graphs.","status":"draft","by":"seed"}
+{"from":"hi-sources","type":"same-idea","to":"tk-evidence","why":"How we know anything rests on evidence.","status":"draft","by":"seed"}
+{"from":"ar-colour","type":"same-idea","to":"ph-light","why":"Screens mix coloured light.","status":"draft","by":"seed"}
