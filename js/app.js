@@ -270,8 +270,8 @@ function renderHome(){
   <section class="hhero"><div class="wrap hgrid">
     <div class="hlead">
       <div class="eyebrow">Free and open · the genome of AI</div>
-      <h1>Everything you learn leads somewhere.</h1>
-      <p class="lead">Ask how something you already know connects to artificial intelligence. glassbox finds the route and shows its working.</p>
+      <h1>Nothing you learn is wasted.</h1>
+      <p class="lead">Bring anything you’re learning, or stuck on. See every place it leads in AI, and each step in between.</p>
       ${askBox('', false)}
       <div class="askex" aria-label="Questions to try">${HOME_ASK.map(q => `<a href="#ask/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
     </div>
