@@ -22,6 +22,7 @@ jobs:
       - run: npm run check
       # The MCP server answers a real MCP client.
       - run: npm run test:mcp
+      - run: npm run test:accounts
       # Generated files must be committed with the change that produced them.
       - name: Generated files are up to date
         run: git diff --exit-code -- data api || (echo "Run npm run check and commit data/ and api/." && exit 1)

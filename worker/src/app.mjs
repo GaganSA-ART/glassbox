@@ -4,10 +4,12 @@
      GET  /api/ask?q=…      a grounded answer as JSON; &style=young asks a model to reword it,
                             and the rewording is only returned if it passes the checks below
      POST /api/signal       opt-in, anonymous learning signals (no ids, no IP, daily counts)
+     /auth/*, /api/me, /api/progress   sign in with Google or Apple and keep progress (accounts.mjs)
    This file has no imports of the graph or engine, so it can be tested in Node; index.mjs
    wires them in at deploy time. */
 import {SERVER_INFO, INSTRUCTIONS, TOOLS, RESOURCES, callTool, readResource} from '../../mcp/tools.mjs';
 import {nodeIndex} from '../../mcp/nodedoc.mjs';
+import {accounts} from './accounts.mjs';
 
 export const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const CORS = {'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
@@ -101,6 +103,12 @@ export function makeHandler({E, graph, fetchImpl}){
   const nodeDoc = nodeIndex(graph);
   return async function handle(request, env = {}){
     const url = new URL(request.url);
+    /* Account routes come first and never carry the open CORS headers: they use the session
+       cookie, so only glassbox.page itself may call them. */
+    if (url.pathname.startsWith('/auth/') || url.pathname === '/api/me' || url.pathname === '/api/progress'){
+      const r = await accounts(request, url, env, fetchImpl || fetch);
+      return r || json({error: 'Not found'}, 404);
+    }
     if (request.method === 'OPTIONS') return new Response(null, {status: 204, headers: CORS});
     const nm = url.pathname.match(/^\/api\/v1\/nodes\/([a-z0-9-]+)\.json$/);
     if (nm && request.method === 'GET'){

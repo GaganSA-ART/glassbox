@@ -25,7 +25,7 @@ n++;
 /* Only the engine's own routes wake the worker. Every page, script, picture and the static graph
    files are served straight from Cloudflare's edge: free, unlimited, and still up even if the
    worker ever hits a limit. */
-const ROUTES = {version: 1, include: ['/mcp', '/api/ask', '/api/signal', '/api/v1/nodes/*'], exclude: []};
+const ROUTES = {version: 1, include: ['/mcp', '/api/ask', '/api/signal', '/api/v1/nodes/*', '/api/me', '/api/progress', '/auth/*'], exclude: []};
 fs.writeFileSync(path.join(DIST, '_routes.json'), JSON.stringify(ROUTES, null, 2) + '\n'); n++;
 const kb = Math.round(fs.statSync(path.join(DIST, '_worker.js')).size / 1024);
 console.log(`dist/: ${n} files, including _worker.js (${kb} KB: the engine, the graph and the MCP server)`);

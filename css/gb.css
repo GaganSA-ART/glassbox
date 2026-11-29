@@ -1078,3 +1078,42 @@ pre.code{background:var(--ink2);border:1px solid var(--line);border-radius:14px;
   .cores.seen .dr,.cores.seen .rung,.cores.seen .lv{animation:none}
 }
 @media (prefers-reduced-motion:no-preference){ .cores:not(.seen) .dr{stroke-dashoffset:240} .cores:not(.seen) .rung,.cores:not(.seen) .lv{opacity:0} }
+
+/* ---------- Your account ---------- */
+.acct{display:flex;align-items:center;gap:7px;height:36px;margin-left:6px;padding:0 13px 0 10px;border-radius:999px;border:1px solid var(--line);color:var(--tx2);font-size:14px;transition:color .2s,border-color .2s,background .2s}
+.acct:hover{color:var(--tx);border-color:var(--line2)}
+.acct svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
+.acct.in{width:34px;height:34px;padding:0;justify-content:center;border:0;background:linear-gradient(135deg,#9fd9ec,#a5b4fc);color:var(--ink);font-weight:700;font-size:14.5px;box-shadow:0 0 0 2px var(--ink),0 0 0 3px rgba(159,217,236,.45)}
+.acct[hidden]{display:none}
+@media (max-width:560px){ .acct:not(.in){width:36px;padding:0;justify-content:center} .acct:not(.in) span{display:none} .acct{margin-left:2px;flex:none} }
+.nav a{white-space:nowrap}
+@media (max-width:420px){ .nav a{padding:8px 7px;font-size:13px} .bar{gap:4px} }
+
+dialog.acsheet{border:0;padding:0;margin:auto;width:min(420px,calc(100vw - 32px));border-radius:26px;background:#0b1a22;color:var(--tx);box-shadow:0 40px 120px -30px rgba(0,0,0,.9),inset 0 0 0 1px var(--line2)}
+dialog.acsheet::backdrop{background:rgba(3,10,14,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+dialog.acsheet[open]{animation:sheetin .38s var(--ease)}
+dialog.acsheet[open]::backdrop{animation:fadein .3s ease}
+@keyframes sheetin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.sheetin{padding:30px 28px 22px;text-align:center}
+.sheetmark{width:52px;height:52px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(159,217,236,.1);color:#9fd9ec}
+.sheetmark svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.sheetmark.in{background:linear-gradient(135deg,#9fd9ec,#a5b4fc);color:var(--ink);font-weight:700;font-size:21px}
+.acsheet h2{font:600 26px/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 8px}
+.acsheet p{color:var(--tx2);margin:0 auto 22px;max-width:30ch;font-size:15.5px}
+.sso{display:grid;gap:10px;margin-bottom:18px}
+.ssob{display:flex;align-items:center;justify-content:center;gap:12px;height:50px;border-radius:14px;text-decoration:none;font-weight:600;font-size:15.5px;transition:transform .15s var(--ease),filter .2s}
+.ssob:hover{filter:brightness(1.06)} .ssob:active{transform:scale(.985)}
+.ssob svg{width:20px;height:20px}
+.ssob.google{background:#131314;color:#e3e3e3;box-shadow:inset 0 0 0 1px #8e918f}
+.ssob.apple{background:#fff;color:#000}
+.acsheet .fine{font-size:12.5px;color:var(--tx3);max-width:34ch;margin-bottom:14px}
+.acsheet .ghost{border:0;color:var(--tx3)}
+.sheetacts{display:flex;gap:10px;justify-content:center;margin-bottom:16px}
+.acsheet .danger{background:none;border:0;color:#f87171;font-size:13.5px;padding:8px;opacity:.85}
+.acsheet .danger:hover{opacity:1;text-decoration:underline}
+.linkish{background:none;border:0;padding:0;color:var(--tx);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.you .youacct{margin-top:6px;color:var(--tx3);font-size:14.5px}
+.toast{position:fixed;left:50%;bottom:max(22px,env(safe-area-inset-bottom));z-index:90;transform:translate(-50%,20px);opacity:0;pointer-events:none;max-width:min(520px,calc(100vw - 32px));padding:12px 18px;border-radius:14px;background:#10232d;color:var(--tx);font-size:14.5px;box-shadow:0 20px 50px -20px rgba(0,0,0,.8),inset 0 0 0 1px var(--line2);transition:opacity .3s,transform .3s var(--ease)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){ dialog.acsheet[open],dialog.acsheet[open]::backdrop{animation:none} }

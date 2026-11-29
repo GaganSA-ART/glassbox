@@ -6,3 +6,9 @@ CREATE TABLE IF NOT EXISTS signals (
   n    INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (day, node, kind)
 );
+
+-- Accounts (worker/src/accounts.mjs creates these itself on first use). No email is stored.
+CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, provider TEXT NOT NULL, sub TEXT NOT NULL, name TEXT, created TEXT NOT NULL, UNIQUE (provider, sub));
+CREATE TABLE IF NOT EXISTS sessions (token TEXT PRIMARY KEY, user TEXT NOT NULL, expires INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS sessions_user ON sessions (user);
+CREATE TABLE IF NOT EXISTS progress (user TEXT PRIMARY KEY, state TEXT NOT NULL, updated INTEGER NOT NULL);

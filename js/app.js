@@ -16,9 +16,14 @@ const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const KEY = 'glassbox.v2';
 const store = (() => {
   let s = {}; try { s = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
-  s.done = s.done || {}; s.checks = s.checks || {}; s.depth = s.depth || 2;
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} };
-  return {get: () => s, save, set(k, v){ s[k] = v; save(); }};
+  const shape = () => { s.done = s.done || {}; s.gone = s.gone || {}; s.checks = s.checks || {}; s.depth = s.depth || 2; };
+  shape();
+  let hook = null;
+  const write = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} };
+  /* Every save is stamped, so when two devices disagree the newer settings win. */
+  const save = () => { s.t = Date.now(); write(); if (hook) hook(); };
+  return {get: () => s, save, set(k, v){ s[k] = v; save(); }, onSave(f){ hook = f; },
+    replace(next){ s = next; shape(); write(); }};
 })();
 const S = () => store.get();
 /* Learning signals: only if the reader has switched them on, and only which idea and what
@@ -285,7 +290,8 @@ function renderHome(){
   <section class="sec hyou"><div class="wrap"><div class="you">
     <div>
       <h2>${last ? 'Pick up where you left off.' : 'Start wherever you are.'}</h2>
-      <p>${last ? `You were reading <a href="#idea/${last}">${esc(C[last].t)}</a>.${doneCount() ? ` ${doneCount()} of ${G.ids.length} ideas understood.` : ''}` : 'No sign-up. Your progress stays on this device.'}</p>
+      ${last ? `<p>You were reading <a href="#idea/${last}">${esc(C[last].t)}</a>.${doneCount() ? ` ${doneCount()} of ${G.ids.length} ideas understood.` : ''}</p>` : ''}
+      <p class="youacct" data-acct-note>${acctNote()}</p>
     </div>
     <div class="acts">
       <a class="btn p" href="#idea/${last || first}">${last ? 'Continue' : 'Start at the beginning'} <span class="ar">→</span></a>
@@ -1165,7 +1171,7 @@ function renderIdea(id, depthArg){
 
   $('.got').addEventListener('click', e => {
     const b = e.currentTarget, on = !isDone(id);
-    if (on) S().done[id] = Date.now(); else delete S().done[id];
+    if (on) S().done[id] = Date.now(); else { delete S().done[id]; S().gone[id] = Date.now(); }
     store.save(); if (on) signal('understood', id);
     b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? 'Understood' : 'I understand this';
     $$(`.crail a[href="#idea/${id}"]`).forEach(a => a.classList.toggle('done', on));
@@ -1298,6 +1304,108 @@ function runCheck(){
   };
   ask();
 }
+
+
+/* ---------- Your account: sign in with Google or Apple, progress follows you ----------
+   Progress always lives on this device first. Signing in only adds a copy on glassbox.page,
+   merged with whatever you did on your other devices. */
+const acct = {user: null, providers: {google: false, apple: false}, timer: null, busy: false};
+const ICON = {
+  google: '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>',
+  apple: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8C3.96 18.38 2.92 15.57 2.92 12.92c0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg>',
+  person: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20c1.2-3.6 4-5.4 7.2-5.4s6 1.8 7.2 5.4"/></svg>'
+};
+const anyProvider = () => acct.providers.google || acct.providers.apple;
+const PROVIDER_NAME = {google: 'Google', apple: 'Apple'};
+
+async function acctSync(rerender){
+  if (!acct.user || acct.busy) return;
+  acct.busy = true; const sent = S().t || 0;
+  try {
+    const r = await fetch('/api/progress', {method: 'PUT', credentials: 'same-origin', keepalive: true, headers: {'Content-Type': 'application/json'}, body: JSON.stringify({state: S()})});
+    if (r.status === 401){ acct.user = null; paintAcct(); return; }
+    if (!r.ok) return;
+    const {state} = await r.json();
+    /* If you changed something while this was on its way, send again rather than overwrite it. */
+    if ((S().t || 0) !== sent){ acct.busy = false; return acctSync(rerender); }
+    const before = JSON.stringify([S().done, S().checks, S().depth, S().last]);
+    store.replace({...S(), ...state});
+    if (rerender && before !== JSON.stringify([S().done, S().checks, S().depth, S().last])) route();
+  } catch (e) {} finally { acct.busy = false; }
+}
+store.onSave(() => { if (!acct.user) return; clearTimeout(acct.timer); acct.timer = setTimeout(() => { acct.timer = null; acctSync(false); }, 1200); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && acct.timer){ clearTimeout(acct.timer); acct.timer = null; acctSync(false); } });
+
+function paintAcct(){
+  const b = $('#acct'); if (!b) return;
+  b.hidden = !acct.user && !anyProvider();
+  if (acct.user){
+    const letter = (acct.user.name || PROVIDER_NAME[acct.user.provider] || '?').trim()[0].toUpperCase();
+    b.className = 'acct in'; b.innerHTML = `<span>${esc(letter)}</span>`; b.setAttribute('aria-label', 'Your account');
+  } else { b.className = 'acct'; b.innerHTML = `${ICON.person}<span>Sign in</span>`; b.setAttribute('aria-label', 'Sign in to keep your progress'); }
+  $$('[data-acct-note]').forEach(n => { n.innerHTML = acctNote(); });
+}
+const acctNote = () => acct.user ? `Saved to your account, so it follows you to any device.`
+  : anyProvider() ? `<button class="linkish" data-signin>Sign in</button> to keep it on every device.` : 'No sign-up. Your progress stays on this device.';
+
+function acctSheet(){
+  let d = $('#acctsheet');
+  if (!d){ d = document.createElement('dialog'); d.id = 'acctsheet'; d.className = 'acsheet'; document.body.appendChild(d);
+    d.addEventListener('click', e => { if (e.target === d) d.close(); }); }
+  const back = encodeURIComponent(location.hash || '');
+  const n = Object.keys(S().done).length;
+  d.innerHTML = acct.user ? `
+    <div class="sheetin">
+      <div class="sheetmark in"><span>${esc((acct.user.name || PROVIDER_NAME[acct.user.provider])[0].toUpperCase())}</span></div>
+      <h2>${acct.user.name ? `Hi, ${esc(acct.user.name)}.` : 'You are signed in.'}</h2>
+      <p>Signed in with ${PROVIDER_NAME[acct.user.provider]}. Your progress${n ? `, ${n} idea${n === 1 ? '' : 's'} understood,` : ''} follows you to any phone, tablet or computer.</p>
+      <div class="sheetacts">
+        <button class="btn s" data-signout>Sign out</button>
+        <button class="btn s" data-close>Done</button>
+      </div>
+      <button class="danger" data-delete>Delete my account and saved progress</button>
+    </div>` : `
+    <div class="sheetin">
+      <div class="sheetmark">${ICON.person}</div>
+      <h2>Keep your progress everywhere.</h2>
+      <p>Sign in and pick up exactly where you left off, on any phone, tablet or computer.</p>
+      <div class="sso">
+        ${acct.providers.google ? `<a class="ssob google" href="/auth/google?back=${back}">${ICON.google}<span>Continue with Google</span></a>` : ''}
+        ${acct.providers.apple ? `<a class="ssob apple" href="/auth/apple?back=${back}">${ICON.apple}<span>Continue with Apple</span></a>` : ''}
+      </div>
+      <p class="fine">We keep your first name and your progress. No email address, no tracking. You can delete it all at any time.</p>
+      <button class="btn s ghost" data-close>Not now</button>
+    </div>`;
+  $('[data-close]', d)?.addEventListener('click', () => d.close());
+  $('[data-signout]', d)?.addEventListener('click', async () => {
+    try { await fetch('/auth/logout', {method: 'POST', credentials: 'same-origin'}); } catch (e) {}
+    acct.user = null; paintAcct(); d.close(); toast('Signed out. Your progress is still on this device.');
+  });
+  const del = $('[data-delete]', d);
+  del?.addEventListener('click', async () => {
+    if (!del.dataset.sure){ del.dataset.sure = 1; del.textContent = 'Tap again to delete for good'; return; }
+    const r = await fetch('/api/me', {method: 'DELETE', credentials: 'same-origin'}).catch(() => null);
+    if (!r || !r.ok){ del.textContent = 'That did not work. Please try again.'; delete del.dataset.sure; return; }
+    acct.user = null; paintAcct(); d.close(); toast('Your account and saved progress are deleted. This device still has its own copy.');
+  });
+  if (!d.open) d.showModal();
+}
+function toast(msg){
+  let t = $('#toast'); if (!t){ t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add('on'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 4200);
+}
+document.addEventListener('click', e => { if (e.target.closest('#acct, [data-signin]')){ e.preventDefault(); acctSheet(); } });
+
+(async function acctStart(){
+  const q = new URLSearchParams(location.search);
+  if (q.has('signin')){ if (q.get('signin') === 'failed') setTimeout(() => toast('Sign-in did not finish. Please try again.'), 400); history.replaceState(null, '', location.pathname + location.hash); }
+  let d = null;
+  try { const r = await fetch('/api/me', {credentials: 'same-origin'}); if (r.ok && /json/.test(r.headers.get('Content-Type') || '')) d = await r.json(); } catch (e) {}
+  if (!d) return; /* a plain static copy of the site, with no engine behind it */
+  acct.user = d.user; acct.providers = d.providers || acct.providers;
+  paintAcct();
+  if (acct.user) acctSync(true);
+})();
 
 route();
 })();
