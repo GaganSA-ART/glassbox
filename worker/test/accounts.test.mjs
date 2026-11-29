@@ -2,7 +2,7 @@
    fake Google that hands back a signed-looking ID token. Run with: npm run test:accounts */
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
-import {accounts, mergeProgress, providers} from '../src/accounts.mjs';
+import {accounts, mergeProgress, providers, newSaveCode, normaliseCode} from '../src/accounts.mjs';
 
 /* A small D1 look-alike over node:sqlite: prepare().bind().run()/first()/all() and batch(). */
 function fakeD1(){
@@ -35,7 +35,7 @@ let ok = 0; const t = async (name, fn) => { await fn(); ok++; console.log('  ✓
 await t('only configured providers are offered', async () => {
   assert.deepEqual(providers(env), {google: true, apple: false});
   const me = await (await call('/api/me')).json();
-  assert.equal(me.user, null); assert.deepEqual(me.providers, {google: true, apple: false});
+  assert.equal(me.user, null); assert.deepEqual(me.providers, {google: true, apple: false, code: true});
   assert.equal((await call('/auth/apple')).status, 404);
 });
 
@@ -114,6 +114,29 @@ await t('progress: save, merge from a second device, unmark wins when newer', as
 await t('merge is safe with missing or odd records', async () => {
   assert.deepEqual(mergeProgress(null, null), {t: 0, done: {}, gone: {}, checks: {}});
   assert.deepEqual(mergeProgress({done: {x: 5}}, {}).done, {x: 5});
+});
+
+await t('save codes: create one, use it on another device, typos refused', async () => {
+  const codes = new Set(Array.from({length: 2000}, newSaveCode));
+  assert.equal(codes.size, 2000, 'codes do not repeat');
+  for (const c of codes) assert.match(c, /^[2-9A-HJ-NP-Z]{4}(-[2-9A-HJ-NP-Z]{4}){3}$/, 'no 0, 1, I, L or O to confuse');
+  assert.equal((await call('/auth/code/new', {method: 'POST', origin: 'https://evil.example'})).status, 403);
+  const made = await call('/auth/code/new', {method: 'POST', origin: ORIGIN});
+  const {code} = await made.json(); const first = cookieValue(made, '__Host-gb');
+  const me = await (await call('/api/me', {cookie: first})).json();
+  assert.deepEqual(me.user, {name: null, provider: 'code'}); assert.equal(me.providers.code, true);
+  await call('/api/progress', {method: 'PUT', cookie: first, origin: ORIGIN, body: JSON.stringify({state: {t: 5, done: {neuron: 5}}})});
+  const row = env.DB.raw.prepare("SELECT sub FROM users WHERE provider = 'code'").get();
+  assert.ok(!row.sub.includes(normaliseCode(code)), 'the code itself is never stored');
+  const typed = code.toLowerCase().replace(/-/g, ' ');
+  const other = await call('/auth/code', {method: 'POST', origin: ORIGIN, body: JSON.stringify({code: typed})});
+  assert.equal(other.status, 200, 'lower case and spaces are fine');
+  const second = cookieValue(other, '__Host-gb');
+  const p = await (await call('/api/progress', {cookie: second})).json();
+  assert.ok(p.state.done.neuron, 'the other device sees the same progress');
+  assert.equal((await call('/auth/code', {method: 'POST', origin: ORIGIN, body: JSON.stringify({code: 'ABCD-EFGH-JKMN-PQRS'})})).status, 404);
+  assert.equal((await call('/auth/code', {method: 'POST', origin: ORIGIN, body: JSON.stringify({code: '123'})})).status, 400);
+  await call('/api/me', {method: 'DELETE', cookie: second, origin: ORIGIN});
 });
 
 await t('sign out, then delete everything', async () => {

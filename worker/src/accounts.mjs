@@ -95,6 +95,21 @@ const PROVIDERS = {
     name: () => null
   }
 };
+/* ---------- Save codes ----------
+   For learners whose school blocks Google and Apple sign-in: a private 16-character code
+   (80 random bits, letters and digits that cannot be mistaken for one another). Only a hash of
+   the code is stored, so it cannot be read back from the database; it works like a password
+   that the learner keeps. */
+const CODE_ALPHABET = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+export function newSaveCode(){
+  const b = crypto.getRandomValues(new Uint8Array(16));
+  const c = [...b].map(x => CODE_ALPHABET[x % 32]).join('');
+  return c.match(/.{4}/g).join('-');
+}
+export const normaliseCode = s => String(s || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
+const codeSub = async code => 'code:' + await sha('glassbox-save-code:' + normaliseCode(code));
+const validCode = s => { const n = normaliseCode(s); return n.length === 16 && [...n].every(ch => CODE_ALPHABET.includes(ch)); };
+
 const safeBack = b => (/^#[\w\/%.\-]{0,200}$/.test(b || '') ? b : '');
 
 async function begin(provider, url, env){
@@ -142,6 +157,24 @@ export async function accounts(request, url, env, fetchImpl = fetch){
     if (!on[m[1]] || !env.DB) return json({error: `Sign in with ${m[1]} is not set up on this site.`}, 404);
     return m[2] ? finish(m[1], request, url, env, fetchImpl) : begin(m[1], url, env);
   }
+  if (path === '/auth/code/new' && method === 'POST'){
+    if (!env.DB) return json({error: 'Save codes are not set up on this site.'}, 404);
+    if (!sameOrigin(request, url)) return json({error: 'forbidden'}, 403);
+    await ensure(env.DB);
+    const code = newSaveCode(), id = rand(12);
+    await env.DB.prepare('INSERT INTO users (id, provider, sub, name, created) VALUES (?, ?, ?, ?, ?)').bind(id, 'code', await codeSub(code), null, new Date().toISOString().slice(0, 10)).run();
+    return json({code}, 200, {'Set-Cookie': await startSession(env, id)});
+  }
+  if (path === '/auth/code' && method === 'POST'){
+    if (!env.DB) return json({error: 'Save codes are not set up on this site.'}, 404);
+    if (!sameOrigin(request, url)) return json({error: 'forbidden'}, 403);
+    let body; try { body = await request.json(); } catch (e) { return json({error: 'bad json'}, 400); }
+    if (!validCode(body && body.code)) return json({error: 'That does not look like a save code. It has 16 letters and numbers.'}, 400);
+    await ensure(env.DB);
+    const user = await env.DB.prepare('SELECT id FROM users WHERE provider = ? AND sub = ?').bind('code', await codeSub(body.code)).first();
+    if (!user) return json({error: 'No progress is saved under that code. Check it and try again.'}, 404);
+    return json({ok: true}, 200, {'Set-Cookie': await startSession(env, user.id)});
+  }
   if (path === '/auth/logout' && method === 'POST'){
     if (!sameOrigin(request, url)) return json({error: 'forbidden'}, 403);
     const token = readCookie(request, SESSION);
@@ -150,7 +183,7 @@ export async function accounts(request, url, env, fetchImpl = fetch){
   }
   if (path === '/api/me'){
     const user = await currentUser(request, env).catch(() => null);
-    if (method === 'GET') return json({user: user && {name: user.name, provider: user.provider}, providers: env.DB ? on : {google: false, apple: false}});
+    if (method === 'GET') return json({user: user && {name: user.name, provider: user.provider}, providers: env.DB ? {...on, code: true} : {google: false, apple: false, code: false}});
     if (method === 'DELETE'){
       if (!user) return json({error: 'not signed in'}, 401);
       if (!sameOrigin(request, url)) return json({error: 'forbidden'}, 403);

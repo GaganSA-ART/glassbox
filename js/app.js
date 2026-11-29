@@ -1309,14 +1309,15 @@ function runCheck(){
 /* ---------- Your account: sign in with Google or Apple, progress follows you ----------
    Progress always lives on this device first. Signing in only adds a copy on glassbox.page,
    merged with whatever you did on your other devices. */
-const acct = {user: null, providers: {google: false, apple: false}, timer: null, busy: false};
+const acct = {user: null, providers: {google: false, apple: false, code: false}, timer: null, busy: false};
 const ICON = {
   google: '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>',
   apple: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8C3.96 18.38 2.92 15.57 2.92 12.92c0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg>',
-  person: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20c1.2-3.6 4-5.4 7.2-5.4s6 1.8 7.2 5.4"/></svg>'
+  person: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20c1.2-3.6 4-5.4 7.2-5.4s6 1.8 7.2 5.4"/></svg>',
+  key: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.2"/><path d="M11 12l8.5-8.5M16.5 6.5l2.5 2.5M14.5 8.5l2 2"/></svg>'
 };
-const anyProvider = () => acct.providers.google || acct.providers.apple;
-const PROVIDER_NAME = {google: 'Google', apple: 'Apple'};
+const anyProvider = () => acct.providers.google || acct.providers.apple || acct.providers.code;
+const PROVIDER_NAME = {google: 'Google', apple: 'Apple', code: 'a save code'};
 
 async function acctSync(rerender){
   if (!acct.user || acct.busy) return;
@@ -1341,53 +1342,106 @@ function paintAcct(){
   b.hidden = !acct.user && !anyProvider();
   if (acct.user){
     const letter = (acct.user.name || PROVIDER_NAME[acct.user.provider] || '?').trim()[0].toUpperCase();
-    b.className = 'acct in'; b.innerHTML = `<span>${esc(letter)}</span>`; b.setAttribute('aria-label', 'Your account');
+    b.className = 'acct in'; b.innerHTML = acct.user.provider === 'code' ? ICON.person : `<span>${esc(letter)}</span>`; b.setAttribute('aria-label', 'Your account');
   } else { b.className = 'acct'; b.innerHTML = `${ICON.person}<span>Sign in</span>`; b.setAttribute('aria-label', 'Sign in to keep your progress'); }
   $$('[data-acct-note]').forEach(n => { n.innerHTML = acctNote(); });
 }
 const acctNote = () => acct.user ? `Saved to your account, so it follows you to any device.`
   : anyProvider() ? `<button class="linkish" data-signin>Sign in</button> to keep it on every device.` : 'No sign-up. Your progress stays on this device.';
 
-function acctSheet(){
+const CODE_KEY = 'glassbox.code';
+const myCode = () => { try { return localStorage.getItem(CODE_KEY) || ''; } catch (e) { return ''; } };
+const keepCode = c => { try { c ? localStorage.setItem(CODE_KEY, c) : localStorage.removeItem(CODE_KEY); } catch (e) {} };
+const post = (url, body) => fetch(url, {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json'}, body: body ? JSON.stringify(body) : undefined});
+async function afterSignIn(){
+  try { const r = await fetch('/api/me', {credentials: 'same-origin'}); const d = await r.json(); acct.user = d.user; acct.providers = d.providers || acct.providers; } catch (e) {}
+  paintAcct(); await acctSync(true);
+}
+function codeBox(code){
+  return `<div class="codebox"><code>${esc(code)}</code><button class="btn s" data-copy="${esc(code)}">Copy</button></div>`;
+}
+
+function acctSheet(view){
   let d = $('#acctsheet');
   if (!d){ d = document.createElement('dialog'); d.id = 'acctsheet'; d.className = 'acsheet'; document.body.appendChild(d);
     d.addEventListener('click', e => { if (e.target === d) d.close(); }); }
   const back = encodeURIComponent(location.hash || '');
-  const n = Object.keys(S().done).length;
-  d.innerHTML = acct.user ? `
-    <div class="sheetin">
-      <div class="sheetmark in"><span>${esc((acct.user.name || PROVIDER_NAME[acct.user.provider])[0].toUpperCase())}</span></div>
-      <h2>${acct.user.name ? `Hi, ${esc(acct.user.name)}.` : 'You are signed in.'}</h2>
-      <p>Signed in with ${PROVIDER_NAME[acct.user.provider]}. Your progress${n ? `, ${n} idea${n === 1 ? '' : 's'} understood,` : ''} follows you to any phone, tablet or computer.</p>
-      <div class="sheetacts">
-        <button class="btn s" data-signout>Sign out</button>
-        <button class="btn s" data-close>Done</button>
-      </div>
-      <button class="danger" data-delete>Delete my account and saved progress</button>
-    </div>` : `
-    <div class="sheetin">
-      <div class="sheetmark">${ICON.person}</div>
+  const n = Object.keys(S().done).length, u = acct.user;
+  const mark = u ? `<div class="sheetmark in">${u.provider === 'code' ? ICON.person : `<span>${esc((u.name || PROVIDER_NAME[u.provider])[0].toUpperCase())}</span>`}</div>` : `<div class="sheetmark">${ICON.person}</div>`;
+  const views = {
+    signedin: () => `${mark}
+      <h2>${u.name ? `Hi, ${esc(u.name)}.` : 'Your progress is saved.'}</h2>
+      <p>${u.provider === 'code' ? 'Type your save code on any other device to carry on there.' : `Signed in with ${PROVIDER_NAME[u.provider]}. Your progress follows you to any phone, tablet or computer.`}${n ? ` ${n} idea${n === 1 ? '' : 's'} understood so far.` : ''}</p>
+      ${u.provider === 'code' && myCode() ? codeBox(myCode()) : ''}
+      <div class="sheetacts"><button class="btn s" data-signout>Sign out</button><button class="btn s" data-close>Done</button></div>
+      <button class="danger" data-delete>Delete my account and saved progress</button>`,
+    main: () => `${mark}
       <h2>Keep your progress everywhere.</h2>
-      <p>Sign in and pick up exactly where you left off, on any phone, tablet or computer.</p>
+      <p>Pick up exactly where you left off, on any phone, tablet or computer.</p>
       <div class="sso">
         ${acct.providers.google ? `<a class="ssob google" href="/auth/google?back=${back}">${ICON.google}<span>Continue with Google</span></a>` : ''}
         ${acct.providers.apple ? `<a class="ssob apple" href="/auth/apple?back=${back}">${ICON.apple}<span>Continue with Apple</span></a>` : ''}
+        ${acct.providers.code ? `${acct.providers.google || acct.providers.apple ? '<div class="or"><span>At school, or no account?</span></div>' : ''}
+        <button class="ssob code" data-view="code">${ICON.key}<span>Use a save code</span></button>` : ''}
       </div>
-      <p class="fine">We keep your first name and your progress. No email address, no tracking. You can delete it all at any time.</p>
-      <button class="btn s ghost" data-close>Not now</button>
-    </div>`;
-  $('[data-close]', d)?.addEventListener('click', () => d.close());
-  $('[data-signout]', d)?.addEventListener('click', async () => {
-    try { await fetch('/auth/logout', {method: 'POST', credentials: 'same-origin'}); } catch (e) {}
-    acct.user = null; paintAcct(); d.close(); toast('Signed out. Your progress is still on this device.');
-  });
-  const del = $('[data-delete]', d);
-  del?.addEventListener('click', async () => {
-    if (!del.dataset.sure){ del.dataset.sure = 1; del.textContent = 'Tap again to delete for good'; return; }
-    const r = await fetch('/api/me', {method: 'DELETE', credentials: 'same-origin'}).catch(() => null);
-    if (!r || !r.ok){ del.textContent = 'That did not work. Please try again.'; delete del.dataset.sure; return; }
-    acct.user = null; paintAcct(); d.close(); toast('Your account and saved progress are deleted. This device still has its own copy.');
-  });
+      <p class="fine">We keep your progress${acct.providers.google || acct.providers.apple ? ' and, if you use Google or Apple, your first name' : ''}. No email address, no tracking. You can delete it all at any time.</p>
+      <button class="btn s ghost" data-close>Not now</button>`,
+    code: () => `<div class="sheetmark">${ICON.key}</div>
+      <h2>Save codes</h2>
+      <p>A save code is a private key to your progress. No email, no account, and it works on school devices.</p>
+      <div class="sso">
+        <button class="ssob code" data-make>Make my save code</button>
+        <button class="ssob plain" data-view="enter">I already have a code</button>
+      </div>
+      <button class="btn s ghost" data-view="main">Back</button>`,
+    made: () => `<div class="sheetmark in">${ICON.key}</div>
+      <h2>Here is your save code.</h2>
+      <p>Write it down or keep it somewhere safe. Type it on any other device to carry on from here.</p>
+      ${codeBox(myCode())}
+      <p class="fine warn">We only keep a scrambled copy, so we cannot look it up or send it to you. If you lose it, your progress stays on this device but cannot move to another one.</p>
+      <button class="btn p" data-close>I have saved it</button>`,
+    enter: (err = '') => `<div class="sheetmark">${ICON.key}</div>
+      <h2>Type your save code.</h2>
+      <p>Capital or small letters, with or without the dashes.</p>
+      <form class="codeform" data-enter>
+        <input name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" aria-label="Save code" maxlength="24" required>
+        <button class="btn p">Continue</button>
+      </form>
+      <p class="fine err" role="alert">${esc(err)}</p>
+      <button class="btn s ghost" data-view="code">Back</button>`
+  };
+  const show = (v, arg) => {
+    d.innerHTML = `<div class="sheetin">${views[v](arg)}</div>`;
+    $$('[data-close]', d).forEach(x => x.addEventListener('click', () => d.close()));
+    $$('[data-view]', d).forEach(x => x.addEventListener('click', () => show(x.dataset.view)));
+    $$('[data-copy]', d).forEach(x => x.addEventListener('click', async () => { try { await navigator.clipboard.writeText(x.dataset.copy); x.textContent = 'Copied'; } catch (e) { x.textContent = 'Select and copy'; } }));
+    $('[data-make]', d)?.addEventListener('click', async e => {
+      e.currentTarget.disabled = true;
+      const r = await post('/auth/code/new').catch(() => null);
+      if (!r || !r.ok){ e.currentTarget.disabled = false; e.currentTarget.textContent = 'That did not work. Try again'; return; }
+      keepCode((await r.json()).code); await afterSignIn(); show('made');
+    });
+    $('[data-enter]', d)?.addEventListener('submit', async e => {
+      e.preventDefault(); const code = e.target.code.value.trim(), btn = $('button', e.target); btn.disabled = true;
+      const r = await post('/auth/code', {code}).catch(() => null);
+      if (!r || !r.ok){ let msg = 'That did not work. Please try again.'; try { msg = (await r.json()).error || msg; } catch (x) {} show('enter', msg); return; }
+      keepCode(code.toUpperCase().replace(/[^0-9A-Z]/g, '').match(/.{1,4}/g).join('-')); await afterSignIn(); d.close();
+      toast('Welcome back. Your progress is here.');
+    });
+    $('[data-signout]', d)?.addEventListener('click', async () => {
+      try { await post('/auth/logout'); } catch (e) {}
+      acct.user = null; paintAcct(); d.close(); toast('Signed out. Your progress is still on this device.');
+    });
+    const del = $('[data-delete]', d);
+    del?.addEventListener('click', async () => {
+      if (!del.dataset.sure){ del.dataset.sure = 1; del.textContent = 'Tap again to delete for good'; return; }
+      const r = await fetch('/api/me', {method: 'DELETE', credentials: 'same-origin'}).catch(() => null);
+      if (!r || !r.ok){ del.textContent = 'That did not work. Please try again.'; delete del.dataset.sure; return; }
+      keepCode(''); acct.user = null; paintAcct(); d.close(); toast('Your account and saved progress are deleted. This device still has its own copy.');
+    });
+    $('input', d)?.focus();
+  };
+  show(view || (u ? 'signedin' : 'main'));
   if (!d.open) d.showModal();
 }
 function toast(msg){
