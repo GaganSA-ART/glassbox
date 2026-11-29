@@ -68,7 +68,9 @@ function route(){
 let current = null;
 function show(name, fn){
   Object.entries(views).forEach(([k, v]) => v.classList.toggle('on', k === name));
-  $$('.nav a').forEach(a => a.classList.toggle('on', a.dataset.v === name || ((name === 'idea' || name === 'turn' || name === 'trail') && a.dataset.v === 'journey') || (name === 'ask' && a.dataset.v === 'atlas') || (name === 'map' && a.dataset.v === 'genome')));
+  /* Three doors: Learn (reading in order), Map (every way of seeing the whole), You. */
+  const door = {journey: 'learn', turn: 'learn', trail: 'learn', idea: 'learn', check: 'learn', dive: 'map', atlas: 'map', genome: 'map', map: 'map', dna: 'you'}[name];
+  $$('.nav a, #acct').forEach(a => a.classList.toggle('on', a.dataset.v === door));
   document.body.dataset.view = name;
   const same = current === name + location.hash;
   fn();
@@ -143,6 +145,10 @@ document.addEventListener('click', e => {
   if (!e.target.closest('.peek') && !el) hidePeek();
 });
 addEventListener('scroll', () => { if (isTouch) hidePeek(); }, {passive: true});
+
+/* The Map is one place with three ways of seeing it. */
+const MAP_LENSES = [['dive', 'Fly', 'Fly to any idea and see what it stands on'], ['atlas', 'Subjects', 'Start from a school subject'], ['genome', 'Genome', 'Every idea in one table']];
+const mapLens = on => `<nav class="mlens" aria-label="Ways to see the map">${MAP_LENSES.map(([k, t, d]) => `<a href="#${k}"${k === on ? ' class="on" aria-current="page"' : ''} title="${d}">${t}</a>`).join('')}</nav>`;
 
 /* ---------- The 3D map: one instance, moved between views ---------- */
 let mapP = null, mapI = null;
@@ -263,7 +269,6 @@ function renderHome(){
       <p class="lead">Ask how something you already know connects to artificial intelligence. glassbox finds the route and shows its working.</p>
       ${askBox('', false)}
       <div class="askex" aria-label="Questions to try">${HOME_ASK.map(q => `<a href="#ask/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
-      <a class="divein dvhero" href="#dive"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Or dive into the map</b>Fly into anything you know and see how deep it goes</span><span class="ar">→</span></a>
     </div>
     <div class="route" aria-roledescription="carousel" aria-label="Five routes from school into AI">
       <div class="eyebrow live"><i></i>Worked out live from the graph</div>
@@ -273,36 +278,22 @@ function renderHome(){
   </div></section>
 
   <section class="sec hcore"><div class="wrap">
-    <div class="eyebrow">The core</div>
-    <h2>Three ideas hold it all together.</h2>
+    <h2>Three ways in.</h2>
     <div class="cores">
-      <a class="core" href="#atlas"><figure>${coreArt.door()}</figure><span class="ix">01</span>
-        <h3>Every topic is a doorway</h3>
-        <p>Fractions, the periodic table, a line of music. The ${topics} topics you meet at school, across ${subjects} subjects, each open onto an idea inside AI.</p>
-        <span class="go">Open the Atlas <span class="ar">→</span></span></a>
-      <a class="core" href="#genome"><figure>${coreArt.eight()}</figure><span class="ix">02</span>
-        <h3>Every AI is made of eight parts</h3>
-        <p>Four questions about the science, each paired with one about the engineering. All ${G.ids.length} ideas have a place among them, from a fitted line to an agent.</p>
-        <span class="go">See the genome <span class="ar">→</span></span></a>
-      <a class="core" href="#idea/${first}"><figure>${coreArt.depth()}</figure><span class="ix">03</span>
-        <h3>Every idea has five depths</h3>
-        <p>One picture anyone can follow, then plain words, how it works, what is under the hood and the frontier. Choose your depth and change it whenever you like.</p>
-        <span class="go">Start reading <span class="ar">→</span></span></a>
+      <a class="core" href="#atlas"><figure>${coreArt.door()}</figure><span class="ix">From school</span>
+        <h3>Start from what you know</h3>
+        <p>Fractions, the periodic table, a line of music. ${topics} topics from ${subjects} school subjects, each one a door into AI.</p>
+        <span class="go">Pick a subject <span class="ar">→</span></span></a>
+      <a class="core" href="${last ? `#idea/${last}` : '#journey'}"><figure>${coreArt.depth()}</figure><span class="ix">Step by step</span>
+        <h3>Learn it in eight turns</h3>
+        <p>From a single prediction to agents you can trust. Every idea has five depths, so you go as deep as you like.</p>
+        <span class="go">${last ? `Continue with ${esc(C[last].t)}` : 'Start learning'} <span class="ar">→</span></span></a>
+      <a class="core" href="#dive"><figure>${coreArt.eight()}</figure><span class="ix">The whole map</span>
+        <h3>See how it all connects</h3>
+        <p>All ${G.ids.length} ideas on one helix. Fly to any of them and see what it stands on and what it opens.</p>
+        <span class="go">Open the map <span class="ar">→</span></span></a>
     </div>
   </div></section>
-
-  <section class="sec hyou"><div class="wrap"><div class="you">
-    <div>
-      <h2>${last ? 'Pick up where you left off.' : 'Start wherever you are.'}</h2>
-      ${last ? `<p>You were reading <a href="#idea/${last}">${esc(C[last].t)}</a>.${doneCount() ? ` ${doneCount()} of ${G.ids.length} ideas understood.` : ''}</p>` : ''}
-      <p class="youacct" data-acct-note>${acctNote()}</p>
-    </div>
-    <div class="acts">
-      <a class="btn p" href="#idea/${last || first}">${last ? 'Continue' : 'Start at the beginning'} <span class="ar">→</span></a>
-      <a class="btn s" href="#check">Find my place</a>
-      <a class="btn s" href="#dna">Your DNA</a>
-    </div>
-  </div></div></section>
 
   <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">The open graph and API</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths.</span></div></footer>`;
   mountRoutes($('.route', v));
@@ -464,12 +455,17 @@ function renderDNA(arg){
   const v = views.dna, N = G.journey.length, mine = knownSet();
   if (!dna.mode || arg) dna.mode = mine.size ? 'mine' : 'replay';
   if (arg && !mine.has(arg) && mine.size) dna.mode = 'mine';
-  document.title = 'Your DNA · glassbox';
+  document.title = 'You · glassbox';
   const ticks = O.TURNS.map(t => ({t, at: G.journey.findIndex(id => C[id].st === t.id)})).filter(x => x.at >= 0);
+  const last = S().last && C[S().last] ? S().last : null;
   v.innerHTML = `<div class="dnapage">
-    <header class="wrap dhead"><div class="eyebrow">Your DNA</div>
-      <h1>Watch understanding spread.</h1>
-      <p>Every idea rests on others. Each time you understand one, light flows up the helix into everything built on it: some ideas come within reach, many more grow a little clearer. This is your genome, lit by what you know.</p></header>
+    <header class="wrap dhead"><div class="eyebrow">You</div>
+      <h1 data-acct-hi>${esc(youTitle())}</h1>
+      <p class="youline">${mine.size ? `<b>${mine.size}</b> of ${G.ids.length} ideas understood.` : 'Nothing marked as understood yet.'}${last ? ` You were reading <a href="#idea/${last}">${esc(C[last].t)}</a>.` : ''}</p>
+      <p class="youacct" data-acct-note>${acctNote()}</p>
+      <div class="cta">${last ? `<a class="btn p" href="#idea/${last}">Continue <span class="ar">→</span></a>` : `<a class="btn p" href="#journey">Start learning <span class="ar">→</span></a>`}<a class="btn s" href="#check">Find my place</a></div>
+      <h2 class="dsub">Your DNA</h2>
+      <p>Each idea you understand sends light up the helix into everything built on it.</p></header>
     <div class="dstage">
       <div class="dcanvas" id="dnaHost">${webgl ? '' : '<p class="nogl">Your browser cannot draw the 3D helix, but everything below still works.</p>'}</div>
       <div class="dlegend"><span><i class="l1"></i>Understood</span><span><i class="l2"></i>Within reach</span><span><i class="l3"></i>Partly clear</span><span><i class="l4"></i>Still dark</span></div>
@@ -486,12 +482,7 @@ function renderDNA(arg){
       </div>
       <div class="dstats"></div>
       <div class="dgrid"><section class="dripple" id="dRipple"></section><section class="drungs" id="dRungs"></section></div>
-      <section class="dhow">
-        <div><span class="ix">01</span><h3>Understood</h3><p>Ideas you have marked as understood, or found by the check. They glow in their base's colour.</p></div>
-        <div><span class="ix">02</span><h3>Within reach</h3><p>Everything they rest on is understood, so they are ready to read next. They pulse.</p></div>
-        <div><span class="ix">03</span><h3>Clarity</h3><p>For any other idea, the share of everything beneath it you already understand. The more of the groundwork you have, the brighter it gets, and the easier it will be when you arrive.</p></div>
-      </section>
-      <p class="goalnote dfoot">Already know some of this? <a href="#check">Find my place</a> lights up your DNA in about ten questions.</p>
+      <div style="height:80px"></div>
     </div></div>`;
 
   const range = $('.dtrack input', v);
@@ -777,9 +768,9 @@ const yearSub = y => y ? `Grade ${y - 1} · age ${y + 4} to ${y + 5}` : 'Set it 
 function atlasHead(home){
   const y = S().year;
   return `<div class="ahead${home ? ' home' : ''}">
-    <div class="eyebrow">${home ? 'The genome of artificial intelligence' : 'The Atlas'}</div>
+    ${home ? '<div class="eyebrow">The genome of artificial intelligence</div>' : mapLens('atlas')}
     <h1>${home ? 'Everything you learn leads somewhere.' : 'Every subject, joined to AI.'}</h1>
-    <p class="lead">${home ? `Every subject at school, laid out year by year, around the ${G.ids.length} ideas that make up AI. Touch a topic and watch where it goes.` : 'Each lane is a school subject, from Year 1 on the left to Year 13 on the right. The helix in the middle is the AI genome. Touch a topic, a subject or a point on the helix.'}</p>
+    <p class="lead">${home ? `Every subject at school, laid out year by year, around the ${G.ids.length} ideas that make up AI. Touch a topic and watch where it goes.` : 'Each lane is a school subject, Year 1 on the left to Year 13 on the right, with AI running through the middle. Touch any topic to see where it leads.'}</p>
     <div class="actl">
       ${askBox('', false)}
       <div class="ayear" role="group" aria-label="Your school year"><span>I am in</span><button class="ystep" data-y="-1" aria-label="Earlier year">−</button><b class="yval">${y ? 'Year ' + y : 'any year'}</b><button class="ystep" data-y="1" aria-label="Later year">+</button><small class="ysub">${yearSub(y)}</small></div>
@@ -840,10 +831,10 @@ function selectInAtlas(h, scroll){
 function renderLens(sel, term){
   const box = $('#lens', views.atlas); if (!box) return;
   box.style.removeProperty('--c');
-  if (!sel){ document.title = 'The Atlas · glassbox'; box.innerHTML = introLens(); return; }
-  if (sel.kind === 'g'){ document.title = `${C[sel.id].t} · the Atlas · glassbox`; fitInto(box, sel.id, term, {eyebrow: 'In the AI genome', school: schoolSection(sel.id)}); return; }
-  if (sel.kind === 's'){ document.title = `${WL.subjectById[sel.id].name} · the Atlas · glassbox`; box.innerHTML = subjectLens(sel.id); return; }
-  document.title = `${WL.byId[sel.id].t} · the Atlas · glassbox`;
+  if (!sel){ document.title = 'Subjects · glassbox'; box.innerHTML = introLens(); return; }
+  if (sel.kind === 'g'){ document.title = `${C[sel.id].t} · Subjects · glassbox`; fitInto(box, sel.id, term, {eyebrow: 'In the AI genome', school: schoolSection(sel.id)}); return; }
+  if (sel.kind === 's'){ document.title = `${WL.subjectById[sel.id].name} · Subjects · glassbox`; box.innerHTML = subjectLens(sel.id); return; }
+  document.title = `${WL.byId[sel.id].t} · Subjects · glassbox`;
   worldLens(box, sel.id);
 }
 const fieldOf = c => WL.FIELDS[WL.subjectById[c.s].field];
@@ -1030,30 +1021,50 @@ curl ${origin}/api/v1/graph.jsonld</code></pre>
 }
 
 /* ---------- Journey ---------- */
+/* Learn: the eight turns as eight cards. A goal or a single turn opens as a short list, never all
+   692 ideas at once. */
 function renderJourney(arg){
-  const v = views.journey, goal = G.GOALS.find(g => g.id === arg);
-  const p = goal ? G.path(goal.targets, isDone) : null;
-  const inPath = p ? new Set(p.all) : null;
-  const here = S().last && C[S().last] ? S().last : (G.journey.find(id => !isDone(id)) || G.journey[0]);
-  v.innerHTML = `<div class="wrap">
-    <div class="jhead"><div class="eyebrow">The journey</div><h1>Eight turns of the helix.</h1>
-      <p>Read in order and every idea already has what it needs. Each turn builds one whole working system. Or pick a goal, and only the ideas on the way to it stay lit.</p></div>
-    <div class="goals" role="tablist"><a class="chip${!goal ? ' on' : ''}" href="#journey">Everything</a>${G.GOALS.map(g => `<a class="chip${goal === g ? ' on' : ''}" href="#journey/${g.id}">${esc(g.title)}</a>`).join('')}</div>
-    <p class="goalnote">${goal ? `${esc(goal.blurb)} ${p.all.length} ideas, ${p.todo.length ? `${p.todo.length} still to read.` : 'all done.'}` : `${G.ids.length} ideas in eight turns.`}</p>
-    ${O.TURNS.map(t => {
+  const v = views.journey, goal = G.GOALS.find(g => g.id === arg), turn = O.stageById[arg];
+  const last = S().last && C[S().last] ? S().last : null;
+  const here = last || G.journey.find(id => !isDone(id)) || G.journey[0];
+  document.title = 'Learn · glassbox';
+  const stopRow = (id, inPath) => { const c = C[id];
+    const cls = ['stop', isDone(id) ? 'done' : '', id === here ? 'here' : '', G.backbone(id) ? 'maths' : '', c.written ? '' : 'soon'].join(' ');
+    return `<a class="${cls}" href="#idea/${id}" style="--c:${colorOf(id)}"><span class="no">${G.step[id]}</span>${badge(id)}<span><b>${esc(c.t)}${c.gate ? '<span class="gate" title="Gateway idea">◆</span>' : ''}</b><span class="s">${esc(c.s)}</span></span></a>`; };
+  const goals = `<div class="goals" role="tablist"><a class="chip${!goal && !turn ? ' on' : ''}" href="#journey">All eight turns</a>${G.GOALS.map(g => `<a class="chip${goal === g ? ' on' : ''}" href="#journey/${g.id}">${esc(g.title)}</a>`).join('')}</div>`;
+
+  if (turn){
+    const ids = stretch(turn.id), done = ids.filter(isDone).length;
+    v.innerHTML = `<div class="wrap learn"><div class="jhead"><a class="jback" href="#journey">← All eight turns</a><div class="eyebrow" style="color:${turn.color}">Turn ${turn.n} of ${O.TURNS.length}</div><h1>${esc(turn.title)}</h1>
+      <p>${ids.length} ideas, in reading order. ${done} understood.</p><div class="cta"><a class="btn s" href="#turn/${turn.id}">See the turn as one project</a></div></div>
+      <section class="jstage" style="--c:${turn.color}"><div class="line">${ids.map(id => stopRow(id)).join('')}</div></section><div style="height:90px"></div></div>`;
+    return;
+  }
+  if (goal){
+    const p = G.path(goal.targets, isDone), inPath = new Set(p.all);
+    v.innerHTML = `<div class="wrap learn"><div class="jhead"><div class="eyebrow">Learn · a goal</div><h1>${esc(goal.title)}.</h1>
+      <p>${esc(goal.blurb)} ${p.all.length} ideas, ${p.todo.length ? `${p.todo.length} still to read.` : 'all done.'}</p></div>${goals}
+      ${O.TURNS.map(t => { const ids = stretch(t.id).filter(id => inPath.has(id)); if (!ids.length) return '';
+        return `<section class="jstage" style="--c:${t.color}"><header><span class="k">TURN ${t.n}</span><h2>${esc(t.title)}</h2></header><div class="line">${ids.map(id => stopRow(id)).join('')}</div></section>`; }).join('')}
+      <div style="height:90px"></div></div>`;
+    return;
+  }
+  v.innerHTML = `<div class="wrap learn">
+    <div class="jhead"><div class="eyebrow">Learn</div><h1>Learn AI in eight turns.</h1>
+      <p>Each turn builds one working system, from a line through some points to agents you can trust. Start at turn 1 and every idea arrives with what it needs.</p></div>
+    ${last ? `<a class="jcont" href="#idea/${last}" style="--c:${colorOf(last)}"><span><small>Pick up where you left off · turn ${stageOf(last).n}</small><b>${esc(C[last].t)}</b></span><span class="ar">→</span></a>` : ''}
+    <ol class="chapters">${O.TURNS.map(t => {
       const ids = stretch(t.id); if (!ids.length) return '';
-      const done = ids.filter(isDone).length;
-      return `<section class="jstage" id="j-${t.id}" style="--c:${t.color}"><header><span class="k">TURN ${t.n}</span><h2>${esc(t.title)}</h2><a class="jopen" href="#turn/${t.id}">Open the turn <span class="ar">→</span></a></header>
-        <p class="proj"><span>The whole game</span>${esc(t.project)}</p><p>${esc(t.intro)}</p>
-        <div class="minimap" style="margin:0 0 14px;max-width:360px"><span>${done} of ${ids.length}</span><div class="meter"><i style="width:${100 * done / ids.length}%"></i></div></div>
-        <div class="line">${ids.map(id => {
-          const c = C[id], bb = G.backbone(id);
-          const cls = ['stop', isDone(id) ? 'done' : '', id === here ? 'here' : '', bb ? 'maths' : '', c.written ? '' : 'soon', inPath && !inPath.has(id) ? 'off' : ''].join(' ');
-          return `<a class="${cls}" href="#idea/${id}" style="--c:${colorOf(id)}"><span class="no">${G.step[id]}</span>${badge(id)}<span><b>${esc(c.t)}${c.gate ? '<span class="gate" title="Gateway idea">◆</span>' : ''}</b><span class="s">${esc(c.s)}</span></span></a>`;
-        }).join('')}</div></section>`;
-    }).join('')}
+      const done = ids.filter(isDone).length, now = last && C[last].st === t.id;
+      return `<li><a class="chap${now ? ' now' : ''}" href="#turn/${t.id}" style="--c:${t.color}">
+        <span class="k">Turn ${t.n}</span><h3>${esc(t.title)}</h3><p>${esc(t.project)}</p>
+        <span class="cm"><span>${done ? `${done} of ${ids.length}` : `${ids.length} ideas`}</span><span class="meter"><i style="width:${100 * done / ids.length}%"></i></span></span></a></li>`;
+    }).join('')}</ol>
+    <div class="jmore">
+      <p>Already know some of this? <a href="#check">Find your place</a> in about ten questions.</p>
+      <p class="k">Or learn towards one goal</p>${goals.replace('<a class="chip on" href="#journey">All eight turns</a>', '')}
+    </div>
     <div style="height:90px"></div></div>`;
-  if (O.stageById[arg]) requestAnimationFrame(() => document.getElementById('j-' + arg)?.scrollIntoView({behavior: reduce() ? 'auto' : 'smooth'}));
 }
 
 /* ---------- The genome table: the helix unrolled ---------- */
@@ -1062,14 +1073,13 @@ function renderGenome(){
   const chip = id => `<a class="gchip${C[id].written ? ' w' : ''}${isDone(id) ? ' done' : ''}" href="#idea/${id}" data-ref="${id}" style="--bc:${colorOf(id)}">${esc(C[id].t)}${C[id].gate ? '<i>◆</i>' : ''}</a>`;
   const cell = (t, b) => G.journey.filter(id => C[id].st === t && C[id].b === b).map(chip).join('');
   v.innerHTML = `<div class="wrap gwrap">
-    <div class="jhead"><div class="eyebrow">The genome</div><h1>The whole field on one page.</h1>
-      <p>Rows are the eight turns. Columns are the eight bases: four on the science strand, four on the systems strand, each science column paired with the systems column of the same colour family. Read across a row to see one whole working system; read down a column to watch one idea grow.</p>
-      <div class="gtabs"><a class="on" href="#genome">Table</a><a href="#helix">Helix in 3D</a></div></div>
+    <div class="jhead">${mapLens('genome')}<h1>The whole field on one page.</h1>
+      <p>The eight turns run down the side. Across the top are the eight parts every AI system has. Read a row to see one working system, or a column to watch one part grow.</p></div>
   </div>
   <div class="gscroll"><div class="gtable" style="--n:${cols.length}">
     <div class="gh gcorner"></div>
     ${cols.map((b, i) => `<div class="gh${i === 4 ? ' axis' : ''}" style="--bc:${O.BASES[b].color}"><span>${b}</span><b>${O.BASES[b].name}</b><em>${O.BASES[b].q}</em></div>`).join('')}
-    ${O.TURNS.map(t => `<a class="grow" href="#journey/${t.id}" style="--c:${t.color}"><span>TURN ${t.n}</span><b>${esc(t.title)}</b></a>
+    ${O.TURNS.map(t => `<a class="grow" href="#turn/${t.id}" style="--c:${t.color}"><span>TURN ${t.n}</span><b>${esc(t.title)}</b></a>
       ${cols.map((b, i) => `<div class="gcell${i === 4 ? ' axis' : ''}">${cell(t.id, b)}</div>`).join('')}`).join('')}
     <div class="grow bbrow"><span>BACKBONE</span><b>Maths</b></div><div class="gcell bbcell" style="grid-column:span 4">${G.journey.filter(id => C[id].b === 'math').map(chip).join('')}</div><div class="gcell bbcell axis" style="grid-column:span 4;opacity:.25"></div>
     <div class="grow bbrow"><span>BACKBONE</span><b>Computing</b></div><div class="gcell bbcell" style="grid-column:span 4;opacity:.25"></div><div class="gcell bbcell axis" style="grid-column:span 4">${G.journey.filter(id => C[id].b === 'comp').map(chip).join('')}</div>
@@ -1098,17 +1108,15 @@ function renderIdea(id, depthArg){
     <nav class="crail" aria-label="This stage" style="--c:${rst.color}">
       <span class="k">TURN ${rst.n}</span><h4>${esc(rst.title)}</h4>
       ${rail.map(x => `<a href="#idea/${x}" class="${x === id ? 'on' : ''} ${isDone(x) ? 'done' : ''}" style="--c:${colorOf(x)}"><i></i>${esc(C[x].t)}</a>`).join('')}
-      <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#journey/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
+      <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#turn/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
     </nav>
     <article class="cmain">
       <div class="ctop"><a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a><span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${G.backbone(id) ? ', just in time' : ''}</span><span class="dot"></span><span>Idea ${G.step[id]} of ${G.ids.length}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
       <h1 class="ctitle">${esc(c.t)}</h1>
       ${c.q ? `<p class="chook">${esc(c.q)}</p>` : `<p class="chook">${esc(baseOf(id).q)}</p>`}
-      <a class="divein" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Dive in</b>See what it stands on, what it opens and where you met it</span><span class="ar">→</span></a>
       ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(pill).join('')}</div>` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
       ${G.backbone(id) && G.firstUse[id] ? `<div class="crests" style="margin-top:-18px"><span>You need it for</span>${pill(G.firstUse[id])}</div>` : ''}
-      ${pairsOf(id).length ? `<div class="rung"><span class="rl">${O.BASES[C[id].b].strand === 'science' ? 'Made real by' : 'Makes real'}</span><span class="rbar" style="--a:${colorOf(id)};--b:${colorOf(pairsOf(id)[0])}"></span>${pairsOf(id).map(pill).join('')}</div>` : ''}
-      ${trailChips(id)}
+      <a class="divein sm" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Dive in</b>See where it sits in the whole map</span><span class="ar">→</span></a>
       ${c.written ? lensHTML(depth) : ''}
       <div class="depth" id="depth"></div>
       ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
@@ -1116,6 +1124,7 @@ function renderIdea(id, depthArg){
       <section class="conn"><h3>Where it sits</h3>
         ${opens.length ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(pill).join('')}</div></div>` : ''}
         ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...new Set(xs)].map(pill).join('')}</div></div>`).join('')}
+        ${trailChips(id)}
       </section>
       ${(O.READING && O.READING.byIdea[id]) ? `<section class="conn further"><h3>Go further</h3><div class="books">${O.READING.byIdea[id].map(r => { const B = O.READING.BOOKS[r.book];
         return `<a class="book" href="${B.url}" target="_blank" rel="noopener"><b>${esc(B.short)}</b><span>Chapter ${r.ch} · ${esc(r.title)}</span><small>${esc(B.by)}${B.free ? ` · <em>${B.free === true ? 'free online' : esc(B.free)}</em>` : ''}</small></a>`; }).join('')}</div></section>` : ''}
@@ -1559,7 +1568,7 @@ function divePicker(){
   const card = k => { if (C[k]){ const st = stageOf(k); return `<button class="dvpc" data-dive="${k}" style="--c:${colorOf(k)}"><i></i><span><b>${esc(C[k].t)}</b><small>Turn ${st.n} · ${esc(baseOf(k).name)}</small></span></button>`; }
     const t = WL.byId[k], sj = WL.subjectById[t.s]; return `<button class="dvpc" data-dive="${k}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span><b>${esc(t.t)}</b><small>${esc(sj.name)} · ${yearsOf(t)}</small></span></button>`; };
   pk.innerHTML = `<div class="dvpickin">
-    <div class="eyebrow">Dive</div>
+    ${mapLens('dive')}
     <h1>Dive into anything you know.</h1>
     <p>Pick something from school, or an idea from AI. The map will fly you in, show you what it stands on, what it opens, and let you read it as deep as you like.</p>
     <form class="dvsearch" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="Fractions, the eye, backprop, ChatGPT…" aria-label="Dive into"><ul id="dvRes" role="listbox"></ul></form>
@@ -1610,17 +1619,21 @@ async function acctSync(rerender){
 store.onSave(() => { if (!acct.user) return; clearTimeout(acct.timer); acct.timer = setTimeout(() => { acct.timer = null; acctSync(false); }, 1200); });
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && acct.timer){ clearTimeout(acct.timer); acct.timer = null; acctSync(false); } });
 
+/* The round mark in the corner is "You": your progress and your account, on one page. */
 function paintAcct(){
   const b = $('#acct'); if (!b) return;
-  b.hidden = !acct.user && !anyProvider();
+  const on = b.classList.contains('on');
   if (acct.user){
     const letter = (acct.user.name || PROVIDER_NAME[acct.user.provider] || '?').trim()[0].toUpperCase();
-    b.className = 'acct in'; b.innerHTML = acct.user.provider === 'code' ? ICON.person : `<span>${esc(letter)}</span>`; b.setAttribute('aria-label', 'Your account');
-  } else { b.className = 'acct'; b.innerHTML = `${ICON.person}<span>Sign in</span>`; b.setAttribute('aria-label', 'Sign in to keep your progress'); }
+    b.className = 'acct in'; b.innerHTML = acct.user.provider === 'code' ? ICON.person : `<span>${esc(letter)}</span>`;
+  } else { b.className = 'acct'; b.innerHTML = `${ICON.person}<span>You</span>`; }
+  b.classList.toggle('on', on);
   $$('[data-acct-note]').forEach(n => { n.innerHTML = acctNote(); });
+  $$('[data-acct-hi]').forEach(n => { n.textContent = youTitle(); });
 }
-const acctNote = () => acct.user ? `Saved to your account, so it follows you to any device.`
-  : anyProvider() ? `<button class="linkish" data-signin>Sign in</button> to keep it on every device.` : 'No sign-up. Your progress stays on this device.';
+const youTitle = () => acct.user && acct.user.name ? `Hi, ${acct.user.name}.` : 'Your progress.';
+const acctNote = () => acct.user ? `Saved to your account${acct.user.provider === 'code' ? ' with a save code' : acct.user.provider ? ` with ${PROVIDER_NAME[acct.user.provider]}` : ''}, so it follows you to any device. <button class="linkish" data-signin>Manage</button>`
+  : anyProvider() ? `Your progress lives on this device. <button class="linkish" data-signin>Sign in</button> to keep it on every device.` : 'No sign-up. Your progress stays on this device.';
 
 const CODE_KEY = 'glassbox.code';
 const myCode = () => { try { return localStorage.getItem(CODE_KEY) || ''; } catch (e) { return ''; } };
@@ -1721,7 +1734,8 @@ function toast(msg){
   let t = $('#toast'); if (!t){ t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
   t.textContent = msg; t.classList.add('on'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 4200);
 }
-document.addEventListener('click', e => { if (e.target.closest('#acct, [data-signin]')){ e.preventDefault(); acctSheet(); } });
+document.addEventListener('click', e => { if (e.target.closest('[data-signin]')){ e.preventDefault(); acctSheet(); } });
+paintAcct();
 
 (async function acctStart(){
   const q = new URLSearchParams(location.search);
