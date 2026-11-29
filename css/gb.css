@@ -1360,3 +1360,43 @@ body[data-view=dive] .bar{display:none}
 @keyframes whyin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 @media (max-width:560px){ .whys li{grid-template-columns:1fr} }
 @media (prefers-reduced-motion:reduce){ .whys li{animation:none} .whys summary::before{transition:none} }
+
+/* ---------- Why it matters: today, your route, where it's heading ---------- */
+.nowp{margin:4px 0 30px;padding:16px 18px 12px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.025),transparent 80%);max-width:680px;animation:whyin .45s var(--ease) both}
+.nowp .np{display:grid;grid-template-columns:132px 1fr;gap:4px 14px;padding:8px 0;border-top:1px solid var(--line)}
+.nowp .np:first-child{border-top:0;padding-top:2px}
+.nowp .nk{display:flex;align-items:flex-start;gap:7px;font:600 11px/1.9 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--tx3)}
+.nowp .nk svg{width:15px;height:15px;flex:none;margin-top:2px;fill:none;stroke:#9fd9ec;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nowp .np p{margin:0;color:var(--tx);font-size:15px;line-height:1.55}
+.nowp .np p a{color:var(--tx)}
+.rstrip{display:flex;align-items:center;flex-wrap:wrap;gap:6px 4px}
+.rchip{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:999px;font-size:13px;text-decoration:none;color:var(--tx2);border:1px dashed color-mix(in srgb,var(--pc,#9fd9ec) 45%,transparent);white-space:nowrap;transition:color .2s,border-color .2s}
+.rchip:hover{color:var(--tx);border-color:var(--pc,#9fd9ec)}
+.rchip.done,.rchip.school{border-style:solid;color:var(--tx)}
+.rchip.done::before,.rchip.school::before{content:'✓';margin-right:6px;color:var(--pc,#9fd9ec);font-size:11px}
+.rchip.here{border:0;background:var(--pc);color:var(--ink);font-weight:600}
+.rchip.land{border:1px solid rgba(255,255,255,.35);color:var(--tx);font-weight:600}
+.rgap{font:600 11px var(--mono);color:var(--tx3);padding:0 2px}
+.rarr{width:12px;height:1px;background:var(--tx3);position:relative;opacity:.7}
+.rarr::after{content:'';position:absolute;right:0;top:-3px;border:3.5px solid transparent;border-left:4px solid var(--tx3);border-right:0}
+.rcap{grid-column:2;margin:6px 0 0!important;color:var(--tx3)!important;font-size:12.5px!important}
+.nwho{margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line);font-size:12.5px;color:var(--tx3)}
+.nwho .linkish{color:var(--tx2)}
+@media (max-width:560px){ .nowp{padding:14px 14px 10px} .nowp .np{grid-template-columns:1fr;gap:6px} .rcap{grid-column:1} }
+
+/* ---------- Your path ---------- */
+.pathask{margin:0 0 30px;padding:22px;border-radius:20px;border:1px solid var(--line2);background:radial-gradient(120% 160% at 0% 0%,rgba(159,217,236,.08),transparent 60%)}
+.pathask h2{font:600 24px/1.2 var(--serif);margin:0 0 6px}
+.pathask>p{margin:0 0 16px;color:var(--tx2);max-width:560px}
+.pathpick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 10px}
+.pcard{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:14px 14px 16px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.02);color:var(--tx);cursor:pointer;font:inherit;transition:border-color .25s,transform .25s var(--ease),background .25s}
+.pcard:hover{border-color:var(--line2);transform:translateY(-2px)}
+.pcard.on{border-color:#9fd9ec;background:rgba(159,217,236,.07)}
+.pcard .pdepth{font-size:9px;letter-spacing:3px;color:#9fd9ec;margin-bottom:6px}
+.pcard b{font:600 18px var(--serif)}
+.pcard small{color:var(--tx3);font-size:12.5px}
+.pcard>span:last-child{color:var(--tx2);font-size:13.5px;line-height:1.45;margin-top:6px}
+.pathbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+.pathbar>span{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--tx3)}
+.pathnote{color:var(--tx3);font-size:13.5px;margin:0 0 24px}
+@media (max-width:900px){ .pathpick{grid-template-columns:repeat(2,minmax(0,1fr))} }

@@ -469,6 +469,7 @@ function renderDNA(arg){
       <p class="youline">${mine.size ? `<b>${mine.size}</b> of ${G.ids.length} ideas understood.` : 'Nothing marked as understood yet.'}${last ? ` You were reading <a href="#idea/${last}">${esc(C[last].t)}</a>.` : ''}</p>
       <p class="youacct" data-acct-note>${acctNote()}</p>
       <div class="cta">${last ? `<a class="btn p" href="#idea/${last}">Continue <span class="ar">→</span></a>` : `<a class="btn p" href="#journey">Start learning <span class="ar">→</span></a>`}<a class="btn s" href="#check">Find my place</a></div>
+      <h2 class="dsub">Your path</h2>${pathPicker(true)}
       <h2 class="dsub">Your DNA</h2>
       <p>Each idea you understand sends light up the helix into everything built on it.</p></header>
     <div class="dstage">
@@ -586,6 +587,86 @@ let renderRippleFor = () => {};
 
 /* ---------- Find anything: an idea, or what you are learning at school ---------- */
 const SCH = O.SCHOOL || {byWord: [], LANDMARKS: [], ROLES: {}};
+
+/* ---------- Your path: how deep you read and which ideas are on your way ----------
+   The same map serves a curious beginner and a researcher. A path sets the depth every
+   idea opens at, and which ideas are on your way; nothing is ever hidden. */
+const PATHS = [
+  {id: 'curious', name: 'Curious', who: 'New to AI, no maths needed', depth: 2, blurb: 'The big ideas in plain words, and why they matter.'},
+  {id: 'student', name: 'Student', who: 'At school or university', depth: 3, blurb: 'Every idea in order, with worked examples you can follow by hand.'},
+  {id: 'practitioner', name: 'Practitioner', who: 'Building with AI at work', depth: 4, blurb: 'Every idea you build with, down to the code and the trade-offs.'},
+  {id: 'researcher', name: 'Researcher', who: 'PhD and beyond', depth: 5, blurb: 'Everything, including the maths, the papers and the open questions.'}];
+const pathOf = () => PATHS.find(p => p.id === S().path) || null;
+let spineSet = null;
+const onPath = (id, p = S().path) => {
+  if (!p || p === 'student' || p === 'researcher') return true;
+  if (G.backbone(id)) return false;
+  if (p === 'practitioner') return true;
+  spineSet = spineSet || new Set(SCH.LANDMARKS.flatMap(l => [l.id, ...(l.spine || [])]));
+  const c = C[id]; return c.k === 'idea' || c.k === 'risk' || c.gate || spineSet.has(id);
+};
+function setPath(id){
+  const P = PATHS.find(p => p.id === id); if (!P) return;
+  S().path = id; S().depth = P.depth; store.save();
+  toast(`Your path: ${P.name}. Ideas open at “${O.DEPTHS[P.depth - 1].name}”; change the depth on any page.`);
+  current = null; route();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-path]'); if (b){ e.preventDefault(); setPath(b.dataset.path); } });
+const pathPicker = (big) => {
+  const cur = S().path;
+  return big
+    ? `<div class="pathpick">${PATHS.map(p => `<button class="pcard${p.id === cur ? ' on' : ''}" data-path="${p.id}"><span class="pdepth">${'●'.repeat(p.depth)}${'○'.repeat(5 - p.depth)}</span><b>${p.name}</b><small>${p.who}</small><span>${p.blurb}</span></button>`).join('')}</div>`
+    : `<div class="pathbar"><span>Your path</span><div class="mlens">${PATHS.map(p => `<a href="#" data-path="${p.id}"${p.id === cur ? ' class="on"' : ''} title="${esc(p.who)}">${p.name}</a>`).join('')}</div></div>`;
+};
+
+/* The route through an idea: from something met at school, through this idea, to something
+   in the world people recognise (ChatGPT, agents, quantum computers that break codes). */
+function routeOf(id){
+  let start = null, up = [id];
+  const own = (WL && WL.toGenome[id]) || [];
+  const pick = list => list.find(x => x.type !== 'false') || null;
+  if (own.length && pick(own)) start = pick(own).w;
+  else {
+    const seen = new Set([id]), q = [...G.req(id)];
+    while (q.length){ const x = q.shift(); if (seen.has(x)) continue; seen.add(x);
+      const d = WL && WL.toGenome[x] && pick(WL.toGenome[x]);
+      if (d){ start = d.w; up = shortestUp(x, id) || [x, id]; break; }
+      q.push(...G.req(x)); }
+  }
+  let best = null;
+  SCH.LANDMARKS.forEach(l => { const p = climbTo(id, l); if (p && (!best || p.length < best.p.length)) best = {l, p}; });
+  return {start, up, down: best ? best.p.slice(1) : [], land: best ? best.l : null};
+}
+const ICO = {
+  now: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>',
+  route: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"/></svg>',
+  ahead: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>'
+};
+function nowPanel(id){
+  const c = C[id], r = routeOf(id);
+  const chip = (x, cls = '') => `<a class="rchip ${cls}${isDone(x) ? ' done' : ''}" href="#idea/${x}" data-ref="${x}" style="--pc:${colorOf(x)}">${esc(C[x].t)}</a>`;
+  const gap = n => n > 0 ? `<span class="rgap">+${n}</span>` : '';
+  const arr = '<i class="rarr" aria-hidden="true"></i>';
+  const before = r.up.slice(0, -1), after = r.down.slice(0, -1), lastUp = before.slice(-2), firstDown = after.slice(0, 2);
+  const steps = [...before, ...r.down];
+  const total = (r.start ? 1 : 0) + before.length + r.down.length, at = (r.start ? 1 : 0) + before.length + 1;
+  const left = r.down.filter(x => !isDone(x)).length;
+  const topic = r.start && WL.byId[r.start], subj = topic && WL.subjectById[topic.s];
+  const routeHtml = (r.start || r.down.length) ? `<div class="np"><span class="nk">${ICO.route}Your route</span>
+      <div class="rstrip">${topic ? `<a class="rchip school" href="#atlas/${topic.id}" style="--pc:${WL.FIELDS[subj.field].color}">${esc(topic.t)}</a>${arr}` : ''}${gap(before.length - lastUp.length)}${lastUp.map(x => chip(x) + arr).join('')}<span class="rchip here" style="--pc:${colorOf(id)}">${esc(c.t)}</span>${r.down.length ? arr + firstDown.map(x => chip(x) + arr).join('') + gap(after.length - firstDown.length) + (r.land ? `<a class="rchip land" href="#idea/${r.land.id}" data-ref="${r.land.id}">${esc(r.land.name)}</a>` : '') : ''}</div>
+      <p class="rcap">${(() => { const from = topic ? `${esc(topic.t)} (${esc(subj.name)}, ${yearsOf(topic)})` : 'the first ideas', inSteps = (r.start ? 1 : 0) + before.length;
+        if (!r.down.length && r.land) return `From ${from} to here in ${inSteps} step${inSteps === 1 ? '' : 's'}. This is where the route arrives: ${esc(r.land.name)}.`;
+        if (!r.land) return `From ${from} to here in ${inSteps} step${inSteps === 1 ? '' : 's'}.`;
+        return `From ${from} to ${esc(r.land.name)} in ${total} steps. You are ${inSteps} in, ${r.down.length} to go${r.down.length && !left ? ', and you have read them all' : ''}.`; })()}</p></div>` : '';
+  if (!c.now && !c.ahead && !routeHtml) return '';
+  const role = SCH.ROLES[c.b], P = pathOf();
+  return `<section class="nowp" aria-label="Why this idea matters">
+    ${c.now ? `<div class="np"><span class="nk">${ICO.now}Today</span><p>${MD.inline(c.now, ref)}</p></div>` : ''}
+    ${routeHtml}
+    ${c.ahead ? `<div class="np"><span class="nk">${ICO.ahead}Where it's heading</span><p>${MD.inline(c.ahead, ref)}</p></div>` : ''}
+    <p class="nwho">${role ? `Used most by ${esc(role.toLowerCase())}.` : ''}${P ? ` ${onPath(id) ? `On your ${esc(P.name.toLowerCase())} path` : `Off your ${esc(P.name.toLowerCase())} path, but here if you want it`}.` : ` <a href="#journey" class="linkish">Choose your path</a> to set how deep it opens.`}</p>
+  </section>`;
+}
 const norm = t => (t || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 function findAll(q){
   q = norm(q); if (!q) return [];
@@ -1034,7 +1115,7 @@ function renderJourney(arg){
   const here = last || G.journey.find(id => !isDone(id)) || G.journey[0];
   document.title = 'Learn · glassbox';
   const stopRow = (id, inPath) => { const c = C[id];
-    const cls = ['stop', isDone(id) ? 'done' : '', id === here ? 'here' : '', G.backbone(id) ? 'maths' : '', c.written ? '' : 'soon'].join(' ');
+    const cls = ['stop', isDone(id) ? 'done' : '', id === here ? 'here' : '', G.backbone(id) ? 'maths' : '', c.written ? '' : 'soon', onPath(id) ? '' : 'off'].join(' ');
     return `<a class="${cls}" href="#idea/${id}" style="--c:${colorOf(id)}"><span class="no">${G.step[id]}</span>${badge(id)}<span><b>${esc(c.t)}${c.gate ? '<span class="gate" title="Gateway idea">◆</span>' : ''}</b><span class="s">${esc(c.s)}</span></span></a>`; };
   const goals = `<div class="goals" role="tablist"><a class="chip${!goal && !turn ? ' on' : ''}" href="#journey">All ${nTurns()} turns</a>${G.GOALS.map(g => `<a class="chip${goal === g ? ' on' : ''}" href="#journey/${g.id}">${esc(g.title)}</a>`).join('')}</div>`;
 
@@ -1057,13 +1138,14 @@ function renderJourney(arg){
   v.innerHTML = `<div class="wrap learn">
     <div class="jhead"><div class="eyebrow">Learn</div><h1>Learn AI in ${nTurns()} turns.</h1>
       <p>Each turn builds one working system, from a line through some points to agents you can trust and machines that use quantum physics. Start at turn 1 and every idea arrives with what it needs.</p></div>
+    ${pathOf() ? pathPicker(false) + `<p class="pathnote">${esc(pathOf().blurb)} Ideas open at “${O.DEPTHS[pathOf().depth - 1].name}”.</p>` : `<div class="pathask"><h2>Choose your path</h2><p>It sets how deep each idea opens and which ideas are on your way. You can change it, or the depth of any single idea, whenever you like.</p>${pathPicker(true)}</div>`}
     ${last ? `<a class="jcont" href="#idea/${last}" style="--c:${colorOf(last)}"><span><small>Pick up where you left off · turn ${stageOf(last).n}</small><b>${esc(C[last].t)}</b></span><span class="ar">→</span></a>` : ''}
     <ol class="chapters">${O.TURNS.map(t => {
       const ids = stretch(t.id); if (!ids.length) return '';
-      const done = ids.filter(isDone).length, now = last && C[last].st === t.id;
+      const mine = ids.filter(id => onPath(id)), done = mine.filter(isDone).length, now = last && C[last].st === t.id, partial = mine.length < ids.length;
       return `<li><a class="chap${now ? ' now' : ''}" href="#turn/${t.id}" style="--c:${t.color}">
         <span class="k">Turn ${t.n}</span><h3>${esc(t.title)}</h3><p>${esc(t.project)}</p>
-        <span class="cm"><span>${done ? `${done} of ${ids.length}` : `${ids.length} ideas`}</span><span class="meter"><i style="width:${100 * done / ids.length}%"></i></span></span></a></li>`;
+        <span class="cm"><span>${done ? `${done} of ${mine.length}` : partial ? `${mine.length} of ${ids.length} ideas on your path` : `${ids.length} ideas`}</span><span class="meter"><i style="width:${100 * done / Math.max(1, mine.length)}%"></i></span></span></a></li>`;
     }).join('')}</ol>
     <div class="jmore">
       <p>Already know some of this? <a href="#check">Find your place</a> in about ten questions.</p>
@@ -1107,7 +1189,9 @@ function renderIdea(id, depthArg){
     ...(G.inc[id][t] || []).map(x => ({t, x, label: O.LINKS[t].inverse, why: whyOf(x, id, t)}))]);
   const groups = {};
   typed.forEach(e => { const g = groups[e.label] = groups[e.label] || new Map(); if (!g.has(e.x)) g.set(e.x, e.why); });
-  const nxt = G.nextOf(id), prv = G.prevOf(id);
+  const P = pathOf();
+  let nxt = G.nextOf(id); if (P) while (nxt && !onPath(nxt)) nxt = G.nextOf(nxt);
+  const prv = G.prevOf(id);
 
   v.innerHTML = `<div class="cpage">
     <nav class="crail" aria-label="This stage" style="--c:${rst.color}">
@@ -1119,6 +1203,7 @@ function renderIdea(id, depthArg){
       <div class="ctop"><a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a><span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${G.backbone(id) ? ', just in time' : ''}</span><span class="dot"></span><span>Idea ${G.step[id]} of ${G.ids.length}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
       <h1 class="ctitle">${esc(c.t)}</h1>
       ${c.q ? `<p class="chook">${esc(c.q)}</p>` : `<p class="chook">${esc(baseOf(id).q)}</p>`}
+      ${nowPanel(id)}
       ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(r => pill(r, whyOf(id, r))).join('')}</div>
         ${req.some(r => whyOf(id, r)) ? `<details class="whys"><summary>Why ${req.length === 1 ? 'this comes' : 'these come'} first</summary><ul>${req.filter(r => whyOf(id, r)).map(r => `<li style="--pc:${colorOf(r)}"><a href="#idea/${r}" data-ref="${r}">${esc(C[r].t)}</a><span>${esc(whyOf(id, r))}</span></li>`).join('')}</ul></details>` : ''}` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
       ${G.backbone(id) && G.firstUse[id] ? `<div class="crests" style="margin-top:-18px"><span>You need it for</span>${pill(G.firstUse[id])}</div>` : ''}
@@ -1135,7 +1220,7 @@ function renderIdea(id, depthArg){
       ${(O.READING && O.READING.byIdea[id]) ? `<section class="conn further"><h3>Go further</h3><div class="books">${O.READING.byIdea[id].map(r => { const B = O.READING.BOOKS[r.book];
         return `<a class="book" href="${B.url}" target="_blank" rel="noopener"><b>${esc(B.short)}</b><span>Chapter ${r.ch} · ${esc(r.title)}</span><small>${esc(B.by)}${B.free ? ` · <em>${B.free === true ? 'free online' : esc(B.free)}</em>` : ''}</small></a>`; }).join('')}</div></section>` : ''}
       <div class="done-row"><button class="got${isDone(id) ? ' on' : ''}" aria-pressed="${isDone(id)}"><i>✓</i><span>${isDone(id) ? 'Understood' : 'I understand this'}</span></button></div>
-      ${nxt ? `<a class="next" href="#idea/${nxt}" style="--nc:${colorOf(nxt)}"><span><small>Next on the journey · idea ${G.step[nxt]}</small><b>${esc(C[nxt].t)}</b><span>${esc(C[nxt].q || C[nxt].s)}</span></span><span class="ar">→</span></a>` : `<a class="next" href="#journey" style="--nc:${st.color}"><span><small>The end of the journey</small><b>You have reached the last idea.</b></span><span class="ar">→</span></a>`}
+      ${nxt ? `<a class="next" href="#idea/${nxt}" style="--nc:${colorOf(nxt)}"><span><small>Next on ${P ? `your ${P.name.toLowerCase()} path` : 'the journey'} · idea ${G.step[nxt]}</small><b>${esc(C[nxt].t)}</b><span>${esc(C[nxt].q || C[nxt].s)}</span></span><span class="ar">→</span></a>` : `<a class="next" href="#journey" style="--nc:${st.color}"><span><small>The end of the journey</small><b>You have reached the last idea.</b></span><span class="ar">→</span></a>`}
       ${prv ? `<a class="prevlink" href="#idea/${prv}">← ${esc(C[prv].t)}</a>` : ''}
       <div class="cend"></div>
     </article>

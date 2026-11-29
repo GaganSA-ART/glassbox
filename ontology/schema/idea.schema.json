@@ -86,10 +86,22 @@
     },
     "ext": {
       "type": "object",
-      "description": "Identifiers in other systems, such as {\"wikidata\": \"Q\u2026\"}.",
+      "description": "Identifiers in other systems, such as {\"wikidata\": \"Q…\"}.",
       "additionalProperties": {
         "type": "string"
       }
+    },
+    "today": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300,
+      "description": "Where you meet this idea in AI today: products, tools, jobs. One sentence."
+    },
+    "ahead": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300,
+      "description": "Where it is heading: what is unsolved and what it will make possible next. One sentence."
     }
   }
 }

@@ -40,6 +40,8 @@ const concepts = S.ideas.map(n => {
   if (gWhy[n.id]) c.w = gWhy[n.id];
   c.gate = V.gates.includes(n.id);
   if (n.question) c.q = n.question;
+  if (n.today) c.now = n.today;
+  if (n.ahead) c.ahead = n.ahead;
   return c;
 });
 const CORE = {TURNS: V.turns, BASES: V.bases, SCIENCE: V.layout.science, SYSTEMS: V.layout.systems, READ_ORDER: V.layout.readOrder,
@@ -129,7 +131,7 @@ window.GBO.META = ${JSON.stringify(TRUST)};
 /* ---------- The open graph: api/v1 ---------- */
 const nodes = [
   ...S.ideas.map(n => ({id: n.id, type: 'idea', title: n.title, ...(n.aka ? {aka: n.aka} : {}), kind: n.kind, sentence: n.sentence, base: n.base, turn: GO.byId[n.id].st,
-    ...(V.gates.includes(n.id) ? {gate: true} : {}), ...(n.question ? {question: n.question} : {}), ...(GO.byId[n.id].written ? {written: true} : {}),
+    ...(V.gates.includes(n.id) ? {gate: true} : {}), ...(n.question ? {question: n.question} : {}), ...(n.today ? {today: n.today} : {}), ...(n.ahead ? {ahead: n.ahead} : {}), ...(GO.byId[n.id].written ? {written: true} : {}),
     ...(n.sources ? {sources: n.sources} : {}), url: `${SITE}/#idea/${n.id}`})),
   ...S.topics.map(n => ({id: n.id, type: 'topic', subject: n.subject, title: n.title, years: n.years, sentence: n.sentence, aka: n.aka || [],
     ...(n.sources ? {sources: n.sources} : {}), url: `${SITE}/#atlas/${n.id}`}))

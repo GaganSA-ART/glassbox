@@ -2,7 +2,7 @@
 
 A free, open map of artificial intelligence, for someone starting from nothing.
 
-694 ideas, from *information* to *AI agents* and the systems that run them, each a node in one graph and each written at five depths:
+736 ideas, from *information* to *AI agents* and the systems that run them, each a node in one graph and each written at five depths:
 
 | Depth | Name | For |
 |---|---|---|
