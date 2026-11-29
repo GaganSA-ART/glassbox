@@ -271,3 +271,19 @@
 {"from":"tk-privacy","type":"same-idea","to":"personal-data","why":"Personal data needs extra care in every AI system.","status":"draft","by":"seed"}
 {"from":"tk-rules","type":"same-idea","to":"governance","why":"AI is now governed by rules and laws too.","status":"draft","by":"seed"}
 {"from":"tk-rules","type":"same-idea","to":"ai-law","why":"Laws written specially for AI.","status":"draft","by":"seed"}
+{"from":"ph-waves","type":"same-idea","to":"interference","why":"When two waves meet, crests add up and a crest meeting a trough cancels out. Qubit amplitudes do exactly the same.","status":"draft","by":"audit-2026-11"}
+{"from":"ph-light","type":"built-from","to":"qubit-hardware","why":"Some quantum computers use single particles of light, photons, as their qubits.","status":"draft","by":"audit-2026-11"}
+{"from":"ph-atoms","type":"origin","to":"superposition","why":"Quantum physics grew out of studying atoms, whose electrons sit only at fixed energy levels.","status":"draft","by":"audit-2026-11"}
+{"from":"ph-atoms","type":"built-from","to":"qubit-hardware","why":"Trapped-ion and neutral-atom quantum computers use single atoms as their qubits.","status":"draft","by":"audit-2026-11"}
+{"from":"ph-radioactivity","type":"same-idea","to":"measurement-q","why":"Nobody can say when one atom will decay, only how likely it is; reading a qubit is random in the same way.","status":"draft","by":"audit-2026-11"}
+{"from":"ph-conductors","type":"built-from","to":"qubit-hardware","why":"Superconducting qubits are circuits cooled until electricity flows with no resistance at all.","status":"draft","by":"audit-2026-11"}
+{"from":"ma-vectors","type":"same-maths","to":"qubit","why":"A qubit's state is a vector of length one, so quantum computing is vector arithmetic.","status":"draft","by":"audit-2026-11"}
+{"from":"ma-matrices","type":"same-maths","to":"quantum-gates","why":"Every quantum gate is a matrix that multiplies the qubits' state vector.","status":"draft","by":"audit-2026-11"}
+{"from":"ma-probability","type":"same-maths","to":"expectation-values","why":"The expected value from your probability lessons is what a quantum computer actually reports.","status":"draft","by":"audit-2026-11"}
+{"from":"ma-trigonometry","type":"same-maths","to":"bloch-sphere","why":"Angles on the Bloch sphere set a qubit's chances of 0 and 1 through sines and cosines.","status":"draft","by":"audit-2026-11"}
+{"from":"ma-exponentials","type":"same-maths","to":"statevector-sim","why":"Each extra qubit doubles the numbers needed to describe the state: exponential growth, as in your lessons.","status":"draft","by":"audit-2026-11"}
+{"from":"ch-bonding","type":"origin","to":"quantum-simulation","why":"Chemical bonds are quantum effects, and modelling them is what quantum computers were first proposed for.","status":"draft","by":"audit-2026-11"}
+{"from":"cs-search-sort","type":"works-like","to":"grover","why":"Grover's algorithm solves the unsorted search you met in class in about the square root of the steps.","status":"draft","by":"audit-2026-11"}
+{"from":"cs-security","type":"same-idea","to":"pqc","why":"Post-quantum cryptography does the same job as the encryption you study, with maths that quantum computers are not known to break.","status":"draft","by":"audit-2026-11"}
+{"from":"cs-logic","type":"same-idea","to":"quantum-gates","why":"Quantum gates are the qubit version of the logic gates you build circuits from, except they can always be run backwards.","status":"draft","by":"audit-2026-11"}
+{"from":"hi-codebreaking","type":"works-like","to":"shor","why":"Bletchley Park built machines to break the ciphers of its day; Shor's algorithm would let a quantum computer break today's.","status":"draft","by":"audit-2026-11"}

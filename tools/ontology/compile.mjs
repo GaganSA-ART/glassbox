@@ -45,7 +45,7 @@ const concepts = S.ideas.map(n => {
 const CORE = {TURNS: V.turns, BASES: V.bases, SCIENCE: V.layout.science, SYSTEMS: V.layout.systems, READ_ORDER: V.layout.readOrder,
   DEPTHS: V.depths, KINDS: V.kinds, LINKS, GATES: V.gates, concepts};
 out('data/core.js', `/* ${GEN}
-   glassbox · the AI genome. Eight bases on two strands, two backbones, eight turns, five depths.
+   glassbox · the AI genome. Eight bases on two strands, two backbones, nine turns, five depths.
    The design is explained in ontology/README.md. Content is CC BY-SA 4.0; code is MIT. */
 (() => {
 const D = ${JSON.stringify(CORE)};

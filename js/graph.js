@@ -126,6 +126,7 @@ const GOALS = [
   {id:'production', title:'Run AI in production', blurb:'Pipelines, containers, Kubernetes, CI/CD, monitoring and serving engines.', targets:['kubernetes', 'ci-cd', 'retraining', 'canary', 'model-risk', 'serving-engines', 'tracing', 'autoscaling', 'fsdp']},
   {id:'build', title:'Build an assistant on your data', blurb:'Retrieval, vector databases, prompts, evals in CI and the cost of every answer.', targets:['rag', 'vector-db', 'structured-output', 'eval-ci', 'unit-economics', 'gateway']},
   {id:'agents', title:'Build safe AI agents', blurb:'Tools, the agent loop, memory, MCP, runtimes and sandboxes, and how to keep agents safe.', targets:['agent-loop', 'mcp', 'memory', 'workflows', 'sandbox', 'guardrails', 'autonomy']},
+  {id:'quantum', title:'Understand quantum computing', blurb:'Qubits, entanglement and interference; Grover, Shor and hybrid algorithms; and the hardware, noise and error correction behind them.', targets:['grover', 'shor', 'vqe', 'qml', 'logical-qubits', 'pqc', 'quantum-advantage']},
   {id:'trust', title:'Make AI trustworthy', blurb:'Alignment, fairness, privacy, red-teaming and governance.', targets:['alignment', 'fairness', 'privacy', 'red-teaming', 'governance', 'interpretability']}
 ];
 function path(targets, knownFn = () => false){

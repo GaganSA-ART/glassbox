@@ -29,9 +29,11 @@ Every AI system, from a fitted line to an agent, answers the same four questions
  L  Learning        how it improves       ⟷  C  Compute         the machines underneath
 ```
 
+The ninth turn, *Machines that use quantum physics*, runs through the same eight bases: loading data into qubits, compiling circuits for a chip, qubits and entanglement, expectation values as the objective, hybrid algorithms that learn, the hardware and error correction underneath, quantum chips in the cloud, and honest benchmarks plus post-quantum cryptography.
+
 Two backbones run alongside: maths beside the science and computing beside the systems. Their ideas have no turn of their own (`"turn": null`); each is placed in the turn where something first needs it.
 
-Eight turns follow Bruner's spiral curriculum: each passes through all eight bases again, deeper, and each is a complete working system, a "junior version of the whole game" in Perkins's sense. Five depths inside every idea run from concrete to abstract (concreteness fading; Fyfe and colleagues, 2014) and from one fact to connected structure (SOLO; Biggs and Collis, 1982). Threshold concepts (Meyer and Land, 2003) are listed in `vocab/gates.json`.
+Nine turns follow Bruner's spiral curriculum: each passes through all eight bases again, deeper, and each is a complete working system, a "junior version of the whole game" in Perkins's sense. Five depths inside every idea run from concrete to abstract (concreteness fading; Fyfe and colleagues, 2014) and from one fact to connected structure (SOLO; Biggs and Collis, 1982). Threshold concepts (Meyer and Land, 2003) are listed in `vocab/gates.json`.
 
 ## Records
 

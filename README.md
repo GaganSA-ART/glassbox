@@ -27,9 +27,9 @@ A free, open map of artificial intelligence, for someone starting from nothing.
 - **Rungs.** "Made real by" links join each science idea to the engineering that makes it real:
   attention ⟷ KV cache, pretraining ⟷ GPU clusters, retrieval ⟷ vector databases, the agent loop ⟷ durable workflows.
 - **Two backbones.** Maths beside the science, computing beside the systems, pulled in just in time.
-- **Eight turns.** A spiral curriculum (Bruner) where each turn is a whole working system (Perkins's "junior version
+- **Nine turns.** A spiral curriculum (Bruner) where each turn is a whole working system (Perkins's "junior version
   of the whole game"): a model on a laptop, a route planner that reasons, a fraud detector in production, a photo tagger on GPUs, a language model
-  served at scale, an assistant on your documents, an agent, and a system made safe for release.
+  served at scale, an assistant on your documents, an agent, a system made safe for release, and a small circuit trained on a real quantum computer.
 - **Gateways (◆).** Threshold concepts (Meyer and Land) that change how the rest looks.
 - **Five depths** inside every idea, from concrete to abstract (concreteness fading) and from one fact to connected
   structure (the SOLO taxonomy).

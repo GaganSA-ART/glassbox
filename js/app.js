@@ -85,6 +85,8 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- Shared pieces ---------- */
+const NUMW = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+const nTurns = () => NUMW[O.TURNS.length] || String(O.TURNS.length);
 /* A title as it reads mid-sentence: "Gradient descent" → "gradient descent", but names stay names. */
 const lc = t => t === 'What "AI" means' ? 'AI' : (t.match(/\b[A-Z]/g) || []).length > 1 ? t : t.charAt(0).toLowerCase() + t.slice(1);
 const ref = (id, txt) => {
@@ -99,7 +101,7 @@ const md = src => MD.render(src, ref);
 const badge = id => { const b = C[id].b, B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}" title="${esc(B.name)}">${b === 'math' ? '∑' : b === 'comp' ? '⌘' : b}</span>`; };
 const pairsOf = id => [...(G.out[id].pair || []), ...(G.inc[id].pair || [])];
 
-/* The genome, drawn flat: two strands, four kinds of rung, eight turns. */
+/* The genome, drawn flat: two strands, four kinds of rung, one turn per stage of the journey. */
 function helixFigure(){
   const W = 720, H = 250, mid = 118, amp = 70, turns = 2.25, x0 = 40, x1 = W - 20;
   const xs = u => x0 + (x1 - x0) * u / turns;
@@ -288,7 +290,7 @@ function renderHome(){
         <p>Fractions, the periodic table, a line of music. ${topics} topics from ${subjects} school subjects, each one a door into AI.</p>
         <span class="go">Pick a subject <span class="ar">→</span></span></a>
       <a class="core" href="${last ? `#idea/${last}` : '#journey'}"><figure>${coreArt.depth()}</figure><span class="ix">Step by step</span>
-        <h3>Learn it in eight turns</h3>
+        <h3>Learn it in ${nTurns()} turns</h3>
         <p>From a single prediction to agents you can trust. Every idea has five depths, so you go as deep as you like.</p>
         <span class="go">${last ? `Continue with ${esc(C[last].t)}` : 'Start learning'} <span class="ar">→</span></span></a>
       <a class="core" href="#dive"><figure>${coreArt.eight()}</figure><span class="ix">The whole map</span>
@@ -1024,7 +1026,7 @@ curl ${origin}/api/v1/graph.jsonld</code></pre>
 }
 
 /* ---------- Journey ---------- */
-/* Learn: the eight turns as eight cards. A goal or a single turn opens as a short list, never all
+/* Learn: one card per turn. A goal or a single turn opens as a short list, never all
    692 ideas at once. */
 function renderJourney(arg){
   const v = views.journey, goal = G.GOALS.find(g => g.id === arg), turn = O.stageById[arg];
@@ -1034,11 +1036,11 @@ function renderJourney(arg){
   const stopRow = (id, inPath) => { const c = C[id];
     const cls = ['stop', isDone(id) ? 'done' : '', id === here ? 'here' : '', G.backbone(id) ? 'maths' : '', c.written ? '' : 'soon'].join(' ');
     return `<a class="${cls}" href="#idea/${id}" style="--c:${colorOf(id)}"><span class="no">${G.step[id]}</span>${badge(id)}<span><b>${esc(c.t)}${c.gate ? '<span class="gate" title="Gateway idea">◆</span>' : ''}</b><span class="s">${esc(c.s)}</span></span></a>`; };
-  const goals = `<div class="goals" role="tablist"><a class="chip${!goal && !turn ? ' on' : ''}" href="#journey">All eight turns</a>${G.GOALS.map(g => `<a class="chip${goal === g ? ' on' : ''}" href="#journey/${g.id}">${esc(g.title)}</a>`).join('')}</div>`;
+  const goals = `<div class="goals" role="tablist"><a class="chip${!goal && !turn ? ' on' : ''}" href="#journey">All ${nTurns()} turns</a>${G.GOALS.map(g => `<a class="chip${goal === g ? ' on' : ''}" href="#journey/${g.id}">${esc(g.title)}</a>`).join('')}</div>`;
 
   if (turn){
     const ids = stretch(turn.id), done = ids.filter(isDone).length;
-    v.innerHTML = `<div class="wrap learn"><div class="jhead"><a class="jback" href="#journey">← All eight turns</a><div class="eyebrow" style="color:${turn.color}">Turn ${turn.n} of ${O.TURNS.length}</div><h1>${esc(turn.title)}</h1>
+    v.innerHTML = `<div class="wrap learn"><div class="jhead"><a class="jback" href="#journey">← All ${nTurns()} turns</a><div class="eyebrow" style="color:${turn.color}">Turn ${turn.n} of ${O.TURNS.length}</div><h1>${esc(turn.title)}</h1>
       <p>${ids.length} ideas, in reading order. ${done} understood.</p><div class="cta"><a class="btn s" href="#turn/${turn.id}">See the turn as one project</a></div></div>
       <section class="jstage" style="--c:${turn.color}"><div class="line">${ids.map(id => stopRow(id)).join('')}</div></section><div style="height:90px"></div></div>`;
     return;
@@ -1053,8 +1055,8 @@ function renderJourney(arg){
     return;
   }
   v.innerHTML = `<div class="wrap learn">
-    <div class="jhead"><div class="eyebrow">Learn</div><h1>Learn AI in eight turns.</h1>
-      <p>Each turn builds one working system, from a line through some points to agents you can trust. Start at turn 1 and every idea arrives with what it needs.</p></div>
+    <div class="jhead"><div class="eyebrow">Learn</div><h1>Learn AI in ${nTurns()} turns.</h1>
+      <p>Each turn builds one working system, from a line through some points to agents you can trust and machines that use quantum physics. Start at turn 1 and every idea arrives with what it needs.</p></div>
     ${last ? `<a class="jcont" href="#idea/${last}" style="--c:${colorOf(last)}"><span><small>Pick up where you left off · turn ${stageOf(last).n}</small><b>${esc(C[last].t)}</b></span><span class="ar">→</span></a>` : ''}
     <ol class="chapters">${O.TURNS.map(t => {
       const ids = stretch(t.id); if (!ids.length) return '';
@@ -1065,7 +1067,7 @@ function renderJourney(arg){
     }).join('')}</ol>
     <div class="jmore">
       <p>Already know some of this? <a href="#check">Find your place</a> in about ten questions.</p>
-      <p class="k">Or learn towards one goal</p>${goals.replace('<a class="chip on" href="#journey">All eight turns</a>', '')}
+      <p class="k">Or learn towards one goal</p>${goals.replace(`<a class="chip on" href="#journey">All ${nTurns()} turns</a>`, '')}
     </div>
     <div style="height:90px"></div></div>`;
 }
@@ -1077,7 +1079,7 @@ function renderGenome(){
   const cell = (t, b) => G.journey.filter(id => C[id].st === t && C[id].b === b).map(chip).join('');
   v.innerHTML = `<div class="wrap gwrap">
     <div class="jhead">${mapLens('genome')}<h1>The whole field on one page.</h1>
-      <p>The eight turns run down the side. Across the top are the eight parts every AI system has. Read a row to see one working system, or a column to watch one part grow.</p></div>
+      <p>The ${nTurns()} turns run down the side. Across the top are the eight parts every AI system has. Read a row to see one working system, or a column to watch one part grow.</p></div>
   </div>
   <div class="gscroll"><div class="gtable" style="--n:${cols.length}">
     <div class="gh gcorner"></div>
@@ -1330,7 +1332,7 @@ function runCheck(){
 
 /* ---------- Dive: the whole ontology in motion, flying you into one idea ----------
    A guided journey on the 3D helix. Each dive plays a few short beats: where the idea lives
-   among the eight turns, everything it stands on, everything it opens up, where you have met it
+   among the turns, everything it stands on, everything it opens up, where you have met it
    at school, and then the five depths to read it at. Tap any idea on the way to dive again.
    Captions are always on; the voice is off until you turn it on. */
 const DIVE_START = {
@@ -1378,7 +1380,7 @@ function diveBeats(id, topic){
       sub: link[2] || `It leads straight into ${c.t}.`, topic, cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few - 1), ...over.slice(0, few - 1)], 2.3); m.ripple(id, near); }});
   }
   B.push({k: 'arrive', label: 'Where it lives', say: c.s,
-    sub: `It lives in turn ${st.n} of 8, ${st.title}, on the ${base.name} strand, which asks: ${base.q}`,
+    sub: `It lives in turn ${st.n} of ${O.TURNS.length}, ${st.title}, on the ${base.name} strand, which asks: ${base.q}`,
     cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few), ...over.slice(0, few)], 2.3); if (!topic) m.ripple(id, near); }});
   if (anc.length) B.push({k: 'roots', label: 'What it stands on',
     say: `It stands on ${anc.length} idea${anc.length === 1 ? '' : 's'}, ${G.level[id]} layer${G.level[id] === 1 ? '' : 's'} deep.`,
@@ -1487,7 +1489,7 @@ function renderDive(key){
 }
 function diveIntro(then){
   const want = dive.id;
-  $('#dvCap').innerHTML = `<div class="dvcapin intro"><div class="dvk">The whole of AI</div><p class="dvsay">${words(`${G.ids.length} ideas, in eight turns. Let's find ${C[dive.id].t}.`)}</p></div>`;
+  $('#dvCap').innerHTML = `<div class="dvcapin intro"><div class="dvk">The whole of AI</div><p class="dvsay">${words(`${G.ids.length} ideas, in ${nTurns()} turns. Let's find ${C[dive.id].t}.`)}</p></div>`;
   setTimeout(() => { if (document.body.dataset.view === 'dive' && dive.id === want) then(); }, reduce() ? 300 : 2600);
 }
 const words = t => esc(t).split(/(\s+)/).map((w, i) => /\s/.test(w) ? w : `<span style="--w:${i}">${w}</span>`).join('');

@@ -48,3 +48,10 @@
 {"id":"q48","who":"Engineer","q":"How is the kill switch connected to corrigibility?","expect":{"intent":"connect","path":["kill-switch","corrigibility"],"max_steps":1}}
 {"id":"q49","who":"Engineer","q":"What do I need before attention?","expect":{"intent":"before","focus":"attention","mentions":["qkv","softmax"],"says":"how similar their vectors are"}}
 {"id":"q50","who":"Year 12 pupil","q":"What do I need before gradient descent?","expect":{"intent":"before","focus":"gradient-descent","says":"direction in which the loss falls fastest"}}
+{"id":"q51","who":"Year 11 pupil","q":"How are waves connected to quantum computers?","expect":{"intent":"connect","mentions":["ph-waves","interference"]}}
+{"id":"q52","who":"Engineer","q":"What do I need before Shor's algorithm?","expect":{"intent":"before","focus":"shor","mentions":["phase-estimation","crypto"]}}
+{"id":"q53","who":"Parent","q":"What is a qubit?","expect":{"intent":"what","focus":"qubit"}}
+{"id":"q54","who":"Banker","q":"What does Shor's algorithm lead to?","expect":{"intent":"after","focus":"shor","mentions":["pqc"]}}
+{"id":"q55","who":"Year 13 pupil","q":"How is entanglement related to qubits?","expect":{"intent":"connect","path":["entanglement","qubit"],"max_steps":3}}
+{"id":"q56","who":"Year 12 pupil","q":"Where does radioactivity fit?","expect":{"intent":"fit","focus":"ph-radioactivity","mentions":["measurement-q"]}}
+{"id":"q57","who":"Engineer","q":"How is simulated annealing connected to quantum annealing?","expect":{"intent":"connect","path":["annealing","quantum-annealing"],"max_steps":1}}

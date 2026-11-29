@@ -19,5 +19,7 @@
   "rag",
   "agent-loop",
   "prompt-injection",
-  "alignment"
+  "alignment",
+  "superposition",
+  "interference"
 ]

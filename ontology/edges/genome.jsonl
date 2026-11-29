@@ -1476,3 +1476,128 @@
 {"from":"open-weights","type":"needs","to":"pretraining","why":"Open-weight releases share the expensive result of pretraining, so others can build on it.","status":"draft","by":"audit-2026-11"}
 {"from":"flow-matching","type":"needs","to":"diffusion","why":"Flow matching learns the same journey from noise to image as diffusion, along straighter paths.","status":"draft","by":"audit-2026-11"}
 {"from":"flow-matching","type":"needs","to":"flows","why":"It borrows the idea of a continuous flow that carries one distribution into another.","status":"draft","by":"audit-2026-11"}
+{"from":"complex-numbers","type":"needs","to":"vector","why":"A complex number can be drawn as an arrow on a flat plane, with a length and a direction.","status":"draft","by":"audit-2026-11"}
+{"from":"complex-numbers","type":"needs","to":"exp-log","why":"Euler's formula ties complex numbers to exponentials, which is how rotations are written.","status":"draft","by":"audit-2026-11"}
+{"from":"unitary","type":"needs","to":"matrix","why":"A unitary is a special kind of matrix: one that never changes a vector's length.","status":"draft","by":"audit-2026-11"}
+{"from":"unitary","type":"needs","to":"complex-numbers","why":"Its entries are complex numbers, so it can turn phases as well as directions.","status":"draft","by":"audit-2026-11"}
+{"from":"unitary","type":"needs","to":"norms","why":"Being unitary means keeping the norm fixed, so the probabilities still add up to one.","status":"draft","by":"audit-2026-11"}
+{"from":"unitary","type":"needs","to":"inverse","why":"A unitary's inverse is simply its conjugate transpose, which is why every quantum step can be undone.","status":"draft","by":"audit-2026-11"}
+{"from":"tensor-product","type":"needs","to":"vector-spaces","why":"The tensor product builds one larger vector space out of two smaller ones.","status":"draft","by":"audit-2026-11"}
+{"from":"tensor-product","type":"needs","to":"matrix","why":"Tensor products of matrices act on each part of a joint system at once.","status":"draft","by":"audit-2026-11"}
+{"from":"fourier","type":"needs","to":"complex-numbers","why":"The Fourier transform measures each frequency with a rotating complex number.","status":"draft","by":"audit-2026-11"}
+{"from":"fourier","type":"needs","to":"integrals","why":"It adds up the signal against a wave of each frequency, which is an integral.","status":"draft","by":"audit-2026-11"}
+{"from":"qubit","type":"needs","to":"bits","why":"A qubit is the quantum version of a bit: it still ends up as 0 or 1 when read.","status":"draft","by":"audit-2026-11"}
+{"from":"qubit","type":"needs","to":"vector","why":"A qubit's state is a vector of two numbers, one for 0 and one for 1.","status":"draft","by":"audit-2026-11"}
+{"from":"qubit","type":"needs","to":"complex-numbers","why":"Those two numbers are complex, so each has a size and a phase.","status":"draft","by":"audit-2026-11"}
+{"from":"qubit","type":"needs","to":"probability","why":"A qubit's two numbers turn into the probabilities of reading 0 or 1.","status":"draft","by":"audit-2026-11"}
+{"from":"superposition","type":"needs","to":"qubit","why":"Superposition describes the blends of 0 and 1 a qubit can hold.","status":"draft","by":"audit-2026-11"}
+{"from":"superposition","type":"needs","to":"vector-spaces","why":"A superposition is a weighted sum of basis states, like a vector written in a basis.","status":"draft","by":"audit-2026-11"}
+{"from":"measurement-q","type":"needs","to":"superposition","why":"Measuring ends the superposition: the blend collapses to one outcome.","status":"draft","by":"audit-2026-11"}
+{"from":"measurement-q","type":"needs","to":"probability","why":"Each outcome's chance is the squared size of its amplitude.","status":"draft","by":"audit-2026-11"}
+{"from":"bloch-sphere","type":"needs","to":"qubit","why":"The Bloch sphere draws every possible state of one qubit as a point on a globe.","status":"draft","by":"audit-2026-11"}
+{"from":"bloch-sphere","type":"needs","to":"complex-numbers","why":"The phase between a qubit's two complex numbers becomes the point's longitude.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-gates","type":"needs","to":"qubit","why":"Gates change qubits' states, the way logic gates change bits.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-gates","type":"needs","to":"unitary","why":"Every quantum gate is a unitary matrix, so it never loses probability and can be undone.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-gates","type":"needs","to":"bloch-sphere","why":"A one-qubit gate is a rotation of the point on the Bloch sphere.","status":"draft","by":"audit-2026-11"}
+{"from":"entanglement","type":"needs","to":"tensor-product","why":"Two qubits live in the tensor product of their spaces, and an entangled state cannot be split back into separate parts.","status":"draft","by":"audit-2026-11"}
+{"from":"entanglement","type":"needs","to":"superposition","why":"Entanglement is a superposition shared by several qubits at once.","status":"draft","by":"audit-2026-11"}
+{"from":"entanglement","type":"needs","to":"independence","why":"Entangled qubits are the opposite of independent: reading one changes what you expect of the other.","status":"draft","by":"audit-2026-11"}
+{"from":"entanglement","type":"needs","to":"quantum-gates","why":"Entanglement is created by gates that act on two qubits together.","status":"draft","by":"audit-2026-11"}
+{"from":"interference","type":"needs","to":"superposition","why":"Interference happens when the amplitudes of different paths in a superposition add up or cancel.","status":"draft","by":"audit-2026-11"}
+{"from":"interference","type":"needs","to":"complex-numbers","why":"Amplitudes can point in opposite directions, so they can cancel, which probabilities never can.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-circuits","type":"needs","to":"quantum-gates","why":"A circuit is gates applied to qubits in order.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-circuits","type":"needs","to":"measurement-q","why":"Every circuit ends by measuring, which turns the quantum state into ordinary bits.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-circuits","type":"needs","to":"algorithm","why":"A quantum circuit is an algorithm written for qubits.","status":"draft","by":"audit-2026-11"}
+{"from":"ansatz","type":"needs","to":"quantum-circuits","why":"A parameterised circuit is a quantum circuit with adjustable rotation angles.","status":"draft","by":"audit-2026-11"}
+{"from":"ansatz","type":"needs","to":"parameters","why":"Its angles play the part of a model's parameters: the dials that training sets.","status":"draft","by":"audit-2026-11"}
+{"from":"feature-maps","type":"needs","to":"data-encoding","why":"A feature map is a carefully chosen way of encoding data into a quantum state.","status":"draft","by":"audit-2026-11"}
+{"from":"feature-maps","type":"needs","to":"kernels","why":"Comparing two encoded states gives a kernel, used just like a classical one.","status":"draft","by":"audit-2026-11"}
+{"from":"feature-maps","type":"needs","to":"entanglement","why":"Entangling gates make the feature space hard for a classical computer to imitate.","status":"draft","by":"audit-2026-11"}
+{"from":"data-encoding","type":"needs","to":"qubit","why":"Data has to be written into qubits before a quantum computer can use it.","status":"draft","by":"audit-2026-11"}
+{"from":"data-encoding","type":"needs","to":"encoding","why":"It is turning the world into numbers again, except the numbers become angles and amplitudes.","status":"draft","by":"audit-2026-11"}
+{"from":"data-encoding","type":"needs","to":"feature-scaling","why":"Inputs are rescaled to fit the range of a rotation angle, the same idea as putting features on one scale.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-data","type":"needs","to":"qubit","why":"Quantum data arrives already as qubit states, with no loading step.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-data","type":"needs","to":"data","why":"It is still data, just produced by quantum systems such as molecules and sensors.","status":"draft","by":"audit-2026-11"}
+{"from":"transpiling","type":"needs","to":"quantum-circuits","why":"Transpiling rewrites a circuit for the gates and connections one chip supports.","status":"draft","by":"audit-2026-11"}
+{"from":"transpiling","type":"needs","to":"compilers","why":"It is a compiler for quantum circuits, with the same aim: fewer, cheaper instructions.","status":"draft","by":"audit-2026-11"}
+{"from":"transpiling","type":"needs","to":"qubit-hardware","why":"Each kind of hardware offers its own native gates and links between qubits.","status":"draft","by":"audit-2026-11"}
+{"from":"hybrid-loop","type":"needs","to":"ansatz","why":"The loop tunes a parameterised circuit's angles.","status":"draft","by":"audit-2026-11"}
+{"from":"hybrid-loop","type":"needs","to":"expectation-values","why":"Each pass measures an expectation value and hands it back to the classical side.","status":"draft","by":"audit-2026-11"}
+{"from":"hybrid-loop","type":"needs","to":"optimisers","why":"A classical optimiser, such as Adam, chooses the next set of angles.","status":"draft","by":"audit-2026-11"}
+{"from":"expectation-values","type":"needs","to":"measurement-q","why":"Each reading is random; their long-run average is the expectation value.","status":"draft","by":"audit-2026-11"}
+{"from":"expectation-values","type":"needs","to":"average","why":"An expectation value is an average over thousands of repeated runs.","status":"draft","by":"audit-2026-11"}
+{"from":"expectation-values","type":"needs","to":"sampling-distribution","why":"More shots shrink the standard error of the estimate, at a cost in time.","status":"draft","by":"audit-2026-11"}
+{"from":"barren-plateaus","type":"needs","to":"expectation-values","why":"A quantum circuit's loss is an expectation value, and on a plateau it barely changes.","status":"draft","by":"audit-2026-11"}
+{"from":"barren-plateaus","type":"needs","to":"vanishing","why":"It is the quantum cousin of vanishing gradients in deep networks.","status":"draft","by":"audit-2026-11"}
+{"from":"barren-plateaus","type":"needs","to":"ansatz","why":"Large, random parameterised circuits are where plateaus appear.","status":"draft","by":"audit-2026-11"}
+{"from":"bqp","type":"needs","to":"complexity","why":"Quantum complexity asks which hard problems a quantum computer can make easy, and which it cannot.","status":"draft","by":"audit-2026-11"}
+{"from":"bqp","type":"needs","to":"quantum-circuits","why":"It counts how many gates a quantum circuit needs as a problem grows.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-advantage","type":"needs","to":"bqp","why":"Advantage needs a problem that quantum computers can actually speed up.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-advantage","type":"needs","to":"quantum-benchmarks","why":"Claims of advantage stand or fall on honest benchmarks.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-advantage","type":"needs","to":"statevector-sim","why":"Advantage means beating the best classical simulation, and those keep getting better.","status":"draft","by":"audit-2026-11"}
+{"from":"qft","type":"needs","to":"fourier","why":"The quantum Fourier transform performs the Fourier transform on a quantum state's amplitudes.","status":"draft","by":"audit-2026-11"}
+{"from":"qft","type":"needs","to":"interference","why":"It uses interference to pile amplitude onto the hidden frequency.","status":"draft","by":"audit-2026-11"}
+{"from":"qft","type":"needs","to":"quantum-circuits","why":"It is built from a short, regular circuit of gates.","status":"draft","by":"audit-2026-11"}
+{"from":"phase-estimation","type":"needs","to":"qft","why":"Phase estimation ends with an inverse quantum Fourier transform that reads the phase out.","status":"draft","by":"audit-2026-11"}
+{"from":"phase-estimation","type":"needs","to":"eigen","why":"The phase it estimates belongs to an eigenvalue of a quantum operation.","status":"draft","by":"audit-2026-11"}
+{"from":"grover","type":"needs","to":"interference","why":"Each round boosts the marked answer's amplitude by interference and shrinks the rest.","status":"draft","by":"audit-2026-11"}
+{"from":"grover","type":"needs","to":"search","why":"It solves the same unsorted search problem as classical search, in about the square root of the steps.","status":"draft","by":"audit-2026-11"}
+{"from":"grover","type":"needs","to":"quantum-circuits","why":"Grover's search is one short circuit, repeated about the square root of N times.","status":"draft","by":"audit-2026-11"}
+{"from":"shor","type":"needs","to":"phase-estimation","why":"Shor's algorithm finds a number's hidden period using phase estimation.","status":"draft","by":"audit-2026-11"}
+{"from":"shor","type":"needs","to":"crypto","why":"Factoring quickly would break RSA, the public-key encryption behind much of the internet.","status":"draft","by":"audit-2026-11"}
+{"from":"shor","type":"needs","to":"big-o","why":"It turns factoring from a problem that takes exponential time into one that takes polynomial time.","status":"draft","by":"audit-2026-11"}
+{"from":"vqe","type":"needs","to":"ansatz","why":"VQE tunes a parameterised circuit to model a molecule.","status":"draft","by":"audit-2026-11"}
+{"from":"vqe","type":"needs","to":"hybrid-loop","why":"It runs as a hybrid loop: the quantum chip measures the energy, a classical optimiser picks the next guess.","status":"draft","by":"audit-2026-11"}
+{"from":"vqe","type":"needs","to":"eigen","why":"A molecule's lowest energy is the smallest eigenvalue of its energy operator.","status":"draft","by":"audit-2026-11"}
+{"from":"vqe","type":"needs","to":"quantum-simulation","why":"VQE is one way of simulating nature on today's noisy machines.","status":"draft","by":"audit-2026-11"}
+{"from":"qaoa","type":"needs","to":"hybrid-loop","why":"QAOA is another hybrid loop, tuned for optimisation problems.","status":"draft","by":"audit-2026-11"}
+{"from":"qaoa","type":"needs","to":"csp","why":"It targets the same kind of constraint and scheduling problems as the solvers of turn 2.","status":"draft","by":"audit-2026-11"}
+{"from":"qaoa","type":"needs","to":"ansatz","why":"Its circuit alternates a problem step and a mixing step, each with an angle to tune.","status":"draft","by":"audit-2026-11"}
+{"from":"parameter-shift","type":"needs","to":"expectation-values","why":"The rule evaluates the same expectation value at shifted angles.","status":"draft","by":"audit-2026-11"}
+{"from":"parameter-shift","type":"needs","to":"gradient","why":"Its result is the exact gradient of the circuit's output with respect to each angle.","status":"draft","by":"audit-2026-11"}
+{"from":"parameter-shift","type":"needs","to":"ansatz","why":"It works for the rotation gates inside a parameterised circuit.","status":"draft","by":"audit-2026-11"}
+{"from":"qml","type":"needs","to":"hybrid-loop","why":"Quantum models are trained in hybrid loops.","status":"draft","by":"audit-2026-11"}
+{"from":"qml","type":"needs","to":"parameter-shift","why":"Gradients from the parameter-shift rule let quantum models train like networks.","status":"draft","by":"audit-2026-11"}
+{"from":"qml","type":"needs","to":"feature-maps","why":"Quantum models start by mapping data into quantum states.","status":"draft","by":"audit-2026-11"}
+{"from":"qml","type":"needs","to":"learning","why":"Quantum machine learning is still learning from examples, with a circuit as the model.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-annealing","type":"needs","to":"annealing","why":"It is simulated annealing's quantum cousin: it can tunnel through barriers instead of climbing over them.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-annealing","type":"needs","to":"qubit","why":"An annealer is a large array of qubits that settle into a low-energy pattern.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-simulation","type":"needs","to":"entanglement","why":"Molecules are hard to simulate classically because their electrons are entangled.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-simulation","type":"needs","to":"exp-log","why":"The memory needed to describe a molecule classically grows exponentially with its size.","status":"draft","by":"audit-2026-11"}
+{"from":"qubit-hardware","type":"needs","to":"qubit","why":"Hardware is how a qubit is physically made.","status":"draft","by":"audit-2026-11"}
+{"from":"qubit-hardware","type":"needs","to":"transistors","why":"Superconducting qubits are made on chips with tools much like those that make transistors.","status":"draft","by":"audit-2026-11"}
+{"from":"decoherence","type":"needs","to":"superposition","why":"Decoherence destroys superposition as the outside world leaks in.","status":"draft","by":"audit-2026-11"}
+{"from":"decoherence","type":"needs","to":"qubit-hardware","why":"How fast it happens depends on how the qubits are built and shielded.","status":"draft","by":"audit-2026-11"}
+{"from":"qec","type":"needs","to":"decoherence","why":"Error correction exists because decoherence and noise never go away.","status":"draft","by":"audit-2026-11"}
+{"from":"qec","type":"needs","to":"entanglement","why":"It spreads one qubit's information across many entangled qubits.","status":"draft","by":"audit-2026-11"}
+{"from":"qec","type":"needs","to":"bits","why":"Classical codes protect bits by repeating them; quantum codes must do it without ever copying the state.","status":"draft","by":"audit-2026-11"}
+{"from":"logical-qubits","type":"needs","to":"qec","why":"A logical qubit is what error correction produces: a reliable qubit made from many noisy ones.","status":"draft","by":"audit-2026-11"}
+{"from":"ai-for-quantum","type":"needs","to":"qec","why":"Neural networks decode error-correction signals fast enough to keep up with the chip.","status":"draft","by":"audit-2026-11"}
+{"from":"ai-for-quantum","type":"needs","to":"network","why":"The decoders and calibrators are deep networks trained on data from the device.","status":"draft","by":"audit-2026-11"}
+{"from":"ai-for-quantum","type":"needs","to":"qubit-hardware","why":"AI also tunes the hardware itself, adjusting the control pulses for each qubit.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-cloud","type":"needs","to":"quantum-circuits","why":"You send a circuit to a cloud quantum computer and get measurement results back.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-cloud","type":"needs","to":"cloud","why":"Quantum chips are rented through the cloud like any other machine.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-cloud","type":"needs","to":"queues","why":"Jobs wait in a queue, because each chip runs one circuit at a time.","status":"draft","by":"audit-2026-11"}
+{"from":"statevector-sim","type":"needs","to":"quantum-circuits","why":"A simulator runs a circuit by multiplying the full state by each gate's matrix.","status":"draft","by":"audit-2026-11"}
+{"from":"statevector-sim","type":"needs","to":"tensor-product","why":"The full state of n qubits has 2 to the power n numbers, because of the tensor product.","status":"draft","by":"audit-2026-11"}
+{"from":"statevector-sim","type":"needs","to":"gpu","why":"GPUs do those huge matrix-vector multiplications fastest.","status":"draft","by":"audit-2026-11"}
+{"from":"statevector-sim","type":"needs","to":"exp-log","why":"Each extra qubit doubles the memory needed: exponential growth in action.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-benchmarks","type":"needs","to":"quantum-circuits","why":"Benchmarks run standard circuits and check how often the output is right.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-benchmarks","type":"needs","to":"benchmarks","why":"Like AI benchmarks, they only help if everyone measures the same way.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-benchmarks","type":"needs","to":"decoherence","why":"They measure how much noise and decoherence spoil a run.","status":"draft","by":"audit-2026-11"}
+{"from":"error-mitigation","type":"needs","to":"decoherence","why":"Mitigation estimates the damage done by noise and removes it from the results.","status":"draft","by":"audit-2026-11"}
+{"from":"error-mitigation","type":"needs","to":"expectation-values","why":"It corrects averaged expectation values rather than single runs.","status":"draft","by":"audit-2026-11"}
+{"from":"pqc","type":"needs","to":"shor","why":"Post-quantum cryptography exists because Shor's algorithm would break today's public-key encryption.","status":"draft","by":"audit-2026-11"}
+{"from":"pqc","type":"needs","to":"crypto","why":"It replaces the maths inside encryption while keeping the same job: protecting data and proving identity.","status":"draft","by":"audit-2026-11"}
+{"from":"qubit-hardware","type":"made-real-by","to":"qubit","why":"Real hardware turns the idea of a qubit into something you can compute with.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-cloud","type":"made-real-by","to":"quantum-circuits","why":"The cloud is how most people run a real circuit.","status":"draft","by":"audit-2026-11"}
+{"from":"transpiling","type":"made-real-by","to":"quantum-gates","why":"Transpiling turns abstract gates into the operations one chip can actually apply.","status":"draft","by":"audit-2026-11"}
+{"from":"hybrid-loop","type":"made-real-by","to":"vqe","why":"Hybrid loops are how VQE actually runs on today's machines.","status":"draft","by":"audit-2026-11"}
+{"from":"error-mitigation","type":"made-real-by","to":"expectation-values","why":"Mitigation is how expectation values become trustworthy on noisy hardware.","status":"draft","by":"audit-2026-11"}
+{"from":"statevector-sim","type":"made-real-by","to":"superposition","why":"A simulator lets you see every amplitude of a superposition, which a real chip never shows.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-benchmarks","type":"made-real-by","to":"quantum-advantage","why":"Benchmarks are how claims of advantage get tested.","status":"draft","by":"audit-2026-11"}
+{"from":"pqc","type":"protects-against","to":"shor","why":"Switching to post-quantum encryption leaves Shor's algorithm nothing to break.","status":"draft","by":"audit-2026-11"}
+{"from":"qec","type":"protects-against","to":"decoherence","why":"Error correction catches the errors noise causes before they spread.","status":"draft","by":"audit-2026-11"}
+{"from":"quantum-annealing","type":"confused-with","to":"annealing","why":"Simulated annealing runs on ordinary computers; quantum annealing needs special quantum hardware.","status":"draft","by":"audit-2026-11"}
+{"from":"superposition","type":"confused-with","to":"distribution","why":"A probability distribution describes not knowing a hidden value; a superposition's amplitudes can cancel, which probabilities never do.","status":"draft","by":"audit-2026-11"}
+{"from":"entanglement","type":"confused-with","to":"correlation","why":"Correlated coins were set up together in advance; entangled qubits show patterns no plan made in advance can explain.","status":"draft","by":"audit-2026-11"}

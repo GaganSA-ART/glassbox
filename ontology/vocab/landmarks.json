@@ -137,5 +137,22 @@
     "aka": [
       "serving ai at scale"
     ]
+  },
+  {
+    "id": "shor",
+    "name": "Quantum computers that break codes",
+    "spine": [
+      "qubit",
+      "quantum-circuits",
+      "qft",
+      "shor"
+    ],
+    "aka": [
+      "quantum computer",
+      "quantum computers",
+      "quantum computing",
+      "quantum",
+      "qubits"
+    ]
   }
 ]

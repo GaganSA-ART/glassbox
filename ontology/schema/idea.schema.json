@@ -57,7 +57,7 @@
         "string",
         "null"
       ],
-      "pattern": "^t[1-8]$",
+      "pattern": "^t[1-9]$",
       "description": "Null for maths and computing backbone ideas: their turn is where something first needs them."
     },
     "base": {

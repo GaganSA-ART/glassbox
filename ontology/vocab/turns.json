@@ -80,5 +80,24 @@
     "q": "How do you make AI safe enough to give to everyone?",
     "project": "Prepare a system for public release.",
     "intro": "Alignment, fairness, privacy and interpretability; red-teaming, governance, incident response and the energy and supply chains underneath it all."
+  },
+  {
+    "n": 9,
+    "id": "t9",
+    "color": "#bef264",
+    "title": "Machines that use quantum physics",
+    "q": "What changes when the computer itself follows the rules of quantum physics?",
+    "project": "Run a small quantum circuit on real hardware in the cloud, then train it to find a molecule's lowest energy.",
+    "intro": "Qubits, superposition, entanglement and interference; the algorithms that make them useful, from Grover's search to Shor's factoring; hybrid loops in which a classical optimiser trains a quantum circuit; and the hardware, noise and error correction that decide when any of it works. Plus what quantum computers mean for the encryption that protects every bank and every message.",
+    "walk": {
+      "D": "Turn a few numbers, here the distance between two atoms, into angles that set the starting state of each qubit.",
+      "P": "Compile the circuit for one particular chip, send it to the cloud queue and collect thousands of measured shots.",
+      "R": "Build the state from qubits, gates and entanglement: a parameterised circuit whose angles are the dials to learn.",
+      "O": "Average the shots into an expectation value of the molecule's energy; lower is better, and the lowest is the answer.",
+      "L": "Let a classical optimiser nudge the angles, using gradients worked out on the quantum chip itself, again and again.",
+      "C": "Run on real qubits kept colder than deep space, and watch noise eat the answer as the circuit grows.",
+      "M": "Develop on a simulator that holds the whole quantum state on a GPU, then move to a cloud quantum computer.",
+      "E": "Check the result against the exact classical answer, mitigate the noise, and be honest about whether quantum helped."
+    }
   }
 ]
