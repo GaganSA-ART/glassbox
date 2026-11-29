@@ -659,7 +659,7 @@ function nowPanel(id){
         if (!r.land) return `From ${from} to here in ${inSteps} step${inSteps === 1 ? '' : 's'}.`;
         return `From ${from} to ${esc(r.land.name)} in ${total} steps. You are ${inSteps} in, ${r.down.length} to go${r.down.length && !left ? ', and you have read them all' : ''}.`; })()}</p></div>` : '';
   if (!c.now && !c.ahead && !routeHtml) return '';
-  const role = SCH.ROLES[c.b], P = pathOf();
+  const role = homeStage(id) === 't9' ? 'Quantum engineers and researchers' : SCH.ROLES[c.b], P = pathOf();
   return `<section class="nowp" aria-label="Why this idea matters">
     ${c.now ? `<div class="np"><span class="nk">${ICO.now}Today</span><p>${MD.inline(c.now, ref)}</p></div>` : ''}
     ${routeHtml}
