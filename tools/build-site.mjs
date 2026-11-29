@@ -6,6 +6,7 @@
    the worker rather than copied, which keeps the upload well under Pages' 1,000-file limit.
    Run `npm run check` first so data/ and api/ are fresh. */
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {build} from 'esbuild';
@@ -19,6 +20,16 @@ const walk = (from, to) => { if (SKIP.has(from)) return; const st = fs.statSync(
   if (st.isDirectory()){ fs.mkdirSync(to, {recursive: true}); fs.readdirSync(from).forEach(f => walk(path.join(from, f), path.join(to, f))); }
   else if (!/package\.json$/.test(from)){ fs.copyFileSync(from, to); n++; } };
 KEEP.forEach(f => { if (fs.existsSync(path.join(ROOT, f))) walk(path.join(ROOT, f), path.join(DIST, f)); });
+/* Every script and stylesheet the pages load is stamped with a hash of its contents
+   (app.js?v=1a2b3c4d). A new deploy changes the address of whatever changed, so a returning
+   visitor can never get a fresh page with a stale script, or the other way round. */
+const stamp = rel => crypto.createHash('sha256').update(fs.readFileSync(path.join(DIST, rel))).digest('hex').slice(0, 10);
+const js = path.join(DIST, 'js/app.js');
+fs.writeFileSync(js, fs.readFileSync(js, 'utf8').replace(/import\('\.\/map3d\.js'\)/g, `import('./map3d.js?v=${stamp('js/map3d.js')}')`));
+for (const page of ['index.html', 'privacy.html', 'terms.html']){
+  const f = path.join(DIST, page); if (!fs.existsSync(f)) continue;
+  fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/((?:src|href)=")((?:js|data|css)\/[\w.-]+\.(?:js|css))"/g, (m, a, rel) => fs.existsSync(path.join(DIST, rel)) ? `${a}${rel}?v=${stamp(rel)}"` : m));
+}
 await build({entryPoints: [path.join(ROOT, 'worker/src/index.mjs')], bundle: true, format: 'esm', platform: 'neutral', mainFields: ['module', 'main'],
   minify: true, outfile: path.join(DIST, '_worker.js'), logLevel: 'warning', legalComments: 'none'});
 n++;
