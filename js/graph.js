@@ -37,7 +37,7 @@ L.forEach(c => TYPES.forEach(type => (c[type] || []).forEach(t => addEdge(c.id, 
 const linked = (a, b) => TYPES.some(t => t !== 'ref' && ((out[a][t] || []).includes(b) || (out[b][t] || []).includes(a)));
 L.forEach(c => {
   if (!c.d) return;
-  const txt = Object.values(c.d).map(x => (x.body || '') + ' ' + JSON.stringify(x.check || '')).join(' ') + (c.say || '') + (c.mixup || '');
+  const txt = Object.values(c.d).map(x => (x.body || '') + ' ' + JSON.stringify(x.check || '')).join(' ') + (c.say || '') + (c.mixup || '') + (c.refs || []).map(r => ` [[${r}]]`).join('');
   const seen = new Set();
   for (const m of txt.matchAll(/\[\[([a-z0-9-]+)(?:\|[^\]]*)?\]\]/g)){
     const t = m[1];

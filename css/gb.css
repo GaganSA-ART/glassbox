@@ -1405,3 +1405,4 @@ body[data-view=dive] .bar{display:none}
 .hookh .rw{display:inline-block;white-space:nowrap;background:linear-gradient(90deg,#9fd9ec,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent;transition:opacity .42s ease,transform .42s ease,filter .42s ease}
 .hookh .rw.out{opacity:0;transform:translateY(.12em);filter:blur(4px)}
 @media (prefers-reduced-motion:reduce){.hookh .rw{transition:none}}
+.loadingw{color:var(--tx3);padding:120px 0;font-size:15px}

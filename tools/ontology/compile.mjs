@@ -104,7 +104,7 @@ window.GBO.SCHOOL = {TOPICS, LANDMARKS, ROLES, byWord};
 
 /* ---------- Derived facts: run the site's own graph engine over the compiled genome ---------- */
 const sb = {console}; sb.window = sb; vm.createContext(sb);
-for (const f of ['data/core.js', ...fs.readdirSync(path.join(ROOT, 'data')).filter(f => /^w\d+\.js$/.test(f)).sort().map(f => 'data/' + f), 'js/graph.js'])
+for (const f of ['data/core.js', ...fs.readdirSync(path.join(ROOT, 'data')).filter(f => /^w\d+\.js$|^written\.js$/.test(f)).sort().map(f => 'data/' + f), 'js/graph.js'])
   if (fs.existsSync(path.join(ROOT, f))) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), sb, {filename: f});
 const GO = sb.GBO, GG = sb.GBG;
 const mentions = GG.edges.filter(e => e.type === 'ref').map(e => ({from: e.s, type: 'mentions', to: e.t, status: 'derived'}));

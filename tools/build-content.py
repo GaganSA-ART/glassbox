@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn content/*.md into data/w*.js.
+"""Turn content/*.md into data/written.js (a light index) and data/d/<id>.json (full depths).
 
 Format, per concept:
 
@@ -61,13 +61,37 @@ def parse(text, fname):
     return out
 
 files = []
-for i, f in enumerate(src, 1):
+import hashlib
+alldata = {}
+for f in src:
     data = parse(f.read_text(), f.name)
-    js = '/* Generated from content/' + f.name + ' by tools/build-content.py. Edit the .md, not this file. */\n'
-    js += ''.join(f'GBO.write({json.dumps(k)}, {json.dumps(v, ensure_ascii=False)});\n' for k, v in data.items())
-    out = root / 'data' / f'w{i:02d}.js'
-    out.write_text(js)
-    files.append((out.name, len(data), sum(v['words'] for v in data.values())))
+    for k, v in data.items():
+        if k in alldata: problems.append(f'duplicate {k} across files')
+        alldata[k] = v
+    files.append((f.name, len(data), sum(v['words'] for v in data.values())))
+
+# Full depth bodies load on demand, one small file per idea, so the site stays light
+# however much is written. The index loads up front: the takeaway lines, reading time,
+# the first paragraph of depth 1 (for previews) and the depth-2 check (for Find my place).
+ddir = root / 'data' / 'd'
+ddir.mkdir(exist_ok=True)
+for old in ddir.glob('*.json'):
+    if old.stem not in alldata: old.unlink()
+idx = {}
+for k, v in sorted(alldata.items()):
+    (ddir / f'{k}.json').write_text(json.dumps({'d': v['d']}, ensure_ascii=False, separators=(',', ':')))
+    p1 = v['d'][1]['body'].split('\n\n')[0]
+    lite = {x: v[x] for x in v if x != 'd'}
+    lite['d'] = {1: {'body': p1}, 2: {'check': v['d'][2].get('check')}}
+    lite['lazy'] = 1
+    lite['refs'] = sorted(set(re.findall(r'\[\[([^\]|]+)', json.dumps(v['d'], ensure_ascii=False))) - {k})
+    idx[k] = lite
+ver = hashlib.sha256(json.dumps(alldata, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:10]
+js = '/* Generated from content/*.md by tools/build-content.py. Edit the .md files, not this one. */\n'
+js += f'GBO.dver = {json.dumps(ver)};\n'
+js += ''.join(f'GBO.write({json.dumps(k)}, {json.dumps(v, ensure_ascii=False, separators=(",", ":"))});\n' for k, v in idx.items())
+(root / 'data' / 'written.js').write_text(js)
+for old in (root / 'data').glob('w[0-9][0-9].js'): old.unlink()
 
 for name, n, w in files: print(f'{name}: {n} concepts, {w:,} words')
 if problems:

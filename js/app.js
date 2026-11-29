@@ -10,6 +10,22 @@ const baseOf = id => O.BASES[C[id].b];
 const colorOf = id => baseOf(id).color;
 const turnColor = id => stageOf(id).color;
 const isTouch = matchMedia('(hover: none)').matches;
+/* Full writing loads per idea, on demand; the light index (takeaways, checks, previews) is already here. */
+const fullP = {};
+function needFull(id){
+  const c = C[id]; if (!c || !c.lazy) return null;
+  return fullP[id] || (fullP[id] = fetch(`data/d/${encodeURIComponent(id)}.json?v=${O.dver || ''}`)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j => { c.d = j.d; delete c.lazy; })
+    .catch(() => { delete fullP[id]; }));
+}
+function withFull(id, fn, holder){
+  const p = needFull(id); if (!p) return fn();
+  const h = location.hash;
+  if (holder) holder.innerHTML = '<div class="wrap"><p class="loadingw" aria-live="polite">Opening…</p></div>';
+  p.then(() => { if (location.hash === h) fn(); });
+}
+document.addEventListener('pointerover', e => { const a = e.target.closest && e.target.closest('a[href^="#idea/"],[data-ref]'); if (a){ const id = a.dataset.ref || decodeURIComponent(a.getAttribute('href').split('/')[1] || ''); if (C[id]) needFull(id); } }, {passive: true});
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- Progress, kept on this device ---------- */
@@ -52,7 +68,7 @@ function route(){
   hidePeek();
   if (name === 'dive') return show('dive', () => renderDive(a || null));
 
-  if (name === 'idea' && C[a]) return show('idea', () => renderIdea(a, b ? +b : null));
+  if (name === 'idea' && C[a]) return show('idea', () => withFull(a, () => renderIdea(a, b ? +b : null), views.idea));
   if (name === 'journey') return show('journey', () => renderJourney(a));
   if (name === 'turn' && O.stageById[a]) return show('turn', () => renderTurn(a));
   if (name === 'trail' && TR.byId[a]) return show('trail', () => renderTrail(a, b));
@@ -1612,6 +1628,7 @@ function diveCaption(){
 function diveDepth(){
   const box = $('#dvDeep'); if (!box) return;
   const id = dive.id, c = C[id], n = Math.min(5, Math.max(1, S().depth || 1)), D = O.DEPTHS[n - 1];
+  if (c.lazy){ const p = needFull(id); if (p){ p.then(() => { if (dive.id === id) diveDepth(); }); } }
   const body = c.written && c.d && c.d[n] ? md(c.d[n].body) : `<p>${esc(c.s)}</p><p class="soon">This depth is still being written. Every idea gets all five, and ${G.ids.filter(x => C[x].written).length} already have them.</p>`;
   const under = G.req(id), over = G.leadsTo(id);
   box.innerHTML = `<div class="dvdial" role="tablist" aria-label="Depth">${O.DEPTHS.map(d => `<button role="tab" data-dvdepth="${d.n}" aria-selected="${d.n === n}" class="${d.n === n ? 'on' : ''}"><b>${d.n}</b><span>${esc(d.name)}</span></button>`).join('')}</div>
