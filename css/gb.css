@@ -1400,3 +1400,8 @@ body[data-view=dive] .bar{display:none}
 .pathbar>span{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--tx3)}
 .pathnote{color:var(--tx3);font-size:13.5px;margin:0 0 24px}
 @media (max-width:900px){ .pathpick{grid-template-columns:repeat(2,minmax(0,1fr))} }
+/* Rotating hook: subject and product swap with a soft fade */
+.hlead h1.hookh{font-size:clamp(36px,4.6vw,62px);max-width:16ch;min-height:3.15em}
+.hookh .rw{display:inline-block;white-space:nowrap;background:linear-gradient(90deg,#9fd9ec,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent;transition:opacity .42s ease,transform .42s ease,filter .42s ease}
+.hookh .rw.out{opacity:0;transform:translateY(.12em);filter:blur(4px)}
+@media (prefers-reduced-motion:reduce){.hookh .rw{transition:none}}

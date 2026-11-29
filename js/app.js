@@ -262,6 +262,18 @@ const coreArt = {
   },
   depth: () => `<svg viewBox="0 0 240 120" aria-hidden="true">${[0, 1, 2, 3, 4].map(k => `<g class="lv" style="--k:${k}"><circle cx="30" cy="${16 + k * 22}" r="${6 - k}" fill="#9fd9ec" opacity="${1 - k * .17}"/><rect x="46" y="${16 + k * 22 - (5 - k) / 2}" width="${170 - k * 22}" height="${5 - k * .8}" rx="2" fill="#9fd9ec" opacity="${.9 - k * .17}"/></g>`).join('')}</svg>`
 };
+const HOOK = [['maths','ChatGPT'],['physics','quantum computers'],['statistics','fraud checks'],['logic','AI agents'],['probability','spam filters'],['biology','AlphaFold']];
+let hookT = 0;
+function startHook(){
+  clearInterval(hookT); let i = 0;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  hookT = setInterval(() => {
+    const a = document.getElementById('rwA'), b = document.getElementById('rwB');
+    if (!a || !a.isConnected){ clearInterval(hookT); return; }
+    a.classList.add('out'); b.classList.add('out');
+    setTimeout(() => { i = (i + 1) % HOOK.length; a.textContent = HOOK[i][0]; b.textContent = HOOK[i][1] + '.'; a.classList.remove('out'); b.classList.remove('out'); }, 420);
+  }, 3200);
+}
 function renderHome(){
   const v = views.home, s = S(), last = s.last && C[s.last] ? s.last : null;
   const first = G.journey[0];
@@ -270,8 +282,8 @@ function renderHome(){
   <section class="hhero"><div class="wrap hgrid">
     <div class="hlead">
       <div class="eyebrow">Free and open · the genome of AI</div>
-      <h1>Nothing you learn is wasted.</h1>
-      <p class="lead">Bring anything you’re learning, or stuck on. See every place it leads in AI, and each step in between.</p>
+      <h1 class="hookh" aria-label="The maths you’re learning runs ChatGPT. So does the rest of what you learn.">The <span class="rw" id="rwA">maths</span> you’re learning runs <span class="rw" id="rwB">ChatGPT.</span></h1>
+      <p class="lead">Bring anything you’re learning, or stuck on. See every place it leads in AI, and each step in between. Nothing you learn is wasted.</p>
       ${askBox('', false)}
       <div class="askex" aria-label="Questions to try">${HOME_ASK.map(q => `<a href="#ask/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
     </div>
@@ -301,6 +313,7 @@ function renderHome(){
   </div></section>
 
   <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">For builders: API and MCP</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths.</span></div></footer>`;
+  startHook();
   mountRoutes($('.route', v));
   const cores = $('.cores', v);
   if ('IntersectionObserver' in window){ const io = new IntersectionObserver(([en]) => { if (en.isIntersecting){ cores.classList.add('seen'); io.disconnect(); } }, {threshold: .3}); io.observe(cores); }
