@@ -300,7 +300,7 @@ function renderHome(){
     </div>
   </div></div></section>
 
-  <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">The open graph and API</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths.</span></div></footer>`;
+  <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">The open graph and API</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths.</span></div></footer>`;
   mountRoutes($('.route', v));
   const cores = $('.cores', v);
   if ('IntersectionObserver' in window){ const io = new IntersectionObserver(([en]) => { if (en.isIntersecting){ cores.classList.add('seen'); io.disconnect(); } }, {threshold: .3}); io.observe(cores); }
@@ -1384,7 +1384,7 @@ function acctSheet(view){
         ${acct.providers.code ? `${acct.providers.google || acct.providers.apple ? '<div class="or"><span>At school, or no account?</span></div>' : ''}
         <button class="ssob code" data-view="code">${ICON.key}<span>Use a save code</span></button>` : ''}
       </div>
-      <p class="fine">We keep your progress${acct.providers.google || acct.providers.apple ? ' and, if you use Google or Apple, your first name' : ''}. No email address, no tracking. You can delete it all at any time.</p>
+      <p class="fine">We keep your progress${acct.providers.google || acct.providers.apple ? ' and, if you use Google or Apple, your first name' : ''}. No email address, no tracking. You can delete it all at any time. <a href="/privacy">Privacy</a></p>
       <button class="btn s ghost" data-close>Not now</button>`,
     code: () => `<div class="sheetmark">${ICON.key}</div>
       <h2>Save codes</h2>

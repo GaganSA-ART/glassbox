@@ -11,7 +11,7 @@ import {fileURLToPath} from 'node:url';
 import {build} from 'esbuild';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
-const KEEP = ['index.html', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers', 'css', 'js', 'data', 'vendor', 'api'];
+const KEEP = ['index.html', 'privacy.html', 'terms.html', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers', 'css', 'js', 'data', 'vendor', 'api'];
 fs.rmSync(DIST, {recursive: true, force: true}); fs.mkdirSync(DIST, {recursive: true});
 let n = 0;
 const SKIP = new Set([path.join(ROOT, 'api/v1/nodes')]);

@@ -1,0 +1,16 @@
+/* The privacy and terms pages: plain, readable, no web fonts and no scripts. */
+:root{color-scheme:dark;--ink:#050d12;--tx:#e8f1f4;--tx2:#a9bcc4;--tx3:#6f8791;--line:rgba(255,255,255,.08);--acc:#9fd9ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--tx);font:17px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.legal{max-width:680px;margin:0 auto;padding:40px 22px 80px}
+.home{display:inline-flex;align-items:center;gap:9px;color:var(--tx);text-decoration:none;font-weight:600;margin-bottom:48px}
+.home i{width:20px;height:20px;border-radius:6px;background:conic-gradient(from 200deg,#9fd9ec,#a5b4fc,#6ee7b7,#fcd34d,#fb923c,#f472b6,#ff2e7e,#9fd9ec)}
+h1{font:600 clamp(36px,6vw,48px)/1.08 ui-serif,Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin:0 0 16px}
+h2{font:600 22px/1.3 ui-serif,Georgia,serif;margin:40px 0 10px}
+p,li{color:var(--tx2)}
+.lead{font-size:19px;color:var(--tx)}
+.date{font-size:14px;color:var(--tx3)}
+b{color:var(--tx);font-weight:600}
+ul{padding-left:20px} li{margin:8px 0}
+a{color:var(--acc);text-underline-offset:3px}
+.foot{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
