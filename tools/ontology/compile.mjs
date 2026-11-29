@@ -14,7 +14,9 @@ import {nodeIndex} from '../../mcp/nodedoc.mjs';
 const S = loadStore();
 const V = S.vocab;
 const out = (rel, text) => { const p = path.join(ROOT, rel); fs.mkdirSync(path.dirname(p), {recursive: true}); fs.writeFileSync(p, text); };
-const today = new Date().toISOString().slice(0, 10);
+/* The date comes from the store, not the clock, so the same store always builds byte-identical
+   files and the check in CI can tell a real change from a different day. */
+const today = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'ontology', 'release.json'), 'utf8')).date; } catch (e) { return new Date().toISOString().slice(0, 10); } })();
 const VERSION = today.replace(/-/g, '.');
 const SITE = 'https://glassbox.page';
 const LICENSE = {content: 'CC BY-SA 4.0', code: 'MIT'};
