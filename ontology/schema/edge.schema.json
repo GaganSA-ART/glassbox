@@ -9,7 +9,7 @@
     "from": {"type": "string"},
     "type": {"type": "string", "description": "One of the ids in vocab/link-types.json."},
     "to": {"type": "string"},
-    "why": {"type": "string", "minLength": 10, "maxLength": 400, "description": "The reason, in one sentence a pupil can follow. Required for school bridges."},
+    "why": {"type": "string", "minLength": 10, "maxLength": 400, "description": "The reason, in one sentence a pupil can follow. Required on every stored link."},
     "status": {"enum": ["proposed", "draft", "checked", "certified"]},
     "by": {"type": "string", "description": "Reviewer id from reviewers.json who wrote or accepted it."},
     "sources": {"type": "array", "items": {"type": "string", "pattern": "^src-"}},

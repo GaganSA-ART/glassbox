@@ -46,3 +46,5 @@
 {"id":"q46","who":"Engineer","q":"How is flow matching related to diffusion models?","expect":{"intent":"connect","path":["flow-matching","diffusion"],"max_steps":1}}
 {"id":"q47","who":"Engineer","q":"What do I need before running models locally?","expect":{"intent":"before","focus":"local-models","mentions":["open-weights","quantisation"]}}
 {"id":"q48","who":"Engineer","q":"How is the kill switch connected to corrigibility?","expect":{"intent":"connect","path":["kill-switch","corrigibility"],"max_steps":1}}
+{"id":"q49","who":"Engineer","q":"What do I need before attention?","expect":{"intent":"before","focus":"attention","mentions":["qkv","softmax"],"says":"how similar their vectors are"}}
+{"id":"q50","who":"Year 12 pupil","q":"What do I need before gradient descent?","expect":{"intent":"before","focus":"gradient-descent","says":"direction in which the loss falls fastest"}}

@@ -48,7 +48,7 @@ A school topic:
  "curricula":[{"source":"src-nc-england","code":"…"}]}
 ```
 
-A link. It always says what kind it is, why it holds (required for school links), who wrote or accepted it, and how far it is trusted:
+A link. It always says what kind it is, why it holds, who wrote or accepted it, and how far it is trusted. The reason is one sentence a pupil can follow, and the validator refuses a link without one:
 
 ```json
 {"from":"ch-periodic-table","type":"same-idea","to":"tables","why":"A table with one row per element…","status":"draft","by":"seed"}
@@ -88,7 +88,7 @@ Ids never change once published: they are in URLs, in the API and in other peopl
 
 Every link in the first edition was drafted with AI assistance and is marked `"by": "seed"`. None has been checked yet. The site, the API and every answer say so.
 
-The November 2026 audit (`"by": "audit-2026-11"`, also AI-assisted and unchecked) connected ideas that led nowhere, removed prerequisites that only repeated another prerequisite on the same page, and added two current ideas: open-weight models and flow matching. Two rules it followed are worth keeping:
+The November 2026 audit (`"by": "audit-2026-11"`, also AI-assisted and unchecked) connected ideas that led nowhere, removed prerequisites that only repeated another prerequisite on the same page, and added two current ideas: open-weight models and flow matching. It also wrote the reason on every idea-to-idea link (1,478 of them), which until then only school links had. Those reasons are drafts too. Two rules it followed are worth keeping:
 
 - **A new prerequisite must be one you really need.** If a link would pull a niche idea into a main reading path (for example formal logic into *Run AI in production*), it becomes a typed link such as `uses` or `part-of` instead, which shows on the page but adds nothing to the path.
 - **Some repeated prerequisites stay on purpose.** "Predicting the next word builds on Prediction" is implied by other links, but it is the step that explains the idea, and the answer engine uses it as a shortcut. Remove a repeated link only when the page already lists the idea it repeats.

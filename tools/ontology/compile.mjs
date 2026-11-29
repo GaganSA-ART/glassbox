@@ -29,11 +29,15 @@ const edges = S.edges.filter(live);
 /* ---------- data/core.js: the genome, in the shape the site has always used ---------- */
 const genomeTypes = V.linkTypes.filter(t => t.family === 'genome');
 const LINKS = Object.fromEntries(genomeTypes.map(t => [t.legacy, {label: t.label, inverse: t.inverse, color: t.color}]));
-const gEdges = {};
-edges.filter(e => LT[e.type].family === 'genome').forEach(e => { ((gEdges[e.from] = gEdges[e.from] || {})[LT[e.type].legacy] = gEdges[e.from][LT[e.type].legacy] || []).push(e.to); });
+const gEdges = {}, gWhy = {};
+edges.filter(e => LT[e.type].family === 'genome').forEach(e => { const L = LT[e.type].legacy;
+  ((gEdges[e.from] = gEdges[e.from] || {})[L] = gEdges[e.from][L] || []).push(e.to);
+  /* Why each link holds, keyed by link and target: c.w.req.chain-rule = "…" */
+  if (e.why) ((gWhy[e.from] = gWhy[e.from] || {})[L] = gWhy[e.from][L] || {})[e.to] = e.why; });
 const concepts = S.ideas.map(n => {
   const c = {id: n.id, t: n.title, k: n.kind, s: n.sentence, st: n.turn, b: n.base, req: (gEdges[n.id] || {}).req || []};
   genomeTypes.forEach(t => { if (t.legacy !== 'req' && gEdges[n.id] && gEdges[n.id][t.legacy]) c[t.legacy] = gEdges[n.id][t.legacy]; });
+  if (gWhy[n.id]) c.w = gWhy[n.id];
   c.gate = V.gates.includes(n.id);
   if (n.question) c.q = n.question;
   return c;

@@ -1343,3 +1343,20 @@ body[data-view=dive] .bar{display:none}
 .conn .trailchip{margin-top:14px}
 .jmore .goals{flex-wrap:wrap;overflow:visible;margin:0;padding:8px 0 0}
 @media (max-width:560px){ .jmore .goals{flex-wrap:nowrap;overflow-x:auto;margin:0 -22px;padding:8px 22px 4px} }
+
+/* ---------- Why each link holds ---------- */
+.peek .pwhy{color:var(--tx);font-size:14px;margin:6px 0 8px;padding-left:10px;border-left:2px solid var(--pc,#9fd9ec)}
+.whys{margin:-14px 0 24px;max-width:620px}
+.whys summary{display:inline-flex;align-items:center;gap:7px;cursor:pointer;list-style:none;font-size:13.5px;color:var(--tx2);padding:4px 0;transition:color .2s}
+.whys summary::-webkit-details-marker{display:none}
+.whys summary::before{content:'';width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .25s var(--ease)}
+.whys[open] summary::before{transform:rotate(45deg)}
+.whys summary:hover{color:var(--tx)}
+.whys ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
+.whys li{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:4px 16px;padding-left:12px;border-left:2px solid var(--pc);animation:whyin .35s var(--ease) both}
+.whys li a{color:var(--tx);text-decoration:none;font-weight:600;font-size:14.5px}
+.whys li a:hover{text-decoration:underline}
+.whys li span{color:var(--tx2);font-size:14.5px;line-height:1.5}
+@keyframes whyin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (max-width:560px){ .whys li{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){ .whys li{animation:none} .whys summary::before{transition:none} }

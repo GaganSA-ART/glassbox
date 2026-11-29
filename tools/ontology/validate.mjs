@@ -68,7 +68,7 @@ S.edges.forEach(e => {
   if (!nodeType[e.to]) err(id, `unknown node ${e.to}`);
   if (nodeType[e.from] && !T.from.includes(nodeType[e.from])) err(id, `${e.type} cannot start at ${nodeType[e.from] === 'idea' ? 'an' : 'a'} ${nodeType[e.from]}`);
   if (nodeType[e.to] && !T.to.includes(nodeType[e.to])) err(id, `${e.type} cannot end at ${nodeType[e.to] === 'idea' ? 'an' : 'a'} ${nodeType[e.to]}`);
-  if (T.family === 'bridge' && !e.why) err(id, 'a school bridge must say why');
+  if (!T.derived && !e.why) err(id, T.family === 'bridge' ? 'a school bridge must say why' : 'a link must say why it holds, in one sentence a pupil can follow');
   if (!STATUSES.includes(e.status)) err(id, `unknown status ${e.status}`);
   if (!reviewers[e.by]) err(id, `unknown author ${e.by}: add them to ontology/reviewers.json`);
   (e.sources || []).forEach(s => { if (!sourceIds.has(s)) err(id, `unknown source ${s}`); });

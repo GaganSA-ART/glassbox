@@ -91,7 +91,10 @@ const ref = (id, txt) => {
   const c = C[id];
   return `<a class="ref${c.written ? '' : ' soon'}" href="#idea/${id}" data-ref="${id}" style="--rc:${colorOf(id)}">${esc(txt || lc(c.t))}</a>`;
 };
-const pill = id => `<a class="pill${isDone(id) ? ' done' : ''}" href="#idea/${id}" data-ref="${id}" style="--pc:${colorOf(id)}"><i></i>${esc(C[id].t)}</a>`;
+/* Often called as list.map(pill), which passes an index second, so only a string counts as a reason. */
+const pill = (id, why) => `<a class="pill${isDone(id) ? ' done' : ''}" href="#idea/${id}" data-ref="${id}"${typeof why === 'string' && why ? ` data-why="${esc(why)}"` : ''} style="--pc:${colorOf(id)}"><i></i>${esc(C[id].t)}</a>`;
+/* Why a link holds: whyOf('backprop', 'chain-rule') reads the reason on "backprop builds on chain rule". */
+const whyOf = (from, to, legacy = 'req') => (C[from] && C[from].w && C[from].w[legacy] && C[from].w[legacy][to]) || '';
 const md = src => MD.render(src, ref);
 const badge = id => { const b = C[id].b, B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}" title="${esc(B.name)}">${b === 'math' ? '∑' : b === 'comp' ? '⌘' : b}</span>`; };
 const pairsOf = id => [...(G.out[id].pair || []), ...(G.inc[id].pair || [])];
@@ -124,7 +127,7 @@ function showPeek(el){
   const id = el.dataset.ref, c = C[id]; if (!c) return;
   peekFor = el;
   peek.style.setProperty('--pc', colorOf(id));
-  peek.innerHTML = `<div class="k">TURN ${stageOf(id).n} · ${esc(baseOf(id).name.toUpperCase())} · IDEA ${G.step[id]}</div><b>${esc(c.t)}</b><p>${esc(c.s)}</p><a href="#idea/${id}">${c.written ? 'Open this idea →' : 'See where it fits →'}</a>`;
+  peek.innerHTML = `<div class="k">TURN ${stageOf(id).n} · ${esc(baseOf(id).name.toUpperCase())} · IDEA ${G.step[id]}</div><b>${esc(c.t)}</b>${el.dataset.why ? `<p class="pwhy">${esc(el.dataset.why)}</p>` : ''}<p>${esc(c.s)}</p><a href="#idea/${id}">${c.written ? 'Open this idea →' : 'See where it fits →'}</a>`;
   const r = el.getBoundingClientRect(), w = Math.min(340, innerWidth - 24);
   let x = Math.min(innerWidth - w - 12, Math.max(12, r.left + r.width / 2 - w / 2));
   peek.style.left = x + 'px';
@@ -1098,10 +1101,10 @@ function renderIdea(id, depthArg){
   const rs = homeStage(id), rail = stretch(rs), rst = O.stageById[rs];
   const req = G.req(id), opens = G.leadsTo(id);
   const typed = Object.keys(O.LINKS).filter(t => t !== 'req').flatMap(t => [
-    ...(G.out[id][t] || []).map(x => ({t, x, label: O.LINKS[t].label})),
-    ...(G.inc[id][t] || []).map(x => ({t, x, label: O.LINKS[t].inverse}))]);
+    ...(G.out[id][t] || []).map(x => ({t, x, label: O.LINKS[t].label, why: whyOf(id, x, t)})),
+    ...(G.inc[id][t] || []).map(x => ({t, x, label: O.LINKS[t].inverse, why: whyOf(x, id, t)}))]);
   const groups = {};
-  typed.forEach(e => { (groups[e.label] = groups[e.label] || []).push(e.x); });
+  typed.forEach(e => { const g = groups[e.label] = groups[e.label] || new Map(); if (!g.has(e.x)) g.set(e.x, e.why); });
   const nxt = G.nextOf(id), prv = G.prevOf(id);
 
   v.innerHTML = `<div class="cpage">
@@ -1114,7 +1117,8 @@ function renderIdea(id, depthArg){
       <div class="ctop"><a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a><span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${G.backbone(id) ? ', just in time' : ''}</span><span class="dot"></span><span>Idea ${G.step[id]} of ${G.ids.length}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
       <h1 class="ctitle">${esc(c.t)}</h1>
       ${c.q ? `<p class="chook">${esc(c.q)}</p>` : `<p class="chook">${esc(baseOf(id).q)}</p>`}
-      ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(pill).join('')}</div>` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
+      ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(r => pill(r, whyOf(id, r))).join('')}</div>
+        ${req.some(r => whyOf(id, r)) ? `<details class="whys"><summary>Why ${req.length === 1 ? 'this comes' : 'these come'} first</summary><ul>${req.filter(r => whyOf(id, r)).map(r => `<li style="--pc:${colorOf(r)}"><a href="#idea/${r}" data-ref="${r}">${esc(C[r].t)}</a><span>${esc(whyOf(id, r))}</span></li>`).join('')}</ul></details>` : ''}` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
       ${G.backbone(id) && G.firstUse[id] ? `<div class="crests" style="margin-top:-18px"><span>You need it for</span>${pill(G.firstUse[id])}</div>` : ''}
       <a class="divein sm" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Dive in</b>See where it sits in the whole map</span><span class="ar">→</span></a>
       ${c.written ? lensHTML(depth) : ''}
@@ -1122,8 +1126,8 @@ function renderIdea(id, depthArg){
       ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
       ${c.written ? `<div class="cards2"><div class="note"><div class="k">In one sentence</div><p>${MD.inline(c.say, ref)}</p></div>${c.mixup ? `<div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div>` : ''}</div>` : ''}
       <section class="conn"><h3>Where it sits</h3>
-        ${opens.length ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(pill).join('')}</div></div>` : ''}
-        ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...new Set(xs)].map(pill).join('')}</div></div>`).join('')}
+        ${opens.length ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(x => pill(x, whyOf(x, id))).join('')}</div></div>` : ''}
+        ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...xs].map(([x, w]) => pill(x, w)).join('')}</div></div>`).join('')}
         ${trailChips(id)}
       </section>
       ${(O.READING && O.READING.byIdea[id]) ? `<section class="conn further"><h3>Go further</h3><div class="books">${O.READING.byIdea[id].map(r => { const B = O.READING.BOOKS[r.book];
@@ -1378,7 +1382,7 @@ function diveBeats(id, topic){
     cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few), ...over.slice(0, few)], 2.3); if (!topic) m.ripple(id, near); }});
   if (anc.length) B.push({k: 'roots', label: 'What it stands on',
     say: `It stands on ${anc.length} idea${anc.length === 1 ? '' : 's'}, ${G.level[id]} layer${G.level[id] === 1 ? '' : 's'} deep.`,
-    sub: `Right beneath it: ${diveList(under)}. At the very bottom: ${diveList(roots, 2)}.`,
+    sub: `Right beneath it: ${diveList(under)}. ${whyOf(id, under[0]) || ''} At the very bottom: ${diveList(roots, 2)}.`.replace(/\s+/g, ' '),
     chips: under.map(x => diveChip(x, 'Down to')).join(''),
     cam: m => { m.clear(); m.setPath([id, ...anc], id); m.focusOn(id, [id, ...under, ...roots.slice(0, 3)]); m.frame([id, ...anc], 1.15); }});
   if (desc.length) B.push({k: 'opens', label: 'What it opens',

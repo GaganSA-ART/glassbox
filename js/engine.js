@@ -303,6 +303,8 @@ function create(graph){
     const direct = needs(id).sort((x, y) => importance(y) - importance(x));
     if (!direct.length){ a.say('head', `${ref(id)} is a starting point: it does not build on anything else in glassbox.`); return a; }
     a.say('head', `To understand ${ref(id)}, first know ${list(direct)}.`, direct.map(r => needEdge(id, r)));
+    /* Say why each one comes first, when the link gives its reason. */
+    direct.slice(0, 4).forEach(r => { const e = E.get(needEdge(id, r)); if (e && e.why) a.say('step', `${ref(r)}. ${e.why}`, [e.id], {type: 'needs', node: r}); });
     const second = [...new Set(direct.flatMap(needs))].filter(x => !direct.includes(x) && x !== id).sort((x, y) => importance(y) - importance(x)).slice(0, 5);
     if (second.length) a.say('needs', `Those rest on ${list(second)}.`, second.map(s => { const via = direct.find(d => needs(d).includes(s)); return needEdge(via, s); }));
     const all = [...ancestors(id)];
@@ -447,7 +449,7 @@ function fromSite(O){
   const nodes = [], edges = [];
   O.concepts.forEach(c => {
     nodes.push({id: c.id, type: 'idea', title: c.t, aka: (M.ideaAka || {})[c.id], kind: c.k, sentence: c.s, base: c.b, turn: c.st, gate: c.gate, written: !!c.written});
-    Object.keys(O.LINKS).forEach(legacy => (c[legacy] || []).forEach(t => { const type = byLegacy['g:' + legacy]; if (type) edges.push({from: c.id, type, to: t, status: status(c.id, type, t)}); }));
+    Object.keys(O.LINKS).forEach(legacy => (c[legacy] || []).forEach(t => { const type = byLegacy['g:' + legacy], why = c.w && c.w[legacy] && c.w[legacy][t]; if (type) edges.push({from: c.id, type, to: t, ...(why ? {why} : {}), status: status(c.id, type, t)}); }));
   });
   if (W){
     W.concepts.forEach(c => {
