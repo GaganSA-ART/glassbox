@@ -24,10 +24,11 @@
   <a class="brand" href="#"><i aria-hidden="true"></i><span>glassbox</span></a>
   <button class="sbtn" data-find="" aria-label="Find an idea or a school topic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Find</span></button>
   <nav class="nav" aria-label="Main">
+    <a href="#dive" data-v="dive" class="navdive">Dive</a>
     <a href="#atlas" data-v="atlas">Atlas</a>
     <a href="#journey" data-v="journey">Journey</a>
-    <a href="#genome" data-v="genome">Genome</a>
-    <a href="#dna" data-v="dna">Your DNA</a>
+    <a href="#genome" data-v="genome" class="navgen">Genome</a>
+    <a href="#dna" data-v="dna"><span class="navlg">Your </span>DNA</a>
   </nav>
   <button class="acct" id="acct" hidden aria-haspopup="dialog"></button>
 </header>
@@ -45,6 +46,7 @@
   <div class="view" id="v-genome"></div>
   <div class="view" id="v-map"></div>
   <div class="view" id="v-check"></div>
+  <div class="view" id="v-dive"></div>
 </main>
 <noscript><p style="padding:100px 24px;max-width:600px;margin:auto">glassbox needs JavaScript to draw the map and switch between depths. The writing itself lives in the content folder of the source code.</p></noscript>
 <script src="vendor/katex/katex.min.js" defer></script>

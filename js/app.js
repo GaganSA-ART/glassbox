@@ -38,17 +38,20 @@ const homeStage = id => C[id].st;
 const stretch = st => G.journey.filter(id => homeStage(id) === st);
 
 /* ---------- Shell ---------- */
-const views = {home: $('#v-home'), journey: $('#v-journey'), turn: $('#v-turn'), trail: $('#v-trail'), dna: $('#v-dna'), fit: $('#v-fit'), atlas: $('#v-atlas'), ask: $('#v-ask'), open: $('#v-open'), idea: $('#v-idea'), genome: $('#v-genome'), map: $('#v-map'), check: $('#v-check')};
+const views = {home: $('#v-home'), journey: $('#v-journey'), turn: $('#v-turn'), trail: $('#v-trail'), dna: $('#v-dna'), fit: $('#v-fit'), atlas: $('#v-atlas'), ask: $('#v-ask'), open: $('#v-open'), idea: $('#v-idea'), genome: $('#v-genome'), map: $('#v-map'), check: $('#v-check'), dive: $('#v-dive')};
 const TR = O.TRAILS || {list: [], byId: {}, onTrail: {}};
 const bar = $('.bar');
 addEventListener('scroll', () => { bar.classList.toggle('solid', scrollY > 8); const lens = $('.lens'); if (lens) lens.classList.toggle('stuck', lens.getBoundingClientRect().top <= 57); }, {passive: true});
 
 function route(){
   const raw = location.hash.replace(/^#\/?/, '');
+  if (!/^dive(\/|$)/.test(raw)){ diveHush(); dive.back = location.hash || '#'; }
   if (/^ask(\/|$)/.test(raw)){ hidePeek(); const q = raw.slice(4); return show('ask', () => renderAsk(q ? decodeURIComponent(q) : '')); }
   const h = decodeURIComponent(raw);
   const [name, a, b] = h.split('/');
   hidePeek();
+  if (name === 'dive') return show('dive', () => renderDive(a || null));
+
   if (name === 'idea' && C[a]) return show('idea', () => renderIdea(a, b ? +b : null));
   if (name === 'journey') return show('journey', () => renderJourney(a));
   if (name === 'turn' && O.stageById[a]) return show('turn', () => renderTurn(a));
@@ -260,6 +263,7 @@ function renderHome(){
       <p class="lead">Ask how something you already know connects to artificial intelligence. glassbox finds the route and shows its working.</p>
       ${askBox('', false)}
       <div class="askex" aria-label="Questions to try">${HOME_ASK.map(q => `<a href="#ask/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
+      <a class="divein dvhero" href="#dive"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Or dive into the map</b>Fly into anything you know and see how deep it goes</span><span class="ar">→</span></a>
     </div>
     <div class="route" aria-roledescription="carousel" aria-label="Five routes from school into AI">
       <div class="eyebrow live"><i></i>Worked out live from the graph</div>
@@ -614,8 +618,11 @@ function openFinder(prefill = ''){
       res = findAll(inp.value);
       const qv = inp.value.trim(), question = /\?$/.test(qv) || qv.split(/\s+/).length >= 3 || /^(what|where|how|why|is|are|does|do|which|who|can)\b/i.test(qv);
       if (qv) res[question ? 'unshift' : 'push']({kind: 'ask', q: qv});
+      const firstDive = res.find(r => (r.kind === 'w' || r.kind === 'g' || (!r.kind && C[r.id])) && diveResolve(r.id));
+      if (qv && firstDive && !question) res.splice(Math.min(res.length, 1), 0, {kind: 'dive', id: firstDive.id});
       ul.innerHTML = res.length ? res.map((r, i) => {
         let title, sub, col;
+        if (r.kind === 'dive') return `<li role="option" aria-selected="${i === sel}" class="askrow${i === sel ? ' on' : ''}" data-i="${i}"><span class="pdot ask"></span><span class="pt"><b>Dive into “${esc(nodeTitle(r.id))}”</b><small>Fly in on the 3D map: what it stands on, what it opens, every depth</small></span><span class="pk">↵</span></li>`;
         if (r.kind === 'ask') return `<li role="option" aria-selected="${i === sel}" class="askrow${i === sel ? ' on' : ''}" data-i="${i}"><span class="pdot ask"></span><span class="pt"><b>Ask: “${esc(r.q)}”</b><small>An answer from the graph, with the route lit on the Atlas</small></span><span class="pk">↵</span></li>`;
         if (r.kind === 'w'){ const c = WL.byId[r.id], sj = WL.subjectById[c.s]; title = c.t; col = WL.FIELDS[sj.field].color; sub = `${sj.name} · ${yearsOf(c)}${r.term && norm(r.term) !== norm(c.t) ? ` · “${esc(r.term)}”` : ''}`; }
         else if (r.kind === 's'){ const sj = WL.subjectById[r.id]; title = sj.name; col = WL.FIELDS[sj.field].color; sub = `School subject · ${WL.concepts.filter(c => c.s === sj.id).length} topics`; }
@@ -624,7 +631,7 @@ function openFinder(prefill = ''){
         : inp.value.trim() ? `<li class="empty">Nothing yet for “${esc(inp.value)}”. Try a shorter word.</li>` : `<li class="sugg">${['vectors', 'periodic table', 'displacement', 'neurons', 'memory', 'binary', 'grammar', 'chess'].map(t => `<button data-t="${t}">${t}</button>`).join('')}</li>`;
       $$('.sugg button', ul).forEach(b => b.addEventListener('click', () => { inp.value = b.dataset.t; sel = 0; draw(); inp.focus(); }));
     };
-    const go = i => { const r = res[i]; if (!r) return; closeFinder(); location.hash = r.kind === 'ask' ? '#ask/' + encodeURIComponent(r.q) : '#atlas/' + atlasKey(r); };
+    const go = i => { const r = res[i]; if (!r) return; closeFinder(); location.hash = r.kind === 'ask' ? '#ask/' + encodeURIComponent(r.q) : r.kind === 'dive' ? '#dive/' + r.id : '#atlas/' + atlasKey(r); };
     inp.addEventListener('input', () => { sel = 0; draw(); });
     inp.addEventListener('keydown', e => {
       if (e.key === 'ArrowDown'){ sel = Math.min(res.length - 1, sel + 1); draw(); e.preventDefault(); }
@@ -878,7 +885,7 @@ function worldLens(box, wid){
     ${chains.length ? `<section class="lsec climb"><div class="eyebrow">Where it leads</div><h3>From ${esc(lc(c.t))} to the AI you know.</h3>
       <div class="ctabs" role="tablist">${chains.map((x, i) => `<button role="tab" class="${i ? '' : 'on'}" data-i="${i}">${esc(x.l.name)}</button>`).join('')}</div>
       <div class="ladder" id="ladder"></div></section>` : ''}
-    <div class="cta lcta"><a class="btn p" href="#idea/${primary[0]}">Read “${esc(C[primary[0]].t)}” <span class="ar">→</span></a><button class="btn s" data-find="">Find another</button></div>
+    <div class="cta lcta"><a class="btn p" href="#dive/${c.id}">Dive in from here <span class="ar">→</span></a><a class="btn s" href="#idea/${primary[0]}">Read “${esc(C[primary[0]].t)}”</a><button class="btn s" data-find="">Find another</button></div>
   </div>`;
   const T = WL.TYPES[primary[1]];
   const from = {title: c.t, sub: `${sj.name} · ${yearsOf(c)}`, color: F.color, href: '#atlas/' + c.id, typeName: T.name, typeColor: T.color, why: primary[2]};
@@ -1097,6 +1104,7 @@ function renderIdea(id, depthArg){
       <div class="ctop"><a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a><span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${G.backbone(id) ? ', just in time' : ''}</span><span class="dot"></span><span>Idea ${G.step[id]} of ${G.ids.length}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
       <h1 class="ctitle">${esc(c.t)}</h1>
       ${c.q ? `<p class="chook">${esc(c.q)}</p>` : `<p class="chook">${esc(baseOf(id).q)}</p>`}
+      <a class="divein" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Dive in</b>See what it stands on, what it opens and where you met it</span><span class="ar">→</span></a>
       ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(pill).join('')}</div>` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
       ${G.backbone(id) && G.firstUse[id] ? `<div class="crests" style="margin-top:-18px"><span>You need it for</span>${pill(G.firstUse[id])}</div>` : ''}
       ${pairsOf(id).length ? `<div class="rung"><span class="rl">${O.BASES[C[id].b].strand === 'science' ? 'Made real by' : 'Makes real'}</span><span class="rbar" style="--a:${colorOf(id)};--b:${colorOf(pairsOf(id)[0])}"></span>${pairsOf(id).map(pill).join('')}</div>` : ''}
@@ -1248,7 +1256,7 @@ function renderMap(arg){
   getMap({onSelect: id => { location.hash = id ? '#helix/' + id : '#helix'; }}).then(m => {
     if (!m) return;
     if (!mapMounted || m.el.parentNode !== host){ m.mount(host); mapMounted = true; }
-    m.resize();
+    m.resize(); m.clear(); m.setOnSelect(id => { location.hash = id ? '#helix/' + id : '#helix'; });
     if (arg && C[arg]){ m.select(arg); openSheet(arg); } else { m.select(null); closeSheet(); }
   });
 }
@@ -1305,6 +1313,271 @@ function runCheck(){
   ask();
 }
 
+
+
+/* ---------- Dive: the whole ontology in motion, flying you into one idea ----------
+   A guided journey on the 3D helix. Each dive plays a few short beats: where the idea lives
+   among the eight turns, everything it stands on, everything it opens up, where you have met it
+   at school, and then the five depths to read it at. Tap any idea on the way to dive again.
+   Captions are always on; the voice is off until you turn it on. */
+const DIVE_START = {
+  kids: ['ma-fractions', 'ch-periodic-table', 'mu-notation', 'bi-eye', 'ph-entropy', 'ma-coordinates'],
+  deep: ['backprop', 'transformer', 'embedding', 'rlhf', 'attention', 'gradient-descent']
+};
+const dive = {map: null, id: null, topic: null, beats: [], i: 0, playing: true, trail: [], untick: null, speaking: false, built: false};
+const diveVoiceOn = () => !!S().voice;
+const diveResolve = key => {
+  if (!key) return null;
+  if (C[key]) return {id: key, topic: null};
+  const t = WL && WL.byId[key]; if (!t) return null;
+  const first = (t.b || []).filter(b => C[b[0]] && b[1] !== 'false').sort((a, b) => TYPE_ORDER.indexOf(a[1]) - TYPE_ORDER.indexOf(b[1]) || G.descendants(b[0]).size - G.descendants(a[0]).size)[0];
+  return first ? {id: first[0], topic: key} : null;
+};
+const joinWords = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
+/* The nearest school doorways: this idea's own, or else those of the closest idea beneath it. */
+function diveDoors(id){
+  const own = (WL && WL.toGenome[id]) || [];
+  if (own.length) return {via: null, doors: own};
+  const seen = new Set([id]), q = [...G.req(id)];
+  while (q.length){
+    const x = q.shift(); if (seen.has(x)) continue; seen.add(x);
+    const d = (WL && WL.toGenome[x]) || []; if (d.length) return {via: x, doors: d};
+    q.push(...G.req(x));
+  }
+  return {via: null, doors: []};
+}
+const diveList = (ids, n = 3) => joinWords(ids.slice(0, n).map(x => C[x].t));
+const diveChip = (id, dir) => `<button class="dvchip" data-dive="${id}" style="--c:${nodeColor(id)}"><i></i>${dir ? `<small>${dir}</small>` : ''}${esc(nodeTitle(id))}</button>`;
+
+function diveBeats(id, topic){
+  const c = C[id], st = stageOf(id), base = baseOf(id), few = innerWidth < 640 ? 1 : 3;
+  const anc = [...G.ancestors(id)], desc = [...G.descendants(id)];
+  const reach = new Set([id, ...desc]);
+  const lms = SCH.LANDMARKS.filter(l => reach.has(l.id) || l.spine.some(x => reach.has(x)));
+  const roots = anc.filter(x => !G.req(x).length);
+  const under = G.req(id), over = G.leadsTo(id);
+  const near = new Map([[id, 0]]); under.forEach(x => near.set(x, 1)); over.forEach(x => near.set(x, 1));
+  under.forEach(x => G.req(x).forEach(y => near.has(y) || near.set(y, 2))); over.forEach(x => G.leadsTo(x).forEach(y => near.has(y) || near.set(y, 2)));
+  const B = [];
+  if (topic){
+    const t = WL.byId[topic], sj = WL.subjectById[t.s], link = (t.b || []).find(b => b[0] === id) || [id, 'same', ''];
+    B.push({k: 'door', label: 'Where you start', say: `You already know ${lc(t.t)}, from ${sj.name}.`,
+      sub: link[2] || `It leads straight into ${c.t}.`, topic, cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few - 1), ...over.slice(0, few - 1)], 2.3); m.ripple(id, near); }});
+  }
+  B.push({k: 'arrive', label: 'Where it lives', say: c.s,
+    sub: `It lives in turn ${st.n} of 8, ${st.title}, on the ${base.name} strand, which asks: ${base.q}`,
+    cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few), ...over.slice(0, few)], 2.3); if (!topic) m.ripple(id, near); }});
+  if (anc.length) B.push({k: 'roots', label: 'What it stands on',
+    say: `It stands on ${anc.length} idea${anc.length === 1 ? '' : 's'}, ${G.level[id]} layer${G.level[id] === 1 ? '' : 's'} deep.`,
+    sub: `Right beneath it: ${diveList(under)}. At the very bottom: ${diveList(roots, 2)}.`,
+    chips: under.map(x => diveChip(x, 'Down to')).join(''),
+    cam: m => { m.clear(); m.setPath([id, ...anc], id); m.focusOn(id, [id, ...under, ...roots.slice(0, 3)]); m.frame([id, ...anc], 1.15); }});
+  if (desc.length) B.push({k: 'opens', label: 'What it opens',
+    say: `${desc.length} idea${desc.length === 1 ? '' : 's'} above it depend on it.`,
+    sub: lms.length ? `It is part of how we got ${joinWords(lms.slice(0, 3).map(l => l.name.replace(/^[A-Z](?![A-Z])/, ch => ch.toLowerCase())))}${lms.length > 3 ? `, and ${lms.length - 3} more` : ''}.` : `Next up: ${diveList(over)}.`,
+    chips: [...over.slice(0, few + 1).map(x => diveChip(x, 'Up to')), ...lms.slice(0, few).map(l => diveChip(l.id, l.name))].join(''),
+    cam: m => { m.clear(); m.setPath([id, ...desc], id); m.focusOn(id, [id, ...over.slice(0, 3), ...lms.map(l => l.id)]); m.frame([id, ...desc], 1.1); }});
+  const D = diveDoors(id);
+  if (D.doors.length && !topic){
+    const d0 = D.doors[0], t0 = WL.byId[d0.w], sj0 = WL.subjectById[t0.s];
+    B.push({k: 'met', label: 'Where you have met it',
+      say: D.via ? `You met the start of it at school: ${t0.t}, in ${sj0.name}.` : `You have met this before: ${t0.t}, in ${sj0.name}.`,
+      sub: D.via ? `${t0.t} leads to ${C[D.via].t}, which ${c.t} is built on. ${d0.why || ''}` : (d0.why || ''),
+      doors: D.doors.slice(0, 3).map(d => d.w), anchor: D.via || id,
+      cam: m => { m.clear(); if (D.via){ const up = shortestUp(D.via, id) || [D.via, id]; m.setPath(up, id); m.focusOn(id, up); m.frame(up, 1.5); } else { m.select(id); m.focusOn(id, [id], 2.3); } }});
+  }
+  B.push({k: 'deep', label: 'Go deeper', deep: true, say: `Read ${c.t} at the depth that suits you.`, sub: '',
+    cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few), ...over.slice(0, few)], 2.1); }});
+  return B;
+}
+
+function diveVoice(text, done){
+  const sy = window.speechSynthesis;
+  if (!sy || !diveVoiceOn()){ return false; }
+  sy.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/\s+/g, ' '));
+  const vs = sy.getVoices(), pick = vs.find(v => /en-GB/i.test(v.lang) && /Google|Daniel|Serena|Kate|Arthur|Martha/i.test(v.name)) || vs.find(v => /en-GB/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang));
+  if (pick) u.voice = pick; u.rate = 1.02; u.pitch = 1;
+  let finished = false;
+  const end = () => { if (finished) return; finished = true; clearTimeout(guard); dive.speaking = false; done && done(); };
+  /* Some devices never report the end of speech, so a timer finishes the beat anyway. */
+  const guard = setTimeout(end, 2500 + text.split(/\s+/).length * 450);
+  u.onend = end; u.onerror = end;
+  dive.speaking = true; sy.speak(u); return true;
+}
+const diveHush = () => { try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) {} dive.speaking = false; };
+
+function diveShell(v){
+  v.innerHTML = `<div class="dive">
+    <div class="dvstage" id="dvStage"></div>
+    <svg class="dvhud" id="dvHud" aria-hidden="true"></svg>
+    <div class="dvdoors" id="dvDoors"></div>
+    <header class="dvtop">
+      <button class="dvx" data-dvclose aria-label="Leave the dive">${'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>'}</button>
+      <nav class="dvtrail" id="dvTrail" aria-label="Your dive so far"></nav>
+      <div class="dvtools">
+        <button class="dvbtn" data-dvsearch aria-label="Dive into something else"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+        <button class="dvbtn" data-dvvoice aria-pressed="false" aria-label="Read the captions aloud"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/></svg></button>
+      </div>
+    </header>
+    <section class="dvcap" id="dvCap" aria-live="polite"></section>
+    <section class="dvpick" id="dvPick" hidden></section>
+  </div>`;
+  v.addEventListener('click', e => {
+    const d = e.target.closest('[data-dive]'); if (d){ e.preventDefault(); location.hash = '#dive/' + d.dataset.dive; return; }
+    if (e.target.closest('[data-dvclose]')){ diveHush(); location.hash = dive.back || '#'; return; }
+    if (e.target.closest('[data-dvsearch]')){ location.hash = '#dive'; return; }
+    if (e.target.closest('[data-dvvoice]')){ S().voice = !S().voice; store.save(); diveVoiceBtn(); if (S().voice) diveSay(); else diveHush(); return; }
+    if (e.target.closest('[data-dvnext]')){ diveGo(dive.i + 1, true); return; }
+    if (e.target.closest('[data-dvprev]')){ diveGo(dive.i - 1, true); return; }
+    if (e.target.closest('[data-dvplay]')){ dive.playing = !dive.playing; diveCaption(); if (dive.playing) diveGo(dive.i + 1); return; }
+    const dot = e.target.closest('[data-dvbeat]'); if (dot){ diveGo(+dot.dataset.dvbeat, true); return; }
+    const dp = e.target.closest('[data-dvdepth]'); if (dp){ S().depth = +dp.dataset.dvdepth; store.save(); diveDepth(); return; }
+  });
+  v.addEventListener('animationend', e => { if (e.animationName === 'rprog' && document.body.dataset.view === 'dive' && dive.playing && !dive.speaking) diveGo(dive.i + 1); });
+  $('#dvStage', v).addEventListener('pointerdown', () => { if (dive.playing && dive.beats[dive.i] && !dive.beats[dive.i].deep){ dive.playing = false; diveCaption(); } });
+  dive.built = true;
+}
+const diveVoiceBtn = () => { const b = $('[data-dvvoice]'); if (b){ b.setAttribute('aria-pressed', String(diveVoiceOn())); b.classList.toggle('on', diveVoiceOn()); b.hidden = !window.speechSynthesis; } };
+
+function renderDive(key){
+  const v = views.dive;
+  if (!dive.built) diveShell(v);
+  diveVoiceBtn();
+  const target = diveResolve(key);
+  const stage = $('#dvStage', v);
+  if (!webgl) stage.innerHTML = '<div class="dvnogl"></div>';
+  const ready = webgl ? getMap({onSelect: () => {}}) : Promise.resolve(null);
+  ready.then(m => {
+    dive.map = m;
+    if (m){
+      if (m.el.parentNode !== stage){ m.mount(stage); mapMounted = false; }
+      m.resize(); m.setOnSelect(id => { if (id) location.hash = '#dive/' + id; });
+      if (dive.untick) dive.untick();
+      dive.untick = m.onTick(diveHud);
+    }
+    if (!target){ diveHush(); dive.id = null; dive.beats = []; $('#dvCap').innerHTML = ''; $('#dvDoors').innerHTML = ''; $('#dvHud').innerHTML = '';
+      if (m){ m.clear(); m.home(); m.spin(true); } return divePicker(); }
+    $('#dvPick').hidden = true; $('.dive').classList.remove('picking');
+    const fresh = dive.id !== target.id || dive.topic !== target.topic;
+    if (fresh){
+      dive.id = target.id; dive.topic = target.topic; dive.beats = diveBeats(target.id, target.topic); dive.playing = true;
+      const tkey = target.topic || target.id; dive.trail = dive.trail.filter(x => x !== tkey); dive.trail.push(tkey); dive.trail = dive.trail.slice(-6);
+      document.title = `Dive: ${nodeTitle(tkey)} · glassbox`;
+      diveTrail();
+      /* The first dive of a visit opens on the whole map turning, then flies in. */
+      if (m && !dive.flown){ dive.flown = true; m.clear(); m.home(); m.spin(true);
+        diveIntro(() => diveGo(0)); }
+      else diveGo(0);
+    }
+  });
+}
+function diveIntro(then){
+  const want = dive.id;
+  $('#dvCap').innerHTML = `<div class="dvcapin intro"><div class="dvk">The whole of AI</div><p class="dvsay">${words(`${G.ids.length} ideas, in eight turns. Let's find ${C[dive.id].t}.`)}</p></div>`;
+  setTimeout(() => { if (document.body.dataset.view === 'dive' && dive.id === want) then(); }, reduce() ? 300 : 2600);
+}
+const words = t => esc(t).split(/(\s+)/).map((w, i) => /\s/.test(w) ? w : `<span style="--w:${i}">${w}</span>`).join('');
+
+function diveGo(i, byHand){
+  if (!dive.beats.length) return;
+  dive.i = Math.max(0, Math.min(dive.beats.length - 1, i));
+  if (byHand && dive.beats[dive.i].deep) dive.playing = false;
+  const b = dive.beats[dive.i];
+  if (dive.map) b.cam(dive.map);
+  diveCaption(); diveDoorsPaint(); diveSay();
+}
+function diveSay(){
+  const b = dive.beats[dive.i]; if (!b) return;
+  diveVoice(`${b.say} ${b.sub || ''}`, () => { if (dive.playing && !b.deep && document.body.dataset.view === 'dive') setTimeout(() => diveGo(dive.i + 1), 700); });
+}
+function diveCaption(){
+  const b = dive.beats[dive.i], cap = $('#dvCap'); if (!b || !cap) return;
+  const n = dive.beats.length, dur = Math.max(6, (b.say + ' ' + (b.sub || '')).split(/\s+/).length * 0.34);
+  const st = stageOf(dive.id);
+  cap.innerHTML = `<div class="dvcapin${b.deep ? ' deep' : ''}" style="--tc:${st.color}">
+    <div class="dvk"><span>${String(dive.i + 1).padStart(2, '0')}</span>${esc(b.label)}<em>Turn ${st.n} · ${esc(baseOf(dive.id).name)}</em></div>
+    <p class="dvsay">${words(b.say)}</p>
+    ${b.sub ? `<p class="dvsub">${words(b.sub)}</p>` : ''}
+    ${b.chips ? `<div class="dvchips">${b.chips}</div>` : ''}
+    ${b.deep ? '<div class="dvdeep" id="dvDeep"></div>' : ''}
+    <div class="dvctl">
+      <button class="dvbtn sm" data-dvprev aria-label="Back" ${dive.i ? '' : 'disabled'}><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div class="dvdots">${dive.beats.map((x, k) => `<button data-dvbeat="${k}" class="${k === dive.i ? 'on' : k < dive.i ? 'past' : ''}" aria-label="${esc(x.label)}"><i style="${k === dive.i && dive.playing && !x.deep ? `animation-duration:${dur.toFixed(1)}s` : 'animation:none'}"></i></button>`).join('')}</div>
+      ${b.deep ? '' : `<button class="dvbtn sm" data-dvplay aria-label="${dive.playing ? 'Pause' : 'Play'}">${dive.playing ? '<svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg>' : '<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg>'}</button>`}
+      <button class="dvbtn sm" data-dvnext aria-label="Next" ${dive.i < n - 1 ? '' : 'disabled'}><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div></div>`;
+  if (b.deep) diveDepth();
+  $('.dive').classList.toggle('deepopen', !!b.deep);
+}
+function diveDepth(){
+  const box = $('#dvDeep'); if (!box) return;
+  const id = dive.id, c = C[id], n = Math.min(5, Math.max(1, S().depth || 1)), D = O.DEPTHS[n - 1];
+  const body = c.written && c.d && c.d[n] ? md(c.d[n].body) : `<p>${esc(c.s)}</p><p class="soon">This depth is still being written. Every idea gets all five, and ${G.ids.filter(x => C[x].written).length} already have them.</p>`;
+  const under = G.req(id), over = G.leadsTo(id);
+  box.innerHTML = `<div class="dvdial" role="tablist" aria-label="Depth">${O.DEPTHS.map(d => `<button role="tab" data-dvdepth="${d.n}" aria-selected="${d.n === n}" class="${d.n === n ? 'on' : ''}"><b>${d.n}</b><span>${esc(d.name)}</span></button>`).join('')}</div>
+    <div class="dvwho">${esc(D.who)}</div>
+    <div class="dvread">${body}</div>
+    <a class="dvfull" href="#idea/${id}/${n}">Open the full page, with checks <span class="ar">→</span></a>
+    <div class="dvnext">${under.length ? `<div><small>Dive down</small>${under.slice(0, 4).map(x => diveChip(x)).join('')}</div>` : ''}${over.length ? `<div><small>Dive up</small>${over.slice(0, 4).map(x => diveChip(x)).join('')}</div>` : ''}</div>`;
+  const rd = $('.dvread', box); if (rd) rd.scrollTop = 0;
+}
+function diveTrail(){
+  const t = $('#dvTrail'); if (!t) return;
+  t.innerHTML = dive.trail.map((k, i) => `${i ? '<i aria-hidden="true">›</i>' : ''}<button data-dive="${k}" class="${i === dive.trail.length - 1 ? 'on' : ''}" style="--c:${nodeColor(k)}">${esc(nodeTitle(k))}</button>`).join('');
+  t.scrollLeft = t.scrollWidth;
+}
+function diveDoorsPaint(){
+  const el = $('#dvDoors'), b = dive.beats[dive.i]; if (!el) return;
+  const list = b.k === 'door' ? [dive.topic] : b.k === 'met' ? b.doors : [];
+  el.innerHTML = list.map((w, k) => { const t = WL.byId[w], sj = WL.subjectById[t.s], col = WL.FIELDS[sj.field].color;
+    return `<a class="dvdoor" href="#dive/${w}" style="--c:${col};--k:${k}"><i></i><b>${esc(t.t)}</b><small>${esc(sj.name)} · ${yearsOf(t)}</small></a>`; }).join('');
+  el.dataset.anchor = b.anchor || dive.id;
+}
+/* The HUD: rings that lock on to the idea and follow it as the helix moves, and the threads
+   from each school doorway to it. Drawn every frame from the idea's position on screen. */
+function diveHud(now){
+  const svg = $('#dvHud'); if (!svg || document.body.dataset.view !== 'dive' || !dive.map || !dive.id){ if (svg) svg.innerHTML = ''; return; }
+  const p = dive.map.screenOf(dive.id); if (!p || !p.on){ svg.innerHTML = ''; return; }
+  const r = Math.max(30, Math.min(90, p.px * 2.4)), a = reduce() ? 0 : now / 60 % 360, col = stageOf(dive.id).color;
+  const st = stageOf(dive.id), bc = baseOf(dive.id);
+  let out = `<g transform="translate(${p.x.toFixed(1)},${p.y.toFixed(1)})" style="--c:${col}">
+    <circle class="r1" r="${r}"/><circle class="r2" r="${(r * 1.32).toFixed(1)}" transform="rotate(${a})"/>
+    <circle class="r3" r="${(r * 1.62).toFixed(1)}" transform="rotate(${-a * 0.6})"/>
+    <path class="tk" d="M${-r * 1.9} 0h${r * 0.22}M${r * 1.68} 0h${r * 0.22}M0 ${-r * 1.9}v${r * 0.22}M0 ${r * 1.68}v${r * 0.22}"/>
+    <text class="tag" x="${(r * 1.75).toFixed(1)}" y="${(-r * 1.2).toFixed(1)}">T${String(st.n).padStart(2, '0')} · ${esc(bc.short || bc.name).toUpperCase()}</text></g>`;
+  const doors = $$('#dvDoors .dvdoor');
+  if (doors.length){
+    const anchor = dive.map.screenOf($('#dvDoors').dataset.anchor) || p, host = svg.getBoundingClientRect();
+    doors.forEach(d => { const q = d.getBoundingClientRect(), x = q.right - host.left, y = q.top + q.height / 2 - host.top;
+      out += `<path class="th" d="M${x.toFixed(1)} ${y.toFixed(1)} C ${((x + anchor.x) / 2).toFixed(1)} ${y.toFixed(1)}, ${((x + anchor.x) / 2).toFixed(1)} ${anchor.y.toFixed(1)}, ${anchor.x.toFixed(1)} ${anchor.y.toFixed(1)}" style="stroke:${getComputedStyle(d).getPropertyValue('--c')}"/>`; });
+  }
+  svg.innerHTML = out;
+}
+function divePicker(){
+  const pk = $('#dvPick'); pk.hidden = false; document.title = 'Dive · glassbox'; $('.dive').classList.add('picking');
+  const card = k => { if (C[k]){ const st = stageOf(k); return `<button class="dvpc" data-dive="${k}" style="--c:${colorOf(k)}"><i></i><span><b>${esc(C[k].t)}</b><small>Turn ${st.n} · ${esc(baseOf(k).name)}</small></span></button>`; }
+    const t = WL.byId[k], sj = WL.subjectById[t.s]; return `<button class="dvpc" data-dive="${k}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span><b>${esc(t.t)}</b><small>${esc(sj.name)} · ${yearsOf(t)}</small></span></button>`; };
+  pk.innerHTML = `<div class="dvpickin">
+    <div class="eyebrow">Dive</div>
+    <h1>Dive into anything you know.</h1>
+    <p>Pick something from school, or an idea from AI. The map will fly you in, show you what it stands on, what it opens, and let you read it as deep as you like.</p>
+    <form class="dvsearch" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="Fractions, the eye, backprop, ChatGPT…" aria-label="Dive into"><ul id="dvRes" role="listbox"></ul></form>
+    <div class="dvrow"><small>Start from school</small><div>${DIVE_START.kids.filter(k => WL && WL.byId[k]).map(card).join('')}</div></div>
+    <div class="dvrow"><small>Go straight into the engine</small><div>${DIVE_START.deep.filter(k => C[k]).map(card).join('')}</div></div>
+  </div>`;
+  const f = $('form', pk), inp = f.q, ul = $('#dvRes', pk);
+  const hits = () => {
+    const q = inp.value.trim(); if (!q){ ul.innerHTML = ''; return []; }
+    let res = findAll(q).filter(r => r.kind !== 's').map(r => r.kind === 'w' ? r.id : r.id).filter(k => diveResolve(k));
+    if (!res.length){ const E = eng(); const sp = E && E.find ? E.find(q) : []; res = sp.map(x => x.id).filter(k => diveResolve(k)); }
+    ul.innerHTML = res.slice(0, 6).map(k => `<li>${card(k)}</li>`).join('') || `<li class="none">Nothing found for “${esc(q)}”. Try one word.</li>`;
+    return res;
+  };
+  inp.addEventListener('input', hits);
+  f.addEventListener('submit', e => { e.preventDefault(); const r = hits(); if (r[0]) location.hash = '#dive/' + r[0]; });
+  setTimeout(() => { if (!matchMedia('(hover: none)').matches) inp.focus(); }, 60);
+}
 
 /* ---------- Your account: sign in with Google or Apple, progress follows you ----------
    Progress always lives on this device first. Signing in only adds a copy on glassbox.page,
@@ -1384,7 +1657,7 @@ function acctSheet(view){
         ${acct.providers.code ? `${acct.providers.google || acct.providers.apple ? '<div class="or"><span>At school, or no account?</span></div>' : ''}
         <button class="ssob code" data-view="code">${ICON.key}<span>Use a save code</span></button>` : ''}
       </div>
-      <p class="fine">We keep your progress${acct.providers.google || acct.providers.apple ? ' and, if you use Google or Apple, your first name' : ''}. No email address, no tracking. You can delete it all at any time. <a href="/privacy">Privacy</a></p>
+      <p class="fine">We keep your progress${acct.providers.google ? ' and, if you use Google, your first name' : ''}. No email address, no tracking. You can delete it all at any time. <a href="/privacy">Privacy</a></p>
       <button class="btn s ghost" data-close>Not now</button>`,
     code: () => `<div class="sheetmark">${ICON.key}</div>
       <h2>Save codes</h2>

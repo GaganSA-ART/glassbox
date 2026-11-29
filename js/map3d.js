@@ -51,6 +51,7 @@ function glow(){
 }
 
 export function createMap({onSelect = () => {}, ambient = false} = {}){
+  let selectCb = onSelect; const tickCbs = new Set();
   const wrap = document.createElement('div'); wrap.className = 'map3d';
   const renderer = new THREE.WebGLRenderer({antialias: true, powerPreference: 'high-performance'});
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); renderer.setClearColor(BG, 1);
@@ -150,7 +151,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
         if (st.path) k *= st.path.has(e.s) && st.path.has(e.t) ? 2.4 : 0.12;
         if (st.done) k *= st.done.has(e.s) && st.done.has(e.t) ? 2 : 0.4;
         if (st.light) k *= known(e.s) && known(e.t) ? 1.6 : known(e.t) ? 0.9 : 0.08;
-        if (st.selected) k = (e.s === st.selected || e.t === st.selected) ? 1 : k * 0.1;
+        if (st.selected) k = (e.s === st.selected || e.t === st.selected) ? 1 : k * 0.03;
         set.c.set([c.r * k, c.g * k, c.b * k, c.r * k, c.g * k, c.b * k], i * 6);
       });
       set.l.geometry.attributes.color.needsUpdate = true;
@@ -163,10 +164,10 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
     const close = camera.position.distanceTo(controls.target) < 230;
     G.ids.forEach(id => {
       let show = close, strong = false;
-      if (st.selected){ show = id === st.selected || st.nb.has(id); strong = id === st.selected; }
-      else if (st.path) show = st.path.has(id) && (close || G.req(id).length === 0 || id === st.pathEnd);
+      if (st.selected && !st.tags){ show = id === st.selected || st.nb.has(id); strong = id === st.selected; }
       else if (st.tags) show = st.tags.has(id);
-      if (st.focus === id) strong = true;
+      else if (st.path) show = st.path.has(id) && (close || G.req(id).length === 0 || id === st.pathEnd);
+      if (st.focus === id || id === st.selected) strong = true;
       if (ambient) show = false;
       if (id === st.hovered){ show = true; strong = true; }
       nodes[id].label.visible = show; nodes[id].el.classList.toggle('on', strong);
@@ -175,10 +176,13 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
   }
   const refresh = () => { G.ids.forEach(look); edges(); labelsLook(); };
 
+  /* The fog sits just beyond whatever is being looked at, so a wide shot never fades to nothing. */
+  const FOG = {near: 420, far: 1100};
+  const fogFor = d => { scene.fog.near = Math.max(FOG.near, d * 0.55); scene.fog.far = Math.max(FOG.far, d * 1.9); };
   let fly = null;
   const flyTo = (t, p) => { if (reduce()){ controls.target.copy(t); camera.position.copy(p); return; } fly = {t0: performance.now(), from: {t: controls.target.clone(), p: camera.position.clone()}, to: {t, p}, ms: 950}; };
   function home(){
-    orient();
+    orient(); scene.fog.near = FOG.near; scene.fog.far = FOG.far;
     const asp = Math.max(0.3, (wrap.clientWidth || 1) / (wrap.clientHeight || 1)), half = TOP() / 2, t = Math.tan(20 * Math.PI / 180);
     const d = Math.max(260, Math.min(1100, wide() ? (half * 1.14) / (t * asp) : half / t * 0.62));
     const p = new THREE.Vector3(0, d * 0.16, d);
@@ -188,7 +192,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
     const asp = (wrap.clientWidth || 1) / (wrap.clientHeight || 1), dist = far * 170 / Math.min(1, asp * 1.4);
     const dir = camera.position.clone().sub(controls.target).normalize();
     // On tall screens the details sheet covers the lower half, so lift the idea into the upper half
-    const t = worldOf(id); if (asp < 0.8) t.y -= dist * 0.22;
+    const t = worldOf(id); if (asp < 0.8) t.y -= dist * 0.22; fogFor(dist);
     flyTo(t, t.clone().add(dir.multiplyScalar(dist)));
   }
 
@@ -208,7 +212,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
       if (id !== st.hovered){ const p = st.hovered; st.hovered = id; [p, id].forEach(x => x && look(x)); labelsLook(); renderer.domElement.style.cursor = id ? 'pointer' : 'grab'; }
     });
     renderer.domElement.addEventListener('pointerdown', ev => { down = {x: ev.clientX, y: ev.clientY}; pauseSpin(); });
-    renderer.domElement.addEventListener('pointerup', ev => { if (down && Math.hypot(ev.clientX - down.x, ev.clientY - down.y) < 6) onSelect(pick(ev)); });
+    renderer.domElement.addEventListener('pointerup', ev => { if (down && Math.hypot(ev.clientX - down.x, ev.clientY - down.y) < 6) selectCb(pick(ev)); });
   } else { controls.enabled = false; }
 
   let spinT = null;
@@ -248,6 +252,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
       if (t > R0.end){ st.ripple = null; refresh(); }
     }
     renderer.render(scene, camera); labels.render(scene, camera);
+    tickCbs.forEach(f => { try { f(now); } catch (e) {} });
   }
   let needHome = false;
   function resize(){
@@ -273,6 +278,26 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
     ripple(src, hops){ if (reduce() || !nodes[src]) return; const m = new Map([[src, 0]]); hops.forEach((h, id) => { if (nodes[id] && id !== src) m.set(id, h); });
       st.ripple = {t0: performance.now(), hops: m, end: Math.max(...m.values()) * 0.3 + 1}; },
     setPath(ids, end){ st.path = ids ? new Set(ids) : null; st.pathEnd = end; refresh(); },
+    /* For guided views (Dive) that direct the camera and draw their own overlay. */
+    setOnSelect(fn){ selectCb = fn || (() => {}); },
+    onTick(fn){ tickCbs.add(fn); return () => tickCbs.delete(fn); },
+    spin(on){ clearTimeout(spinT); spinning = !!on && !reduce(); },
+    clear(){ st.selected = null; st.nb = new Set(); st.path = null; st.focus = null; st.tags = null; st.light = null; st.done = null; refresh(); },
+    screenOf(id){
+      if (!nodes[id]) return null;
+      const p = worldOf(id), d = p.distanceTo(camera.position); p.project(camera);
+      return {x: (p.x + 1) / 2 * wrap.clientWidth, y: (1 - p.y) / 2 * wrap.clientHeight, on: p.z < 1 && Math.abs(p.x) < 1.2 && Math.abs(p.y) < 1.2, px: nodes[id].r * 2.2 * (wrap.clientHeight / 2) / (d * Math.tan(20 * Math.PI / 180))};
+    },
+    frame(ids, pad = 1.25){
+      const pts = ids.filter(id => nodes[id]).map(worldOf); if (!pts.length) return;
+      const c = pts.reduce((a, p) => a.add(p), new THREE.Vector3()).multiplyScalar(1 / pts.length);
+      const r = Math.max(40, ...pts.map(p => p.distanceTo(c)));
+      const asp = Math.max(0.45, (wrap.clientWidth || 1) / (wrap.clientHeight || 1));
+      const dist = Math.min(1500, r * pad / Math.sin(20 * Math.PI / 180) / Math.min(1, asp));
+      const dir = camera.position.clone().sub(controls.target).normalize();
+      spinning = false; clearTimeout(spinT);
+      fogFor(dist); flyTo(c, c.clone().add(dir.multiplyScalar(dist)));
+    },
     resize
   };
 }
