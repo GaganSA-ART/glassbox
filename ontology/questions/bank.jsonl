@@ -38,3 +38,11 @@
 {"id":"q34","who":"Teacher","q":"What is the link between the stock market and reinforcement learning?","expect":{"ok":true}}
 {"id":"q35","who":"Year 12 pupil","q":"What connects supply and demand to recommendation systems?","expect":{"intent":"connect","mentions":["recommenders"]}}
 {"id":"q36","who":"Engineer","q":"what is a gpu made of","expect":{"focus":"gpu"}}
+{"id":"q41","who":"Engineer","q":"What do I need before fine-tuning?","expect":{"intent":"before","focus":"fine-tuning","mentions":["transfer","pretraining"]}}
+{"id":"q42","who":"Engineer","q":"How is k-means connected to vector databases?","expect":{"intent":"connect","path":["k-means","vector-db"],"max_steps":3}}
+{"id":"q43","who":"Year 13 pupil","q":"What do Kalman filters lead to?","expect":{"intent":"after","focus":"kalman","mentions":["robotics"]}}
+{"id":"q44","who":"Engineer","q":"How is chain of thought connected to reason, then act?","expect":{"intent":"connect","path":["chain-of-thought","react"],"max_steps":2}}
+{"id":"q45","who":"Data scientist","q":"What do missing values lead to?","expect":{"intent":"after","focus":"missing-values","mentions":["data-quality"]}}
+{"id":"q46","who":"Engineer","q":"How is flow matching related to diffusion models?","expect":{"intent":"connect","path":["flow-matching","diffusion"],"max_steps":1}}
+{"id":"q47","who":"Engineer","q":"What do I need before running models locally?","expect":{"intent":"before","focus":"local-models","mentions":["open-weights","quantisation"]}}
+{"id":"q48","who":"Engineer","q":"How is the kill switch connected to corrigibility?","expect":{"intent":"connect","path":["kill-switch","corrigibility"],"max_steps":1}}

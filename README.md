@@ -2,7 +2,7 @@
 
 A free, open map of artificial intelligence, for someone starting from nothing.
 
-692 ideas, from *information* to *AI agents* and the systems that run them, each a node in one graph and each written at five depths:
+694 ideas, from *information* to *AI agents* and the systems that run them, each a node in one graph and each written at five depths:
 
 | Depth | Name | For |
 |---|---|---|
@@ -130,6 +130,8 @@ js/md.js          renderer for the writing format (KaTeX for maths)
 **The engine.** The ontology moved out of JavaScript into `ontology/`, with schemas, a validator, a compiler and a question bank; the compiled site data is identical to before. 692 ideas, 169 school topics, 1,737 typed links, all drafts until a teacher checks them.
 
 Fifteen ideas along the climb from a single neuron to ChatGPT are now written at all five depths, with two new toys (one neuron deciding, and predicting the next word): the artificial neuron, deep networks, backpropagation, the training loop, embeddings, tokens, next-token prediction, language models, attention, the transformer, pretraining, fine-tuning, instruction tuning, learning from human preferences and hallucination. Each reality check was checked against its source.
+
+**The November 2026 audit** added 126 prerequisite links that connect dead ends and the new ideas, 22 typed links, removed 109 prerequisites that repeated one already on the same page, and added open-weight models and flow matching. Ideas with nothing built on them fell from 297 to 190; the rest are mostly endpoints such as applications and frontier methods. Eight new questions in the bank guard the new links.
 
 Turn 1 is complete: all 50 ideas are written at five depths, each with a check question per depth and a reality check. All 692 ideas are placed, linked and paired, and are being written turn by turn. The first trail, *From memory to attention*, follows one thread in 15 stops from the memory hierarchy to agent memory.
 
