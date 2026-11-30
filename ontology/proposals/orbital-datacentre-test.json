@@ -1,0 +1,30 @@
+{
+  "name": "orbital-datacentre-test",
+  "by": "think-2026-12",
+  "status": "proposed",
+  "why": "Test from the delta brief: can glassbox answer 'why is cooling hard in space?' and 'what do I need to estimate the cost of a data centre?'. Run on 2026-11-30: the first got a misleading answer (Earth and space, astronomers using AI), the third a seven-step path through unrelated ideas, and 'how does heat leave a data centre?' got no answer about heat. The store has no idea for removing heat.",
+  "nodes": [
+    {"id": "cooling", "type": "idea", "title": "Getting heat out", "kind": "system", "turn": "t5", "base": "C",
+     "sentence": "Every watt a chip uses ends up as heat, and the heat has to be carried away or the chip slows down and fails.",
+     "today": "Large AI racks are now cooled with liquid pipes to the chips, because air alone cannot carry enough heat away.",
+     "ahead": "Heat, as much as electricity, is becoming the limit on how densely chips can be packed, and the reason some firms study data centres in orbit."}
+  ],
+  "edges": [
+    {"from": "datacentres", "type": "needs", "to": "cooling", "why": "A data centre turns almost all its electricity into heat and must remove it continuously."},
+    {"from": "cooling", "type": "needs", "to": "ph-power", "why": "The heat to remove equals the electrical power the chips draw."},
+    {"from": "cooling", "type": "needs", "to": "ph-entropy", "why": "Heat only flows from hot to cold, so chips must be kept hotter than whatever carries the heat away."},
+    {"from": "cooling", "type": "same-idea", "to": "ph-particles", "why": "Heat moves by conduction, convection or radiation, and which one works depends on what surrounds the chip."},
+    {"from": "cooling", "type": "works-like", "to": "ph-spectrum", "why": "In a vacuum, heat can only leave as radiation, which is infrared light; there is no air or water to carry it."},
+    {"from": "gpu", "type": "needs", "to": "cooling", "why": "A modern GPU draws hundreds of watts in a few square centimetres."},
+    {"from": "cooling", "type": "built-from", "to": "ph-space", "why": "The space case shows the limit: with nothing to touch, only radiating surface area gets rid of heat."},
+    {"from": "unit-economics", "type": "needs", "to": "energy", "why": "Electricity and cooling are a large part of the running cost of each answer."},
+    {"from": "datacentres", "type": "uses", "to": "back-of-envelope", "why": "Sizing a site starts with power in, heat out, and cost per kilowatt-hour, estimated roughly before any design."}
+  ],
+  "questions": [
+    {"q": "Why is cooling hard in space?", "expect": {"ok": true, "mentions": ["cooling", "ph-spectrum"]}},
+    {"q": "How does heat leave a data centre?", "expect": {"ok": true, "focus": "cooling"}},
+    {"q": "How is the electromagnetic spectrum connected to GPU clusters?", "expect": {"ok": true, "mentions": ["ph-spectrum", "clusters"]}},
+    {"q": "What do I need before estimating the cost of a data centre?", "expect": {"ok": true, "mentions": ["back-of-envelope", "energy", "cooling"]}}
+  ],
+  "also_found": "When the graph has no good answer the engine still replies with the nearest idea. For 'why is cooling hard in space?' it should say it does not know. Worth a separate fix: require the focus idea to match the question's key noun, or fall back to 'not covered yet'."
+}
