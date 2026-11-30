@@ -10,5 +10,11 @@
     "name": "November 2026 audit",
     "role": "seed",
     "note": "Added in a November 2026 audit of the first edition, with AI assistance: dead ends connected, repeated prerequisites removed, reasons written for every link, and the quantum turn added. Not yet reviewed by a teacher or subject expert."
+  },
+  {
+    "id": "think-2026-12",
+    "name": "December 2026 additions",
+    "role": "seed",
+    "note": "Added in December 2026 with AI assistance, from the orbital data centre test. Not yet reviewed by a teacher or subject expert."
   }
 ]

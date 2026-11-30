@@ -1601,3 +1601,5 @@
 {"from":"quantum-annealing","type":"confused-with","to":"annealing","why":"Simulated annealing runs on ordinary computers; quantum annealing needs special quantum hardware.","status":"draft","by":"audit-2026-11"}
 {"from":"superposition","type":"confused-with","to":"distribution","why":"A probability distribution describes not knowing a hidden value; a superposition's amplitudes can cancel, which probabilities never do.","status":"draft","by":"audit-2026-11"}
 {"from":"entanglement","type":"confused-with","to":"correlation","why":"Correlated coins were set up together in advance; entangled qubits show patterns no plan made in advance can explain.","status":"draft","by":"audit-2026-11"}
+{"from":"datacentres","type":"needs","to":"cooling","why":"A data centre turns almost all its electricity into heat and must remove it continuously.","status":"draft","by":"think-2026-12"}
+{"from":"datacentres","type":"uses","to":"back-of-envelope","why":"Sizing a site starts with power in, heat out, and cost per kilowatt-hour, estimated roughly before any design.","status":"draft","by":"think-2026-12"}

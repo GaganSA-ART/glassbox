@@ -23,3 +23,8 @@
 {"from":"gg-routes","type":"same-idea","to":"ma-graph-theory","why":"Shortest routes are found on graphs.","status":"draft","by":"seed"}
 {"from":"hi-sources","type":"same-idea","to":"tk-evidence","why":"How we know anything rests on evidence.","status":"draft","by":"seed"}
 {"from":"ar-colour","type":"same-idea","to":"ph-light","why":"Screens mix coloured light.","status":"draft","by":"seed"}
+{"from":"ph-power","type":"built-from","to":"cooling","why":"The heat to remove is exactly the electrical power the chips draw.","status":"draft","by":"think-2026-12"}
+{"from":"ph-entropy","type":"built-from","to":"cooling","why":"Heat only flows from hot to cold, so chips must stay hotter than whatever carries the heat away.","status":"draft","by":"think-2026-12"}
+{"from":"ph-particles","type":"same-idea","to":"cooling","why":"Heat moves by conduction, convection or radiation, and which one works depends on what surrounds the chip.","status":"draft","by":"think-2026-12"}
+{"from":"ph-spectrum","type":"built-from","to":"cooling","why":"In a vacuum heat can only leave as radiation, which is infrared light; there is no air or water to carry it.","status":"draft","by":"think-2026-12"}
+{"from":"ph-space","type":"built-from","to":"cooling","why":"In orbit nothing touches the hardware, so only radiating surface area gets rid of heat.","status":"draft","by":"think-2026-12"}

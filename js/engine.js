@@ -368,6 +368,14 @@ function create(graph){
   }
 
   /* ---------- Ask: question in, grounded answer out ---------- */
+  /* Words glassbox has no name for. A question about "cooling" must not get a confident answer about "space". */
+  const QWORDS = new Set(('would could should about between before after other thing things really using having making leave leaves happen happens '+
+    'works working works start starts begin begins change changes become becomes mean means called named different without within where which while '+
+    'there their these those people someone something everything anything first second often always usually actually learn learning').split(' '));
+  function unknownWords(tokens, items){
+    const covered = new Set(); items.forEach(it => { for (let i = it.start; i < it.start + it.len; i++) covered.add(i); });
+    return [...new Set(tokens.filter((t, i) => !covered.has(i) && t.length >= 5 && !STOP.has(t) && !QWORDS.has(t) && !/^\d/.test(t) && !alias.has(t)))];
+  }
   function ask(q){
     const text = String(q || '').trim(), qn = plain(text);
     const sp = spot(text);
@@ -392,6 +400,11 @@ function create(graph){
     if (!things.length && subjects.length && intent !== 'unknown') intent = 'subject';
 
     const a = Answer(text, intent);
+    const unknown = (things.length || subjects.length) ? unknownWords(sp.tokens, sp.items) : [];
+    if (unknown.length){
+      a.partial = true;
+      a.say('note', `glassbox has no idea named “${unknown.slice(0, 2).join('” or “')}” yet, so this is the nearest it has. Treat it as a hint, not an answer.`);
+    }
     const firstAlts = things[0] ? things[0].alternatives : [];
     if (firstAlts.length) a.alternatives = [things[0].choice.id, ...firstAlts].map(id => Object.assign({id}, describe(id)));
 

@@ -55,3 +55,6 @@
 {"id":"q55","who":"Year 13 pupil","q":"How is entanglement related to qubits?","expect":{"intent":"connect","path":["entanglement","qubit"],"max_steps":3}}
 {"id":"q56","who":"Year 12 pupil","q":"Where does radioactivity fit?","expect":{"intent":"fit","focus":"ph-radioactivity","mentions":["measurement-q"]}}
 {"id":"q57","who":"Engineer","q":"How is simulated annealing connected to quantum annealing?","expect":{"intent":"connect","path":["annealing","quantum-annealing"],"max_steps":1}}
+{"id":"q-orbit-1","who":"Curious adult","q":"How does heat leave a data centre?","expect":{"ok":true,"mentions":["datacentres","cooling"]}}
+{"id":"q-orbit-2","who":"Curious adult","q":"Why is cooling hard in space?","expect":{"ok":true,"mentions":["cooling","ph-space"]}}
+{"id":"q-orbit-3","who":"Curious adult","q":"How is the electromagnetic spectrum connected to GPU clusters?","expect":{"ok":true,"mentions":["ph-spectrum","clusters"]}}
