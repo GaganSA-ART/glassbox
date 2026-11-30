@@ -85,7 +85,6 @@
 {"from":"ch-mixtures","type":"works-like","to":"clustering","why":"Clustering sorts a jumble of examples into groups that belong together.","status":"draft","by":"seed"}
 {"from":"ch-mixtures","type":"works-like","to":"cleaning","why":"Cleaning data filters out what does not belong, before anything is learned.","status":"draft","by":"seed"}
 {"from":"ch-diffusion","type":"same-maths","to":"diffusion","why":"Image generators learn to run diffusion backwards: from random noise to a picture.","status":"draft","by":"seed"}
-{"from":"ch-elements","type":"works-like","to":"tokens","why":"Text is built from a fixed set of small pieces too: the tokens a language model reads.","status":"draft","by":"seed"}
 {"from":"ch-periodic-table","type":"same-idea","to":"tables","why":"A table with one row per element and one column per property is exactly how AI data is stored.","status":"draft","by":"seed"}
 {"from":"ch-periodic-table","type":"same-idea","to":"prediction","why":"In 1869 Mendeleev left gaps in his table and predicted the missing elements from the pattern: the same move a model makes.","status":"draft","by":"seed"}
 {"from":"ch-periodic-table","type":"built-from","to":"transistors","why":"Silicon, one square in the table, is what every computer chip is made from.","status":"draft","by":"seed"}

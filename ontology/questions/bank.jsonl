@@ -58,3 +58,6 @@
 {"id":"q-orbit-1","who":"Curious adult","q":"How does heat leave a data centre?","expect":{"ok":true,"mentions":["datacentres","cooling"]}}
 {"id":"q-orbit-2","who":"Curious adult","q":"Why is cooling hard in space?","expect":{"ok":true,"mentions":["cooling","ph-space"]}}
 {"id":"q-orbit-3","who":"Curious adult","q":"How is the electromagnetic spectrum connected to GPU clusters?","expect":{"ok":true,"mentions":["ph-spectrum","clusters"]}}
+{"id":"q-uc-1","who":"Curious adult","q":"What is a token?","expect":{"ok":true,"mentions":["tokens"]}}
+{"id":"q-uc-2","who":"Practitioner","q":"How do I evaluate a model?","expect":{"ok":true,"mentions":["evals","model"]}}
+{"id":"q-uc-3","who":"Curious adult","q":"How is hallucination connected to making things up?","expect":{"ok":true,"mentions":["hallucination"]}}

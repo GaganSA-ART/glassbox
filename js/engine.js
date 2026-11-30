@@ -369,9 +369,10 @@ function create(graph){
 
   /* ---------- Ask: question in, grounded answer out ---------- */
   /* Words glassbox has no name for. A question about "cooling" must not get a confident answer about "space". */
-  const QWORDS = new Set(('would could should about between before after other thing things really using having making leave leaves happen happens '+
+  const QWORDS = new Set(('going take takes would could should about between before after other thing things really using having making leave leaves happen happens '+
     'works working works start starts begin begins change changes become becomes mean means called named different without within where which while '+
-    'there their these those people someone something everything anything first second often always usually actually learn learning').split(' '));
+    'there their these those people someone something everything anything first second often always usually actually learn learning '+
+    'important importance useful matters why how what explain explains explained difference differences similar similarity relate related relation describe simple simply understand understanding show shows tell question answer').split(' '));
   function unknownWords(tokens, items){
     const covered = new Set(); items.forEach(it => { for (let i = it.start; i < it.start + it.len; i++) covered.add(i); });
     return [...new Set(tokens.filter((t, i) => !covered.has(i) && t.length >= 5 && !STOP.has(t) && !QWORDS.has(t) && !/^\d/.test(t) && !alias.has(t)))];
@@ -388,7 +389,9 @@ function create(graph){
       if (alt) items.push({phrase: ph, choice: alt, alternatives: []});
     }
     /* "AI" on its own is the whole field, not a node to route to, once something else is named. */
-    const generic = it => it.choice.id === 'ai';
+    const PRODUCTS = new Set(['chatgpt', 'claude', 'gemini', 'llm', 'llms', 'chatbot', 'chatbots']);
+    const linkQ = /\b(connect|connects|connected|connection|related|relate|link|linked|between|same|different|difference)\b/.test(qn);
+    const generic = it => it.choice.id === 'ai' || (!linkQ && PRODUCTS.has(it.phrase));
     if (items.length > 1 && !items.every(generic)) items = items.filter(it => !generic(it));
     const subjects = items.filter(it => isSubject(it.choice.id)), things = items.filter(it => !isSubject(it.choice.id));
     if (things.length >= 2) intent = 'connect';
@@ -399,9 +402,11 @@ function create(graph){
     else intent = things.length ? 'fit' : subjects.length ? 'subject' : 'unknown';
     if (!things.length && subjects.length && intent !== 'unknown') intent = 'subject';
 
-    const a = Answer(text, intent);
     const unknown = (things.length || subjects.length) ? unknownWords(sp.tokens, sp.items) : [];
-    if (unknown.length){
+    if (unknown.length && things.length === 1 && generic(things[0]) && !subjects.length) things.length = 0;
+    if (things.length === 1 && intent === 'after' && /\bwhy (does|do|is|are)\b/.test(qn) && !/\b(matter|important|used for|useful|point of)\b/.test(qn)) intent = 'what';
+    const a = Answer(text, intent);
+    if (unknown.length && (things.length || subjects.length)){
       a.partial = true;
       a.say('note', `glassbox has no idea named “${unknown.slice(0, 2).join('” or “')}” yet, so this is the nearest it has. Treat it as a hint, not an answer.`);
     }
@@ -411,7 +416,7 @@ function create(graph){
     if (!things.length && !subjects.length){
       a.ok = false; a.intent = 'unknown';
       const near = find(text.replace(/^(what is|where does|how is|explain)\s+/i, ''), {limit: 3});
-      a.say('note', near.length ? `I could not find that in glassbox yet. Did you mean ${list(near.map(r => r.id))}?` : 'I could not find that in glassbox yet. Try the name of a school topic or an AI idea.');
+      a.say('note', unknown.length ? `glassbox does not have “${unknown[0]}” yet.${near.length ? ` Did you mean ${list(near.map(r => r.id))}?` : ' Try the name of a school topic or an AI idea.'}` : near.length ? `I could not find that in glassbox yet. Did you mean ${list(near.map(r => r.id))}?` : 'I could not find that in glassbox yet. Try the name of a school topic or an AI idea.');
       a.alternatives = near.map(r => Object.assign({id: r.id}, describe(r.id)));
       return finish(a);
     }
