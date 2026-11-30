@@ -16,7 +16,7 @@ function needFull(id){
   const c = C[id]; if (!c || !c.lazy) return null;
   return fullP[id] || (fullP[id] = fetch(`data/d/${encodeURIComponent(id)}.json?v=${O.dver || ''}`)
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(j => { c.d = j.d; delete c.lazy; })
+    .then(j => { Object.assign(c, j); delete c.lazy; })
     .catch(() => { delete fullP[id]; }));
 }
 function withFull(id, fn, holder){
@@ -779,7 +779,8 @@ function climbTo(id, l){
 }
 function fitInto(v, id, term, opts = {}){
   const c = C[id], K = knownSet(), L = lightOf(K), st = stageOf(id);
-  const firstPara = c.written ? (md(c.d[1].body).match(/<p>([\s\S]*?)<\/p>/) || [])[1] : null;
+  if (c.lazy){ const p = needFull(id), h = location.hash; if (p) p.then(() => { if (location.hash === h && v.isConnected) fitInto(v, id, term, opts); }); }
+  const firstPara = c.written && c.d && c.d[1] ? (md(c.d[1].body).match(/<p>([\s\S]*?)<\/p>/) || [])[1] : null;
   const chains = SCH.LANDMARKS.map(l => ({l, path: climbTo(id, l)})).filter(x => x.path)
     .sort((a, b) => (b.l.id === 'rlhf') - (a.l.id === 'rlhf') || a.path.length - b.path.length).slice(0, 4);
   const reqs = G.req(id), opens = G.leadsTo(id).sort((a, b) => G.step[a] - G.step[b]);
@@ -1397,12 +1398,19 @@ function renderCheck(){
     <p style="color:var(--tx3);font-size:13.5px;margin-top:18px">Right now the questions cover the ${written.length} ideas written so far. They grow as the site does.</p></div>`;
   $('#go').addEventListener('click', e => { e.preventDefault(); runCheck(); });
 }
+let checksP = null;
+const loadChecks = () => checksP || (checksP = fetch(`data/checks.json?v=${O.dver || ''}`).then(r => r.json()).then(j => { Object.entries(j).forEach(([k, q]) => { if (C[k]) C[k].chk = q; }); }).catch(() => { checksP = null; }));
 function runCheck(){
-  const v = views.check, A = new G.Assessment({scope: written, max: 10});
+  const v = views.check;
+  if (!checksP){ v.innerHTML = '<div class="wrap"><p class="loadingw" aria-live="polite">Opening…</p></div>'; }
+  loadChecks().then(runCheckNow);
+}
+function runCheckNow(){
+  const v = views.check, A = new G.Assessment({scope: written.filter(id => C[id].chk || (C[id].d && C[id].d[2] && C[id].d[2].check)), max: 10});
   const ask = () => {
     const id = A.next();
     if (!id) return finish();
-    const q = C[id].d[2].check, n = A.asked.length;
+    const q = C[id].chk || C[id].d[2].check, n = A.asked.length;
     v.innerHTML = `<div class="checkv"><div class="dots">${Array.from({length: A.max}, (_, i) => `<i class="${i < n ? 'f' : ''}"></i>`).join('')}</div>
       <div class="qcard"><div class="from">About <b style="--c:${colorOf(id)};color:${colorOf(id)}">${esc(C[id].t)}</b></div><div class="q">${MD.inline(q.q, (x, t) => esc(t || lc(C[x].t)))}</div>
       <div class="opts">${q.o.map((o, i) => `<button class="opt" data-i="${i}"><span class="l">${'ABCD'[i]}</span><span>${MD.inline(o, (x, t) => esc(t || lc(C[x].t)))}</span></button>`).join('')}</div>

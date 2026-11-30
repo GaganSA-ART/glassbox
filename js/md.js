@@ -14,6 +14,8 @@ function math(tex, display){
 function inline(s, refFn){
   const keep = [];
   const hold = html => `\u0000${keep.push(html) - 1}\u0000`;
+  s = s.replace(/\\([*$])/g, (_, c) => hold(c));
+  s = s.replace(/\\([*$])/g, (_, c) => hold(c));
   s = s.replace(/`([^`]+)`/g, (_, c) => hold(`<code>${esc(c)}</code>`));
   s = s.replace(/\$([^$\n]+?)\$/g, (_, t) => hold(math(t, false)));
   s = s.replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (_, id, txt) => hold(refFn(id, txt)));

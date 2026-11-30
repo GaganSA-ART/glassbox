@@ -36,8 +36,8 @@ L.forEach(c => TYPES.forEach(type => (c[type] || []).forEach(t => addEdge(c.id, 
 /* Mentions: every [[id]] in the writing becomes a light link, unless a stronger one exists */
 const linked = (a, b) => TYPES.some(t => t !== 'ref' && ((out[a][t] || []).includes(b) || (out[b][t] || []).includes(a)));
 L.forEach(c => {
-  if (!c.d) return;
-  const txt = Object.values(c.d).map(x => (x.body || '') + ' ' + JSON.stringify(x.check || '')).join(' ') + (c.say || '') + (c.mixup || '') + (c.refs || []).map(r => ` [[${r}]]`).join('');
+  if (!c.d && !c.refs) return;
+  const txt = Object.values(c.d || {}).map(x => (x.body || '') + ' ' + JSON.stringify(x.check || '')).join(' ') + (c.say || '') + (c.mixup || '') + (c.refs || []).map(r => ` [[${r}]]`).join('');
   const seen = new Set();
   for (const m of txt.matchAll(/\[\[([a-z0-9-]+)(?:\|[^\]]*)?\]\]/g)){
     const t = m[1];
@@ -159,7 +159,7 @@ function reach(id, dir){
   while (q.length){ const x = q.shift(); next(x).forEach(y => { if (!seen.has(y)){ seen.add(y); q.push(y); r.push(y); } }); }
   return (cache[id] = r);
 }
-const askable = id => !!(C[id].d && C[id].d[2] && C[id].d[2].check);
+const askable = id => !!(C[id].ask || (C[id].d && C[id].d[2] && C[id].d[2].check));
 
 class Assessment {
   constructor({scope = null, max = 12} = {}){

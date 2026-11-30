@@ -72,20 +72,28 @@ for f in src:
 
 # Full depth bodies load on demand, one small file per idea, so the site stays light
 # however much is written. The index loads up front: the takeaway lines, reading time,
-# the first paragraph of depth 1 (for previews) and the depth-2 check (for Find my place).
+# and mention links. The depth-2 checks, for Find my place, sit in data/checks.json.
 ddir = root / 'data' / 'd'
 ddir.mkdir(exist_ok=True)
 for old in ddir.glob('*.json'):
     if old.stem not in alldata: old.unlink()
 idx = {}
+checks = {}
+KEEP_REAL = {'cleaning', 'tables', 'model'}   # shown on the home page
 for k, v in sorted(alldata.items()):
-    (ddir / f'{k}.json').write_text(json.dumps({'d': v['d']}, ensure_ascii=False, separators=(',', ':')))
-    p1 = v['d'][1]['body'].split('\n\n')[0]
-    lite = {x: v[x] for x in v if x != 'd'}
-    lite['d'] = {1: {'body': p1}, 2: {'check': v['d'][2].get('check')}}
+    full = {'d': v['d']}
+    for x in ('mixup', 'real'):
+        if x in v: full[x] = v[x]
+    (ddir / f'{k}.json').write_text(json.dumps(full, ensure_ascii=False, separators=(',', ':')))
+    lite = {x: v[x] for x in v if x not in ('d', 'mixup', 'real')}
+    if k in KEEP_REAL and 'real' in v: lite['real'] = v['real']
     lite['lazy'] = 1
-    lite['refs'] = sorted(set(re.findall(r'\[\[([^\]|]+)', json.dumps(v['d'], ensure_ascii=False))) - {k})
+    lite['refs'] = sorted(set(re.findall(r'\[\[([^\]|]+)', json.dumps(v, ensure_ascii=False))) - {k})
+    if v['d'][2].get('check'):
+        lite['ask'] = 1
+        checks[k] = v['d'][2]['check']
     idx[k] = lite
+(root / 'data' / 'checks.json').write_text(json.dumps(checks, ensure_ascii=False, separators=(',', ':')))
 ver = hashlib.sha256(json.dumps(alldata, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:10]
 js = '/* Generated from content/*.md by tools/build-content.py. Edit the .md files, not this one. */\n'
 js += f'GBO.dver = {json.dumps(ver)};\n'
