@@ -61,3 +61,5 @@
 {"id":"q-uc-1","who":"Curious adult","q":"What is a token?","expect":{"ok":true,"mentions":["tokens"]}}
 {"id":"q-uc-2","who":"Practitioner","q":"How do I evaluate a model?","expect":{"ok":true,"mentions":["evals","model"]}}
 {"id":"q-uc-3","who":"Curious adult","q":"How is hallucination connected to making things up?","expect":{"ok":true,"mentions":["hallucination"]}}
+{"id":"q-uc-4","who":"Student","q":"What maths do I need for neural networks?","expect":{"ok":true,"intent":"before","mentions":["network"]}}
+{"id":"q-uc-5","who":"Curious adult","q":"What is the difference between a model and an algorithm?","expect":{"ok":true,"mentions":["model","algorithm"]}}

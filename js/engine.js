@@ -149,7 +149,7 @@ function create(graph){
       const subj = s.hits.find(h => isSubject(h.id));
       const qualifies = prev && /(^| )(in|of|from|for)$/.test(joiner) && joiner.split(' ').length <= 3;
       if (qualifies && subj && s.hits.every(h => isSubject(h.id) || h.w < 0.9)){ prev.subject = subj.id.slice(8); return; }
-      if (qualifies && (AI_WORDS.has(s.phrase) || s.hits.some(h => h.id === 'ai'))){ prev.side = 'ai'; return; }
+      if (qualifies && !(prev && isSubject(prev.hits[0].id)) && (AI_WORDS.has(s.phrase) || s.hits.some(h => h.id === 'ai'))){ prev.side = 'ai'; return; }
       items.push(Object.assign({}, s));
     });
     /* Unqualified "in AI" after a lone item: "is attention in psychology the same as in AI" */
@@ -395,7 +395,7 @@ function create(graph){
     if (items.length > 1 && !items.every(generic)) items = items.filter(it => !generic(it));
     const subjects = items.filter(it => isSubject(it.choice.id)), things = items.filter(it => !isSubject(it.choice.id));
     if (things.length >= 2) intent = 'connect';
-    else if (has(/\b(before|prerequisites?|prereqs?|need to know|need to learn|learn first|first learn|foundations?|ready for|ready to learn|groundwork)\b/)) intent = 'before';
+    else if (has(/\b(before|prerequisites?|prereqs?|need to know|do i need|need for|need first|need to learn|learn first|first learn|foundations?|ready for|ready to learn|groundwork)\b/)) intent = 'before';
     else if (has(/\b(lead to|leads to|lead on|after|comes next|next step|why (do|should|would|must) (i|we|you|people)|why does|why is|matter|important|used for|use of|good for|what can i do|unlock|opens?|useful|point of|go on to)\b/)) intent = 'after';
     else if (has(/\b(where|fit|fits|bigger picture|relevant|relevance|how does .* relate|real world)\b/) || has(/\b(i am|im|we are|were|i m) (learning|studying|doing|on|covering)\b/)) intent = 'fit';
     else if (has(/^(what is|what are|whats|what s|explain|define|definition|tell me about|meaning of|who)\b/) || has(/\bwhat does .* mean\b/)) intent = 'what';
@@ -422,6 +422,9 @@ function create(graph){
     }
     if (intent === 'subject') return finish(subject(subjects[0].choice.id.slice(8), a));
     const id = things[0].choice.id;
+    if (intent === 'connect' && /\b(difference|different|differ|versus|vs)\b/.test(qn)){
+      things.slice(0, 2).forEach(t => { const n = N.get(t.choice.id); if (n && n.sentence) a.say('head', `${ref(t.choice.id)}: ${n.sentence}`); });
+    }
     if (intent === 'connect') return finish(between(id, things[1].choice.id, a, sameQ));
     if (intent === 'before') return finish(before(id, a));
     if (intent === 'after') return finish(after(id, a));

@@ -22,13 +22,13 @@ Getting heat out of a building full of chips is called **cooling**, and in big A
 ## 2
 **Cooling** is the removal of the heat that electrical equipment makes. The key fact is simple: the electrical power going into a chip equals the heat power coming out, apart from a tiny amount carried away in signals. A [[gpu]] drawing 700 W makes 700 W of heat. If it does not leave, the chip warms until it throttles, which means it deliberately slows down, or fails.
 
-**Why it matters.** Heat is one of the limits on how densely chips can be packed. Squeezing more processors into a rack makes more heat in the same space. Modern AI [[clusters]] fill a rack with about 100 kW of heat, several times more than older racks, and a whole site can use 100 MW ([[datacentres]], [[energy]]).
+**Why it matters.** Heat is one of the limits on how densely chips can be packed. Squeezing more processors into a rack makes more heat in the same space. Modern AI [[clusters]] fill a rack with 100 kW or more of heat (NVIDIA's GB200 NVL72 rack is about 120 kW), several times more than the roughly 20 kW of older racks, and a whole site can use 100 MW ([[datacentres]], [[energy]]).
 
 **Where heat comes from.** Every time a [[transistors|transistor]] switches, a little charge moves and a little energy turns into warmth. Billions of switches a billion times a second add up. Memory ([[hbm]]) sits stacked right next to the processor and adds its own heat, and so do the links between chips ([[interconnects]]).
 
 **What it is not.** Cooling is not a way of saving electricity, and it does not remove energy: the heat still ends up in the outside air, a river or space. A cooler chip does not need less power for the same work; it just stays within its safe temperature.
 
-**How to think about it.** Think of heat as a flow you must match, like water through a pipe. Three questions cover almost everything: how many watts must leave, what carries them (air, water, radiation), and what is the temperature difference you have to work with. Chips need to stay below roughly 80 to 90 degrees Celsius at the silicon, so there is only a limited gap between the chip and the cooler air or water outside. Everything in the next depths is a way of answering those three questions. The more energy a rack uses ([[energy]]), the more the carrier has to do.
+**How to think about it.** Think of heat as a flow you must match, like water through a pipe. Three questions cover almost everything: how many watts must leave, what carries them (air, water, radiation), and what is the temperature difference you have to work with. Chips have a maximum safe temperature set by the maker (check the data sheet), so there is only a limited gap between the chip and the cooler air or water outside. Everything in the next depths is a way of answering those three questions. The more energy a rack uses ([[energy]]), the more the carrier has to do.
 
 ?? Why are modern AI racks harder to cool than older server racks?
 - They run at colder temperatures.
@@ -78,10 +78,10 @@ Specific heat capacity: water $4.18$ kJ/kg/K, air about $1.0$ kJ/kg/K. Air has a
 
 | Method | Typical limit per rack | Notes |
 |---|---|---|
-| Air, hot and cold aisles | about 10 to 30 kW | Cheap and familiar; fans use power, noise and airflow become the limit |
-| Rear-door heat exchanger | about 30 to 50 kW | Water-cooled door on a rack that stays air-cooled inside |
+| Air, hot and cold aisles | up to about 20 kW | Cheap and familiar; fans use power, noise and airflow become the limit |
+| Rear-door heat exchanger | about 20 to 80 kW | Water-cooled door on a rack that stays air-cooled inside |
 | Direct-to-chip liquid | 100 kW and above | Cold plates on GPUs and CPUs; some fans still cool memory, drives and power parts |
-| Immersion | 100 kW and above | Servers sit in a bath of non-conducting fluid; fewer pipes at the chip, harder servicing |
+| Immersion | varies widely by design | Servers sit in a bath of non-conducting fluid; fewer pipes at the chip, harder servicing |
 
 These ranges are rules of thumb that vary by vendor and design. Check your hardware's data sheet.
 
@@ -97,7 +97,7 @@ print(coolant_flow(700, 10))      # one GPU: about 0.017 kg/s, 1.0 L/min
 print(coolant_flow(100_000, 10))  # one rack: about 2.39 kg/s, 144 L/min
 ```
 
-**Real design numbers.** The coolant is usually a water and glycol mix, which has a bit less heat capacity than pure water, so flows are slightly higher than in the table. Supplying water at around 30 to 45 degrees Celsius is common in new designs: it is warm enough to cool outdoors without a chiller in many climates, and still far below the chip's limit. Warmer return water can also be reused to heat buildings.
+**Real design numbers.** The coolant is often a water and glycol mix, which has a bit less heat capacity than pure water, so flows are slightly higher than in the table. Facility water supplied at roughly 25 to 45 degrees Celsius is typical (industry classes run up to 45; hotter chips push operators towards the cooler end). Warmer supply can cool outdoors without a chiller in many climates, and is still far below the chip's limit. Warmer return water can also be reused to heat buildings.
 
 **Trade-offs and failure modes.**
 
@@ -129,7 +129,7 @@ Here $\varepsilon$ is the emissivity, close to 0.9 for a good radiator coating.
 
 The ISS shows the idea works at small scale. Its design capacity of about 70 kW is only a fraction of one such 1 MW case.
 
-**Orbital data centres: proposals and studies only.** Some firms and researchers have proposed placing computing in orbit to use constant sunlight for power. Google researchers published a design study in 2025 (Project Suncatcher) examining satellites carrying AI chips, and other companies have made announcements. These are studies and early plans. No system of this kind works at scale, and the radiator area, mass and launch cost are among the open questions.
+**Orbital data centres: proposals and studies only.** Some firms and researchers have proposed placing computing in orbit to use constant sunlight for power. Google researchers published a preprint design study in November 2025 (Project Suncatcher) examining satellites carrying AI chips, and other companies have made announcements. These are studies and early plans. No system of this kind works at scale, and the radiator area, mass and launch cost are among the open questions.
 
 **Open problems.**
 

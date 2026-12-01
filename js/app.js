@@ -54,7 +54,7 @@ const homeStage = id => C[id].st;
 const stretch = st => G.journey.filter(id => homeStage(id) === st);
 
 /* ---------- Shell ---------- */
-const views = {home: $('#v-home'), journey: $('#v-journey'), turn: $('#v-turn'), trail: $('#v-trail'), dna: $('#v-dna'), fit: $('#v-fit'), atlas: $('#v-atlas'), ask: $('#v-ask'), open: $('#v-open'), idea: $('#v-idea'), genome: $('#v-genome'), map: $('#v-map'), check: $('#v-check'), dive: $('#v-dive')};
+const views = {home: $('#v-home'), journey: $('#v-journey'), turn: $('#v-turn'), trail: $('#v-trail'), dna: $('#v-dna'), fit: $('#v-fit'), atlas: $('#v-atlas'), ask: $('#v-ask'), open: $('#v-open'), idea: $('#v-idea'), genome: $('#v-genome'), across: $('#v-across'), map: $('#v-map'), check: $('#v-check'), dive: $('#v-dive')};
 const TR = O.TRAILS || {list: [], byId: {}, onTrail: {}};
 const bar = $('.bar');
 addEventListener('scroll', () => { bar.classList.toggle('solid', scrollY > 8); const lens = $('.lens'); if (lens) lens.classList.toggle('stuck', lens.getBoundingClientRect().top <= 57); }, {passive: true});
@@ -73,6 +73,7 @@ function route(){
   if (name === 'turn' && O.stageById[a]) return show('turn', () => renderTurn(a));
   if (name === 'trail' && TR.byId[a]) return show('trail', () => renderTrail(a, b));
   if (name === 'genome') return show('genome', renderGenome);
+  if (name === 'across') return show('across', renderAcross);
   if (name === 'fit' && C[a]){ location.replace(`#atlas/${a}${b ? '/' + encodeURIComponent(b) : ''}`); return; }
   if (name === 'atlas') return show('atlas', () => renderAtlas(a || null, b || null));
   if (name === 'dna') return show('dna', () => renderDNA(a && C[a] ? a : null));
@@ -1171,6 +1172,23 @@ function renderJourney(arg){
 }
 
 /* ---------- The genome table: the helix unrolled ---------- */
+
+/* One idea, many fields: the ideas that school meets under the most different subjects. */
+function renderAcross(){
+  const v = views.across, rows = [];
+  Object.keys(WL.toGenome).forEach(id => {
+    if (!C[id]) return;
+    const by = {};
+    WL.toGenome[id].forEach(x => { const t = WL.byId[x.w]; if (t && !by[t.s]) by[t.s] = {t, why: x.why}; });
+    const n = Object.keys(by).length; if (n >= 3) rows.push({id, n, by});
+  });
+  rows.sort((a, b) => b.n - a.n || C[a.id].t.localeCompare(C[b.id].t));
+  v.innerHTML = `<div class="wrap"><div class="jhead"><h1>One idea, many fields.</h1>
+    <p>These ${rows.length} ideas turn up in three or more school subjects, often under different names. Each one is a place where separate lessons turn out to be the same thing.</p></div>
+    <div class="acr">${rows.map(r => `<section class="acard" style="--rc:${colorOf(r.id)}"><h2><a href="#idea/${r.id}" data-ref="${r.id}">${esc(C[r.id].t)}</a><span>${r.n} subjects</span></h2><p>${esc(C[r.id].s)}</p>
+      <ul>${Object.values(r.by).map(x => `<li><a href="#atlas/${x.t.id}"><b>${esc(WL.subjectById[x.t.s].name)}</b> ${esc(x.t.t)}</a>${x.why ? ` <em>${esc(x.why)}</em>` : ''}</li>`).join('')}</ul></section>`).join('')}</div></div>`;
+  document.title = 'One idea, many fields · glassbox';
+}
 function renderGenome(){
   const v = views.genome, cols = [...O.SCIENCE, ...O.SYSTEMS];
   const chip = id => `<a class="gchip${C[id].written ? ' w' : ''}${isDone(id) ? ' done' : ''}" href="#idea/${id}" data-ref="${id}" style="--bc:${colorOf(id)}">${esc(C[id].t)}${C[id].gate ? '<i>◆</i>' : ''}</a>`;
@@ -1187,7 +1205,7 @@ function renderGenome(){
     <div class="grow bbrow"><span>BACKBONE</span><b>Maths</b></div><div class="gcell bbcell" style="grid-column:span 4">${G.journey.filter(id => C[id].b === 'math').map(chip).join('')}</div><div class="gcell bbcell axis" style="grid-column:span 4;opacity:.25"></div>
     <div class="grow bbrow"><span>BACKBONE</span><b>Computing</b></div><div class="gcell bbcell" style="grid-column:span 4;opacity:.25"></div><div class="gcell bbcell axis" style="grid-column:span 4">${G.journey.filter(id => C[id].b === 'comp').map(chip).join('')}</div>
   </div></div>
-  <div class="wrap"><p class="goalnote" style="margin:18px 0 90px">◆ marks a gateway idea: one that changes how the rest looks once it clicks. Brighter ideas are written at all five depths; the rest are placed and linked, and being written turn by turn.</p></div>`;
+  <div class="wrap"><p class="goalnote" style="margin:18px 0 90px">◆ marks a gateway idea: one that changes how the rest looks once it clicks. Brighter ideas are written at all five depths; <a href="#across">see ideas that appear in many school subjects</a>; the rest are placed and linked, and being written turn by turn.</p></div>`;
 }
 
 /* ---------- One idea ---------- */

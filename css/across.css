@@ -1,0 +1,7 @@
+.acr{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:24px 0 90px}
+.acard{border:1px solid color-mix(in srgb,var(--rc) 35%,transparent);border-radius:16px;padding:18px 20px;background:color-mix(in srgb,var(--rc) 6%,transparent)}
+.acard h2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:1.15rem;margin:0 0 6px}
+.acard h2 span{font-size:.75rem;opacity:.6;white-space:nowrap}
+.acard p{margin:0 0 10px;opacity:.85}
+.acard ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.acard li em{display:block;font-style:normal;opacity:.65;font-size:.9rem}
