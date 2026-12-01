@@ -30,11 +30,11 @@ export function loadStore(){
     kinds: v('kinds'), gates: v('gates'), fields: v('fields'), stages: v('stages'), subjects: v('subjects'),
     landmarks: v('landmarks'), roles: v('roles'), schoolTerms: v('school-terms')
   };
-  const ideas = lines('nodes', 'ideas.jsonl'), topics = lines('nodes', 'topics.jsonl'), sources = lines('nodes', 'sources.jsonl');
+  const ideas = lines('nodes', 'ideas.jsonl'), topics = lines('nodes', 'topics.jsonl'), sources = lines('nodes', 'sources.jsonl'), goals = lines('nodes', 'goals.jsonl');
   const edgeFiles = fs.readdirSync(path.join(STORE, 'edges')).filter(f => f.endsWith('.jsonl')).sort();
   const edges = edgeFiles.flatMap(f => lines('edges', f).map(e => Object.assign(e, {_file: 'edges/' + f})));
   const reviewers = readJson(path.join(STORE, 'reviewers.json'));
-  return {vocab, ideas, topics, sources, edges, reviewers};
+  return {vocab, ideas, topics, sources, goals, edges, reviewers};
 }
 
 /* Live edges are everything that is not merely proposed. */

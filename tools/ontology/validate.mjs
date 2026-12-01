@@ -28,6 +28,9 @@ const check = (fn, rows, label) => rows.forEach((r, i) => { const {_file, ...row
 check(schema('idea'), S.ideas, 'idea');
 check(schema('topic'), S.topics, 'topic');
 check(schema('source'), S.sources, 'source');
+check(schema('goal'), S.goals, 'goal');
+{ const ideaIds = new Set(S.ideas.map(i => i.id)), seen = new Set();
+  S.goals.forEach(g => { if (seen.has(g.id)) err('goal ' + g.id, 'goal id is used twice'); seen.add(g.id); g.targets.forEach(t => { if (!ideaIds.has(t)) err('goal ' + g.id, `target ${t} is not an idea`); }); }); }
 check(schema('edge'), S.edges, 'link');
 
 /* ---------- 2. Identity ---------- */

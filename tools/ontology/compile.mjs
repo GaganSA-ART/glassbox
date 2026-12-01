@@ -55,7 +55,7 @@ const {TURNS, BASES, SCIENCE, SYSTEMS, READ_ORDER, DEPTHS, KINDS, LINKS, GATES, 
 const byId = {};
 concepts.forEach(c => { byId[c.id] = c; });
 function write(id, w){ const c = byId[id]; if (!c) throw new Error('Writing for unknown concept ' + id); Object.assign(c, w); c.written = true; }
-window.GBO = {TURNS, STAGES: TURNS, BASES, SCIENCE, SYSTEMS, READ_ORDER, DEPTHS, KINDS, LINKS, GATES, concepts, byId, write,
+window.GBO = {TURNS, STAGES: TURNS, BASES, SCIENCE, SYSTEMS, READ_ORDER, DEPTHS, KINDS, LINKS, GATES, concepts, byId, write, GOALS: ${JSON.stringify(S.goals.map(({type, ...g}) => g))},
   stageById: Object.fromEntries(TURNS.map(t => [t.id, t]))};
 })();
 `);

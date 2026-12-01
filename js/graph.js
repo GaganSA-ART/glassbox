@@ -119,16 +119,7 @@ const firstUse = {};
 journey.forEach(id => req(id).forEach(r => { if (backbone(r) && !firstUse[r]) firstUse[r] = id; }));
 
 /* ---------- Goals: a destination, and the shortest honest path to it ---------- */
-const GOALS = [
-  {id:'reasoning', title:'Understand classical AI', blurb:'Search, logic, probability and planning: how machines reason without learning, and where it still runs today.', targets:['astar', 'sat', 'approx-inference', 'value-iteration', 'hierarchical-planning', 'alpha-beta', 'solvers']},
-  {id:'basics', title:'Understand what AI is', blurb:'The whole game at its smallest: data, a model, a loss and a loop that learns.', targets:['ai', 'model', 'generalisation', 'test-set', 'inference']},
-  {id:'chatgpt', title:'Understand how ChatGPT works', blurb:'Tokens, embeddings, attention, the transformer, post-training and how answers are served.', targets:['transformer', 'sampling', 'hallucination', 'rlhf', 'reasoning', 'kv-cache']},
-  {id:'production', title:'Run AI in production', blurb:'Pipelines, containers, Kubernetes, CI/CD, monitoring and serving engines.', targets:['kubernetes', 'ci-cd', 'retraining', 'canary', 'model-risk', 'serving-engines', 'tracing', 'autoscaling', 'fsdp']},
-  {id:'build', title:'Build an assistant on your data', blurb:'Retrieval, vector databases, prompts, evals in CI and the cost of every answer.', targets:['rag', 'vector-db', 'structured-output', 'eval-ci', 'unit-economics', 'gateway']},
-  {id:'agents', title:'Build safe AI agents', blurb:'Tools, the agent loop, memory, MCP, runtimes and sandboxes, and how to keep agents safe.', targets:['agent-loop', 'mcp', 'memory', 'workflows', 'sandbox', 'guardrails', 'autonomy']},
-  {id:'quantum', title:'Understand quantum computing', blurb:'Qubits, entanglement and interference; Grover, Shor and hybrid algorithms; and the hardware, noise and error correction behind them.', targets:['grover', 'shor', 'vqe', 'qml', 'logical-qubits', 'pqc', 'quantum-advantage']},
-  {id:'trust', title:'Make AI trustworthy', blurb:'Alignment, fairness, privacy, red-teaming and governance.', targets:['alignment', 'fairness', 'privacy', 'red-teaming', 'governance', 'interpretability']}
-];
+const GOALS = O.GOALS;
 function path(targets, knownFn = () => false){
   const need = new Set();
   targets.forEach(t => { need.add(t); ancestors(t).forEach(a => need.add(a)); });
