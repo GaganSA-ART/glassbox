@@ -63,3 +63,9 @@
 {"id":"q-uc-3","who":"Curious adult","q":"How is hallucination connected to making things up?","expect":{"ok":true,"mentions":["hallucination"]}}
 {"id":"q-uc-4","who":"Student","q":"What maths do I need for neural networks?","expect":{"ok":true,"intent":"before","mentions":["network"]}}
 {"id":"q-uc-5","who":"Curious adult","q":"What is the difference between a model and an algorithm?","expect":{"ok":true,"mentions":["model","algorithm"]}}
+{"id": "q-think-1", "who": "Practitioner", "q": "Why are most alerts from a rare-event detector false alarms?", "expect": {"ok": true, "focus": "base-rates"}}
+{"id": "q-think-2", "who": "Practitioner", "q": "Why do headline numbers get gamed once they are targets?", "expect": {"ok": true, "mentions": ["goodharts-law", "spec-gaming"]}}
+{"id": "q-think-3", "who": "Practitioner", "q": "What do I need before I can judge whether a result replicates?", "expect": {"ok": true, "mentions": ["replicating-results", "hypothesis-tests"]}}
+{"id": "q-think-4", "who": "Practitioner", "q": "How is a premortem different from red-teaming?", "expect": {"ok": true, "mentions": ["premortem", "red-teaming"]}}
+{"id": "q-think-5", "who": "Practitioner", "q": "How do I estimate how long a new AI project will really take?", "expect": {"ok": true, "mentions": ["reference-class", "back-of-envelope"]}}
+{"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "mentions": ["systems-feedback", "feedback-loops"]}}

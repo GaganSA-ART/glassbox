@@ -393,7 +393,9 @@ function create(graph){
     const linkQ = /\b(connect|connects|connected|connection|related|relate|link|linked|between|same|different|difference)\b/.test(qn);
     const generic = it => it.choice.id === 'ai' || (!linkQ && PRODUCTS.has(it.phrase));
     if (items.length > 1 && !items.every(generic)) items = items.filter(it => !generic(it));
-    const subjects = items.filter(it => isSubject(it.choice.id)), things = items.filter(it => !isSubject(it.choice.id));
+    const subjects = items.filter(it => isSubject(it.choice.id));
+    /* One idea named two ways in a question ("Goodhart", "target") is one thing; the same word twice stays two (Vector in physics and in AI). */
+    const things = items.filter((it, i) => !isSubject(it.choice.id) && !items.slice(0, i).some(o => o.choice.id === it.choice.id && o.phrase !== it.phrase));
     if (things.length >= 2) intent = 'connect';
     else if (has(/\b(before|prerequisites?|prereqs?|need to know|do i need|need for|need first|need to learn|learn first|first learn|foundations?|ready for|ready to learn|groundwork)\b/)) intent = 'before';
     else if (has(/\b(lead to|leads to|lead on|after|comes next|next step|why (do|should|would|must) (i|we|you|people)|why does|why is|matter|important|used for|use of|good for|what can i do|unlock|opens?|useful|point of|go on to)\b/)) intent = 'after';
