@@ -16,5 +16,11 @@
     "name": "December 2026 additions",
     "role": "seed",
     "note": "Added in December 2026 with AI assistance, from the orbital data centre test. Not yet reviewed by a teacher or subject expert."
+  },
+  {
+    "id": "weekly-2026-12",
+    "name": "Weekly runs, December 2026",
+    "role": "seed",
+    "note": "Added by the weekly improvement run in December 2026, with AI assistance. Not yet reviewed by a teacher or subject expert."
   }
 ]

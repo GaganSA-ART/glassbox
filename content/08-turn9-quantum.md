@@ -474,7 +474,7 @@ The reshape trick is the **Schmidt decomposition** in miniature: a two-part stat
 
 **Why it matters for reliability.** [[qec|Error correction]] stores one logical qubit's information across many entangled physical qubits, so a single error cannot see, or destroy, the stored value. The same idea protects [[logical-qubits]].
 
-**Monogamy.** A qubit maximally entangled with one partner cannot be entangled with any other. This limits how information spreads and underpins quantum key distribution.
+**Monogamy.** A qubit maximally entangled with one partner cannot be entangled with any other. This limits how information spreads and is the basis of quantum key distribution.
 
 ?? How can you tell from its 2×2 amplitude matrix that a two-qubit state is entangled?
 - The matrix has a negative entry.

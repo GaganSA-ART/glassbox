@@ -69,3 +69,9 @@
 {"id": "q-think-4", "who": "Practitioner", "q": "How is a premortem different from red-teaming?", "expect": {"ok": true, "mentions": ["premortem", "red-teaming"]}}
 {"id": "q-think-5", "who": "Practitioner", "q": "How do I estimate how long a new AI project will really take?", "expect": {"ok": true, "mentions": ["reference-class", "back-of-envelope"]}}
 {"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "mentions": ["systems-feedback", "feedback-loops"]}}
+{"id":"q-wk-2612-1","who":"Year 12 pupil","q":"Are parameters the same as hyperparameters?","expect":{"intent":"connect","path":["parameters","hyperparameters"],"max_steps":1,"says":"^Not exactly","edge_types":["confused-with"]}}
+{"id":"q-wk-2612-2","who":"Year 11 pupil","q":"How is standard deviation connected to normalisation layers?","expect":{"intent":"connect","path":["ma-spread","normalisation"],"max_steps":1,"edge_types":["same-maths"]}}
+{"id":"q-wk-2612-3","who":"Engineer","q":"What do I need before grid search?","expect":{"intent":"before","focus":"grid-search","mentions":["validation-set","hyperparameters"]}}
+{"id":"q-wk-2612-4","who":"Year 13 pupil","q":"How is a maths proof connected to formal verification?","expect":{"intent":"connect","path":["ma-proof","verification"],"max_steps":1}}
+{"id":"q-wk-2612-5","who":"Year 8 pupil","q":"where do atoms, elements and compounds fit","expect":{"intent":"fit","focus":"ch-elements","mentions":["materials-discovery"]}}
+{"id":"q-wk-2612-6","who":"Engineer","q":"Is latency the same as throughput?","expect":{"intent":"connect","path":["latency","throughput"],"max_steps":1,"edge_types":["confused-with"]}}
