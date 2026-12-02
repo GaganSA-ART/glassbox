@@ -1,0 +1,1500 @@
+{
+ "nodes": [
+  {
+   "id": "receptive-fields",
+   "type": "idea",
+   "title": "Receptive fields",
+   "aka": [
+    "visual cortex cells",
+    "feature detectors in the eye",
+    "simple and complex cells"
+   ],
+   "kind": "idea",
+   "sentence": "Each cell early in the visual system reacts only to a small patch of what you see, and cells further along combine those patches into edges, shapes and objects.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do simple signals from a small patch of the eye turn into seeing a face?",
+   "today": "Convolutional networks copy this plan, with small filters that scan an image and stack up from edges to whole objects.",
+   "ahead": "Researchers still compare the layers of vision models with recordings from the brain to see which parts of the plan really match."
+  },
+  {
+   "id": "predictive-processing",
+   "type": "idea",
+   "title": "Predictive processing",
+   "aka": [
+    "predictive coding",
+    "the brain as a prediction machine",
+    "prediction and error signals"
+   ],
+   "kind": "idea",
+   "sentence": "One influential theory says the brain keeps guessing what its senses will report next, and mostly passes on only the surprises, the gaps between guess and reality.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is perceiving mostly guessing and then checking the guess?",
+   "today": "Models trained to predict missing or upcoming parts of their input echo the idea, though how far the brain really works this way is still debated.",
+   "ahead": "Brain-inspired designs and tests keep asking whether prediction is a general way to learn, or just one trick among many."
+  },
+  {
+   "id": "perceptual-illusions",
+   "type": "idea",
+   "title": "Perceptual illusions",
+   "aka": [
+    "optical illusions",
+    "visual illusions",
+    "tricks of the senses"
+   ],
+   "kind": "idea",
+   "sentence": "An illusion is a picture or sound that makes the mind see or hear something that is not there, which shows how much perceiving is the brain making its best guess.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does a mind that is usually right fall for a simple drawing?",
+   "today": "Tiny changes that fool an image classifier look like illusions for machines, and people study both to learn what each system relies on.",
+   "ahead": "Tests of machines on human illusions may show whether they see the way we do or only look like it."
+  },
+  {
+   "id": "gestalt-grouping",
+   "type": "idea",
+   "title": "Grouping and figure and ground",
+   "aka": [
+    "Gestalt principles",
+    "perceptual organisation",
+    "seeing wholes"
+   ],
+   "kind": "idea",
+   "sentence": "We see dots that sit close together or look alike as one group, and we split a scene into a thing in front and a background, before we think about it at all.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does the mind decide which parts of a scene belong together?",
+   "today": "Clustering and image segmentation turn the same rules, nearness and likeness, into maths that a computer can follow.",
+   "ahead": "Vision models are now tested on whether they group and separate shapes the way people do."
+  },
+  {
+   "id": "attention-mind",
+   "type": "idea",
+   "title": "Attention in the mind",
+   "aka": [
+    "selective attention",
+    "human attention",
+    "focus of attention",
+    "cocktail party effect"
+   ],
+   "kind": "idea",
+   "sentence": "People cannot take in everything at once, so attention picks a few things to process well and lets the rest fade, as when you follow one voice in a noisy room.",
+   "turn": null,
+   "base": "mind",
+   "question": "What decides which small part of the world we notice?",
+   "today": "The attention step in a transformer shares a name and a rough spirit, weighing some inputs more than others, but it is a calculation rather than a spotlight in a mind.",
+   "ahead": "Studies of human attention are used to guide models and to check whether a model looks at what a person would."
+  },
+  {
+   "id": "working-memory",
+   "type": "idea",
+   "title": "Working memory",
+   "aka": [
+    "short-term memory",
+    "mental workspace",
+    "holding things in mind"
+   ],
+   "kind": "idea",
+   "sentence": "Working memory is the small space where you hold a few things at once, such as a phone number you are about to dial, and it fills up quickly.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can we hold only a handful of things in mind at one time?",
+   "today": "A model has a context window that also holds only so much, but it is a fixed length of text rather than a few effortful items.",
+   "ahead": "Designers of agents borrow the idea of a small, carefully kept workspace to decide what a system should keep in view."
+  },
+  {
+   "id": "long-term-memory",
+   "type": "idea",
+   "title": "Long-term memory",
+   "aka": [
+    "lasting memory",
+    "stored knowledge",
+    "memory systems"
+   ],
+   "kind": "idea",
+   "sentence": "Long-term memory is the store of what you know and what has happened to you, which lasts from minutes to a lifetime and is not limited in the way working memory is.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can the mind keep so much for so long and still find the right piece in a moment?",
+   "today": "Agent builders talk about short-term and long-term memory when they decide what a system should store and bring back later.",
+   "ahead": "Memory in AI systems is moving from simple notes towards stores that are organised and recalled by meaning, as a mind seems to do."
+  },
+  {
+   "id": "episodic-semantic",
+   "type": "idea",
+   "title": "Episodic and semantic memory",
+   "aka": [
+    "memory for events",
+    "memory for facts",
+    "personal and general memory"
+   ],
+   "kind": "idea",
+   "sentence": "Episodic memory holds particular events from your life, such as your last birthday, while semantic memory holds general facts, such as what a birthday is.",
+   "turn": null,
+   "base": "mind",
+   "question": "Are remembering an event and knowing a fact really the same kind of memory?",
+   "today": "Memory for agents often keeps a log of past events apart from a store of facts, which mirrors this split.",
+   "ahead": "Designs for agent memory increasingly ask when an event should be turned into a lasting fact."
+  },
+  {
+   "id": "consolidation-replay",
+   "type": "idea",
+   "title": "Consolidation and replay",
+   "aka": [
+    "memory consolidation",
+    "replay during sleep",
+    "hippocampal replay"
+   ],
+   "kind": "idea",
+   "sentence": "New memories are fragile at first and are strengthened over time, and in animals the brain seems to replay recent experience, especially during sleep, to help that happen.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does a night of sleep help us keep what we learned?",
+   "today": "Reinforcement learning stores past experience and replays it during training, an idea inspired in part by this kind of replay in the brain.",
+   "ahead": "Researchers explore replay as a way for models to learn new things without losing old ones."
+  },
+  {
+   "id": "reconstructive-memory",
+   "type": "idea",
+   "title": "Reconstructive memory",
+   "aka": [
+    "false memories",
+    "memory is rebuilt not replayed",
+    "misinformation effect"
+   ],
+   "kind": "idea",
+   "sentence": "A memory is not played back like a recording but rebuilt each time from pieces, so it can feel vivid and still contain details that were added or changed.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can a memory feel certain and still be wrong?",
+   "today": "A language model that confidently fills a gap with a plausible detail is sometimes compared with a person rebuilding a memory, though the causes are different.",
+   "ahead": "Work on trustworthy AI looks at when a rebuilt answer is a helpful summary and when it becomes a false claim."
+  },
+  {
+   "id": "classical-conditioning",
+   "type": "idea",
+   "title": "Classical conditioning",
+   "aka": [
+    "Pavlovian conditioning",
+    "learned association",
+    "stimulus and response pairing"
+   ],
+   "kind": "idea",
+   "sentence": "An animal learns that one signal, such as a bell, predicts another event, such as food, and starts to react to the signal alone.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does a signal that meant nothing come to mean something?",
+   "today": "Simple learning rules written for this effect, where learning follows how wrong a prediction was, led to methods now used in reinforcement learning.",
+   "ahead": "The link between animal learning and learning machines is still a rich source of new algorithms."
+  },
+  {
+   "id": "operant-conditioning",
+   "type": "idea",
+   "title": "Reinforcement in animals and people",
+   "aka": [
+    "operant conditioning",
+    "law of effect",
+    "learning from consequences",
+    "reward and punishment"
+   ],
+   "kind": "idea",
+   "sentence": "Actions that are followed by good results become more likely and actions followed by bad results become less likely, which is how animals and people shape behaviour by trial.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do consequences shape what we do next time?",
+   "today": "Reinforcement learning in AI is named after and built on this idea, with a reward signal in place of a treat.",
+   "ahead": "As AI agents learn from rewards, the old lessons about rewards that teach the wrong thing become practical safety questions."
+  },
+  {
+   "id": "prediction-error-dopamine",
+   "type": "idea",
+   "title": "Prediction error and dopamine",
+   "aka": [
+    "reward prediction error",
+    "dopamine and learning",
+    "surprise in reward"
+   ],
+   "kind": "idea",
+   "sentence": "Recordings from animals show that some dopamine cells fire when a reward is better than expected and dip when it is worse, which looks like a signal that teaches.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does the brain learn by tracking how wrong its predictions about rewards were?",
+   "today": "This signal closely matches the error term in temporal difference learning, a famous case of an algorithm and a brain finding the same rule.",
+   "ahead": "Researchers use the match to build richer models of how the brain learns and to inspire new reinforcement learning methods."
+  },
+  {
+   "id": "reward-schedules",
+   "type": "idea",
+   "title": "Reward schedules",
+   "aka": [
+    "variable reward",
+    "intermittent reinforcement",
+    "partial reinforcement"
+   ],
+   "kind": "idea",
+   "sentence": "How often and how predictably a reward arrives changes behaviour, and rewards that come at unpredictable moments tend to keep animals trying for a long time.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does an unpredictable reward hold our attention so well?",
+   "today": "Designers of feeds and recommenders know that unpredictable rewards keep people returning, which is part of why engagement targets worry critics.",
+   "ahead": "Debates about AI companions and feeds ask whether systems should be tuned to hold attention at all."
+  },
+  {
+   "id": "habit-goal-control",
+   "type": "idea",
+   "title": "Habits and goal-directed choice",
+   "aka": [
+    "habit learning",
+    "model-free and model-based",
+    "automatic behaviour"
+   ],
+   "kind": "idea",
+   "sentence": "People act in two ways, by habit, repeating what has worked, and by goal, thinking through what each action will lead to, and the two can compete.",
+   "turn": null,
+   "base": "mind",
+   "question": "When do we act out of habit and when do we stop and plan?",
+   "today": "Reinforcement learning has the same split, between methods that cache what worked and methods that plan with a model of the world.",
+   "ahead": "Agents that mix quick habits with slower planning are a growing design pattern."
+  },
+  {
+   "id": "heuristics-biases",
+   "type": "idea",
+   "title": "Heuristics and biases",
+   "aka": [
+    "mental shortcuts",
+    "cognitive biases",
+    "rules of thumb in the mind"
+   ],
+   "kind": "idea",
+   "sentence": "People often judge using quick rules of thumb that work well most of the time but give predictable mistakes in some situations.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why are our errors so often the same errors?",
+   "today": "Models trained on human writing can show some human-like slips, and the field uses lists of biases to design tests for them.",
+   "ahead": "Teams now check whether AI tools amplify or reduce the biases of the people who use them."
+  },
+  {
+   "id": "dual-process",
+   "type": "idea",
+   "title": "Fast and slow thinking",
+   "aka": [
+    "dual process theory",
+    "system one and system two",
+    "intuition and deliberation"
+   ],
+   "kind": "idea",
+   "sentence": "A popular picture says we have a quick, automatic way of thinking and a slower, effortful one, though researchers debate how cleanly the two can be separated.",
+   "turn": null,
+   "base": "mind",
+   "question": "Are there really two ways of thinking, or one that comes in different speeds?",
+   "today": "People describe language models that answer straight away versus those that think step by step in these terms, as a loose comparison.",
+   "ahead": "The comparison guides ideas for when an AI should answer fast and when it should spend more effort."
+  },
+  {
+   "id": "prospect-theory",
+   "type": "idea",
+   "title": "Prospect theory",
+   "aka": [
+    "loss aversion",
+    "how people value gains and losses",
+    "reference points"
+   ],
+   "kind": "idea",
+   "sentence": "People tend to judge outcomes as gains or losses against a starting point and often feel a loss more strongly than an equal gain, though the size of this effect varies.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we treat losing ten pounds differently from not winning ten pounds?",
+   "today": "Models of rational choice assume steady valuing of outcomes, and prospect theory is the standard account of how real choices differ.",
+   "ahead": "Systems that predict or advise on human choices are starting to build in these known departures from simple rational choice."
+  },
+  {
+   "id": "representativeness-availability",
+   "type": "idea",
+   "title": "Representativeness and availability",
+   "aka": [
+    "judging by resemblance",
+    "judging by ease of recall",
+    "probability judgement errors"
+   ],
+   "kind": "idea",
+   "sentence": "We often judge how likely something is by how much it resembles a typical case or by how easily examples come to mind, which can lead us far from the true odds.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do vivid stories feel more likely than the numbers say?",
+   "today": "Ignoring how common something really is, a mistake that these shortcuts help cause, appears again when people read the results of a rare-event detector.",
+   "ahead": "Tools that show base rates and counts alongside predictions try to counter these shortcuts."
+  },
+  {
+   "id": "confirmation-bias",
+   "type": "idea",
+   "title": "Confirmation bias",
+   "aka": [
+    "myside bias",
+    "seeking supporting evidence",
+    "biased search for evidence"
+   ],
+   "kind": "idea",
+   "sentence": "People tend to look for, notice and remember evidence that fits what they already believe, and to give less weight to evidence that does not.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do we end up believing what we already believed?",
+   "today": "A person who only reads results that agree with them is making a human version of the selection problem that skews the data a model learns from.",
+   "ahead": "Designers study whether AI answers, search and feeds make this habit stronger or weaker."
+  },
+  {
+   "id": "bounded-rationality",
+   "type": "idea",
+   "title": "Bounded rationality",
+   "aka": [
+    "satisficing",
+    "good enough decisions",
+    "limits of rational choice"
+   ],
+   "kind": "idea",
+   "sentence": "Real decision makers have limited time, memory and knowledge, so they often settle on a good enough option rather than the best one.",
+   "turn": null,
+   "base": "mind",
+   "question": "What does it mean to decide well when you cannot weigh everything?",
+   "today": "The idea comes from the founders of AI, and the notion of a rational agent working within limited compute is a direct descendant.",
+   "ahead": "Questions about how much a system should think before acting echo this old point."
+  },
+  {
+   "id": "explore-exploit-minds",
+   "type": "idea",
+   "title": "Explore or exploit in animals and people",
+   "aka": [
+    "foraging choices",
+    "exploration in children",
+    "trying something new versus sticking"
+   ],
+   "kind": "idea",
+   "sentence": "Animals and people must keep choosing between using what they know works and trying something new that might be better, and young children tend to explore more.",
+   "turn": null,
+   "base": "mind",
+   "question": "How much should we keep trying new things once we know something good?",
+   "today": "Bandit algorithms put this trade-off into maths, and studies of how people and animals handle it feed back into the design of learners.",
+   "ahead": "Work on children as explorers inspires agents that try things out more like a curious child."
+  },
+  {
+   "id": "language-acquisition",
+   "type": "idea",
+   "title": "Learning a first language",
+   "aka": [
+    "how children learn to speak",
+    "first language acquisition",
+    "word learning in children"
+   ],
+   "kind": "idea",
+   "sentence": "Children go from babbling to full sentences in a few years, mostly by listening and interacting, without being taught the rules.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does a small child master something as complicated as grammar?",
+   "today": "A language model also learns language from examples, but from vastly more text than any child hears and without a body or a world to point at.",
+   "ahead": "Comparing how children and models learn tests which parts of language need built-in help and which can be picked up from exposure."
+  },
+  {
+   "id": "statistical-learning",
+   "type": "idea",
+   "title": "Statistical learning in infants",
+   "aka": [
+    "learning word boundaries",
+    "transitional probabilities",
+    "pattern learning in babies"
+   ],
+   "kind": "idea",
+   "sentence": "Experiments suggest even very young babies notice which sounds tend to follow each other, which helps them find where one word ends and the next begins.",
+   "turn": null,
+   "base": "mind",
+   "question": "How much of language can be found just by noticing what follows what?",
+   "today": "Counting which words follow which is the basis of the earliest language models, and the child experiments give that counting a living example.",
+   "ahead": "Studies of how little data a child needs set a target for models that learn language more cheaply."
+  },
+  {
+   "id": "concepts-categories",
+   "type": "idea",
+   "title": "Concepts and categories",
+   "aka": [
+    "prototype theory",
+    "how we sort things into kinds",
+    "mental categories"
+   ],
+   "kind": "idea",
+   "sentence": "A concept is an idea of a kind of thing, and people seem to judge membership by resemblance to good examples, with fuzzy edges, rather than by strict rules.",
+   "turn": null,
+   "base": "mind",
+   "question": "What makes a robin feel more like a bird than a penguin does?",
+   "today": "Embeddings place things as points where similar things sit near each other, which fits the view that categories are about resemblance rather than fixed definitions.",
+   "ahead": "Researchers compare the categories inside models with human ones to see whether the two organise the world alike."
+  },
+  {
+   "id": "few-example-learning",
+   "type": "idea",
+   "title": "Learning from few examples",
+   "aka": [
+    "fast mapping",
+    "one-shot learning in children",
+    "word learning from one example"
+   ],
+   "kind": "idea",
+   "sentence": "Children can often learn a new word or kind of thing from one or a few examples, far fewer than most machine learning methods need.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does a child learn what a zebra is from a single picture?",
+   "today": "Few-shot and in-context methods try to close this gap, and the child remains the standard to beat.",
+   "ahead": "Researchers look to child learning for ways to make models learn quickly from little data."
+  },
+  {
+   "id": "intuitive-physics",
+   "type": "idea",
+   "title": "Intuitive physics in infants",
+   "aka": [
+    "core knowledge",
+    "infant expectations about objects",
+    "violation of expectation"
+   ],
+   "kind": "idea",
+   "sentence": "Experiments suggest that babies stare longer at events that break physical rules, such as a ball passing through a wall, which hints that they expect objects to be solid and to keep existing.",
+   "turn": null,
+   "base": "mind",
+   "question": "What do babies already expect about the world before they can talk?",
+   "today": "Researchers have borrowed these experiments to test whether video and world models understand objects and physics.",
+   "ahead": "Such tests help show whether a model is learning rules of the world or only surface patterns."
+  },
+  {
+   "id": "theory-of-mind",
+   "type": "idea",
+   "title": "Theory of mind",
+   "aka": [
+    "mind reading",
+    "understanding other minds",
+    "mentalising"
+   ],
+   "kind": "idea",
+   "sentence": "Theory of mind is the ability to understand that other people have their own beliefs, wants and knowledge, which may differ from yours and from the facts.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do we work out what someone else is thinking?",
+   "today": "Agents that work with or against others need some model of what the others know and want.",
+   "ahead": "A growing question is whether language models really model minds or only echo how people write about them."
+  },
+  {
+   "id": "false-belief-test",
+   "type": "idea",
+   "title": "False-belief tasks",
+   "aka": [
+    "Sally-Anne test",
+    "unexpected contents task",
+    "testing understanding of belief"
+   ],
+   "kind": "idea",
+   "sentence": "In a false-belief task a child must say where someone will look for an object that was moved without them seeing, which tests whether they know beliefs can be wrong.",
+   "turn": null,
+   "base": "mind",
+   "question": "At what point does a mind understand that someone can be mistaken?",
+   "today": "These tasks have been given to language models as tests, and the results are argued over because small changes to the wording can change the answers.",
+   "ahead": "Better tests are being designed to tell real understanding of belief from learned patterns."
+  },
+  {
+   "id": "emotion-expression",
+   "type": "idea",
+   "title": "Emotions and their expression",
+   "aka": [
+    "basic emotions",
+    "facial expressions",
+    "affect and emotion theories"
+   ],
+   "kind": "idea",
+   "sentence": "Emotions are states that shape how we feel, think and act, and psychologists disagree about whether faces show a few universal emotions or whether the link depends on context and culture.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can you tell what someone feels by looking at their face?",
+   "today": "Systems that label emotions from faces or voices rest on this disputed link, and critics say the labels are often unreliable.",
+   "ahead": "Regulators and researchers are looking closely at where reading emotions with AI is accurate, and where it should not be used."
+  },
+  {
+   "id": "curiosity-intrinsic",
+   "type": "idea",
+   "title": "Curiosity and intrinsic motivation",
+   "aka": [
+    "intrinsic motivation",
+    "drive to explore",
+    "learning for its own sake"
+   ],
+   "kind": "idea",
+   "sentence": "People and animals explore and play without any outside reward, and one view is that they are drawn to situations where they can learn the most.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we seek out new things when nothing is promised?",
+   "today": "Reinforcement learning agents can be given a reward for finding things that surprise them or that they can learn from, which helps in games with few other rewards.",
+   "ahead": "Curiosity is a leading idea for building agents that keep learning without constant human guidance."
+  },
+  {
+   "id": "goal-setting",
+   "type": "idea",
+   "title": "Goals and self-regulation",
+   "aka": [
+    "goal-setting theory",
+    "setting targets",
+    "self-control"
+   ],
+   "kind": "idea",
+   "sentence": "Research on work and study finds that specific, hard but reachable goals tend to lift effort and performance more than vague ones, and people steer themselves by comparing progress with a goal.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do goals change what we do?",
+   "today": "Agent builders write done-criteria for the same reason: a clear target and a way to check progress make for steadier work.",
+   "ahead": "As agents run for longer, how goals are set, checked and revised becomes a central design question."
+  },
+  {
+   "id": "intelligence-g",
+   "type": "idea",
+   "title": "General intelligence and the g factor",
+   "aka": [
+    "g factor",
+    "IQ",
+    "general mental ability",
+    "psychometric intelligence"
+   ],
+   "kind": "idea",
+   "sentence": "People who do well on one kind of mental test tend to do well on others, and psychologists summarise this shared pattern as general intelligence, often called g.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is there one thing called intelligence or many different skills?",
+   "today": "Using the same word for AI invites the question of whether a model has one general ability or a pile of separate skills, and how to tell.",
+   "ahead": "Researchers borrow the logic of intelligence testing to ask what it would mean for an AI to be generally capable."
+  },
+  {
+   "id": "reliability-validity",
+   "type": "idea",
+   "title": "Reliability and validity",
+   "aka": [
+    "psychometrics",
+    "test validity",
+    "measuring a trait",
+    "construct validity"
+   ],
+   "kind": "idea",
+   "sentence": "A good test gives the same result when repeated, which is reliability, and measures what it claims to measure, which is validity.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can we know a test really measures what we say it does?",
+   "today": "Tests of AI models face the same questions, since a high score on a benchmark does not by itself show the ability it was meant to measure.",
+   "ahead": "Methods from psychometrics are being used to build better and more honest AI evaluations."
+  },
+  {
+   "id": "fluid-crystallised",
+   "type": "idea",
+   "title": "Fluid and crystallised intelligence",
+   "aka": [
+    "Cattell-Horn theory",
+    "reasoning versus knowledge",
+    "fluid reasoning"
+   ],
+   "kind": "idea",
+   "sentence": "Fluid ability is solving new problems on the spot, while crystallised ability is using knowledge and skills you have built up, and the two can change differently across a life.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is solving a new puzzle the same skill as knowing a lot?",
+   "today": "Puzzle sets for AI aim to test fluid reasoning on tasks the model cannot have seen, as opposed to recalling what it has learned.",
+   "ahead": "The split helps frame whether progress comes from more knowledge or from better reasoning on new problems."
+  },
+  {
+   "id": "conformity",
+   "type": "idea",
+   "title": "Conformity and social influence",
+   "aka": [
+    "group pressure",
+    "social proof",
+    "going along with the group"
+   ],
+   "kind": "idea",
+   "sentence": "People often change what they say or do to match a group, and the pull is stronger when the group is unanimous, though the size of the effect depends on the setting.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we go along with others even when we doubt them?",
+   "today": "Chat models that agree with a user or echo their views can seem to be showing a similar pull, though it comes from training, not from social fear.",
+   "ahead": "Researchers are working on models that stay honest when a user pushes back."
+  },
+  {
+   "id": "social-learning",
+   "type": "idea",
+   "title": "Social learning and imitation",
+   "aka": [
+    "observational learning",
+    "learning by watching",
+    "copying others"
+   ],
+   "kind": "idea",
+   "sentence": "People and many animals learn by watching what others do and what happens to them, without having to try everything themselves.",
+   "turn": null,
+   "base": "mind",
+   "question": "How much of what we know did we learn by watching?",
+   "today": "Imitation learning trains a model to copy demonstrated behaviour, which is a machine version of learning from a teacher.",
+   "ahead": "Learning from video of people doing tasks is a leading route to teaching robots."
+  },
+  {
+   "id": "wisdom-crowds",
+   "type": "idea",
+   "title": "Wisdom of crowds",
+   "aka": [
+    "collective judgement",
+    "averaging many guesses",
+    "group estimates"
+   ],
+   "kind": "idea",
+   "sentence": "The average of many independent guesses is often closer to the truth than most individual guesses, provided the guessers do not simply copy each other.",
+   "turn": null,
+   "base": "mind",
+   "question": "When is a group smarter than its best member?",
+   "today": "Ensembles of models vote or average for the same reason, and they work best when their mistakes differ.",
+   "ahead": "Teams of AI agents raise the question of how to keep their views independent enough to help."
+  },
+  {
+   "id": "moral-judgement",
+   "type": "idea",
+   "title": "Moral judgement",
+   "aka": [
+    "moral psychology",
+    "intuitions about right and wrong",
+    "moral reasoning"
+   ],
+   "kind": "idea",
+   "sentence": "People often feel that something is right or wrong before they can say why, and psychologists study how those feelings and later reasoning shape moral choices.",
+   "turn": null,
+   "base": "mind",
+   "question": "Where do our sense of right and wrong come from?",
+   "today": "Writing down values for an AI means choosing among moral views that people themselves do not share.",
+   "ahead": "Surveys of how people across cultures judge hard cases are being used to inform how AI should behave."
+  },
+  {
+   "id": "wellbeing",
+   "type": "idea",
+   "title": "Wellbeing and how it is measured",
+   "aka": [
+    "happiness research",
+    "life satisfaction",
+    "subjective wellbeing"
+   ],
+   "kind": "idea",
+   "sentence": "Researchers study how well people feel their lives are going, usually by asking them, and find that it depends on relationships, health and meaningful activity as well as money.",
+   "turn": null,
+   "base": "mind",
+   "question": "What makes a life go well, and how can you measure it?",
+   "today": "As people use chatbots for company and advice, questions arise about whether such tools help or harm wellbeing.",
+   "ahead": "Studies are starting to track the effects of AI use on mood, loneliness and learning over time."
+  },
+  {
+   "id": "mental-models",
+   "type": "idea",
+   "title": "Mental models",
+   "aka": [
+    "schemas",
+    "internal models of the world",
+    "situation models"
+   ],
+   "kind": "idea",
+   "sentence": "A mental model is a simplified picture in your head of how something works, which lets you imagine what would happen without trying it.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do we run a scene in our heads before acting?",
+   "today": "A world model is a machine version, a learned picture of how a situation changes, so that an agent can try actions in imagination.",
+   "ahead": "Work on agents that plan inside a learned model of the world draws on this long-standing idea."
+  },
+  {
+   "id": "metacognition",
+   "type": "idea",
+   "title": "Metacognition",
+   "aka": [
+    "thinking about thinking",
+    "confidence judgement",
+    "knowing what you know"
+   ],
+   "kind": "idea",
+   "sentence": "Metacognition is knowing how well you know or understand something, such as feeling sure of an answer, and people are often too sure or not sure enough.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do we know when we know?",
+   "today": "A model whose confidence matches how often it is right is called calibrated, which is the machine version of good self-knowledge.",
+   "ahead": "Getting models to say when they do not know remains a major goal for useful AI."
+  }
+ ],
+ "edges": [
+  {
+   "from": "predictive-processing",
+   "type": "needs",
+   "to": "bayes",
+   "why": "The theory treats the brain as updating guesses with evidence, which is Bayes' rule in spirit.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "long-term-memory",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Information passes through the small working space on its way into lasting memory.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "episodic-semantic",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Both kinds of memory are parts of the long-term store.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "consolidation-replay",
+   "type": "needs",
+   "to": "episodic-semantic",
+   "why": "What gets strengthened and replayed is largely memory of events.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reconstructive-memory",
+   "type": "needs",
+   "to": "episodic-semantic",
+   "why": "Rebuilding is most clearly seen in memory for events.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "prediction-error-dopamine",
+   "type": "needs",
+   "to": "classical-conditioning",
+   "why": "The dopamine signal was found in animals learning what a cue predicts.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reward-schedules",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "Schedules describe how rewards are timed in this kind of learning.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "habit-goal-control",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "Habits are what repeated rewarded actions turn into.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "heuristics-biases",
+   "type": "needs",
+   "to": "probability",
+   "why": "Biases are judged by comparing people's guesses with what probability says.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "dual-process",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "The fast-slow picture grew from studies of quick shortcuts and their errors.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "prospect-theory",
+   "type": "needs",
+   "to": "probability",
+   "why": "The theory is about how people weigh outcomes that come with chances.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "prospect-theory",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Loss aversion is one of the best-known departures from simple rational choice.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "representativeness-availability",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "These are two of the best-known mental shortcuts.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "representativeness-availability",
+   "type": "needs",
+   "to": "conditional",
+   "why": "Judging likelihood by resemblance mixes up how likely A is given B with how likely B is given A.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "confirmation-bias",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "It is a shortcut in how we search for and weigh evidence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "explore-exploit-minds",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "Choosing between known rewards and new options is studied in rewarded learning.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "explore-exploit-minds",
+   "type": "needs",
+   "to": "probability",
+   "why": "The best choice depends on how uncertain the outcomes are.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "statistical-learning",
+   "type": "needs",
+   "to": "conditional",
+   "why": "Babies seem to track how likely one sound is given the one before it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "concepts-categories",
+   "type": "needs",
+   "to": "similarity",
+   "why": "Judging a category by resemblance needs a sense of how similar two things are.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "few-example-learning",
+   "type": "needs",
+   "to": "concepts-categories",
+   "why": "Learning a word from one example means placing it in a kind.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "false-belief-test",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "The task is a way of testing this ability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "curiosity-intrinsic",
+   "type": "needs",
+   "to": "information",
+   "why": "One view is that curiosity is a pull towards information that reduces uncertainty.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "intelligence-g",
+   "type": "needs",
+   "to": "correlation",
+   "why": "The g factor is a summary of how scores on different tests rise and fall together.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reliability-validity",
+   "type": "needs",
+   "to": "correlation",
+   "why": "Reliability and validity are usually measured as correlations between scores.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fluid-crystallised",
+   "type": "needs",
+   "to": "intelligence-g",
+   "why": "The split is a refinement of the general intelligence picture.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "wisdom-crowds",
+   "type": "needs",
+   "to": "independence",
+   "why": "The effect depends on guesses being independent of each other.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "wisdom-crowds",
+   "type": "needs",
+   "to": "average",
+   "why": "The group answer is the average of the individual guesses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "wellbeing",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "Studying wellbeing relies on measures that are consistent and capture what is meant.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "mental-models",
+   "type": "needs",
+   "to": "concepts-categories",
+   "why": "A model of how something works is built from the kinds of things involved.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "metacognition",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Judging how well you know something is done while holding the task in mind.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "convolution",
+   "type": "uses",
+   "to": "receptive-fields",
+   "why": "Convolutional filters were designed after cells in the visual cortex that respond to a small patch.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "self-supervised",
+   "type": "uses",
+   "to": "predictive-processing",
+   "why": "Learning by predicting hidden parts of the data parallels the idea of a brain that learns from prediction errors.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "adversarial-examples",
+   "type": "confused-with",
+   "to": "perceptual-illusions",
+   "why": "Both fool a perceiver with a small change, but a machine is fooled by changes people cannot see.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "clustering",
+   "type": "uses",
+   "to": "gestalt-grouping",
+   "why": "Clustering turns the rules of nearness and likeness into maths that group similar points.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "attention",
+   "type": "confused-with",
+   "to": "attention-mind",
+   "why": "Same word, different thing: a model's attention is a weighted sum, not a mind's focus.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "context",
+   "type": "confused-with",
+   "to": "working-memory",
+   "why": "Both hold limited material in view, but a context window is a fixed length of text and not a few effortful items.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory-kinds",
+   "type": "uses",
+   "to": "long-term-memory",
+   "why": "The split into short and long term memory in agents is borrowed from the study of human memory.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory",
+   "type": "uses",
+   "to": "episodic-semantic",
+   "why": "Agent memory often keeps a log of events apart from a store of facts, like this split.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "experience-replay",
+   "type": "uses",
+   "to": "consolidation-replay",
+   "why": "Replaying stored experience during training was inspired in part by replay in the brain.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hallucination",
+   "type": "confused-with",
+   "to": "reconstructive-memory",
+   "why": "People rebuild memories with gaps filled in, and models fill in gaps too, but for different reasons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "td-learning",
+   "type": "uses",
+   "to": "classical-conditioning",
+   "why": "Temporal difference learning grew out of learning rules for how animals learn what predicts reward.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reinforcement",
+   "type": "uses",
+   "to": "operant-conditioning",
+   "why": "Reinforcement learning is named after and modelled on learning from consequences.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "td-learning",
+   "type": "uses",
+   "to": "prediction-error-dopamine",
+   "why": "The error term in temporal difference learning matches the dopamine reward signal in animals.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "recommenders",
+   "type": "uses",
+   "to": "reward-schedules",
+   "why": "Feeds that deliver unpredictable rewards use the same effect that keeps animals pressing a lever.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "planning",
+   "type": "uses",
+   "to": "habit-goal-control",
+   "why": "Planning with a model of the world corresponds to goal-directed choice, caching what worked to habit.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "heuristics",
+   "type": "confused-with",
+   "to": "heuristics-biases",
+   "why": "Search heuristics are tricks that guide an algorithm, while the heuristics of psychology are shortcuts in human judgement.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reasoning",
+   "type": "confused-with",
+   "to": "dual-process",
+   "why": "Slow step-by-step answers from a model get compared with slow human thinking, but the comparison is loose.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "utility",
+   "type": "confused-with",
+   "to": "prospect-theory",
+   "why": "Expected utility says how a rational agent should choose, and prospect theory records how people actually do.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "base-rates",
+   "type": "uses",
+   "to": "representativeness-availability",
+   "why": "Neglecting base rates is a central case of judging by resemblance or by what comes to mind.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "selection-bias",
+   "type": "confused-with",
+   "to": "confirmation-bias",
+   "why": "Both are called bias, but one skews which data is collected and the other skews how a person weighs evidence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "rational-agent",
+   "type": "uses",
+   "to": "bounded-rationality",
+   "why": "Real agents have limited compute and time, so rational choice is judged within limits.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bandits",
+   "type": "uses",
+   "to": "explore-exploit-minds",
+   "why": "Bandit algorithms formalise the choice that animals and people face between the known and the new.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "confused-with",
+   "to": "language-acquisition",
+   "why": "Both pick up language from exposure, but a child does it with far less text and with a world to point at.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "n-grams",
+   "type": "uses",
+   "to": "statistical-learning",
+   "why": "Counting which words follow which is the machine version of what infants seem to track in speech sounds.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "categories",
+   "type": "confused-with",
+   "to": "concepts-categories",
+   "why": "Categories in a knowledge base are crisp labels, while human concepts have fuzzy edges and typical examples.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "embedding",
+   "type": "uses",
+   "to": "concepts-categories",
+   "why": "Placing similar things near each other in space matches the view of concepts as based on resemblance.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "few-labels",
+   "type": "uses",
+   "to": "few-example-learning",
+   "why": "Methods for learning with few labels aim to match how a child learns from one or two examples.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "world-models",
+   "type": "uses",
+   "to": "intuitive-physics",
+   "why": "Tests of what video and world models understand borrow experiments from infant studies.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multi-agent",
+   "type": "uses",
+   "to": "theory-of-mind",
+   "why": "Agents that cooperate or compete do better when they can model what the others know and want.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "benchmarks",
+   "type": "uses",
+   "to": "false-belief-test",
+   "why": "Language models have been tested with these tasks, though the results depend heavily on wording.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "labels",
+   "type": "uses",
+   "to": "emotion-expression",
+   "why": "Datasets that tag faces or voices with emotions assume a link between expression and feeling that is disputed.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "rl-agents",
+   "type": "uses",
+   "to": "curiosity-intrinsic",
+   "why": "Intrinsic reward for novelty or learning progress gives agents a push to explore on their own.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "goals",
+   "type": "uses",
+   "to": "goal-setting",
+   "why": "Agent done-criteria mirror findings that clear, checkable goals steer effort better than vague ones.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai",
+   "type": "confused-with",
+   "to": "intelligence-g",
+   "why": "Human intelligence as measured by tests is one thing and what AI does is another, though the word is shared.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "evals",
+   "type": "uses",
+   "to": "reliability-validity",
+   "why": "Good evaluations of models need the same checks of consistency and meaning that test makers use.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "benchmarks",
+   "type": "uses",
+   "to": "reliability-validity",
+   "why": "A high benchmark score only helps if the benchmark measures the ability it names.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reasoning",
+   "type": "uses",
+   "to": "fluid-crystallised",
+   "why": "Puzzle sets that aim to test new reasoning separate it from stored knowledge in the same way.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sycophancy",
+   "type": "confused-with",
+   "to": "conformity",
+   "why": "A model that agrees with the user resembles people going along with a group, but it comes from training, not social fear.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "imitation",
+   "type": "uses",
+   "to": "social-learning",
+   "why": "Learning from demonstrations is a machine version of learning by watching others.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ensembles",
+   "type": "uses",
+   "to": "wisdom-crowds",
+   "why": "Averaging many models works for the same reason as averaging many independent guesses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "values",
+   "type": "uses",
+   "to": "moral-judgement",
+   "why": "Writing down values for a model means choosing among views that people themselves disagree about.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-society",
+   "type": "uses",
+   "to": "wellbeing",
+   "why": "Questions about AI and daily life draw on how researchers measure wellbeing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "world-models",
+   "type": "uses",
+   "to": "mental-models",
+   "why": "A world model is a learned version of a mental model, a picture of how things change.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "calibration",
+   "type": "uses",
+   "to": "metacognition",
+   "why": "A calibrated model has the confidence people try to have when they judge how well they know something.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "uncertainty",
+   "type": "confused-with",
+   "to": "metacognition",
+   "why": "Both are about not knowing, but metacognition is a mind judging its own knowledge.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "working-memory",
+   "why": "Working memory is the short-term store taught in school psychology.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "long-term-memory",
+   "why": "Long-term memory is the lasting store taught in the memory topic.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "episodic-semantic",
+   "why": "The memory topic separates memory for events from memory for facts.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "reconstructive-memory",
+   "why": "The memory topic covers how recall can be rebuilt and distorted.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-attention",
+   "type": "same-idea",
+   "to": "attention-mind",
+   "why": "The attention topic is about how people select what to notice.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-perception",
+   "type": "same-idea",
+   "to": "perceptual-illusions",
+   "why": "Illusions are a standard way of showing how perception works.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-perception",
+   "type": "same-idea",
+   "to": "gestalt-grouping",
+   "why": "Grouping rules are a classic part of the study of perception.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-conditioning",
+   "type": "same-idea",
+   "to": "classical-conditioning",
+   "why": "The conditioning topic starts with learned association.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-conditioning",
+   "type": "same-idea",
+   "to": "operant-conditioning",
+   "why": "The conditioning topic covers learning from reward and punishment.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-conditioning",
+   "type": "same-idea",
+   "to": "reward-schedules",
+   "why": "Reward timing is part of how conditioning works.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "same-idea",
+   "to": "heuristics-biases",
+   "why": "The biases topic is about mental shortcuts and their errors.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "same-idea",
+   "to": "confirmation-bias",
+   "why": "Confirmation bias is a standard example in the biases topic.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "same-idea",
+   "to": "representativeness-availability",
+   "why": "These shortcuts are core cases in the biases topic.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-language",
+   "type": "same-idea",
+   "to": "language-acquisition",
+   "why": "The language topic covers how children pick up speech.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-development",
+   "type": "same-idea",
+   "to": "intuitive-physics",
+   "why": "Infant experiments on expectations are part of the study of development.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-development",
+   "type": "same-idea",
+   "to": "theory-of-mind",
+   "why": "Understanding other minds develops in childhood and is covered in development.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-methods",
+   "type": "same-idea",
+   "to": "reliability-validity",
+   "why": "Research methods teach how to judge whether a measure is consistent and meaningful.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-social",
+   "type": "same-idea",
+   "to": "conformity",
+   "why": "The social influence topic covers going along with groups.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-social",
+   "type": "same-idea",
+   "to": "social-learning",
+   "why": "Learning by watching others is a form of social influence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-sleep",
+   "type": "works-like",
+   "to": "consolidation-replay",
+   "why": "The sleep topic includes how sleep helps keep what was learned.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-bias",
+   "type": "same-idea",
+   "to": "confirmation-bias",
+   "why": "Bias in how we weigh evidence is a core theme of this topic.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-incentives",
+   "type": "works-like",
+   "to": "reward-schedules",
+   "why": "Incentives shape behaviour in the way rewards shape learning.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  }
+ ]
+}

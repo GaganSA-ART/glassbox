@@ -35,7 +35,7 @@ function layout(){
   });
   G.ids.filter(G.backbone).forEach(id => {
     const user = G.firstUse[id] && pos[G.firstUse[id]] ? G.firstUse[id] : null;
-    const side = O.byId[id].b === 'math' ? 0 : 1;
+    const side = O.BASES[O.byId[id].b].strand === 'science' ? 0 : 1;
     const u = user ? pos[user].u - 0.035 - 0.03 * hash(id) : G.turnIx[O.byId[id].st] + 0.05;
     const p = strandPoint(u, side), out = new THREE.Vector3(p.x, 0, p.z).normalize().multiplyScalar(16 + 10 * hash(id + 'r'));
     pos[id] = p.add(out); pos[id].u = u; pos[id].side = side;

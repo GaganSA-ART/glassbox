@@ -1633,3 +1633,4 @@
 {"from": "reference-class", "type": "needs", "to": "distribution", "why": "The method reads the spread of past outcomes, so it needs the idea of a distribution.", "status": "draft", "by": "think-2026-12"}
 {"from": "reference-class", "type": "needs", "to": "back-of-envelope", "why": "The outside view gives the starting figure for a rough estimate before any detailed design.", "status": "draft", "by": "think-2026-12"}
 {"from": "reference-class", "type": "needs", "to": "base-rates", "why": "A reference class gives the base rate for similar cases, and choosing the class is the hard part.", "status": "draft", "by": "think-2026-12"}
+{"from":"perceptron","type":"confused-with","to":"living-neuron","why":"An artificial neuron adds numbers and applies a rule; a living neuron is a cell with chemistry, timing and thousands of connections.","status":"draft","by":"think-2026-12"}

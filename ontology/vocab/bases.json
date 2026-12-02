@@ -1,80 +1,134 @@
 {
-  "D": {
-    "strand": "science",
-    "name": "Data",
-    "short": "Data",
-    "q": "What does it learn from?",
-    "pair": "P",
-    "color": "#3E7BD6"
-  },
-  "R": {
-    "strand": "science",
-    "name": "Representation",
-    "short": "Shape",
-    "q": "What shape does knowledge take inside?",
-    "pair": "M",
-    "color": "#7262E0"
-  },
-  "O": {
-    "strand": "science",
-    "name": "Objective",
-    "short": "Goal",
-    "q": "What counts as good?",
-    "pair": "E",
-    "color": "#D9952B"
-  },
-  "L": {
-    "strand": "science",
-    "name": "Learning",
-    "short": "Learning",
-    "q": "How does it get better?",
-    "pair": "C",
-    "color": "#2F9E6E"
-  },
-  "P": {
-    "strand": "systems",
-    "name": "Pipelines",
-    "short": "Pipelines",
-    "q": "How is data gathered, moved and kept?",
-    "pair": "D",
-    "color": "#2E8FB8"
-  },
-  "M": {
-    "strand": "systems",
-    "name": "Serving & memory",
-    "short": "Serving",
-    "q": "Where does the model live and answer?",
-    "pair": "R",
-    "color": "#9A5FD0"
-  },
-  "E": {
-    "strand": "systems",
-    "name": "Evaluation & operations",
-    "short": "Ops",
-    "q": "How do you know it still works?",
-    "pair": "O",
-    "color": "#D0703B"
-  },
-  "C": {
-    "strand": "systems",
-    "name": "Compute",
-    "short": "Compute",
-    "q": "What machines run it?",
-    "pair": "L",
-    "color": "#3B9C8E"
-  },
-  "math": {
-    "strand": "science",
-    "name": "Maths backbone",
-    "short": "Maths",
-    "q": "The language of patterns.",
-    "color": "#7C8694"
-  },
-  "comp": {
-    "strand": "systems",
-    "name": "Computing backbone",
-    "short": "Computing",
-    "q": "How machines hold and move information.",
-    "color": "#5F6B7A"
-  }
+ "D": {
+  "strand": "science",
+  "name": "Data",
+  "short": "Data",
+  "q": "What does it learn from?",
+  "pair": "P",
+  "color": "#3E7BD6"
+ },
+ "R": {
+  "strand": "science",
+  "name": "Representation",
+  "short": "Shape",
+  "q": "What shape does knowledge take inside?",
+  "pair": "M",
+  "color": "#7262E0"
+ },
+ "O": {
+  "strand": "science",
+  "name": "Objective",
+  "short": "Goal",
+  "q": "What counts as good?",
+  "pair": "E",
+  "color": "#D9952B"
+ },
+ "L": {
+  "strand": "science",
+  "name": "Learning",
+  "short": "Learning",
+  "q": "How does it get better?",
+  "pair": "C",
+  "color": "#2F9E6E"
+ },
+ "P": {
+  "strand": "systems",
+  "name": "Pipelines",
+  "short": "Pipelines",
+  "q": "How is data gathered, moved and kept?",
+  "pair": "D",
+  "color": "#2E8FB8"
+ },
+ "M": {
+  "strand": "systems",
+  "name": "Serving & memory",
+  "short": "Serving",
+  "q": "Where does the model live and answer?",
+  "pair": "R",
+  "color": "#9A5FD0"
+ },
+ "E": {
+  "strand": "systems",
+  "name": "Evaluation & operations",
+  "short": "Ops",
+  "q": "How do you know it still works?",
+  "pair": "O",
+  "color": "#D0703B"
+ },
+ "C": {
+  "strand": "systems",
+  "name": "Compute",
+  "short": "Compute",
+  "q": "What machines run it?",
+  "pair": "L",
+  "color": "#3B9C8E"
+ },
+ "math": {
+  "strand": "science",
+  "name": "Maths backbone",
+  "short": "Maths",
+  "q": "The language of patterns.",
+  "color": "#7C8694",
+  "backbone": true,
+  "glyph": "∑"
+ },
+ "comp": {
+  "strand": "systems",
+  "name": "Computing backbone",
+  "short": "Computing",
+  "q": "How machines hold and move information.",
+  "color": "#5F6B7A",
+  "backbone": true,
+  "glyph": "⌘"
+ },
+ "phys": {
+  "strand": "science",
+  "name": "Physical world",
+  "short": "Physics",
+  "q": "How matter, energy and the universe behave.",
+  "color": "#3E8EC2",
+  "backbone": true,
+  "field": true,
+  "glyph": "⚛"
+ },
+ "life": {
+  "strand": "science",
+  "name": "Life and the brain",
+  "short": "Life",
+  "q": "How living things work, grow and think.",
+  "color": "#2F9E6E",
+  "backbone": true,
+  "field": true,
+  "glyph": "❋"
+ },
+ "mind": {
+  "strand": "science",
+  "name": "Mind and behaviour",
+  "short": "Mind",
+  "q": "How people perceive, learn, remember and decide.",
+  "color": "#D35F8E",
+  "backbone": true,
+  "field": true,
+  "glyph": "◐"
+ },
+ "know": {
+  "strand": "science",
+  "name": "Knowledge and ethics",
+  "short": "Knowledge",
+  "q": "What we can know, and what we ought to do.",
+  "color": "#B9864A",
+  "backbone": true,
+  "field": true,
+  "glyph": "§"
+ },
+ "soc": {
+  "strand": "systems",
+  "name": "Society and economy",
+  "short": "Society",
+  "q": "How people trade, organise, govern and speak.",
+  "color": "#9A5FD0",
+  "backbone": true,
+  "field": true,
+  "glyph": "◇"
+ }
 }

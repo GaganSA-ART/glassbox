@@ -1,0 +1,2013 @@
+{
+ "nodes": [
+  {
+   "id": "opportunity-cost",
+   "type": "idea",
+   "title": "Opportunity cost",
+   "aka": [
+    "trade-offs",
+    "next best option",
+    "the cost of choosing"
+   ],
+   "kind": "idea",
+   "sentence": "Whenever you choose one thing, the real cost is the best other thing you gave up to get it.",
+   "turn": null,
+   "base": "soc",
+   "question": "What did you give up the last time you said yes to something?",
+   "today": "Every AI team weighs what a fixed pool of chips, money and engineers could have built instead, and that hidden cost shapes which models get trained.",
+   "ahead": "As AI work gets cheaper to start, the scarce thing becomes human attention and good judgement about what is worth doing at all."
+  },
+  {
+   "id": "marginal-thinking",
+   "type": "idea",
+   "title": "Thinking at the margin",
+   "aka": [
+    "marginal analysis",
+    "marginal cost",
+    "one more unit"
+   ],
+   "kind": "method",
+   "sentence": "Good decisions often compare the extra benefit of one more step with the extra cost of that step, not the totals.",
+   "turn": null,
+   "base": "soc",
+   "question": "When is one more hour of work, or one more cup of tea, no longer worth it?",
+   "today": "Teams use this to decide whether one more round of training, one more retrieval step or one more model call still pays for itself.",
+   "ahead": "Expect agents to make these small cost and benefit checks for themselves, stopping when the next step is not worth its price."
+  },
+  {
+   "id": "supply-demand",
+   "type": "idea",
+   "title": "Supply and demand",
+   "aka": [
+    "market-clearing price",
+    "demand curve",
+    "supply curve",
+    "price and quantity"
+   ],
+   "kind": "idea",
+   "sentence": "A price settles where the amount sellers want to sell matches the amount buyers want to buy, and it moves when either side changes.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do prices jump when many people want the same thing at once?",
+   "today": "The demand for AI chips and for cheap model answers meets limited supply, and that meeting sets what chips and tokens cost.",
+   "ahead": "As models improve and chips multiply, the prices of AI services will keep shifting, and each shift will change who can afford to use them."
+  },
+  {
+   "id": "price-signals",
+   "type": "idea",
+   "title": "Prices as information",
+   "aka": [
+    "price mechanism",
+    "price discovery",
+    "the invisible hand"
+   ],
+   "kind": "idea",
+   "sentence": "A price carries news about how scarce something is, so people who never meet can still adjust what they buy and make.",
+   "turn": null,
+   "base": "soc",
+   "question": "How does a market know what to make without anyone being in charge?",
+   "today": "Token prices, rate limits and auction bids tell AI builders which models and chips are scarce, and routers use those signals to choose.",
+   "ahead": "Software agents that buy compute and services on our behalf will read and react to prices far faster than people can."
+  },
+  {
+   "id": "elasticity",
+   "type": "idea",
+   "title": "Elasticity",
+   "aka": [
+    "price sensitivity",
+    "demand elasticity",
+    "how much demand changes"
+   ],
+   "kind": "maths",
+   "sentence": "Elasticity measures how strongly the amount people buy responds when the price changes.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does a small price rise empty some shops but barely dent others?",
+   "today": "When model answers get cheaper, people tend to ask far more of them, which is why falling prices have not shrunk total spending on AI.",
+   "ahead": "Planners of AI capacity need better estimates of how demand will respond as prices fall and new uses appear."
+  },
+  {
+   "id": "incentives",
+   "type": "idea",
+   "title": "Incentives",
+   "aka": [
+    "rewards and penalties",
+    "what people respond to",
+    "behavioural incentives"
+   ],
+   "kind": "idea",
+   "sentence": "People and organisations tend to do what rewards them, so a rule that rewards the wrong thing gets the wrong behaviour.",
+   "turn": null,
+   "base": "soc",
+   "question": "What happens when the reward points at something slightly different from what you wanted?",
+   "today": "Training an AI means choosing a reward, and the system pursues that reward literally, which is the same problem as a badly designed bonus scheme.",
+   "ahead": "Designing rewards, and the rules around AI makers and users, will be treated more like economic design than like pure engineering."
+  },
+  {
+   "id": "comparative-advantage",
+   "type": "idea",
+   "title": "Comparative advantage",
+   "aka": [
+    "Ricardian trade",
+    "gains from trade",
+    "specialisation"
+   ],
+   "kind": "idea",
+   "sentence": "Even if one party is better at everything, both gain when each does the job where its relative cost is lowest and they trade.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why should a brilliant surgeon still hire someone to do the filing?",
+   "today": "Routers send easy questions to small cheap models and hard ones to large models, and people ask the same question about which tasks to hand to AI.",
+   "ahead": "As AI improves at many tasks, comparative advantage is the best guide to where people and machines each keep their place."
+  },
+  {
+   "id": "productivity",
+   "type": "idea",
+   "title": "Productivity",
+   "aka": [
+    "output per worker",
+    "labour productivity",
+    "doing more with the same"
+   ],
+   "kind": "idea",
+   "sentence": "Productivity is how much useful output you get from the same amount of time, people or materials.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can a modern farm feed far more people with far fewer workers?",
+   "today": "Studies of coding assistants and writing tools ask whether AI raises output per person, and for which kinds of work and which kinds of worker.",
+   "ahead": "Whether AI lifts productivity across a whole economy depends on how quickly firms change their ways of working, not only on the models."
+  },
+  {
+   "id": "general-purpose-tech",
+   "type": "idea",
+   "title": "General-purpose technologies",
+   "aka": [
+    "steam and electricity",
+    "technology waves",
+    "broad enabling technology"
+   ],
+   "kind": "idea",
+   "sentence": "Some inventions, such as steam power and electricity, are useful almost everywhere, and their full effect arrives slowly as many other things are rebuilt around them.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why did factories take decades to benefit from electric motors?",
+   "today": "Commentators compare AI with electricity and computers, asking whether it will spread across every industry and how long that rebuilding will take.",
+   "ahead": "The lesson from earlier waves is that the big gains come from new ways of organising work, which is where AI adoption is now being tested."
+  },
+  {
+   "id": "economies-of-scale",
+   "type": "idea",
+   "title": "Economies of scale",
+   "aka": [
+    "fixed and variable costs",
+    "scale economies",
+    "falling average cost"
+   ],
+   "kind": "idea",
+   "sentence": "When a big fixed cost is spread over more units, the average cost of each unit falls.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why is the first copy of a film or a program expensive and the millionth nearly free?",
+   "today": "Training a large model costs a great deal once, while each extra answer costs little, which favours a few very large builders.",
+   "ahead": "Cheaper hardware and shared open models may weaken that advantage, and how far they do is a live question for the industry."
+  },
+  {
+   "id": "transaction-costs",
+   "type": "idea",
+   "title": "Transaction costs",
+   "aka": [
+    "cost of dealing",
+    "why firms exist",
+    "Coase"
+   ],
+   "kind": "idea",
+   "sentence": "Finding partners, agreeing terms and checking the work all cost effort, and firms and markets are shaped by who can do that most cheaply.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do companies employ people for years instead of hiring a stranger for every task?",
+   "today": "Shared protocols for tools and agents aim to cut the cost of connecting one system to another, which is a transaction cost in plain form.",
+   "ahead": "If software agents can search, negotiate and check work cheaply, some jobs now done inside firms may move to open markets, and the reverse may happen elsewhere."
+  },
+  {
+   "id": "externalities",
+   "type": "idea",
+   "title": "Externalities",
+   "aka": [
+    "spillover costs",
+    "third-party effects",
+    "side effects on others"
+   ],
+   "kind": "idea",
+   "sentence": "An externality is a cost or benefit that lands on people who had no say in the choice, so the chooser does not count it.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who pays for the noise when someone else plays loud music?",
+   "today": "The electricity, water and heat of data centres, and the harm of fake content, fall partly on people who never used the AI involved.",
+   "ahead": "Rules and pricing schemes are being tried so that AI makers bear more of the costs they now pass to others."
+  },
+  {
+   "id": "public-goods",
+   "type": "idea",
+   "title": "Public goods",
+   "aka": [
+    "free-rider problem",
+    "non-rival goods",
+    "shared resources"
+   ],
+   "kind": "idea",
+   "sentence": "A public good is something everyone can use and no one can easily be kept from using, so people are tempted to let others pay for it.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does nobody want to pay for the street lamp everyone walks under?",
+   "today": "Open datasets, open-weight models and free software libraries are shared resources that many AI builders use and few pay to maintain.",
+   "ahead": "Funding and governing shared AI resources, from open models to public test sets, is becoming a policy question in its own right."
+  },
+  {
+   "id": "principal-agent",
+   "type": "idea",
+   "title": "Principals and agents",
+   "aka": [
+    "agency problem",
+    "moral hazard",
+    "delegation problem"
+   ],
+   "kind": "idea",
+   "sentence": "When one party acts for another, the helper may know more or want different things, so the person delegating needs ways to check and to align interests.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can you be sure a person you hired is working for you and not for themselves?",
+   "today": "Asking an AI system to act for us has the same shape: we cannot see everything it does, and its goals may drift from ours.",
+   "ahead": "Work on oversight and monitoring of AI agents borrows directly from how economists and lawyers handle delegation between people."
+  },
+  {
+   "id": "prisoners-dilemma",
+   "type": "idea",
+   "title": "The prisoner's dilemma",
+   "aka": [
+    "social dilemma",
+    "cooperate or defect",
+    "defection game"
+   ],
+   "kind": "idea",
+   "sentence": "In this game each player does better by betraying the other whatever the other does, yet both end up worse off than if they had cooperated.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do sensible people sometimes all choose what hurts them together?",
+   "today": "Races between AI labs and between countries are often described as this kind of dilemma, where each side hurries though all would prefer care.",
+   "ahead": "Researchers test how groups of AI agents behave in such games, to see when they cooperate and when they cheat."
+  },
+  {
+   "id": "nash-equilibrium",
+   "type": "idea",
+   "title": "Nash equilibrium",
+   "aka": [
+    "Nash solution",
+    "best response",
+    "stable strategies"
+   ],
+   "kind": "idea",
+   "sentence": "A Nash equilibrium is a set of choices in which no player can do better by changing only their own choice.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a situation be stable even if everyone dislikes it?",
+   "today": "Generative adversarial networks train two models against each other, and what training seeks is exactly this kind of balance point.",
+   "ahead": "Finding and reaching equilibria among many learning agents is hard, and it is a central problem for systems of interacting AI."
+  },
+  {
+   "id": "repeated-games",
+   "type": "idea",
+   "title": "Repeated games",
+   "aka": [
+    "tit for tat",
+    "reputation and trust",
+    "iterated game"
+   ],
+   "kind": "idea",
+   "sentence": "When the same players meet again and again, the hope of future rewards and the fear of punishment can make cooperation worthwhile.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do you treat a shop you visit weekly better than one you will never see again?",
+   "today": "Agents that meet the same partners repeatedly can learn trust and retaliation, and researchers study how simple strategies like tit for tat do against others.",
+   "ahead": "Reputation and track records may become the way AI agents decide whom to deal with, much as they do for people and firms."
+  },
+  {
+   "id": "mechanism-design",
+   "type": "idea",
+   "title": "Mechanism design",
+   "aka": [
+    "incentive design",
+    "reverse game theory",
+    "designing the rules"
+   ],
+   "kind": "method",
+   "sentence": "Mechanism design asks how to write the rules of a game so that players pursuing their own interests produce the result you want.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do you set rules so that honest behaviour is also the best behaviour?",
+   "today": "Designing reward schemes, feedback systems and markets for AI agents is mechanism design, because the players will use any loophole.",
+   "ahead": "As many agents act for many people, careful rule design may matter as much as better models for keeping outcomes fair and truthful."
+  },
+  {
+   "id": "auctions",
+   "type": "idea",
+   "title": "Auctions",
+   "aka": [
+    "bidding",
+    "sealed-bid auction",
+    "second-price auction"
+   ],
+   "kind": "idea",
+   "sentence": "An auction sells something to the highest bidder, and its exact rules decide whether bidders reveal what they really value.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why might it be wise to bid your true value in some auctions but not in others?",
+   "today": "Search and advertising systems run huge numbers of tiny auctions every second to decide which result or advert is shown.",
+   "ahead": "Auction ideas are being applied to share out scarce computing power and to let AI agents bid for tasks."
+  },
+  {
+   "id": "network-effects",
+   "type": "idea",
+   "title": "Network effects",
+   "aka": [
+    "Metcalfe's law",
+    "platform effects",
+    "value grows with users"
+   ],
+   "kind": "idea",
+   "sentence": "A product has a network effect when each extra user makes it more valuable to everyone already using it.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why is a messaging app useless if none of your friends are on it?",
+   "today": "Platforms for tools, plug-ins and shared agent protocols gain value as more developers join, which helps a few standards win.",
+   "ahead": "Whether AI products form lasting network effects, or are easy to swap, will decide how concentrated the industry becomes."
+  },
+  {
+   "id": "small-world",
+   "type": "idea",
+   "title": "Small-world networks",
+   "aka": [
+    "six degrees of separation",
+    "social network structure",
+    "weak ties"
+   ],
+   "kind": "idea",
+   "sentence": "In many social networks any two people are linked by a surprisingly short chain of acquaintances, helped by a few long-reaching links.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can news or a rumour cross the world in just a few hops?",
+   "today": "Graph neural networks and recommendation systems work on social graphs, where this short-path structure shapes how information and influence spread.",
+   "ahead": "Studying how AI-written content moves through such networks is becoming part of understanding the spread of misinformation."
+  },
+  {
+   "id": "voting-systems",
+   "type": "idea",
+   "title": "Voting systems",
+   "aka": [
+    "electoral systems",
+    "ranked choice",
+    "collective choice"
+   ],
+   "kind": "idea",
+   "sentence": "Different ways of counting votes can turn the same preferences into different winners.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can a fair-looking count still pick a winner most people did not want?",
+   "today": "Ensembles of models take a majority vote, and arenas rank models using votes from many people.",
+   "ahead": "Choosing how to combine many people's judgements is a design decision that will shape how AI systems learn what groups want."
+  },
+  {
+   "id": "arrow-theorem",
+   "type": "idea",
+   "title": "Arrow's impossibility theorem",
+   "aka": [
+    "social choice theory",
+    "impossibility of fair voting",
+    "aggregating preferences"
+   ],
+   "kind": "idea",
+   "sentence": "Arrow showed that no way of turning everyone's rankings of three or more options into one group ranking can meet a short list of reasonable fairness rules at once.",
+   "turn": null,
+   "base": "soc",
+   "question": "Is there any perfectly fair way to combine many people's rankings?",
+   "today": "Training on human preference data means combining many people's different rankings into one signal, and this result warns that no combination is free of trade-offs.",
+   "ahead": "Researchers are now using social choice ideas to decide whose values an AI should follow and how to merge them."
+  },
+  {
+   "id": "commons",
+   "type": "idea",
+   "title": "The tragedy of the commons",
+   "aka": [
+    "shared resource depletion",
+    "overuse of shared resources",
+    "common-pool resources"
+   ],
+   "kind": "idea",
+   "sentence": "When many people share a resource that no one owns, each has a reason to take too much and the resource can be ruined.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do shared fields and fish stocks so often get used up?",
+   "today": "The open web is a shared pool of text and images, and heavy scraping and floods of generated content can wear down its quality for everyone.",
+   "ahead": "Communities and companies are trying licences, agreements and technical limits to keep shared data healthy as AI uses more of it."
+  },
+  {
+   "id": "institutions",
+   "type": "idea",
+   "title": "Institutions",
+   "aka": [
+    "rules of the game",
+    "organisations and norms",
+    "formal and informal rules"
+   ],
+   "kind": "idea",
+   "sentence": "Institutions are the lasting rules, norms and organisations, from courts to customs, that shape how people deal with each other.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some countries with similar resources do so much better than others?",
+   "today": "Regulators, standards bodies and company policies are the institutions that decide how AI is built, tested and held to account.",
+   "ahead": "Much of the future of AI will be settled by whether institutions can adapt at the pace of the technology."
+  },
+  {
+   "id": "precedent-law",
+   "type": "idea",
+   "title": "Law and precedent",
+   "aka": [
+    "common law",
+    "case law",
+    "legal reasoning"
+   ],
+   "kind": "idea",
+   "sentence": "Courts settle new cases by looking at how similar earlier cases were decided and by applying written rules to the facts.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do judges decide a case no law mentions directly?",
+   "today": "Legal cases about copying, liability and bias in AI are building up a body of precedent, and models are used to search and summarise legal texts.",
+   "ahead": "Courts will keep deciding how old principles apply to new AI cases, so early judgements will guide many later ones."
+  },
+  {
+   "id": "property-rights",
+   "type": "idea",
+   "title": "Property rights",
+   "aka": [
+    "ownership",
+    "intellectual property",
+    "who owns what"
+   ],
+   "kind": "idea",
+   "sentence": "Property rights say who may use, sell or exclude others from a thing, and clear rights help people invest and trade.",
+   "turn": null,
+   "base": "soc",
+   "question": "What makes it fair for someone to own an idea, a song or a piece of land?",
+   "today": "Disputes over who owns training data, model outputs and the weights themselves are testing how ownership rules apply to AI.",
+   "ahead": "New licences and laws are likely to settle how ownership is shared between data providers, model makers and users."
+  },
+  {
+   "id": "information-revolutions",
+   "type": "idea",
+   "title": "Information revolutions",
+   "aka": [
+    "media revolutions",
+    "history of communication",
+    "communication technologies"
+   ],
+   "kind": "idea",
+   "sentence": "Writing, printing, the telegraph, broadcasting and the internet each changed how cheaply knowledge could be stored, copied and shared, and society reorganised around each.",
+   "turn": null,
+   "base": "soc",
+   "question": "What changes in a society when copying knowledge suddenly becomes cheap?",
+   "today": "AI is often placed in this series, as a tool that makes producing and searching text, images and code cheap in a similar way.",
+   "ahead": "Looking at earlier revolutions suggests that trust, law and habits take longer to change than the technology does."
+  },
+  {
+   "id": "printing-press",
+   "type": "idea",
+   "title": "The printing press",
+   "aka": [
+    "movable type",
+    "Gutenberg",
+    "early printing"
+   ],
+   "kind": "idea",
+   "sentence": "The printing press used reusable metal letters to copy texts quickly, which made books cheaper and ideas spread faster across Europe.",
+   "turn": null,
+   "base": "soc",
+   "question": "How did cheap books change who could learn to read and argue?",
+   "today": "Debates about copying and authorship that began with printing came back with AI, since a model can produce text at a scale no scribe could.",
+   "ahead": "The press is a common comparison when people ask how a cheap new way of making words will change schooling, trust and power."
+  },
+  {
+   "id": "writing-systems",
+   "type": "idea",
+   "title": "Writing systems",
+   "aka": [
+    "alphabets",
+    "scripts",
+    "logograms",
+    "syllabaries"
+   ],
+   "kind": "idea",
+   "sentence": "Languages are written down with different systems, some using letters for sounds, some symbols for syllables and some symbols for whole words.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can some scripts be learned in a week while others take years?",
+   "today": "Tokenisers must cope with many scripts, and models trained mostly on one script usually do worse on others.",
+   "ahead": "Better handling of unusual and less written scripts is a stated aim for making language models useful to more people."
+  },
+  {
+   "id": "language-families",
+   "type": "idea",
+   "title": "Language families",
+   "aka": [
+    "linguistic descent",
+    "Indo-European",
+    "related languages"
+   ],
+   "kind": "idea",
+   "sentence": "Languages that grew from a shared ancestor, such as Spanish and Italian, form a family and share words and patterns that show their common origin.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do the words for mother and three look alike in so many distant languages?",
+   "today": "Multilingual models often transfer what they learn from one language to a related one, so family ties help in low-resource languages.",
+   "ahead": "Linguists and AI researchers are using models to look for sound changes and links that people have not yet noticed."
+  },
+  {
+   "id": "phonemes",
+   "type": "idea",
+   "title": "Sounds and phonemes",
+   "aka": [
+    "phonology",
+    "speech sounds",
+    "phonetics"
+   ],
+   "kind": "idea",
+   "sentence": "Each language uses a limited set of sound units, called phonemes, that can change a word's meaning when swapped.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can a word sound foreign to you when the difference is tiny to a native speaker?",
+   "today": "Speech recognition and speech synthesis systems learn the sound patterns of a language from recorded examples.",
+   "ahead": "Better handling of accents and rare languages depends on collecting more varied speech and on models that learn sounds with less labelled data."
+  },
+  {
+   "id": "morphology",
+   "type": "idea",
+   "title": "Word building",
+   "aka": [
+    "morphology",
+    "prefixes and suffixes",
+    "morphemes"
+   ],
+   "kind": "idea",
+   "sentence": "Words are built from smaller meaningful pieces, such as the parts of unhappiness, and languages differ in how much they build this way.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can you understand a word you have never seen before?",
+   "today": "Subword tokenisers split words into pieces in a way that sometimes matches these parts and sometimes does not.",
+   "ahead": "Tokenisation that respects word structure may help languages with long, richly built words."
+  },
+  {
+   "id": "syntax",
+   "type": "idea",
+   "title": "Syntax",
+   "aka": [
+    "sentence structure",
+    "phrase structure",
+    "syntactic rules",
+    "how words fit together"
+   ],
+   "kind": "idea",
+   "sentence": "Syntax is the set of patterns that decide how words combine into phrases and sentences, so that the dog bit the man differs from the man bit the dog.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do we know a sentence is well formed when we have never heard it before?",
+   "today": "Language models pick up sentence structure from raw text alone, and researchers probe where in the network that structure is kept.",
+   "ahead": "Studies keep asking whether a model that gets grammar right has anything like the rules a person has."
+  },
+  {
+   "id": "formal-grammars",
+   "type": "idea",
+   "title": "Formal grammars",
+   "aka": [
+    "Chomsky hierarchy",
+    "context-free grammar",
+    "phrase structure rules"
+   ],
+   "kind": "maths",
+   "sentence": "A formal grammar is a precise set of rewriting rules that generates every sentence of a language, and its richness can be ranked in levels.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can a short list of rules produce an endless number of sentences?",
+   "today": "Programming languages are defined by formal grammars, and some systems force a model's output to follow one so that it is always valid.",
+   "ahead": "Ideas from formal language theory are being used to ask what kinds of patterns different network designs can and cannot learn."
+  },
+  {
+   "id": "compositionality",
+   "type": "idea",
+   "title": "Compositionality",
+   "aka": [
+    "meaning from parts",
+    "principle of compositionality",
+    "combining meanings"
+   ],
+   "kind": "idea",
+   "sentence": "The meaning of a whole sentence is worked out from the meanings of its parts and the way they are put together.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can you understand a sentence nobody has ever said before?",
+   "today": "Tests of whether models handle new combinations of familiar pieces probe whether they build meaning in this way or only match patterns.",
+   "ahead": "Getting models to combine known ideas in truly new ways reliably remains an open goal."
+  },
+  {
+   "id": "semantics",
+   "type": "idea",
+   "title": "Semantics",
+   "aka": [
+    "linguistic meaning",
+    "what words mean",
+    "sense and reference"
+   ],
+   "kind": "idea",
+   "sentence": "Semantics is the study of what words and sentences mean, and how meaning relates to things in the world.",
+   "turn": null,
+   "base": "soc",
+   "question": "What does it mean for a word to mean something?",
+   "today": "Word embeddings and language models give words meanings as positions in a space, and people debate whether that counts as understanding.",
+   "ahead": "Pairing text with images, sound and actions may give models a meaning that is tied to the world rather than to words alone."
+  },
+  {
+   "id": "pragmatics",
+   "type": "idea",
+   "title": "Pragmatics",
+   "aka": [
+    "implied meaning",
+    "speech acts",
+    "meaning in context"
+   ],
+   "kind": "idea",
+   "sentence": "Pragmatics is how people mean more than they say, as when someone asks whether you can pass the salt and expects you to pass it.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do we understand what someone means when they do not say it?",
+   "today": "Prompting works because models pick up intent and tone from context, and failures often come from a request whose real meaning was not stated.",
+   "ahead": "Assistants that read intent, politeness and what is left unsaid will feel far more natural, and are a focus of current research."
+  },
+  {
+   "id": "ambiguity",
+   "type": "idea",
+   "title": "Ambiguity",
+   "aka": [
+    "double meanings",
+    "lexical ambiguity",
+    "structural ambiguity"
+   ],
+   "kind": "idea",
+   "sentence": "A word or sentence is ambiguous when it can be read in more than one way, as in a sentence about seeing a man with a telescope.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do listeners pick the right reading without noticing the others?",
+   "today": "Language systems must resolve which reading is meant, and a vague question to an assistant can be answered confidently in the wrong sense.",
+   "ahead": "Assistants are being trained to spot ambiguity and ask a short clarifying question before they answer."
+  },
+  {
+   "id": "child-language",
+   "type": "idea",
+   "title": "How children learn language",
+   "aka": [
+    "language acquisition",
+    "first language",
+    "babbling to speech"
+   ],
+   "kind": "idea",
+   "sentence": "Young children learn to speak from hearing people talk and from being talked to, without lessons in grammar, and they do it in a few years.",
+   "turn": null,
+   "base": "soc",
+   "question": "How does a child learn a whole language from so little?",
+   "today": "Language models learn from vastly more text than any child hears, so comparing the two sharpens the question of what is built in and what is learned.",
+   "ahead": "Researchers train models on child-sized amounts of speech to see how far data alone can go."
+  },
+  {
+   "id": "language-change",
+   "type": "idea",
+   "title": "How languages change",
+   "aka": [
+    "historical linguistics",
+    "sound change",
+    "language evolution"
+   ],
+   "kind": "idea",
+   "sentence": "Languages keep shifting, as sounds, words and grammar drift over generations and as speakers borrow from each other.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can you barely read English from a thousand years ago?",
+   "today": "Models trained on a snapshot of text slowly fall behind new slang, names and usage, so they need regular updating.",
+   "ahead": "Tracking how meanings move over time is an active use of language models in the study of history."
+  },
+  {
+   "id": "zipf-law",
+   "type": "idea",
+   "title": "Zipf's law",
+   "aka": [
+    "word frequency law",
+    "power-law word counts",
+    "long tail of words"
+   ],
+   "kind": "maths",
+   "sentence": "In most languages a few words are used very often while a very long tail of words appear rarely, and the rank of a word roughly sets how common it is.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why are most words in a book ones you will see only once?",
+   "today": "This long tail is why tokenisers use subwords and why rare words and rare languages are hard for models.",
+   "ahead": "Handling the long tail of rare words, names and facts is still a main source of model errors."
+  },
+  {
+   "id": "distributional-meaning",
+   "type": "idea",
+   "title": "Meaning from company",
+   "aka": [
+    "distributional hypothesis",
+    "you shall know a word by its company",
+    "context defines meaning"
+   ],
+   "kind": "idea",
+   "sentence": "Words that appear in similar surroundings tend to have similar meanings, so meaning can be read from patterns of use.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can you learn what a word means just by seeing where it is used?",
+   "today": "Word embeddings and language models are built on this idea, placing words with similar uses close together.",
+   "ahead": "Researchers are asking how much of meaning this captures, and what is missing without experience of the real world."
+  },
+  {
+   "id": "bounded-rationality",
+   "type": "idea",
+   "title": "Bounded rationality",
+   "aka": [
+    "satisficing",
+    "limited decision making",
+    "good enough choices"
+   ],
+   "kind": "idea",
+   "sentence": "People cannot weigh every option perfectly, so they use rules of thumb and pick an answer that is good enough.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do we stop looking once something is good enough?",
+   "today": "Search methods with heuristics and models with limited compute choose good answers without checking everything, as people do.",
+   "ahead": "Designing agents that decide well under tight time and compute limits is a growing research area."
+  }
+ ],
+ "edges": [
+  {
+   "from": "marginal-thinking",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "Weighing the extra gain against the extra cost builds on the idea of what a choice gives up.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "supply-demand",
+   "type": "needs",
+   "to": "function",
+   "why": "Demand and supply are curves, that is, functions linking price to quantity.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "supply-demand",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "Sellers and buyers decide by what they give up, which sets the shape of the curves.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "price-signals",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "A price only carries news because it moves with supply and demand.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "price-signals",
+   "type": "needs",
+   "to": "information",
+   "why": "A price works as a short message that tells many people about scarcity.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "elasticity",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "Elasticity describes how steep the demand and supply curves are.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "elasticity",
+   "type": "needs",
+   "to": "function",
+   "why": "It measures how one quantity changes in response to another.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "incentives",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "People respond to rewards by comparing what they gain with what they give up.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "comparative-advantage",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "The idea compares what each party gives up to do a job.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "productivity",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "Raising output frees time and resources that could go to other uses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "productivity",
+   "type": "needs",
+   "to": "average",
+   "why": "Productivity is an average, output per worker or per hour.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "general-purpose-tech",
+   "type": "needs",
+   "to": "productivity",
+   "why": "The long-run effect of such technologies is judged by how they raise output.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "economies-of-scale",
+   "type": "needs",
+   "to": "productivity",
+   "why": "Falling average cost is a gain in output per unit of input.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "economies-of-scale",
+   "type": "needs",
+   "to": "marginal-thinking",
+   "why": "The idea depends on comparing fixed costs with the cost of one more unit.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "transaction-costs",
+   "type": "needs",
+   "to": "price-signals",
+   "why": "Markets save effort by passing information through prices, and dealing still costs something.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "transaction-costs",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Whether to trade or to organise inside a firm depends on the incentives and costs.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "externalities",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Because the chooser ignores outside costs, the incentive points the wrong way.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "externalities",
+   "type": "needs",
+   "to": "price-signals",
+   "why": "The problem is that the price leaves out some costs or benefits.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "public-goods",
+   "type": "needs",
+   "to": "externalities",
+   "why": "A public good is a case where benefits spill to people who did not pay.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "principal-agent",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Aligning the helper's reward with the delegator's goals is an incentive problem.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "prisoners-dilemma",
+   "type": "needs",
+   "to": "incentives",
+   "why": "The dilemma arises because each player's reward favours betrayal.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "nash-equilibrium",
+   "type": "needs",
+   "to": "prisoners-dilemma",
+   "why": "This game is the standard first example of a stable but poor outcome.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "nash-equilibrium",
+   "type": "needs",
+   "to": "function",
+   "why": "Players' payoffs are functions of everyone's choices.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "repeated-games",
+   "type": "needs",
+   "to": "prisoners-dilemma",
+   "why": "Repeating the dilemma is what makes cooperation possible.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "repeated-games",
+   "type": "needs",
+   "to": "nash-equilibrium",
+   "why": "Strategies for repeated play are judged by whether they form an equilibrium.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "mechanism-design",
+   "type": "needs",
+   "to": "nash-equilibrium",
+   "why": "A designer checks what players will choose once they settle into an equilibrium.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "mechanism-design",
+   "type": "needs",
+   "to": "principal-agent",
+   "why": "Designing rules is a way of dealing with hidden information and different goals.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "auctions",
+   "type": "needs",
+   "to": "mechanism-design",
+   "why": "An auction is a rule set designed to draw out true valuations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "auctions",
+   "type": "needs",
+   "to": "price-signals",
+   "why": "The winning bid is a price formed by competing offers.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "network-effects",
+   "type": "needs",
+   "to": "graphs",
+   "why": "Users and their links form a network, which is a graph.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "network-effects",
+   "type": "needs",
+   "to": "economies-of-scale",
+   "why": "Both make larger providers more attractive, in different ways.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "small-world",
+   "type": "needs",
+   "to": "graphs",
+   "why": "The idea describes a pattern in how nodes and links are arranged.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "small-world",
+   "type": "needs",
+   "to": "probability",
+   "why": "Adding a few random long links is what shortens the paths.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "voting-systems",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Voters and candidates act on incentives, which counting rules change.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "arrow-theorem",
+   "type": "needs",
+   "to": "voting-systems",
+   "why": "The theorem is a result about every possible counting rule.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "commons",
+   "type": "needs",
+   "to": "public-goods",
+   "why": "A shared resource is a public good that can be used up.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "commons",
+   "type": "needs",
+   "to": "nash-equilibrium",
+   "why": "Overuse is a stable outcome when each user acts alone.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "institutions",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Rules matter because they change what people gain from their choices.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "institutions",
+   "type": "needs",
+   "to": "transaction-costs",
+   "why": "Lasting rules make dealing with strangers cheaper.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "precedent-law",
+   "type": "needs",
+   "to": "institutions",
+   "why": "Courts and legal rules are institutions that tie later decisions to earlier ones.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "property-rights",
+   "type": "needs",
+   "to": "institutions",
+   "why": "Property is created and kept by laws and customs.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "property-rights",
+   "type": "needs",
+   "to": "externalities",
+   "why": "Clear ownership is one way to make people bear the effects of their choices.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "information-revolutions",
+   "type": "needs",
+   "to": "writing-systems",
+   "why": "The first great change in storing knowledge was the invention of writing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "information-revolutions",
+   "type": "needs",
+   "to": "information",
+   "why": "Each revolution changed how cheaply information could be stored and sent.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "printing-press",
+   "type": "needs",
+   "to": "writing-systems",
+   "why": "Printing copies written text, so it builds on writing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "printing-press",
+   "type": "needs",
+   "to": "information-revolutions",
+   "why": "The press is the best-known example in the series.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "writing-systems",
+   "type": "needs",
+   "to": "encoding",
+   "why": "A script is a way of encoding speech or meaning as marks.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-families",
+   "type": "needs",
+   "to": "language-change",
+   "why": "Families form as one language slowly splits into several.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-families",
+   "type": "needs",
+   "to": "graphs",
+   "why": "Relations between languages are drawn as a family tree.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "morphology",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Word parts are made of sound units.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "syntax",
+   "type": "needs",
+   "to": "morphology",
+   "why": "Words are built before they are combined into sentences.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "syntax",
+   "type": "needs",
+   "to": "graphs",
+   "why": "Sentence structure is drawn as a tree.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "formal-grammars",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Formal grammars make the rules of sentence structure exact.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "formal-grammars",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "A grammar can be turned into a step-by-step procedure for building or checking sentences.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "compositionality",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Meaning is combined according to how the sentence is structured.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "compositionality",
+   "type": "needs",
+   "to": "function",
+   "why": "Combining meanings works like applying a function to its inputs.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ambiguity",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Many ambiguities come from two possible sentence structures.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "semantics",
+   "type": "needs",
+   "to": "compositionality",
+   "why": "Sentence meaning is built from word meanings and structure.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "pragmatics",
+   "type": "needs",
+   "to": "semantics",
+   "why": "Implied meaning is read on top of the literal meaning.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "pragmatics",
+   "type": "needs",
+   "to": "ambiguity",
+   "why": "Listeners use context to choose between readings.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "child-language",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Children first learn the sounds of their language.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "child-language",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Children go on to produce sentences that follow grammar.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-change",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Sound changes are a main driver of how a language drifts.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "zipf-law",
+   "type": "needs",
+   "to": "distribution",
+   "why": "The law describes how word counts are spread.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "zipf-law",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "The pattern is clearest when frequency and rank are plotted on log scales.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "distributional-meaning",
+   "type": "needs",
+   "to": "semantics",
+   "why": "The idea is a claim about where meaning comes from.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "distributional-meaning",
+   "type": "needs",
+   "to": "vector",
+   "why": "Contexts are counted into a list of numbers, a vector.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "distributional-meaning",
+   "type": "needs",
+   "to": "similarity",
+   "why": "Words are close in meaning when their context patterns are similar.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bounded-rationality",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "Thinking itself has a cost, so people stop searching when more effort is not worth it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "flops",
+   "type": "uses",
+   "to": "opportunity-cost",
+   "why": "A fixed compute budget forces teams to choose what not to train.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "compute-optimal",
+   "type": "uses",
+   "to": "opportunity-cost",
+   "why": "Splitting a fixed budget between model size and data is a trade-off between alternatives.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "value-of-information",
+   "type": "uses",
+   "to": "marginal-thinking",
+   "why": "More information is worth getting only while its extra benefit exceeds its extra cost.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "compute",
+   "type": "uses",
+   "to": "supply-demand",
+   "why": "The price and availability of chips are set by demand meeting limited supply.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cost",
+   "type": "uses",
+   "to": "supply-demand",
+   "why": "Prices for model use move as demand and supply of capacity change.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "unit-economics",
+   "type": "uses",
+   "to": "price-signals",
+   "why": "The price per answer tells builders which uses are worth running.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cost",
+   "type": "uses",
+   "to": "elasticity",
+   "why": "Falling prices change how much people use a model, which is a question of elasticity.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "spec-gaming",
+   "type": "uses",
+   "to": "incentives",
+   "why": "A system that exploits a badly set reward is responding to incentives exactly as designed.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "goodharts-law",
+   "type": "uses",
+   "to": "incentives",
+   "why": "A measure becomes a poor guide once people are rewarded for hitting it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "model-routing",
+   "type": "uses",
+   "to": "comparative-advantage",
+   "why": "Sending each task to the model with the lowest relative cost follows the same logic.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-society",
+   "type": "uses",
+   "to": "comparative-advantage",
+   "why": "Deciding which tasks people keep and which go to AI is a question of relative advantage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-society",
+   "type": "uses",
+   "to": "productivity",
+   "why": "Debates about AI and work turn on whether it raises output per person.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-society",
+   "type": "uses",
+   "to": "general-purpose-tech",
+   "why": "AI is often compared with steam and electricity as a technology that reaches every sector.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-society",
+   "type": "uses",
+   "to": "information-revolutions",
+   "why": "AI is placed in the line of writing, printing and the internet.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-coding",
+   "type": "uses",
+   "to": "productivity",
+   "why": "Studies of coding assistants measure changes in output per developer.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "scaling",
+   "type": "confused-with",
+   "to": "economies-of-scale",
+   "why": "Scaling laws describe how quality grows with size, not how cost per unit falls.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "unit-economics",
+   "type": "uses",
+   "to": "economies-of-scale",
+   "why": "A large fixed training cost spread over many cheap answers is scale economics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "mcp",
+   "type": "uses",
+   "to": "transaction-costs",
+   "why": "A shared protocol lowers the cost of connecting each tool to each model.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "integration",
+   "type": "uses",
+   "to": "transaction-costs",
+   "why": "The cost of fitting a system into others is a cost of dealing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy",
+   "type": "uses",
+   "to": "externalities",
+   "why": "The power and water used by data centres affect people who did not choose them.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "deepfakes",
+   "type": "uses",
+   "to": "externalities",
+   "why": "Harm from fake media falls on people who are not the maker or the user.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "open-weights",
+   "type": "uses",
+   "to": "public-goods",
+   "why": "Released models are shared resources that anyone may use.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "alignment",
+   "type": "uses",
+   "to": "principal-agent",
+   "why": "Getting an AI to serve its user is a delegation problem with hidden information.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "autonomy",
+   "type": "uses",
+   "to": "principal-agent",
+   "why": "The more freedom an agent has, the harder it is to check it is working for you.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "game-theory",
+   "type": "uses",
+   "to": "prisoners-dilemma",
+   "why": "This is the standard example of players who are all worse off from rational choices.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "game-theory",
+   "type": "uses",
+   "to": "nash-equilibrium",
+   "why": "Equilibrium is the main solution idea in the theory of games.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "gan",
+   "type": "uses",
+   "to": "nash-equilibrium",
+   "why": "Training a generator against a discriminator aims for an equilibrium between them.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "game-search",
+   "type": "uses",
+   "to": "nash-equilibrium",
+   "why": "Choosing the best move against a best-playing opponent is finding an equilibrium.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multi-agent",
+   "type": "uses",
+   "to": "repeated-games",
+   "why": "Agents that meet again and again can learn trust and retaliation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multi-agent",
+   "type": "uses",
+   "to": "prisoners-dilemma",
+   "why": "Groups of agents can face social dilemmas where each gains by defecting.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reward-models",
+   "type": "uses",
+   "to": "mechanism-design",
+   "why": "Writing the reward that guides a model is designing rules so the wanted behaviour pays best.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ranking",
+   "type": "uses",
+   "to": "auctions",
+   "why": "Sponsored results are placed by auctions among advertisers.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "mcp",
+   "type": "uses",
+   "to": "network-effects",
+   "why": "A shared standard becomes more useful as more tools and models adopt it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "adoption",
+   "type": "uses",
+   "to": "network-effects",
+   "why": "People adopt tools their colleagues already use, which helps a few win.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "graph-data",
+   "type": "uses",
+   "to": "small-world",
+   "why": "Social graphs have short paths and hubs, which shapes how methods on them behave.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "gnn",
+   "type": "uses",
+   "to": "small-world",
+   "why": "Message passing reaches the whole network in a few steps when paths are short.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ensembles",
+   "type": "uses",
+   "to": "voting-systems",
+   "why": "Many models can be combined by taking a majority vote.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "arena",
+   "type": "uses",
+   "to": "voting-systems",
+   "why": "Ranking models from many people's votes needs a rule for counting them.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "preference-data",
+   "type": "uses",
+   "to": "arrow-theorem",
+   "why": "Combining many people's rankings into one training signal runs into its limits.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "values",
+   "type": "uses",
+   "to": "arrow-theorem",
+   "why": "Deciding whose values an AI follows is a problem of aggregating different rankings.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "web-text",
+   "type": "uses",
+   "to": "commons",
+   "why": "The open web is a shared pool that heavy scraping can wear down.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "governance",
+   "type": "uses",
+   "to": "institutions",
+   "why": "Rules and bodies that guide AI are institutions in the plain sense.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-law",
+   "type": "uses",
+   "to": "institutions",
+   "why": "Laws and regulators are among the institutions that shape AI.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-law",
+   "type": "uses",
+   "to": "precedent-law",
+   "why": "Cases about AI are building up decisions that later courts will follow.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "copyright",
+   "type": "uses",
+   "to": "property-rights",
+   "why": "Training data disputes are arguments about who owns what.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "data-governance",
+   "type": "uses",
+   "to": "property-rights",
+   "why": "Deciding who may use which data rests on claims of ownership and consent.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "copyright",
+   "type": "uses",
+   "to": "printing-press",
+   "why": "Copyright grew out of the problems cheap copying raised in early printing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tokeniser",
+   "type": "uses",
+   "to": "writing-systems",
+   "why": "A tokeniser has to handle many scripts, from letters to whole-word symbols.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multilingual",
+   "type": "uses",
+   "to": "writing-systems",
+   "why": "Models work across languages written in very different scripts.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multilingual",
+   "type": "uses",
+   "to": "language-families",
+   "why": "Related languages share words and patterns, so learning transfers between them.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "nlp-tasks",
+   "type": "uses",
+   "to": "syntax",
+   "why": "Tasks such as parsing and tagging are about sentence structure.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "syntax",
+   "why": "Models learn the patterns of word order from text.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "structured-output",
+   "type": "uses",
+   "to": "formal-grammars",
+   "why": "A grammar can force output to follow a valid format.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tokeniser",
+   "type": "uses",
+   "to": "morphology",
+   "why": "Subword pieces may or may not line up with real word parts.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bpe",
+   "type": "uses",
+   "to": "morphology",
+   "why": "Merging frequent pieces gives subwords that sometimes match prefixes and endings.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "speech",
+   "type": "uses",
+   "to": "phonemes",
+   "why": "Recognition and synthesis work with the sound units of a language.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "word-vectors",
+   "type": "uses",
+   "to": "semantics",
+   "why": "Vectors are a way of giving words meanings that can be measured.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "embedding",
+   "type": "uses",
+   "to": "semantics",
+   "why": "An embedding places an item by what it means.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "prompt",
+   "type": "uses",
+   "to": "pragmatics",
+   "why": "A prompt works when the model reads the intent behind the words.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "context-engineering",
+   "type": "uses",
+   "to": "pragmatics",
+   "why": "Supplying what is left unsaid helps the model read the request properly.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "compositionality",
+   "why": "How well models combine familiar parts into new meanings is a test of understanding.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "query-rewriting",
+   "type": "uses",
+   "to": "ambiguity",
+   "why": "Rewriting a question often removes a vague or double meaning.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "nlp-tasks",
+   "type": "uses",
+   "to": "ambiguity",
+   "why": "Tagging and translating require choosing between several readings.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "pretraining",
+   "type": "uses",
+   "to": "child-language",
+   "why": "Comparing the data a model needs with what a child hears sharpens questions about learning.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "drift",
+   "type": "uses",
+   "to": "language-change",
+   "why": "Words and meanings shift over time, so a fixed model goes stale.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "n-grams",
+   "type": "uses",
+   "to": "zipf-law",
+   "why": "Counts of word sequences show the same long tail of rare items.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tokeniser",
+   "type": "uses",
+   "to": "zipf-law",
+   "why": "The long tail of rare words is why tokenisers split words into pieces.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "word-vectors",
+   "type": "uses",
+   "to": "distributional-meaning",
+   "why": "Word vectors are built from the contexts words appear in.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "embedding",
+   "type": "uses",
+   "to": "distributional-meaning",
+   "why": "Embeddings learned from text rest on the idea that use reveals meaning.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "heuristics",
+   "type": "uses",
+   "to": "bounded-rationality",
+   "why": "Rules of thumb are the shortcuts that limited decision makers use.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "rational-agent",
+   "type": "confused-with",
+   "to": "bounded-rationality",
+   "why": "A rational agent is assumed to choose the best option, while real deciders only reach good enough.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-choice",
+   "type": "same-idea",
+   "to": "opportunity-cost",
+   "why": "Scarcity and opportunity cost is where this idea is taught.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-markets",
+   "type": "same-idea",
+   "to": "supply-demand",
+   "why": "This topic teaches supply, demand and price.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-markets",
+   "type": "works-like",
+   "to": "price-signals",
+   "why": "Prices carrying news about scarcity is part of how markets are taught.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-incentives",
+   "type": "same-idea",
+   "to": "incentives",
+   "why": "This topic is about how rewards shape behaviour.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-automation",
+   "type": "same-idea",
+   "to": "productivity",
+   "why": "The topic covers productivity, automation and jobs.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-games",
+   "type": "same-idea",
+   "to": "nash-equilibrium",
+   "why": "Game theory at school level introduces stable choices.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-games",
+   "type": "same-idea",
+   "to": "prisoners-dilemma",
+   "why": "The dilemma is the usual first example in game theory.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hi-industrial",
+   "type": "works-like",
+   "to": "general-purpose-tech",
+   "why": "Steam power in the Industrial Revolution is the standard example.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "en-grammar",
+   "type": "same-idea",
+   "to": "syntax",
+   "why": "Grammar and sentences covers the patterns that make up syntax.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "en-vocabulary",
+   "type": "same-idea",
+   "to": "semantics",
+   "why": "Meaning in context is the school face of semantics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "en-phonics",
+   "type": "works-like",
+   "to": "phonemes",
+   "why": "Phonics links letters to the sound units of speech.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-language",
+   "type": "same-idea",
+   "to": "child-language",
+   "why": "Language and thought includes how children learn to speak.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "works-like",
+   "to": "bounded-rationality",
+   "why": "Thinking shortcuts are a case of limited, good enough deciding.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-rules",
+   "type": "works-like",
+   "to": "institutions",
+   "why": "Rules, laws and society is the school form of this idea.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-rules",
+   "type": "works-like",
+   "to": "precedent-law",
+   "why": "Courts following earlier decisions is part of how laws work.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "en-translation",
+   "type": "works-like",
+   "to": "language-families",
+   "why": "Learning another language often shows words shared across related languages.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-language",
+   "type": "works-like",
+   "to": "pragmatics",
+   "why": "Language and thought covers how context shapes what is meant.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  }
+ ]
+}

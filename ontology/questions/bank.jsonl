@@ -75,3 +75,7 @@
 {"id":"q-wk-2612-4","who":"Year 13 pupil","q":"How is a maths proof connected to formal verification?","expect":{"intent":"connect","path":["ma-proof","verification"],"max_steps":1}}
 {"id":"q-wk-2612-5","who":"Year 8 pupil","q":"where do atoms, elements and compounds fit","expect":{"intent":"fit","focus":"ch-elements","mentions":["materials-discovery"]}}
 {"id":"q-wk-2612-6","who":"Engineer","q":"Is latency the same as throughput?","expect":{"intent":"connect","path":["latency","throughput"],"max_steps":1,"edge_types":["confused-with"]}}
+{"id":"q-ring2-1","who":"Student","q":"What is natural selection?","expect":{"ok":true,"mentions":["natural-selection"]}}
+{"id":"q-ring2-2","who":"Curious adult","q":"What is the Chinese room?","expect":{"ok":true,"mentions":["chinese-room"]}}
+{"id":"q-ring2-3","who":"Student","q":"What is the prisoner's dilemma?","expect":{"ok":true,"mentions":["prisoners-dilemma"]}}
+{"id":"q-ring2-4","who":"Year 9 pupil","q":"I'm learning the periodic table, where does it fit?","expect":{"ok":true}}

@@ -123,7 +123,7 @@ function create(graph){
     if (isSubject(id)){ const s = SUBJ[id.slice(8)]; return {type: 'subject', title: s.name, subject: s.id}; }
     const n = N.get(id); if (!n) return {type: 'unknown', title: id};
     return n.type === 'topic' ? {type: 'topic', title: n.title, subject: n.subject, subjectName: (SUBJ[n.subject] || {}).name, years: n.years}
-      : {type: 'idea', title: n.title, turn: n.turn, base: n.base, baseName: (BASE[n.base] || {name: n.base === 'math' ? 'Maths' : 'Computing'}).name};
+      : {type: 'idea', title: n.title, turn: n.turn, base: n.base, baseName: (BASE[n.base] || {name: n.base}).name};
   }
 
   /* ---------- Spotting the things a question is about ---------- */

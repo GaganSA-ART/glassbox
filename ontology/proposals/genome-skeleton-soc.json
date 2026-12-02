@@ -1,0 +1,960 @@
+{
+ "field": "Society and economy",
+ "areas": [
+  {
+   "area": "Scarcity, choice and decisions",
+   "ideas": [
+    {
+     "id": "scarcity",
+     "title": "Scarcity",
+     "sentence": "There is never enough of everything, so every society and person has to choose."
+    },
+    {
+     "id": "opportunity-cost",
+     "title": "Opportunity cost",
+     "sentence": "Whenever you choose one thing, the real cost is the best other thing you gave up to get it."
+    },
+    {
+     "id": "marginal-thinking",
+     "title": "Thinking at the margin",
+     "sentence": "Good decisions often compare the extra benefit of one more step with the extra cost of that step, not the totals."
+    },
+    {
+     "id": "bounded-rationality",
+     "title": "Bounded rationality",
+     "sentence": "People cannot weigh every option perfectly, so they use rules of thumb and pick an answer that is good enough."
+    },
+    {
+     "id": "needs-wants",
+     "title": "Needs, wants and resources",
+     "sentence": "People want more than the land, labour and tools available can provide."
+    },
+    {
+     "id": "factors-production",
+     "title": "Land, labour and capital",
+     "sentence": "Goods are made by combining natural resources, human effort and equipment."
+    },
+    {
+     "id": "econ-models",
+     "title": "Economic models",
+     "sentence": "Economists use simple pictures of the world to see how choices fit together."
+    },
+    {
+     "id": "positive-normative",
+     "title": "Facts and values in economics",
+     "sentence": "Saying what is happening differs from saying what ought to happen."
+    },
+    {
+     "id": "utility-econ",
+     "title": "Value and preference",
+     "sentence": "People rank outcomes by how much they matter to them."
+    },
+    {
+     "id": "risk-choice",
+     "title": "Choosing under risk",
+     "sentence": "When outcomes are uncertain, people weigh chances as well as prizes."
+    },
+    {
+     "id": "time-preference",
+     "title": "Now or later",
+     "sentence": "People usually prefer a reward sooner to the same reward later."
+    },
+    {
+     "id": "behavioural-econ",
+     "title": "Behavioural economics",
+     "sentence": "Real people follow patterns of choice that differ from the tidy models."
+    }
+   ]
+  },
+  {
+   "area": "Markets and prices",
+   "ideas": [
+    {
+     "id": "supply-demand",
+     "title": "Supply and demand",
+     "sentence": "A price settles where the amount sellers want to sell matches the amount buyers want to buy, and it moves when either side changes."
+    },
+    {
+     "id": "price-signals",
+     "title": "Prices as information",
+     "sentence": "A price carries news about how scarce something is, so people who never meet can still adjust what they buy and make."
+    },
+    {
+     "id": "elasticity",
+     "title": "Elasticity",
+     "sentence": "Elasticity measures how strongly the amount people buy responds when the price changes."
+    },
+    {
+     "id": "demand-shifts",
+     "title": "What moves demand",
+     "sentence": "Income, tastes and the prices of other goods shift how much people want to buy."
+    },
+    {
+     "id": "supply-shifts",
+     "title": "What moves supply",
+     "sentence": "Costs, technology and the number of sellers shift how much is offered."
+    },
+    {
+     "id": "price-controls",
+     "title": "Price ceilings and floors",
+     "sentence": "Laws that fix a price above or below its natural level cause shortages or surpluses."
+    },
+    {
+     "id": "substitutes-complements",
+     "title": "Substitutes and complements",
+     "sentence": "Goods can replace each other or be used together, which links their prices."
+    },
+    {
+     "id": "consumer-producer-surplus",
+     "title": "Surplus",
+     "sentence": "Buyers and sellers each gain when a deal is better for them than their next option."
+    },
+    {
+     "id": "competition",
+     "title": "Competition",
+     "sentence": "Many rival sellers push prices towards cost and push firms to improve."
+    },
+    {
+     "id": "monopoly",
+     "title": "Monopoly and market power",
+     "sentence": "A single seller can charge more and supply less than a competitive market."
+    },
+    {
+     "id": "oligopoly",
+     "title": "Few big firms",
+     "sentence": "When a few firms dominate, each one's choices depend on what the others do."
+    },
+    {
+     "id": "barriers-entry",
+     "title": "Barriers to entry",
+     "sentence": "Costs and rules that keep newcomers out protect firms already in a market."
+    },
+    {
+     "id": "labour-market",
+     "title": "Labour markets and wages",
+     "sentence": "Wages are set where the supply of workers meets firms' demand for them."
+    },
+    {
+     "id": "capital-markets",
+     "title": "Saving, investing and finance",
+     "sentence": "Finance moves money from people who save to people who can use it."
+    },
+    {
+     "id": "stock-markets",
+     "title": "Stocks and shares",
+     "sentence": "A share is a small ownership stake in a company that can be bought and sold."
+    },
+    {
+     "id": "incentives",
+     "title": "Incentives",
+     "sentence": "People and organisations tend to do what rewards them, so a rule that rewards the wrong thing gets the wrong behaviour."
+    }
+   ]
+  },
+  {
+   "area": "Firms and production",
+   "ideas": [
+    {
+     "id": "comparative-advantage",
+     "title": "Comparative advantage",
+     "sentence": "Even if one party is better at everything, both gain when each does the job where its relative cost is lowest and they trade."
+    },
+    {
+     "id": "absolute-advantage",
+     "title": "Absolute advantage",
+     "sentence": "One producer can be simply better at making something than another."
+    },
+    {
+     "id": "productivity",
+     "title": "Productivity",
+     "sentence": "Productivity is how much useful output you get from the same amount of time, people or materials."
+    },
+    {
+     "id": "costs-curves",
+     "title": "Costs and revenue",
+     "sentence": "A firm's profit is what is left when its costs are taken from its sales."
+    },
+    {
+     "id": "economies-of-scale",
+     "title": "Economies of scale",
+     "sentence": "When a big fixed cost is spread over more units, the average cost of each unit falls."
+    },
+    {
+     "id": "transaction-costs",
+     "title": "Transaction costs",
+     "sentence": "Finding partners, agreeing terms and checking the work all cost effort, and firms and markets are shaped by who can do that most cheaply."
+    },
+    {
+     "id": "division-labour",
+     "title": "Division of labour",
+     "sentence": "Splitting a job into steps done by specialists raises output."
+    },
+    {
+     "id": "entrepreneurship",
+     "title": "Entrepreneurship and innovation",
+     "sentence": "New firms try new ways of making and selling, and some of them win."
+    },
+    {
+     "id": "general-purpose-tech",
+     "title": "General-purpose technologies",
+     "sentence": "Some inventions, such as steam power and electricity, are useful almost everywhere, and their full effect arrives slowly as many other things are rebuilt around them."
+    },
+    {
+     "id": "automation-jobs",
+     "title": "Automation and jobs",
+     "sentence": "Machines take over some tasks, change others and create new ones."
+    },
+    {
+     "id": "human-capital",
+     "title": "Skills and education",
+     "sentence": "Learning raises what a person can produce and so what they can earn."
+    },
+    {
+     "id": "supply-chains",
+     "title": "Supply chains",
+     "sentence": "Goods pass through many firms and countries before they reach a buyer."
+    },
+    {
+     "id": "trade",
+     "title": "International trade",
+     "sentence": "Countries swap goods and services and can all gain by doing so."
+    },
+    {
+     "id": "tariffs",
+     "title": "Tariffs and trade barriers",
+     "sentence": "Taxes and limits on imports protect some producers and raise prices for others."
+    }
+   ]
+  },
+  {
+   "area": "The whole economy",
+   "ideas": [
+    {
+     "id": "gdp",
+     "title": "GDP and growth",
+     "sentence": "National output measures how much a country produces, and growth is how fast it rises."
+    },
+    {
+     "id": "inflation",
+     "title": "Inflation",
+     "sentence": "When prices rise across the economy, each unit of money buys less."
+    },
+    {
+     "id": "money",
+     "title": "Money",
+     "sentence": "Money works as a way to pay, a way to measure value and a way to store it."
+    },
+    {
+     "id": "banks-credit",
+     "title": "Banks and credit",
+     "sentence": "Banks lend out savings, which creates credit and risk."
+    },
+    {
+     "id": "interest-rates",
+     "title": "Interest rates",
+     "sentence": "The interest rate is the price of borrowing and the reward for saving."
+    },
+    {
+     "id": "business-cycle",
+     "title": "Booms and recessions",
+     "sentence": "Economies swing between periods of fast and slow activity."
+    },
+    {
+     "id": "unemployment",
+     "title": "Unemployment",
+     "sentence": "Some people who want work cannot find it, for several different reasons."
+    },
+    {
+     "id": "fiscal-policy",
+     "title": "Taxes and public spending",
+     "sentence": "Governments raise money and spend it to shape the economy and provide services."
+    },
+    {
+     "id": "monetary-policy",
+     "title": "Central banks",
+     "sentence": "A central bank steers borrowing costs to keep prices steady and the economy stable."
+    },
+    {
+     "id": "inequality",
+     "title": "Inequality",
+     "sentence": "Income and wealth are spread unevenly among people."
+    },
+    {
+     "id": "development-econ",
+     "title": "Growth and development",
+     "sentence": "Countries become richer through savings, skills, ideas and good institutions."
+    },
+    {
+     "id": "economic-history",
+     "title": "Economic history",
+     "sentence": "Long records show how living standards were nearly flat and then rose sharply."
+    },
+    {
+     "id": "measuring-economy",
+     "title": "Measuring an economy",
+     "sentence": "Statistics on output, prices and jobs are estimates built from surveys and records."
+    }
+   ]
+  },
+  {
+   "area": "Market failure and shared goods",
+   "ideas": [
+    {
+     "id": "externalities",
+     "title": "Externalities",
+     "sentence": "An externality is a cost or benefit that lands on people who had no say in the choice, so the chooser does not count it."
+    },
+    {
+     "id": "public-goods",
+     "title": "Public goods",
+     "sentence": "A public good is something everyone can use and no one can easily be kept from using, so people are tempted to let others pay for it."
+    },
+    {
+     "id": "commons",
+     "title": "The tragedy of the commons",
+     "sentence": "When many people share a resource that no one owns, each has a reason to take too much and the resource can be ruined."
+    },
+    {
+     "id": "principal-agent",
+     "title": "Principals and agents",
+     "sentence": "When one party acts for another, the helper may know more or want different things, so the person delegating needs ways to check and to align interests."
+    },
+    {
+     "id": "information-asymmetry",
+     "title": "Unequal information",
+     "sentence": "When one side knows more, trades can go wrong, as with used cars."
+    },
+    {
+     "id": "taxes-subsidies",
+     "title": "Taxes and subsidies",
+     "sentence": "Governments change prices to make people bear or enjoy outside effects."
+    },
+    {
+     "id": "regulation",
+     "title": "Regulation",
+     "sentence": "Rules limit what firms may do to protect buyers, workers and others."
+    },
+    {
+     "id": "competition-policy",
+     "title": "Competition policy",
+     "sentence": "Authorities act to stop firms from abusing market power."
+    },
+    {
+     "id": "welfare-state",
+     "title": "Welfare and safety nets",
+     "sentence": "Public schemes protect people from poverty, illness and job loss."
+    },
+    {
+     "id": "environmental-econ",
+     "title": "Environment and resources",
+     "sentence": "Pricing and rules try to keep air, water and fish stocks from being overused."
+    },
+    {
+     "id": "cost-benefit",
+     "title": "Cost-benefit analysis",
+     "sentence": "Policies are compared by adding up what they gain and what they cost."
+    }
+   ]
+  },
+  {
+   "area": "Games, strategy and auctions",
+   "ideas": [
+    {
+     "id": "games-basics",
+     "title": "Games and strategies",
+     "sentence": "A game is any situation where each person's result depends on others' choices."
+    },
+    {
+     "id": "payoff-matrix",
+     "title": "Payoff tables",
+     "sentence": "A table shows what each player gets from every pair of choices."
+    },
+    {
+     "id": "dominant-strategy",
+     "title": "Dominant strategies",
+     "sentence": "A choice that is best whatever the other player does needs no guesswork."
+    },
+    {
+     "id": "prisoners-dilemma",
+     "title": "The prisoner's dilemma",
+     "sentence": "In this game each player does better by betraying the other whatever the other does, yet both end up worse off than if they had cooperated."
+    },
+    {
+     "id": "nash-equilibrium",
+     "title": "Nash equilibrium",
+     "sentence": "A Nash equilibrium is a set of choices in which no player can do better by changing only their own choice."
+    },
+    {
+     "id": "repeated-games",
+     "title": "Repeated games",
+     "sentence": "When the same players meet again and again, the hope of future rewards and the fear of punishment can make cooperation worthwhile."
+    },
+    {
+     "id": "zero-sum",
+     "title": "Zero-sum games",
+     "sentence": "In some games one player's gain is exactly the other's loss."
+    },
+    {
+     "id": "mixed-strategies",
+     "title": "Mixing choices at random",
+     "sentence": "Sometimes the best play is to be unpredictable, as in penalty kicks."
+    },
+    {
+     "id": "sequential-games",
+     "title": "Taking turns",
+     "sentence": "When players move in turn, thinking ahead and working backwards shows the best move."
+    },
+    {
+     "id": "coordination",
+     "title": "Coordination games",
+     "sentence": "Players do best when they pick the same option, whichever it is."
+    },
+    {
+     "id": "signalling",
+     "title": "Signalling",
+     "sentence": "Costly actions can prove a hidden quality, such as a degree showing ability."
+    },
+    {
+     "id": "mechanism-design",
+     "title": "Mechanism design",
+     "sentence": "Mechanism design asks how to write the rules of a game so that players pursuing their own interests produce the result you want."
+    },
+    {
+     "id": "auctions",
+     "title": "Auctions",
+     "sentence": "An auction sells something to the highest bidder, and its exact rules decide whether bidders reveal what they really value."
+    },
+    {
+     "id": "evolutionary-games",
+     "title": "Games and evolution",
+     "sentence": "Strategies that do well spread in a population over time."
+    },
+    {
+     "id": "bargaining",
+     "title": "Bargaining",
+     "sentence": "Two sides split a gain, and their fallback options shape the split."
+    }
+   ]
+  },
+  {
+   "area": "Networks and collective choice",
+   "ideas": [
+    {
+     "id": "social-ties",
+     "title": "Social ties",
+     "sentence": "People are connected by friendships, work and family, and those links carry help and news."
+    },
+    {
+     "id": "small-world",
+     "title": "Small-world networks",
+     "sentence": "In many social networks any two people are linked by a surprisingly short chain of acquaintances, helped by a few long-reaching links."
+    },
+    {
+     "id": "network-effects",
+     "title": "Network effects",
+     "sentence": "A product has a network effect when each extra user makes it more valuable to everyone already using it."
+    },
+    {
+     "id": "hubs",
+     "title": "Hubs and popularity",
+     "sentence": "In many networks a few nodes gain most of the links."
+    },
+    {
+     "id": "contagion",
+     "title": "Spread through networks",
+     "sentence": "Ideas, diseases and habits pass along links from person to person."
+    },
+    {
+     "id": "platforms",
+     "title": "Platforms and two-sided markets",
+     "sentence": "Some firms connect two groups, each of whom wants the other."
+    },
+    {
+     "id": "herding",
+     "title": "Herding and cascades",
+     "sentence": "People copy what others do, which can start a sudden wave."
+    },
+    {
+     "id": "voting-systems",
+     "title": "Voting systems",
+     "sentence": "Different ways of counting votes can turn the same preferences into different winners."
+    },
+    {
+     "id": "arrow-theorem",
+     "title": "Arrow's impossibility theorem",
+     "sentence": "Arrow showed that no way of turning everyone's rankings of three or more options into one group ranking can meet a short list of reasonable fairness rules at once."
+    },
+    {
+     "id": "majority-rule",
+     "title": "Majority rule and minorities",
+     "sentence": "Counting heads is simple but can ignore people who lose every time."
+    },
+    {
+     "id": "median-voter",
+     "title": "The median voter",
+     "sentence": "In a one-line choice, the middle voter often decides the outcome."
+    },
+    {
+     "id": "wisdom-crowds",
+     "title": "The wisdom of crowds",
+     "sentence": "Averaging many independent guesses can beat most single experts."
+    },
+    {
+     "id": "public-choice",
+     "title": "Public choice",
+     "sentence": "Politicians and officials respond to incentives just as firms do."
+    },
+    {
+     "id": "collective-action",
+     "title": "Collective action",
+     "sentence": "Groups find it hard to act together when each member would rather others do the work."
+    },
+    {
+     "id": "social-norms",
+     "title": "Social norms",
+     "sentence": "Unwritten rules of behaviour are kept in place by approval and disapproval."
+    }
+   ]
+  },
+  {
+   "area": "Institutions, law and government",
+   "ideas": [
+    {
+     "id": "institutions",
+     "title": "Institutions",
+     "sentence": "Institutions are the lasting rules, norms and organisations, from courts to customs, that shape how people deal with each other."
+    },
+    {
+     "id": "property-rights",
+     "title": "Property rights",
+     "sentence": "Property rights say who may use, sell or exclude others from a thing, and clear rights help people invest and trade."
+    },
+    {
+     "id": "contracts",
+     "title": "Contracts",
+     "sentence": "A contract is a promise the law will help enforce."
+    },
+    {
+     "id": "rule-law",
+     "title": "The rule of law",
+     "sentence": "Everyone, including rulers, is bound by the same public rules."
+    },
+    {
+     "id": "precedent-law",
+     "title": "Law and precedent",
+     "sentence": "Courts settle new cases by looking at how similar earlier cases were decided and by applying written rules to the facts."
+    },
+    {
+     "id": "legislation",
+     "title": "How laws are made",
+     "sentence": "Elected bodies write laws that courts then interpret."
+    },
+    {
+     "id": "courts",
+     "title": "Courts and judges",
+     "sentence": "Courts settle disputes and decide what the law means."
+    },
+    {
+     "id": "civil-criminal",
+     "title": "Civil and criminal law",
+     "sentence": "Some cases settle harm between people, others punish wrongs against society."
+    },
+    {
+     "id": "liability",
+     "title": "Liability",
+     "sentence": "The law decides who must pay when something causes harm."
+    },
+    {
+     "id": "rights",
+     "title": "Rights and freedoms",
+     "sentence": "Some protections hold for every person whatever the majority wants."
+    },
+    {
+     "id": "separation-powers",
+     "title": "Separation of powers",
+     "sentence": "Splitting power between branches makes it harder for any one to abuse it."
+    },
+    {
+     "id": "federalism",
+     "title": "Levels of government",
+     "sentence": "Power is shared between central, regional and local bodies."
+    },
+    {
+     "id": "constitutions",
+     "title": "Constitutions",
+     "sentence": "A constitution sets out how a state is organised and what limits it."
+    },
+    {
+     "id": "corruption",
+     "title": "Corruption",
+     "sentence": "Using public power for private gain damages trust and growth."
+    },
+    {
+     "id": "international-law",
+     "title": "International law and treaties",
+     "sentence": "States agree rules between themselves without a world government."
+    },
+    {
+     "id": "standards",
+     "title": "Standards and norms in industry",
+     "sentence": "Shared technical rules let products from different makers work together."
+    }
+   ]
+  },
+  {
+   "area": "Information, writing and media",
+   "ideas": [
+    {
+     "id": "writing-systems",
+     "title": "Writing systems",
+     "sentence": "Languages are written down with different systems, some using letters for sounds, some symbols for syllables and some symbols for whole words."
+    },
+    {
+     "id": "oral-cultures",
+     "title": "Oral cultures",
+     "sentence": "Before writing, knowledge was kept in memory, song and story."
+    },
+    {
+     "id": "origin-writing",
+     "title": "The invention of writing",
+     "sentence": "Writing began as record keeping for goods and debts."
+    },
+    {
+     "id": "alphabets-history",
+     "title": "How alphabets spread",
+     "sentence": "A small set of letters for sounds was copied and adapted across many peoples."
+    },
+    {
+     "id": "paper-books",
+     "title": "Paper and the book",
+     "sentence": "Cheap writing surfaces and bound books made knowledge easier to carry."
+    },
+    {
+     "id": "printing-press",
+     "title": "The printing press",
+     "sentence": "The printing press used reusable metal letters to copy texts quickly, which made books cheaper and ideas spread faster across Europe."
+    },
+    {
+     "id": "literacy",
+     "title": "Literacy",
+     "sentence": "The share of people who can read shapes what a society can do with print."
+    },
+    {
+     "id": "newspapers",
+     "title": "Newspapers and public opinion",
+     "sentence": "Regular printed news created a shared public conversation."
+    },
+    {
+     "id": "telegraph",
+     "title": "The telegraph",
+     "sentence": "Signals sent by wire let messages cross distances faster than any traveller."
+    },
+    {
+     "id": "broadcasting",
+     "title": "Radio and television",
+     "sentence": "Broadcasting reached whole nations at once with the same message."
+    },
+    {
+     "id": "internet-web",
+     "title": "The internet and the web",
+     "sentence": "Linked computers made publishing and finding information open to everyone."
+    },
+    {
+     "id": "information-revolutions",
+     "title": "Information revolutions",
+     "sentence": "Writing, printing, the telegraph, broadcasting and the internet each changed how cheaply knowledge could be stored, copied and shared, and society reorganised around each."
+    },
+    {
+     "id": "censorship",
+     "title": "Censorship and free expression",
+     "sentence": "Societies argue over what may be said and who decides."
+    },
+    {
+     "id": "propaganda-media",
+     "title": "Propaganda and persuasion",
+     "sentence": "Messages can be built to move opinion rather than to inform."
+    },
+    {
+     "id": "libraries-archives",
+     "title": "Libraries and archives",
+     "sentence": "Societies keep records so that knowledge outlasts its makers."
+    },
+    {
+     "id": "cryptography-history",
+     "title": "Secret writing",
+     "sentence": "People have long hidden messages with codes and ciphers."
+    }
+   ]
+  },
+  {
+   "area": "Sounds, words and sentences",
+   "ideas": [
+    {
+     "id": "what-is-language",
+     "title": "What language is",
+     "sentence": "Language is a shared system of signs and rules that lets people say anything they like."
+    },
+    {
+     "id": "speech-production",
+     "title": "Making speech sounds",
+     "sentence": "Lungs, throat, tongue and lips shape air into sounds."
+    },
+    {
+     "id": "phonemes",
+     "title": "Sounds and phonemes",
+     "sentence": "Each language uses a limited set of sound units, called phonemes, that can change a word's meaning when swapped."
+    },
+    {
+     "id": "syllables-stress",
+     "title": "Syllables, stress and rhythm",
+     "sentence": "Sounds group into beats, and some beats are said with more force."
+    },
+    {
+     "id": "intonation",
+     "title": "Intonation and tone",
+     "sentence": "Pitch carries meaning, from questions in English to word meanings in Mandarin."
+    },
+    {
+     "id": "morphology",
+     "title": "Word building",
+     "sentence": "Words are built from smaller meaningful pieces, such as the parts of unhappiness, and languages differ in how much they build this way."
+    },
+    {
+     "id": "word-classes",
+     "title": "Word classes",
+     "sentence": "Words fall into groups such as nouns, verbs and adjectives that behave alike."
+    },
+    {
+     "id": "lexicon",
+     "title": "Words in the mind",
+     "sentence": "People store many thousands of words with their sounds, meanings and uses."
+    },
+    {
+     "id": "syntax",
+     "title": "Syntax",
+     "sentence": "Syntax is the set of patterns that decide how words combine into phrases and sentences, so that the dog bit the man differs from the man bit the dog."
+    },
+    {
+     "id": "phrases-clauses",
+     "title": "Phrases and clauses",
+     "sentence": "Sentences are built from smaller groups of words nested inside each other."
+    },
+    {
+     "id": "word-order-types",
+     "title": "Word order across languages",
+     "sentence": "Languages place the subject, verb and object in different orders."
+    },
+    {
+     "id": "agreement-case",
+     "title": "Agreement and case",
+     "sentence": "Many languages mark word endings to show who did what to whom."
+    },
+    {
+     "id": "formal-grammars",
+     "title": "Formal grammars",
+     "sentence": "A formal grammar is a precise set of rewriting rules that generates every sentence of a language, and its richness can be ranked in levels."
+    },
+    {
+     "id": "parsing",
+     "title": "Parsing",
+     "sentence": "Parsing is working out the structure of a sentence from its words."
+    },
+    {
+     "id": "ambiguity",
+     "title": "Ambiguity",
+     "sentence": "A word or sentence is ambiguous when it can be read in more than one way, as in a sentence about seeing a man with a telescope."
+    },
+    {
+     "id": "recursion-language",
+     "title": "Recursion in language",
+     "sentence": "Phrases can be placed inside phrases without end, which makes sentences of any length."
+    },
+    {
+     "id": "universal-grammar",
+     "title": "Is there a universal grammar?",
+     "sentence": "Linguists debate whether all languages share an inborn blueprint."
+    },
+    {
+     "id": "zipf-law",
+     "title": "Zipf's law",
+     "sentence": "In most languages a few words are used very often while a very long tail of words appear rarely, and the rank of a word roughly sets how common it is."
+    }
+   ]
+  },
+  {
+   "area": "Meaning and use",
+   "ideas": [
+    {
+     "id": "semantics",
+     "title": "Semantics",
+     "sentence": "Semantics is the study of what words and sentences mean, and how meaning relates to things in the world."
+    },
+    {
+     "id": "sense-reference",
+     "title": "Sense and reference",
+     "sentence": "A word can point to a thing and also carry a way of thinking about it."
+    },
+    {
+     "id": "word-relations",
+     "title": "Synonyms, opposites and hierarchies",
+     "sentence": "Words relate to each other as same, opposite or kind of."
+    },
+    {
+     "id": "polysemy",
+     "title": "Words with many senses",
+     "sentence": "One word, such as bank, can have several related or unrelated meanings."
+    },
+    {
+     "id": "compositionality",
+     "title": "Compositionality",
+     "sentence": "The meaning of a whole sentence is worked out from the meanings of its parts and the way they are put together."
+    },
+    {
+     "id": "logic-meaning",
+     "title": "Meaning and truth conditions",
+     "sentence": "One way to give meaning is to say when a sentence would be true."
+    },
+    {
+     "id": "metaphor",
+     "title": "Metaphor and figurative speech",
+     "sentence": "People think and speak about one thing in terms of another."
+    },
+    {
+     "id": "distributional-meaning",
+     "title": "Meaning from company",
+     "sentence": "Words that appear in similar surroundings tend to have similar meanings, so meaning can be read from patterns of use."
+    },
+    {
+     "id": "pragmatics",
+     "title": "Pragmatics",
+     "sentence": "Pragmatics is how people mean more than they say, as when someone asks whether you can pass the salt and expects you to pass it."
+    },
+    {
+     "id": "speech-acts",
+     "title": "Speech acts",
+     "sentence": "Saying something can itself be an act, such as promising or warning."
+    },
+    {
+     "id": "implicature",
+     "title": "Implied meaning",
+     "sentence": "Listeners infer more than the words say by assuming the speaker is being helpful."
+    },
+    {
+     "id": "deixis",
+     "title": "Words that point",
+     "sentence": "Words like here, now and you depend on who says them and where."
+    },
+    {
+     "id": "conversation",
+     "title": "Turn-taking and conversation",
+     "sentence": "People take turns, repair misunderstandings and share a common ground."
+    },
+    {
+     "id": "politeness",
+     "title": "Politeness and tone",
+     "sentence": "Speakers soften or sharpen what they say to manage relationships."
+    },
+    {
+     "id": "discourse",
+     "title": "Discourse and text",
+     "sentence": "Sentences link up through reference and order to form a connected text."
+    }
+   ]
+  },
+  {
+   "area": "Languages, change and learning",
+   "ideas": [
+    {
+     "id": "language-families",
+     "title": "Language families",
+     "sentence": "Languages that grew from a shared ancestor, such as Spanish and Italian, form a family and share words and patterns that show their common origin."
+    },
+    {
+     "id": "world-languages",
+     "title": "The world's languages",
+     "sentence": "Thousands of languages are spoken, and a handful have most of the speakers."
+    },
+    {
+     "id": "language-typology",
+     "title": "Types of language",
+     "sentence": "Languages can be grouped by how they build words and sentences."
+    },
+    {
+     "id": "language-change",
+     "title": "How languages change",
+     "sentence": "Languages keep shifting, as sounds, words and grammar drift over generations and as speakers borrow from each other."
+    },
+    {
+     "id": "sound-change",
+     "title": "Regular sound change",
+     "sentence": "Sounds shift in regular ways, which lets linguists work out how words are related."
+    },
+    {
+     "id": "borrowing",
+     "title": "Borrowed words",
+     "sentence": "Languages take words from each other whenever their speakers meet."
+    },
+    {
+     "id": "dialects",
+     "title": "Dialects and accents",
+     "sentence": "One language varies with place, group and setting."
+    },
+    {
+     "id": "language-contact",
+     "title": "Pidgins and creoles",
+     "sentence": "When groups with no shared language meet, new languages can form."
+    },
+    {
+     "id": "endangered-languages",
+     "title": "Endangered languages",
+     "sentence": "Many languages are no longer passed on to children and may vanish."
+    },
+    {
+     "id": "child-language",
+     "title": "How children learn language",
+     "sentence": "Young children learn to speak from hearing people talk and from being talked to, without lessons in grammar, and they do it in a few years."
+    },
+    {
+     "id": "second-language",
+     "title": "Learning a second language",
+     "sentence": "Adults learn another language by different routes from children."
+    },
+    {
+     "id": "bilingualism",
+     "title": "Bilingualism",
+     "sentence": "People who use several languages switch between them with ease."
+    },
+    {
+     "id": "sign-languages",
+     "title": "Sign languages",
+     "sentence": "Deaf communities have full languages made with hands, face and space."
+    },
+    {
+     "id": "language-brain",
+     "title": "Language in the brain",
+     "sentence": "Particular brain areas handle speech and meaning, and damage shows their roles."
+    },
+    {
+     "id": "language-disorders",
+     "title": "Language difficulties",
+     "sentence": "Some people have trouble with speech, reading or understanding for biological reasons."
+    },
+    {
+     "id": "corpus-linguistics",
+     "title": "Studying language with large text collections",
+     "sentence": "Counting patterns in large collections of text shows how language is really used."
+    },
+    {
+     "id": "translation",
+     "title": "Translation",
+     "sentence": "Moving meaning from one language to another means more than swapping words."
+    },
+    {
+     "id": "lexicography",
+     "title": "Dictionaries and how they are made",
+     "sentence": "Dictionaries record words and meanings from evidence of use."
+    }
+   ]
+  }
+ ]
+}

@@ -94,3 +94,23 @@
 .hook:hover i{transform:translateX(3px);color:var(--accent)}
 .proof{margin:12px 0 0;font:500 .74rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--tx3)}
 @media (max-width:640px){ .hooks{grid-template-columns:1fr} .hook{padding:14px 40px 14px 16px} }
+
+/* Three distances: direct, one step, in its roots */
+.alevel{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px}
+.alevel button{min-height:56px;padding:10px 14px;border-radius:14px;border:1px solid var(--line2);background:#fff;color:var(--tx);font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
+.alevel button b{display:block;font-weight:600}
+.alevel button span{display:block;font-size:.78rem;color:var(--tx3)}
+.alevel button[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,#fff)}
+.acard li.lv-near a b{opacity:.85}.acard li.lv-roots a b{opacity:.65}
+.acard li i{font-style:normal;color:var(--tx3);font-size:.82rem}
+.reach{margin:28px 0;padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:#fff}
+.reach h3{font:600 1.1rem var(--serif);margin:0 0 10px}
+.rrow2{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:start;padding:8px 0;border-top:1px solid var(--line)}
+.rlvl{font-weight:600;font-size:.9rem}.rlvl small{display:block;font-weight:400;font-size:.76rem;color:var(--tx3)}
+.rrow2 > div{display:flex;flex-wrap:wrap;gap:6px}
+.rch{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;font-size:.85rem;color:var(--tx);text-decoration:none;border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.rch.lv-direct{background:color-mix(in srgb,var(--c) 16%,#fff);border-color:var(--c)}
+.rch.lv-near{background:color-mix(in srgb,var(--c) 6%,#fff)}
+.rch.lv-roots{border-style:dashed;color:var(--tx2)}
+@media (pointer:coarse){.rch{min-height:44px}}
+@media (max-width:640px){.rrow2{grid-template-columns:1fr}.alevel button{padding:8px 10px}}

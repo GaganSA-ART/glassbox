@@ -1,0 +1,1977 @@
+{
+ "nodes": [
+  {
+   "id": "conservation-of-energy",
+   "type": "idea",
+   "title": "Energy and its conservation",
+   "aka": [
+    "energy conservation",
+    "first law of thermodynamics",
+    "energy stores"
+   ],
+   "kind": "idea",
+   "sentence": "Energy is never made or destroyed, it only moves between stores such as heat, motion and stored chemical energy.",
+   "turn": null,
+   "base": "phys",
+   "question": "If energy is never lost, where does it go when a ball stops bouncing?",
+   "today": "Every AI model ends up as electrical energy drawn from a grid and turned into heat, so counting energy is how people judge what AI really costs.",
+   "ahead": "Chip designers and data centre planners are trying to get more useful computation from each unit of energy."
+  },
+  {
+   "id": "heat-and-temperature",
+   "type": "idea",
+   "title": "Heat and temperature",
+   "aka": [
+    "thermal energy",
+    "hot and cold",
+    "kinetic theory"
+   ],
+   "kind": "idea",
+   "sentence": "Temperature tells you how fast the tiny particles in something jiggle on average, and heat is the energy that flows from hotter things to colder ones.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does heat only ever flow from hot to cold by itself?",
+   "today": "Training chips turn almost all the power they draw into heat, so temperature limits how tightly AI hardware can be packed.",
+   "ahead": "Better chip layouts and cooling aim to move heat away faster so more computing fits in the same space."
+  },
+  {
+   "id": "heat-transfer",
+   "type": "idea",
+   "title": "Conduction, convection and radiation",
+   "aka": [
+    "how heat moves",
+    "heat sinks",
+    "thermal transfer"
+   ],
+   "kind": "idea",
+   "sentence": "Heat moves in three ways: through touching material, through moving fluid such as air or water, and as glowing light that needs nothing in between.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a metal spoon feel colder than a wooden one at the same temperature?",
+   "today": "Fans, heat sinks and liquid cooling loops in AI data centres are all applied heat transfer.",
+   "ahead": "Immersion cooling and heat reuse for district heating are being tried to waste less of what the chips give off."
+  },
+  {
+   "id": "entropy-physics",
+   "type": "idea",
+   "title": "Entropy in physics",
+   "aka": [
+    "thermodynamic entropy",
+    "disorder",
+    "statistical entropy"
+   ],
+   "kind": "idea",
+   "sentence": "Entropy counts how many tiny arrangements of particles look the same from the outside, and things drift towards the arrangements that are most numerous.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do eggs scramble but never unscramble?",
+   "today": "AI borrowed the name and the maths for cross-entropy and for energy-based models, though the quantities measure different things.",
+   "ahead": "Researchers keep finding links between physical entropy, information and the limits of efficient learning machines."
+  },
+  {
+   "id": "boltzmann-distribution",
+   "type": "idea",
+   "title": "The Boltzmann distribution",
+   "aka": [
+    "Boltzmann factor",
+    "Gibbs distribution",
+    "thermal probabilities"
+   ],
+   "kind": "idea",
+   "sentence": "At a given temperature, a system is more likely to be found in low-energy states, and the odds fall off smoothly as the energy rises.",
+   "turn": null,
+   "base": "phys",
+   "question": "How does temperature decide how adventurous a system is?",
+   "today": "The softmax with a temperature setting that language models use for sampling has the same form as this distribution.",
+   "ahead": "Energy-based and diffusion models keep drawing on this physics to design ways of sampling and training."
+  },
+  {
+   "id": "free-energy",
+   "type": "idea",
+   "title": "Free energy",
+   "aka": [
+    "Helmholtz free energy",
+    "Gibbs free energy",
+    "useful energy"
+   ],
+   "kind": "idea",
+   "sentence": "Free energy balances a system's energy against its entropy, and systems settle where this balance is lowest.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do energy and disorder trade off in deciding what happens?",
+   "today": "The training objective of variational autoencoders is built the same way as a free energy, trading fit against complexity.",
+   "ahead": "Ideas from free energy keep shaping how researchers design and think about probabilistic and Bayesian models."
+  },
+  {
+   "id": "magnetism-spin",
+   "type": "idea",
+   "title": "Magnetism and spin",
+   "aka": [
+    "electromagnetism",
+    "magnetic fields",
+    "electron spin"
+   ],
+   "kind": "idea",
+   "sentence": "Moving charges make magnetic fields, and electrons carry a tiny built-in magnetism called spin that can point up or down.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do some materials become magnets while most do not?",
+   "today": "Spin is both the basis of magnetic storage and one of the ways researchers build physical qubits.",
+   "ahead": "Spin-based memory and computing devices are being studied as lower-energy ways to store and process data."
+  },
+  {
+   "id": "ising-model",
+   "type": "idea",
+   "title": "Magnets and the Ising model",
+   "aka": [
+    "Ising model",
+    "spin glass",
+    "magnet model"
+   ],
+   "kind": "idea",
+   "sentence": "The Ising model pictures a magnet as a grid of tiny arrows that each prefer to line up with their neighbours, and heat makes them flip at random.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can simple neighbour-to-neighbour rules make a whole magnet switch on?",
+   "today": "Hopfield networks and Boltzmann machines, early neural networks, are Ising models whose couplings are learned from data.",
+   "ahead": "Spin-glass maths is still used to study why large networks learn and how many patterns they can store."
+  },
+  {
+   "id": "phase-transitions",
+   "type": "idea",
+   "title": "Phase transitions",
+   "aka": [
+    "melting and freezing",
+    "critical point",
+    "change of state"
+   ],
+   "kind": "idea",
+   "sentence": "A phase transition is a sudden change in how a whole system behaves, like ice melting, caused by a small change in something such as temperature.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a tiny change in temperature suddenly turn ice to water?",
+   "today": "Some researchers compare sudden jumps in what a model can do as it grows to phase transitions in physics.",
+   "ahead": "Physics tools for finding critical points are being tried on training runs to predict when new abilities appear."
+  },
+  {
+   "id": "landauer",
+   "type": "idea",
+   "title": "The cost of erasing a bit",
+   "aka": [
+    "Landauer's principle",
+    "Maxwell's demon",
+    "thermodynamics of computation"
+   ],
+   "kind": "idea",
+   "sentence": "Wiping a bit of information has a smallest possible heat cost, set by the temperature, which ties computing to the second law of thermodynamics.",
+   "turn": null,
+   "base": "phys",
+   "question": "Does forgetting something always give off heat?",
+   "today": "It sets a floor on the energy any computer needs, though today's AI chips use millions of times more.",
+   "ahead": "Reversible and low-energy computing designs try to move closer to this floor."
+  },
+  {
+   "id": "brownian-motion",
+   "type": "idea",
+   "title": "Brownian motion and random walks",
+   "aka": [
+    "random walk",
+    "jittering particles",
+    "molecular diffusion"
+   ],
+   "kind": "idea",
+   "sentence": "Tiny specks in water jiggle along random paths because unseen molecules keep knocking them, and over time they spread out.",
+   "turn": null,
+   "base": "phys",
+   "question": "How does pure randomness end up spreading things out so evenly?",
+   "today": "Diffusion models for images start from the maths of random jiggling and learn to run it backwards.",
+   "ahead": "The link between random walks and generative models keeps inspiring new ways to sample images, molecules and proteins."
+  },
+  {
+   "id": "differential-equations",
+   "type": "idea",
+   "title": "Differential equations",
+   "aka": [
+    "rate equations",
+    "ODEs",
+    "equations of change"
+   ],
+   "kind": "maths",
+   "sentence": "A differential equation says how fast something is changing in terms of what it is right now, which lets you predict its whole future.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a rule about speed of change tell you where something ends up?",
+   "today": "Flow matching and diffusion models describe a gradual change from noise to data with a differential equation.",
+   "ahead": "Neural networks that learn the equations of change are used to speed up simulations in science."
+  },
+  {
+   "id": "pde-fields",
+   "type": "idea",
+   "title": "Fields and partial differential equations",
+   "aka": [
+    "PDEs",
+    "heat equation",
+    "wave equation"
+   ],
+   "kind": "maths",
+   "sentence": "A field gives a value at every point of space, like temperature in a room, and a partial differential equation says how it changes in space and time.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you describe something that varies everywhere at once?",
+   "today": "Neural networks trained to solve such equations are now used as fast stand-ins for slow physical simulations.",
+   "ahead": "Researchers hope learned solvers will make weather, fluid and materials simulation cheap enough to explore many more cases."
+  },
+  {
+   "id": "chaos-sensitivity",
+   "type": "idea",
+   "title": "Chaos and sensitive dependence",
+   "aka": [
+    "butterfly effect",
+    "chaotic systems",
+    "deterministic chaos"
+   ],
+   "kind": "idea",
+   "sentence": "In a chaotic system tiny differences at the start grow so fast that long-term prediction becomes impossible even though the rules are exact.",
+   "turn": null,
+   "base": "phys",
+   "question": "If the rules are exact, why can the weather not be predicted a month ahead?",
+   "today": "Weather and time-series forecasters, including AI ones, are limited by how quickly small errors grow in chaotic systems.",
+   "ahead": "Researchers use ensembles of many AI forecasts to show a range of likely outcomes rather than one fragile prediction."
+  },
+  {
+   "id": "dynamical-attractors",
+   "type": "idea",
+   "title": "Attractors and stable states",
+   "aka": [
+    "fixed points",
+    "state space dynamics",
+    "basins of attraction"
+   ],
+   "kind": "idea",
+   "sentence": "Many systems settle into a stable state or a repeating cycle called an attractor, and nearby starting points all drift towards it.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do so many different starting points end up in the same place?",
+   "today": "Recurrent networks and Hopfield networks recall memories by settling into attractors.",
+   "ahead": "Researchers study the attractors inside trained networks to understand how they hold and recall information."
+  },
+  {
+   "id": "power-laws",
+   "type": "idea",
+   "title": "Power laws and scale",
+   "aka": [
+    "scale invariance",
+    "Zipf's law",
+    "heavy tails"
+   ],
+   "kind": "idea",
+   "sentence": "A power law means doubling the size of something multiplies another quantity by a fixed factor, so the pattern looks the same at every scale.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do city sizes, earthquakes and word counts all follow the same shape?",
+   "today": "Scaling laws for language models are power laws linking the loss to the amount of data, compute and parameters.",
+   "ahead": "Physics-style ideas about scale are being used to explain why these curves hold and when they will bend."
+  },
+  {
+   "id": "symmetry-conservation",
+   "type": "idea",
+   "title": "Symmetry and conservation laws",
+   "aka": [
+    "Noether's theorem",
+    "invariance",
+    "symmetries of physics"
+   ],
+   "kind": "idea",
+   "sentence": "Each smooth symmetry of nature, such as the laws being the same tomorrow as today, comes with a quantity that is always conserved, such as energy.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does sameness in the laws of physics force certain quantities to stay fixed?",
+   "today": "Convolutional and graph networks build symmetry into their design, and protein and molecule models do the same with rotations.",
+   "ahead": "Models that respect the symmetries of physics are becoming a standard way to learn from far less data."
+  },
+  {
+   "id": "newton-laws",
+   "type": "idea",
+   "title": "Forces and Newton's laws",
+   "aka": [
+    "Newton's laws of motion",
+    "classical mechanics",
+    "force and acceleration"
+   ],
+   "kind": "idea",
+   "sentence": "A force changes how something moves: the bigger the push and the lighter the object, the faster it speeds up.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a heavy trolley need a bigger push to speed up?",
+   "today": "Robots and the physics simulators that train them are built on Newton's laws.",
+   "ahead": "Video and world models are being tested on whether they have picked up these laws from watching the world."
+  },
+  {
+   "id": "momentum",
+   "type": "idea",
+   "title": "Momentum",
+   "aka": [
+    "inertia",
+    "linear momentum",
+    "conservation of momentum"
+   ],
+   "kind": "idea",
+   "sentence": "Momentum is mass times velocity, and it keeps something moving in the same direction until a force acts on it.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is it harder to stop a lorry than a bicycle moving at the same speed?",
+   "today": "The momentum term in optimisers such as Adam copies this idea, letting training roll through small bumps in the loss surface.",
+   "ahead": "Physics-inspired optimisers keep being tried for faster and steadier training."
+  },
+  {
+   "id": "hamiltonian-mechanics",
+   "type": "idea",
+   "title": "Hamiltonian mechanics",
+   "aka": [
+    "Hamiltonian",
+    "least action",
+    "phase space"
+   ],
+   "kind": "idea",
+   "sentence": "Hamiltonian mechanics describes motion through the total energy of a system and shows how position and momentum change together.",
+   "turn": null,
+   "base": "phys",
+   "question": "Can the whole future of a swinging pendulum be read off from one energy formula?",
+   "today": "Hamiltonian Monte Carlo, used in Bayesian machine learning, borrows this picture to explore probability distributions efficiently.",
+   "ahead": "Networks that learn Hamiltonians are being used to model motion that conserves energy over long times."
+  },
+  {
+   "id": "waves-frequency",
+   "type": "idea",
+   "title": "Waves and frequency",
+   "aka": [
+    "wavelength",
+    "oscillation",
+    "sound waves"
+   ],
+   "kind": "idea",
+   "sentence": "A wave carries energy from place to place without moving the stuff it travels through, and its frequency is how many peaks pass each second.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a ripple travel across a pond while the water stays put?",
+   "today": "Speech models turn sound into a picture of its frequencies before learning from it.",
+   "ahead": "Audio and sensor models are learning directly from waves instead of hand-built frequency features."
+  },
+  {
+   "id": "wave-interference",
+   "type": "idea",
+   "title": "Interference and diffraction",
+   "aka": [
+    "wave superposition",
+    "double slit",
+    "diffraction"
+   ],
+   "kind": "idea",
+   "sentence": "When two waves meet they add up, making bigger waves where peaks line up and cancelling where a peak meets a trough.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can two lights add together and make darkness?",
+   "today": "Quantum algorithms rely on the same adding and cancelling, with probability amplitudes taking the place of water or light waves.",
+   "ahead": "Chips that compute with light use interference to do the sums inside neural networks."
+  },
+  {
+   "id": "sampling-theorem",
+   "type": "idea",
+   "title": "Sampling a signal",
+   "aka": [
+    "Nyquist rate",
+    "aliasing",
+    "analogue to digital"
+   ],
+   "kind": "idea",
+   "sentence": "To store a wave as numbers you must measure it more than twice as often as its fastest wobble, or fast wobbles will pose as slow ones.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do car wheels seem to spin backwards in films?",
+   "today": "Every digital sound and picture that AI learns from began as a sampled signal, so aliasing can leave quiet errors in the data.",
+   "ahead": "Learned compression and sensing methods try to capture signals with fewer samples than this rule suggests."
+  },
+  {
+   "id": "noise-signal",
+   "type": "idea",
+   "title": "Signal and noise",
+   "aka": [
+    "signal-to-noise ratio",
+    "random noise",
+    "noisy measurements"
+   ],
+   "kind": "idea",
+   "sentence": "Every measurement is the real signal plus random noise, and averaging many readings helps the signal show through.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can you hear a friend across a noisy room?",
+   "today": "Kalman filters and diffusion models are both built on separating a clean signal from added noise.",
+   "ahead": "Denoising ideas keep growing in AI, from image generation to cleaning raw sensor and telescope data."
+  },
+  {
+   "id": "em-light",
+   "type": "idea",
+   "title": "Light as an electromagnetic wave",
+   "aka": [
+    "electromagnetic spectrum",
+    "radio waves and light",
+    "photons"
+   ],
+   "kind": "idea",
+   "sentence": "Light, radio waves, X-rays and microwaves are all the same kind of wave in electric and magnetic fields, differing only in wavelength.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a radio wave and a ray of sunlight be the same thing?",
+   "today": "Fibre links that carry data between GPUs send it as pulses of light.",
+   "ahead": "Optical connections are moving closer to the chip to cut the energy and delay of moving data."
+  },
+  {
+   "id": "optics-lenses",
+   "type": "idea",
+   "title": "Lenses, cameras and the eye",
+   "aka": [
+    "refraction",
+    "lenses",
+    "how the eye works"
+   ],
+   "kind": "idea",
+   "sentence": "A lens bends light so that a sharp picture forms on a sensor or on the back of your eye.",
+   "turn": null,
+   "base": "phys",
+   "question": "How does a curved piece of glass make a clear picture?",
+   "today": "Every photo a vision model learns from was formed by a lens and a sensor, so their quirks shape what the model sees.",
+   "ahead": "Researchers are designing camera lenses and the AI that reads them together so the optics do part of the computing."
+  },
+  {
+   "id": "lasers-fibre",
+   "type": "idea",
+   "title": "Lasers and optical fibre",
+   "aka": [
+    "laser light",
+    "fibre optics",
+    "stimulated emission"
+   ],
+   "kind": "idea",
+   "sentence": "A laser makes one pure colour of light by getting many atoms to release it in step, and a glass fibre can guide that light over long distances.",
+   "turn": null,
+   "base": "phys",
+   "question": "How does light stay inside a bendy glass thread?",
+   "today": "The fast links between GPUs and between data centres use lasers and fibre.",
+   "ahead": "Light-based chip-to-chip links aim to let ever bigger clusters of accelerators act like one machine."
+  },
+  {
+   "id": "charge-current",
+   "type": "idea",
+   "title": "Charge, current and voltage",
+   "aka": [
+    "electric circuit",
+    "Ohm's law",
+    "electricity"
+   ],
+   "kind": "idea",
+   "sentence": "Current is a flow of electric charge, voltage is the push that drives it, and resistance is how much a material holds it back.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a thin wire get hot when a lot of current flows?",
+   "today": "Every AI chip is an electric circuit, and its speed and power use come down to charges moving through wires and switches.",
+   "ahead": "New chip designs try to move charge over shorter distances so each calculation costs less energy."
+  },
+  {
+   "id": "electrical-power",
+   "type": "idea",
+   "title": "Electrical power and heating",
+   "aka": [
+    "watts",
+    "power rating",
+    "kilowatt hours"
+   ],
+   "kind": "idea",
+   "sentence": "Electrical power is how quickly energy is used, found by multiplying voltage by current, and a watt is one joule each second.",
+   "turn": null,
+   "base": "phys",
+   "question": "How much energy does a whole day of using a device actually take?",
+   "today": "Training and running AI models is measured in megawatts and gigawatt hours, which decide where data centres can be built.",
+   "ahead": "Access to cheap, clean power is becoming one of the main limits on how fast AI can grow."
+  },
+  {
+   "id": "semiconductor-bands",
+   "type": "idea",
+   "title": "Band gaps and doping",
+   "aka": [
+    "semiconductors",
+    "p-n junction",
+    "silicon physics"
+   ],
+   "kind": "idea",
+   "sentence": "A semiconductor is a material whose electrons need a small, fixed amount of energy to flow, and adding a few foreign atoms lets engineers control that flow.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can sand be turned into a switch that thinks?",
+   "today": "GPUs and AI accelerators are made from silicon whose electrical behaviour is set by this physics.",
+   "ahead": "New materials beyond silicon are being studied for faster and cooler AI chips."
+  },
+  {
+   "id": "atoms-structure",
+   "type": "idea",
+   "title": "Atoms: nuclei and electrons",
+   "aka": [
+    "atomic structure",
+    "protons neutrons electrons",
+    "the atom"
+   ],
+   "kind": "idea",
+   "sentence": "An atom is a tiny heavy nucleus of protons and neutrons with much lighter electrons around it, and the number of protons decides the element.",
+   "turn": null,
+   "base": "phys",
+   "question": "What is the smallest piece of a thing that is still that thing?",
+   "today": "AI models that predict how materials and molecules behave start from where the nuclei and electrons sit.",
+   "ahead": "Learned models of atomic forces are replacing slow quantum calculations in many simulations."
+  },
+  {
+   "id": "periodic-table",
+   "type": "idea",
+   "title": "The periodic table",
+   "aka": [
+    "elements",
+    "groups and periods",
+    "chemical families"
+   ],
+   "kind": "idea",
+   "sentence": "The periodic table lays out the elements so that those in the same column behave in similar ways because of how their outer electrons are arranged.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do elements in the same column act like cousins?",
+   "today": "Models that search for new materials take the table as their starting vocabulary, picking which elements to combine.",
+   "ahead": "Language-like models over the table and over crystal structures are being used to propose recipes for new compounds."
+  },
+  {
+   "id": "chemical-bonds",
+   "type": "idea",
+   "title": "Chemical bonds",
+   "aka": [
+    "covalent bond",
+    "ionic bond",
+    "metallic bonding"
+   ],
+   "kind": "idea",
+   "sentence": "Atoms stick together by sharing electrons, handing them over, or pooling them in a metal, and the kind of bond decides how the material behaves.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is diamond hard and salt brittle when both are just joined atoms?",
+   "today": "Protein and drug models have to learn which atoms bond, at what angles and lengths, to predict shapes correctly.",
+   "ahead": "Models that respect bonding rules are being used to propose new molecules and materials."
+  },
+  {
+   "id": "energy-landscapes",
+   "type": "idea",
+   "title": "Energy landscapes of molecules",
+   "aka": [
+    "potential energy surface",
+    "folding funnel",
+    "stable shapes"
+   ],
+   "kind": "idea",
+   "sentence": "A molecule's energy changes with the positions of its atoms, and it settles into shapes that sit in the valleys of this landscape.",
+   "turn": null,
+   "base": "phys",
+   "question": "How does a long chain of atoms find the one shape that works out of countless options?",
+   "today": "The picture of a loss landscape in training copies this idea, and protein folding models try to find the lowest valleys.",
+   "ahead": "Learned energy landscapes are being used to speed up the search for stable molecules and drug-binding shapes."
+  },
+  {
+   "id": "crystals-lattices",
+   "type": "idea",
+   "title": "Crystals and lattices",
+   "aka": [
+    "crystal structure",
+    "unit cell",
+    "giant structures"
+   ],
+   "kind": "idea",
+   "sentence": "In a crystal the atoms sit in a neat repeating pattern, and that pattern largely decides how hard, shiny or electrically useful the solid is.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can the same carbon make both pencil lead and diamond?",
+   "today": "Materials-discovery models represent crystals as repeating graphs and predict their stability and properties.",
+   "ahead": "Generative models for crystals aim to suggest new materials that can then be made and tested."
+  },
+  {
+   "id": "quantum-wavefunction",
+   "type": "idea",
+   "title": "Wave functions and probability",
+   "aka": [
+    "Schrodinger equation",
+    "wave-particle duality",
+    "quantum states"
+   ],
+   "kind": "idea",
+   "sentence": "In quantum physics a particle is described by a wave whose size at each point tells you how likely you are to find it there.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a thing be spread out like a wave yet land in one place like a dot?",
+   "today": "Simulating how electrons behave means solving for their wave functions, which is one of the hardest jobs for classical computers.",
+   "ahead": "Neural networks are now used as compact stand-ins for wave functions of many electrons."
+  },
+  {
+   "id": "atomic-energy-levels",
+   "type": "idea",
+   "title": "Energy levels and quantisation",
+   "aka": [
+    "quantised energy",
+    "electron shells",
+    "atomic spectra"
+   ],
+   "kind": "idea",
+   "sentence": "Electrons in an atom can only have certain fixed amounts of energy, which is why each element gives off its own set of colours.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can an electron sit on some rungs of the energy ladder but never between them?",
+   "today": "Qubits are often built from two chosen energy levels of an atom or a circuit.",
+   "ahead": "Better control of energy levels is a main route to quieter and longer-lived quantum hardware."
+  },
+  {
+   "id": "uncertainty-principle",
+   "type": "idea",
+   "title": "The uncertainty principle",
+   "aka": [
+    "Heisenberg uncertainty",
+    "position and momentum",
+    "quantum limits"
+   ],
+   "kind": "idea",
+   "sentence": "You cannot know both the exact position and the exact momentum of a particle, because a wave narrow in space is spread out in frequency.",
+   "turn": null,
+   "base": "phys",
+   "question": "Is the fuzziness a flaw in our instruments or in nature itself?",
+   "today": "It limits what a quantum measurement can reveal, which shapes what readings a quantum computer can give.",
+   "ahead": "Quantum sensors are designed to work close to these limits, and AI helps to pull signals out of them."
+  },
+  {
+   "id": "stars-galaxies",
+   "type": "idea",
+   "title": "Stars and galaxies",
+   "aka": [
+    "stellar evolution",
+    "the Milky Way",
+    "astronomical surveys"
+   ],
+   "kind": "idea",
+   "sentence": "Stars are huge balls of gas held together by gravity and powered by nuclear fusion, and galaxies are vast families of billions of them.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do we learn what stars are made of from their light alone?",
+   "today": "Telescope surveys produce more images than people can examine, so AI sorts galaxies and flags odd objects.",
+   "ahead": "New sky surveys will rely on automated methods to spot rare events as they happen."
+  },
+  {
+   "id": "expanding-universe",
+   "type": "idea",
+   "title": "The expanding universe",
+   "aka": [
+    "Big Bang",
+    "redshift",
+    "cosmology"
+   ],
+   "kind": "idea",
+   "sentence": "Distant galaxies are moving away from us, so space itself has been stretching since a hot, dense start about which we know a great deal.",
+   "turn": null,
+   "base": "phys",
+   "question": "If everything is moving apart, what is the universe expanding into?",
+   "today": "Cosmologists use AI to speed up their simulations and to read faint patterns in survey data.",
+   "ahead": "Fast learned stand-ins for universe simulations may let researchers test many more ideas about dark matter and dark energy."
+  },
+  {
+   "id": "weather-climate-models",
+   "type": "idea",
+   "title": "Weather and climate models",
+   "aka": [
+    "numerical weather prediction",
+    "climate simulation",
+    "general circulation model"
+   ],
+   "kind": "idea",
+   "sentence": "Forecasters cut the atmosphere into a grid and use physics equations to step it forward in time, one small step at a time.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a computer know tomorrow's rain before it falls?",
+   "today": "AI weather models learn from decades of past data and now match or beat classic models on many forecasts at a fraction of the cost.",
+   "ahead": "Forecasters expect to mix physics-based and learned models, using each where it is strongest."
+  },
+  {
+   "id": "fluid-flow",
+   "type": "idea",
+   "title": "Fluids and turbulence",
+   "aka": [
+    "fluid dynamics",
+    "airflow and water flow",
+    "turbulence"
+   ],
+   "kind": "idea",
+   "sentence": "Fluids such as air and water flow according to Newton's laws, and fast flow breaks into swirling eddies that are very hard to predict.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is smooth water easy to describe and a rushing river so hard?",
+   "today": "AI weather models and learned fluid simulators try to capture flow, and data centre cooling is designed around it.",
+   "ahead": "Learned turbulence models aim to give accurate flow simulations at a much lower computing cost."
+  },
+  {
+   "id": "measurement-error",
+   "type": "idea",
+   "title": "Measurement error and uncertainty",
+   "aka": [
+    "experimental error",
+    "systematic error",
+    "significant figures"
+   ],
+   "kind": "idea",
+   "sentence": "Every measurement has some error, and honest results say not only the best guess but also how far off it might be.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you know how much to trust a number you measured?",
+   "today": "A model that gives a confident number without a sense of its error can mislead, so AI is learning to report uncertainty too.",
+   "ahead": "Scientific AI is moving towards reporting results with error bars the way physical experiments do."
+  }
+ ],
+ "edges": [
+  {
+   "from": "heat-and-temperature",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "To follow heat and temperature you first need energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "heat-transfer",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "To follow conduction, convection and radiation you first need heat and temperature.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "entropy-physics",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "To follow entropy in physics you first need heat and temperature.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "entropy-physics",
+   "type": "needs",
+   "to": "probability",
+   "why": "To follow entropy in physics you first need probability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "boltzmann-distribution",
+   "type": "needs",
+   "to": "entropy-physics",
+   "why": "To follow the Boltzmann distribution you first need entropy in physics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "boltzmann-distribution",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "To follow the Boltzmann distribution you first need growth and logarithms.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "free-energy",
+   "type": "needs",
+   "to": "boltzmann-distribution",
+   "why": "To follow free energy you first need the Boltzmann distribution.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "free-energy",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "To follow free energy you first need energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "magnetism-spin",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "To follow magnetism and spin you first need charge, current and voltage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ising-model",
+   "type": "needs",
+   "to": "magnetism-spin",
+   "why": "To follow magnets and the Ising model you first need magnetism and spin.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ising-model",
+   "type": "needs",
+   "to": "boltzmann-distribution",
+   "why": "To follow magnets and the Ising model you first need the Boltzmann distribution.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "phase-transitions",
+   "type": "needs",
+   "to": "free-energy",
+   "why": "To follow phase transitions you first need free energy.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "landauer",
+   "type": "needs",
+   "to": "entropy-physics",
+   "why": "To follow the cost of erasing a bit you first need entropy in physics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "landauer",
+   "type": "needs",
+   "to": "bits",
+   "why": "To follow the cost of erasing a bit you first need bits.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "brownian-motion",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "To follow brownian motion and random walks you first need heat and temperature.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "brownian-motion",
+   "type": "needs",
+   "to": "probability",
+   "why": "To follow brownian motion and random walks you first need probability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "differential-equations",
+   "type": "needs",
+   "to": "derivative",
+   "why": "To follow differential equations you first need derivative.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "differential-equations",
+   "type": "needs",
+   "to": "integrals",
+   "why": "To follow differential equations you first need integrals.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "pde-fields",
+   "type": "needs",
+   "to": "differential-equations",
+   "why": "To follow fields and partial differential equations you first need differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "pde-fields",
+   "type": "needs",
+   "to": "partial-derivative",
+   "why": "To follow fields and partial differential equations you first need partial derivatives.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chaos-sensitivity",
+   "type": "needs",
+   "to": "differential-equations",
+   "why": "To follow chaos and sensitive dependence you first need differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "dynamical-attractors",
+   "type": "needs",
+   "to": "differential-equations",
+   "why": "To follow attractors and stable states you first need differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "power-laws",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "To follow power laws and scale you first need growth and logarithms.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "symmetry-conservation",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "To follow symmetry and conservation laws you first need energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "newton-laws",
+   "type": "needs",
+   "to": "vector",
+   "why": "To follow forces and Newton's laws you first need vector.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "momentum",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "To follow momentum you first need forces and Newton's laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hamiltonian-mechanics",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "To follow hamiltonian mechanics you first need forces and Newton's laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hamiltonian-mechanics",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "To follow hamiltonian mechanics you first need energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hamiltonian-mechanics",
+   "type": "needs",
+   "to": "differential-equations",
+   "why": "To follow hamiltonian mechanics you first need differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "waves-frequency",
+   "type": "needs",
+   "to": "function",
+   "why": "To follow waves and frequency you first need function.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "wave-interference",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "To follow interference and diffraction you first need waves and frequency.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sampling-theorem",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "To follow sampling a signal you first need waves and frequency.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sampling-theorem",
+   "type": "needs",
+   "to": "fourier",
+   "why": "To follow sampling a signal you first need the Fourier transform.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "noise-signal",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "To follow signal and noise you first need waves and frequency.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "noise-signal",
+   "type": "needs",
+   "to": "average",
+   "why": "To follow signal and noise you first need average and spread.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "em-light",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "To follow light as an electromagnetic wave you first need waves and frequency.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "em-light",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "To follow light as an electromagnetic wave you first need charge, current and voltage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "optics-lenses",
+   "type": "needs",
+   "to": "em-light",
+   "why": "To follow lenses, cameras and the eye you first need light as an electromagnetic wave.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "lasers-fibre",
+   "type": "needs",
+   "to": "em-light",
+   "why": "To follow lasers and optical fibre you first need light as an electromagnetic wave.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "lasers-fibre",
+   "type": "needs",
+   "to": "atomic-energy-levels",
+   "why": "To follow lasers and optical fibre you first need energy levels and quantisation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "electrical-power",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "To follow electrical power and heating you first need charge, current and voltage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "electrical-power",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "To follow electrical power and heating you first need energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "semiconductor-bands",
+   "type": "needs",
+   "to": "atomic-energy-levels",
+   "why": "To follow band gaps and doping you first need energy levels and quantisation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "semiconductor-bands",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "To follow band gaps and doping you first need charge, current and voltage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "atoms-structure",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "To follow atoms: nuclei and electrons you first need charge, current and voltage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "periodic-table",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "To follow the periodic table you first need atoms: nuclei and electrons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chemical-bonds",
+   "type": "needs",
+   "to": "periodic-table",
+   "why": "To follow chemical bonds you first need the periodic table.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-landscapes",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "To follow energy landscapes of molecules you first need chemical bonds.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-landscapes",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "To follow energy landscapes of molecules you first need energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "crystals-lattices",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "To follow crystals and lattices you first need chemical bonds.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "quantum-wavefunction",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "To follow wave functions and probability you first need waves and frequency.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "quantum-wavefunction",
+   "type": "needs",
+   "to": "probability",
+   "why": "To follow wave functions and probability you first need probability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "quantum-wavefunction",
+   "type": "needs",
+   "to": "complex-numbers",
+   "why": "To follow wave functions and probability you first need complex numbers.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "atomic-energy-levels",
+   "type": "needs",
+   "to": "quantum-wavefunction",
+   "why": "To follow energy levels and quantisation you first need wave functions and probability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "atomic-energy-levels",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "To follow energy levels and quantisation you first need atoms: nuclei and electrons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "uncertainty-principle",
+   "type": "needs",
+   "to": "quantum-wavefunction",
+   "why": "To follow the uncertainty principle you first need wave functions and probability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "uncertainty-principle",
+   "type": "needs",
+   "to": "fourier",
+   "why": "To follow the uncertainty principle you first need the Fourier transform.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "stars-galaxies",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "To follow stars and galaxies you first need forces and Newton's laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "stars-galaxies",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "To follow stars and galaxies you first need atoms: nuclei and electrons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "expanding-universe",
+   "type": "needs",
+   "to": "stars-galaxies",
+   "why": "To follow the expanding universe you first need stars and galaxies.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "expanding-universe",
+   "type": "needs",
+   "to": "em-light",
+   "why": "To follow the expanding universe you first need light as an electromagnetic wave.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "weather-climate-models",
+   "type": "needs",
+   "to": "pde-fields",
+   "why": "To follow weather and climate models you first need fields and partial differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "weather-climate-models",
+   "type": "needs",
+   "to": "chaos-sensitivity",
+   "why": "To follow weather and climate models you first need chaos and sensitive dependence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "weather-climate-models",
+   "type": "needs",
+   "to": "heat-transfer",
+   "why": "To follow weather and climate models you first need conduction, convection and radiation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fluid-flow",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "To follow fluids and turbulence you first need forces and Newton's laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fluid-flow",
+   "type": "needs",
+   "to": "pde-fields",
+   "why": "To follow fluids and turbulence you first need fields and partial differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "measurement-error",
+   "type": "needs",
+   "to": "average",
+   "why": "To follow measurement error and uncertainty you first need average and spread.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy",
+   "type": "uses",
+   "to": "conservation-of-energy",
+   "why": "Energy and the planet draws on energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cooling",
+   "type": "uses",
+   "to": "heat-and-temperature",
+   "why": "Getting heat out draws on heat and temperature.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cooling",
+   "type": "uses",
+   "to": "heat-transfer",
+   "why": "Getting heat out draws on conduction, convection and radiation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cross-entropy",
+   "type": "uses",
+   "to": "entropy-physics",
+   "why": "Cross-entropy draws on entropy in physics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-models",
+   "type": "uses",
+   "to": "entropy-physics",
+   "why": "Older networks draws on entropy in physics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sampling",
+   "type": "uses",
+   "to": "boltzmann-distribution",
+   "why": "Sampling and temperature draws on the Boltzmann distribution.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-models",
+   "type": "uses",
+   "to": "boltzmann-distribution",
+   "why": "Older networks draws on the Boltzmann distribution.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "vae",
+   "type": "uses",
+   "to": "free-energy",
+   "why": "Variational autoencoders draws on free energy.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-models",
+   "type": "uses",
+   "to": "free-energy",
+   "why": "Older networks draws on free energy.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "qubit-hardware",
+   "type": "uses",
+   "to": "magnetism-spin",
+   "why": "How qubits are built draws on magnetism and spin.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-models",
+   "type": "uses",
+   "to": "ising-model",
+   "why": "Older networks draws on magnets and the Ising model.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hopfield-attention",
+   "type": "uses",
+   "to": "ising-model",
+   "why": "Attention as associative memory draws on magnets and the Ising model.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "emergence",
+   "type": "uses",
+   "to": "phase-transitions",
+   "why": "Emergent abilities draws on phase transitions.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "double-descent",
+   "type": "uses",
+   "to": "phase-transitions",
+   "why": "Double descent draws on phase transitions.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy",
+   "type": "uses",
+   "to": "landauer",
+   "why": "Energy and the planet draws on the cost of erasing a bit.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "diffusion",
+   "type": "uses",
+   "to": "brownian-motion",
+   "why": "Diffusion models draws on brownian motion and random walks.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "flow-matching",
+   "type": "uses",
+   "to": "differential-equations",
+   "why": "Flow matching draws on differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "diffusion",
+   "type": "uses",
+   "to": "differential-equations",
+   "why": "Diffusion models draws on differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-for-science",
+   "type": "uses",
+   "to": "pde-fields",
+   "why": "AI as a scientific instrument draws on fields and partial differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "weather-ai",
+   "type": "uses",
+   "to": "pde-fields",
+   "why": "Forecasting weather with AI draws on fields and partial differential equations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "weather-ai",
+   "type": "uses",
+   "to": "chaos-sensitivity",
+   "why": "Forecasting weather with AI draws on chaos and sensitive dependence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "time-series",
+   "type": "uses",
+   "to": "chaos-sensitivity",
+   "why": "Forecasting draws on chaos and sensitive dependence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chaos",
+   "type": "confused-with",
+   "to": "chaos-sensitivity",
+   "why": "Chaos testing breaks systems on purpose, while physical chaos is about tiny changes growing huge; the word is shared, the idea is not.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-models",
+   "type": "uses",
+   "to": "dynamical-attractors",
+   "why": "Older networks draws on attractors and stable states.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sequence-nets",
+   "type": "uses",
+   "to": "dynamical-attractors",
+   "why": "Networks with memory draws on attractors and stable states.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "scaling",
+   "type": "uses",
+   "to": "power-laws",
+   "why": "Scaling laws draws on power laws and scale.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "convolution",
+   "type": "uses",
+   "to": "symmetry-conservation",
+   "why": "Convolution draws on symmetry and conservation laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "gnn",
+   "type": "uses",
+   "to": "symmetry-conservation",
+   "why": "Graph networks draws on symmetry and conservation laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-folding",
+   "type": "uses",
+   "to": "symmetry-conservation",
+   "why": "Predicting protein shapes draws on symmetry and conservation laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "robotics",
+   "type": "uses",
+   "to": "newton-laws",
+   "why": "Robots draws on forces and Newton's laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "world-models",
+   "type": "uses",
+   "to": "newton-laws",
+   "why": "Video and world models draws on forces and Newton's laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "optimisers",
+   "type": "uses",
+   "to": "momentum",
+   "why": "Momentum and Adam draws on momentum.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bayesian-ml",
+   "type": "uses",
+   "to": "hamiltonian-mechanics",
+   "why": "Bayesian learning draws on hamiltonian mechanics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "speech",
+   "type": "uses",
+   "to": "waves-frequency",
+   "why": "Speech in and out draws on waves and frequency.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "interference",
+   "type": "uses",
+   "to": "wave-interference",
+   "why": "Interference draws on interference and diffraction.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "speech",
+   "type": "uses",
+   "to": "sampling-theorem",
+   "why": "Speech in and out draws on sampling a signal.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "images",
+   "type": "uses",
+   "to": "sampling-theorem",
+   "why": "Images as data draws on sampling a signal.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "kalman",
+   "type": "uses",
+   "to": "noise-signal",
+   "why": "Kalman filters draws on signal and noise.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "diffusion",
+   "type": "uses",
+   "to": "noise-signal",
+   "why": "Diffusion models draws on signal and noise.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "interconnects",
+   "type": "uses",
+   "to": "em-light",
+   "why": "Links between chips draws on light as an electromagnetic wave.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "images",
+   "type": "uses",
+   "to": "optics-lenses",
+   "why": "Images as data draws on lenses, cameras and the eye.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "vision",
+   "type": "uses",
+   "to": "optics-lenses",
+   "why": "Networks that see draws on lenses, cameras and the eye.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "interconnects",
+   "type": "uses",
+   "to": "lasers-fibre",
+   "why": "Links between chips draws on lasers and optical fibre.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-chips",
+   "type": "uses",
+   "to": "charge-current",
+   "why": "TPUs and other AI chips draws on charge, current and voltage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy",
+   "type": "uses",
+   "to": "electrical-power",
+   "why": "Energy and the planet draws on electrical power and heating.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "datacentres",
+   "type": "uses",
+   "to": "electrical-power",
+   "why": "Data centres draws on electrical power and heating.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-chips",
+   "type": "uses",
+   "to": "semiconductor-bands",
+   "why": "TPUs and other AI chips draws on band gaps and doping.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chip-design",
+   "type": "uses",
+   "to": "semiconductor-bands",
+   "why": "How chips are designed and made draws on band gaps and doping.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "materials-discovery",
+   "type": "uses",
+   "to": "atoms-structure",
+   "why": "Discovering new materials draws on atoms: nuclei and electrons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "materials-discovery",
+   "type": "uses",
+   "to": "periodic-table",
+   "why": "Discovering new materials draws on the periodic table.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-folding",
+   "type": "uses",
+   "to": "chemical-bonds",
+   "why": "Predicting protein shapes draws on chemical bonds.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "materials-discovery",
+   "type": "uses",
+   "to": "chemical-bonds",
+   "why": "Discovering new materials draws on chemical bonds.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "loss-landscape",
+   "type": "uses",
+   "to": "energy-landscapes",
+   "why": "Loss landscapes draws on energy landscapes of molecules.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-folding",
+   "type": "uses",
+   "to": "energy-landscapes",
+   "why": "Predicting protein shapes draws on energy landscapes of molecules.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "materials-discovery",
+   "type": "uses",
+   "to": "crystals-lattices",
+   "why": "Discovering new materials draws on crystals and lattices.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "quantum-simulation",
+   "type": "uses",
+   "to": "quantum-wavefunction",
+   "why": "Simulating nature draws on wave functions and probability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "qubit-hardware",
+   "type": "uses",
+   "to": "atomic-energy-levels",
+   "why": "How qubits are built draws on energy levels and quantisation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "quantum-simulation",
+   "type": "uses",
+   "to": "atomic-energy-levels",
+   "why": "Simulating nature draws on energy levels and quantisation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "measurement-q",
+   "type": "uses",
+   "to": "uncertainty-principle",
+   "why": "Measuring a qubit draws on the uncertainty principle.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-for-science",
+   "type": "uses",
+   "to": "stars-galaxies",
+   "why": "AI as a scientific instrument draws on stars and galaxies.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "anomaly",
+   "type": "uses",
+   "to": "stars-galaxies",
+   "why": "Finding the unusual draws on stars and galaxies.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-for-science",
+   "type": "uses",
+   "to": "expanding-universe",
+   "why": "AI as a scientific instrument draws on the expanding universe.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "weather-ai",
+   "type": "uses",
+   "to": "weather-climate-models",
+   "why": "Forecasting weather with AI draws on weather and climate models.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "weather-ai",
+   "type": "uses",
+   "to": "fluid-flow",
+   "why": "Forecasting weather with AI draws on fluids and turbulence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cooling",
+   "type": "uses",
+   "to": "fluid-flow",
+   "why": "Getting heat out draws on fluids and turbulence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "uncertainty",
+   "type": "uses",
+   "to": "measurement-error",
+   "why": "Knowing what it does not know draws on measurement error and uncertainty.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "calibration",
+   "type": "uses",
+   "to": "measurement-error",
+   "why": "Calibration draws on measurement error and uncertainty.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-energy",
+   "type": "same-idea",
+   "to": "conservation-of-energy",
+   "why": "The school topic Energy stores and transfers teaches energy and its conservation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-particles",
+   "type": "same-idea",
+   "to": "heat-and-temperature",
+   "why": "The school topic Particles and temperature teaches heat and temperature.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-entropy",
+   "type": "same-idea",
+   "to": "entropy-physics",
+   "why": "The school topic Entropy and thermodynamics teaches entropy in physics.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-magnetism",
+   "type": "same-idea",
+   "to": "magnetism-spin",
+   "why": "The school topic Magnetism and electromagnetism teaches magnetism and spin.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ch-diffusion",
+   "type": "works-like",
+   "to": "brownian-motion",
+   "why": "The school topic Diffusion teaches brownian motion and random walks.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-waves",
+   "type": "same-idea",
+   "to": "waves-frequency",
+   "why": "The school topic Waves, sound and frequency teaches waves and frequency.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-spectrum",
+   "type": "same-idea",
+   "to": "em-light",
+   "why": "The school topic The electromagnetic spectrum teaches light as an electromagnetic wave.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-light",
+   "type": "same-idea",
+   "to": "optics-lenses",
+   "why": "The school topic Light, lenses and the eye teaches lenses, cameras and the eye.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-circuits",
+   "type": "same-idea",
+   "to": "charge-current",
+   "why": "The school topic Electricity and circuits teaches charge, current and voltage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-power",
+   "type": "same-idea",
+   "to": "electrical-power",
+   "why": "The school topic Electrical power and heating teaches electrical power and heating.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-conductors",
+   "type": "same-idea",
+   "to": "semiconductor-bands",
+   "why": "The school topic Conductors, insulators and semiconductors teaches band gaps and doping.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-atoms",
+   "type": "same-idea",
+   "to": "atoms-structure",
+   "why": "The school topic Atomic structure teaches atoms: nuclei and electrons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ch-elements",
+   "type": "same-idea",
+   "to": "atoms-structure",
+   "why": "The school topic Atoms, elements and compounds teaches atoms: nuclei and electrons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ch-periodic-table",
+   "type": "same-idea",
+   "to": "periodic-table",
+   "why": "The school topic The periodic table teaches the periodic table.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ch-bonding",
+   "type": "same-idea",
+   "to": "chemical-bonds",
+   "why": "The school topic Bonding and structure teaches chemical bonds.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ch-crystals",
+   "type": "same-idea",
+   "to": "crystals-lattices",
+   "why": "The school topic Crystals and new materials teaches crystals and lattices.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-forces",
+   "type": "same-idea",
+   "to": "newton-laws",
+   "why": "The school topic Forces and motion teaches forces and Newton's laws.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-momentum",
+   "type": "same-idea",
+   "to": "momentum",
+   "why": "The school topic Momentum teaches momentum.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-space",
+   "type": "same-idea",
+   "to": "stars-galaxies",
+   "why": "The school topic Earth and space teaches stars and galaxies.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "es-modelling",
+   "type": "works-like",
+   "to": "weather-climate-models",
+   "why": "The school topic Modelling populations and climate teaches weather and climate models.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-uncertainty",
+   "type": "same-idea",
+   "to": "measurement-error",
+   "why": "The school topic Measurement and uncertainty teaches measurement error and uncertainty.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  }
+ ]
+}

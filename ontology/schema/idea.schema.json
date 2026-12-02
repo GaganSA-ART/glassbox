@@ -62,16 +62,21 @@
     },
     "base": {
       "enum": [
-        "D",
-        "R",
-        "O",
-        "L",
-        "P",
-        "M",
-        "E",
         "C",
+        "D",
+        "E",
+        "L",
+        "M",
+        "O",
+        "P",
+        "R",
+        "comp",
+        "know",
+        "life",
         "math",
-        "comp"
+        "mind",
+        "phys",
+        "soc"
       ]
     },
     "question": {
@@ -86,7 +91,7 @@
     },
     "ext": {
       "type": "object",
-      "description": "Identifiers in other systems, such as {\"wikidata\": \"Q…\"}.",
+      "description": "Identifiers in other systems, such as {\"wikidata\": \"Q\u2026\"}.",
       "additionalProperties": {
         "type": "string"
       }
