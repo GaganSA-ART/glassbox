@@ -1,0 +1,2375 @@
+{
+ "nodes": [
+  {
+   "id": "public-choice",
+   "type": "idea",
+   "title": "Public choice",
+   "aka": [
+    "economics of politics",
+    "politicians as self-interested",
+    "government failure"
+   ],
+   "kind": "idea",
+   "sentence": "Public choice applies the ordinary study of incentives to voters, politicians and officials, asking what each of them gains from their choices.",
+   "turn": null,
+   "base": "soc",
+   "question": "If shops chase profit, what do politicians chase?",
+   "today": "The approach is used to explain why small, well-organised groups often win favours from governments while scattered voters pay the cost without noticing.",
+   "ahead": "Economists still disagree about how far officials act for their own gain rather than for the public good, and evidence on this is mixed."
+  },
+  {
+   "id": "collective-action",
+   "type": "idea",
+   "title": "Collective action",
+   "aka": [
+    "free riding in groups",
+    "the logic of group action",
+    "organising a group"
+   ],
+   "kind": "idea",
+   "sentence": "A group finds it hard to act together when each member would rather let the others do the work and still share the benefit.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do groups with a shared goal so often fail to act on it?",
+   "today": "You see it in neighbours who will not clean a shared stairwell, in countries sharing a climate target, and in the way big lobbying groups can be easier to run than huge crowds.",
+   "ahead": "Researchers study which tools, such as small groups, rules, monitoring and trust, help groups overcome the problem, and how well they work outside the lab."
+  },
+  {
+   "id": "social-norms",
+   "type": "idea",
+   "title": "Social norms",
+   "aka": [
+    "unwritten rules",
+    "customs and conventions",
+    "what is done around here"
+   ],
+   "kind": "idea",
+   "sentence": "Social norms are unwritten rules of behaviour that people follow because others expect it and show approval or disapproval.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who decided that you queue, and why do people mostly obey?",
+   "today": "Norms shape everything from table manners to tipping to how people behave on social media, and campaigns sometimes try to change behaviour by showing what most people actually do.",
+   "ahead": "Researchers are still working out how norms start, how quickly they can change, and when a norm that people privately dislike keeps going anyway."
+  },
+  {
+   "id": "contracts",
+   "type": "idea",
+   "title": "Contracts",
+   "aka": [
+    "legal agreements",
+    "binding promises",
+    "breach of contract"
+   ],
+   "kind": "idea",
+   "sentence": "A contract is a promise that the law will help to enforce, so people can rely on strangers to deliver what they agreed.",
+   "turn": null,
+   "base": "soc",
+   "question": "What turns a promise into something a court will enforce?",
+   "today": "Contracts sit behind every job, rental, loan and online purchase, and click-to-agree terms are a common form of them that few people read in full.",
+   "ahead": "Lawyers and economists are testing how far software can enforce agreements automatically, and how fair long standard terms are to people who cannot negotiate them."
+  },
+  {
+   "id": "rule-law",
+   "type": "idea",
+   "title": "The rule of law",
+   "aka": [
+    "equality before the law",
+    "no one above the law",
+    "law not rulers"
+   ],
+   "kind": "idea",
+   "sentence": "The rule of law means everyone, including those in power, is bound by the same public rules, applied in the same way.",
+   "turn": null,
+   "base": "soc",
+   "question": "What stops a ruler from simply doing what they like?",
+   "today": "The idea is used when people judge whether courts are independent, laws are clear and public, and officials can be taken to court like anyone else.",
+   "ahead": "Countries differ widely in how well this works, and people argue about how to measure it and what to do when those in power ignore it."
+  },
+  {
+   "id": "legislation",
+   "type": "idea",
+   "title": "How laws are made",
+   "aka": [
+    "lawmaking",
+    "statutes and bills",
+    "parliament and congress"
+   ],
+   "kind": "idea",
+   "sentence": "In many countries elected bodies write laws, and courts later interpret them when real cases show what the words mean.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who writes the rules we all have to follow, and how?",
+   "today": "Bills are drafted, debated, amended and voted on, and then officials write the detailed rules that carry the law out, which is where much of the practical detail is settled.",
+   "ahead": "There is ongoing debate about how much detail elected bodies should set themselves, and how new fields such as AI should be regulated."
+  },
+  {
+   "id": "courts",
+   "type": "idea",
+   "title": "Courts and judges",
+   "aka": [
+    "the judiciary",
+    "trials and appeals",
+    "judicial decisions"
+   ],
+   "kind": "idea",
+   "sentence": "Courts settle disputes and decide what the law means in particular cases, with judges giving reasons that can be checked and appealed.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do we ask a stranger in a robe to settle our quarrels?",
+   "today": "People meet courts as juries, as parties to a claim or as readers of rulings, and many disputes are settled by other routes such as arbitration or mediation before a trial.",
+   "ahead": "Courts are looking at how to use technology for hearings and records, and at how to stay both fair and affordable."
+  },
+  {
+   "id": "civil-criminal",
+   "type": "idea",
+   "title": "Civil and criminal law",
+   "aka": [
+    "private and public wrongs",
+    "tort and crime",
+    "lawsuits and prosecutions"
+   ],
+   "kind": "idea",
+   "sentence": "Civil cases settle harm between people or firms, while criminal cases punish wrongs against society and are brought by the state.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why is stealing a crime but breaking a contract usually not?",
+   "today": "The split decides who brings a case, how sure a court must be, and what can follow, such as paying damages in a civil case or a prison sentence in a criminal one.",
+   "ahead": "Lawmakers keep moving the line, for example when they ask whether harmful online behaviour should be a crime or a matter of civil claims."
+  },
+  {
+   "id": "liability",
+   "type": "idea",
+   "title": "Liability",
+   "aka": [
+    "legal responsibility",
+    "who pays for harm",
+    "duty of care"
+   ],
+   "kind": "idea",
+   "sentence": "Liability is the law's answer to who must pay when something causes harm, and it affects how careful people and firms are.",
+   "turn": null,
+   "base": "soc",
+   "question": "When a product hurts someone, who has to pay?",
+   "today": "The rules decide who bears the cost when a car, a drug or a piece of software fails, and they push makers to take care in advance.",
+   "ahead": "Lawyers are still arguing about who should be liable when automated systems make mistakes: the maker, the owner, the user or someone else."
+  },
+  {
+   "id": "separation-powers",
+   "type": "idea",
+   "title": "Separation of powers",
+   "aka": [
+    "checks and balances",
+    "three branches",
+    "dividing government power"
+   ],
+   "kind": "idea",
+   "sentence": "Splitting government power between branches, such as lawmakers, executives and courts, makes it harder for any one of them to abuse it.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why would a government design itself to be less powerful?",
+   "today": "Many constitutions divide power this way, and each branch can limit the others, for example by vetoing, reviewing or refusing to fund.",
+   "ahead": "Countries differ in how strictly they separate branches, and people debate what to do when one branch grows stronger than the others."
+  },
+  {
+   "id": "federalism",
+   "type": "idea",
+   "title": "Levels of government",
+   "aka": [
+    "central and local government",
+    "devolution",
+    "federal systems"
+   ],
+   "kind": "idea",
+   "sentence": "Power is shared between central, regional and local bodies, so some decisions are made close to the people they affect.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who should decide what, the capital or the town?",
+   "today": "Some countries are federations with strong regional governments, others are more centralised, and cities and councils run schools, transport and planning in most places.",
+   "ahead": "People disagree about how much to decentralise, and about how to keep standards fair when areas make different choices."
+  },
+  {
+   "id": "constitutions",
+   "type": "idea",
+   "title": "Constitutions",
+   "aka": [
+    "founding documents",
+    "basic law",
+    "charters of government"
+   ],
+   "kind": "idea",
+   "sentence": "A constitution sets out how a state is organised and what limits it, and it is usually harder to change than ordinary laws.",
+   "turn": null,
+   "base": "soc",
+   "question": "What is the rulebook for the people who make the rules?",
+   "today": "Constitutions say who holds power, how they are chosen and which rights are protected, and some countries have one document while others rely on a mix of laws and customs.",
+   "ahead": "Constitutions are amended, rewritten or tested in crises, and people debate whether they should be read by their original wording or by changing needs."
+  },
+  {
+   "id": "corruption",
+   "type": "idea",
+   "title": "Corruption",
+   "aka": [
+    "bribery",
+    "abuse of public office",
+    "graft"
+   ],
+   "kind": "idea",
+   "sentence": "Corruption is using public power for private gain, which damages trust and can slow growth by sending resources to the wrong places.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does one bribe cost a whole country more than the money?",
+   "today": "It shows up as bribes, favours for friends and money siphoned from public spending, and anti-corruption work includes audits, open records and protecting whistleblowers.",
+   "ahead": "Researchers argue about what works best, and about how to tell cultural gift-giving from corruption without excusing either."
+  },
+  {
+   "id": "international-law",
+   "type": "idea",
+   "title": "International law and treaties",
+   "aka": [
+    "treaties",
+    "laws between nations",
+    "law of nations"
+   ],
+   "kind": "idea",
+   "sentence": "States agree rules between themselves, through treaties and customs, even though no world government stands above them.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can there be law between countries with no world police?",
+   "today": "Treaties cover trade, borders, human rights, the seas and war, and states mostly follow them because breaking them costs trust and invites reply.",
+   "ahead": "There are open questions about how to enforce rules against strong states, and about how to cover new areas such as cyberspace and AI."
+  },
+  {
+   "id": "standards",
+   "type": "idea",
+   "title": "Standards and norms in industry",
+   "aka": [
+    "technical standards",
+    "common specifications",
+    "interoperability rules"
+   ],
+   "kind": "idea",
+   "sentence": "Shared technical rules let products from different makers work together, from plug sockets to web protocols.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does any charger fit any socket, and why is that so rare?",
+   "today": "Standards bodies and industry groups agree on shapes, formats and protocols, and so a phone, a bank and a web browser can all talk to others they never met.",
+   "ahead": "Fights over who sets the standard continue, and new fields such as AI tools are seeing both open agreements and rival systems."
+  },
+  {
+   "id": "oral-cultures",
+   "type": "idea",
+   "title": "Oral cultures",
+   "aka": [
+    "spoken tradition",
+    "memory and storytelling",
+    "pre-literate societies"
+   ],
+   "kind": "idea",
+   "sentence": "Before writing, knowledge was kept in memory, song and story, and people trained to hold it and pass it on.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do you keep a law, a map or a history when you cannot write it down?",
+   "today": "Oral traditions survive in poetry, epics, genealogies and songs, and some communities still pass on law, farming and navigation knowledge by speech.",
+   "ahead": "Researchers are still debating how accurate long oral memory is, and communities are working on recording their traditions without losing their living form."
+  },
+  {
+   "id": "origin-writing",
+   "type": "idea",
+   "title": "The invention of writing",
+   "aka": [
+    "early writing",
+    "cuneiform and hieroglyphs",
+    "first scripts"
+   ],
+   "kind": "idea",
+   "sentence": "Writing began as record keeping for goods and debts, and only later grew to carry stories, laws and letters.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why did people first start making marks on clay?",
+   "today": "Early marks on clay in Mesopotamia tracked goods, and other writing traditions arose in places such as Egypt, China and Mesoamerica, though how many started on their own is debated.",
+   "ahead": "Some early scripts, such as the ones used in the Indus valley, are still not read, and scholars still disagree about how writing first began."
+  },
+  {
+   "id": "alphabets-history",
+   "type": "idea",
+   "title": "How alphabets spread",
+   "aka": [
+    "spread of the alphabet",
+    "Phoenician alphabet",
+    "letters for sounds"
+   ],
+   "kind": "idea",
+   "sentence": "A small set of letters for sounds was copied and adapted across many peoples, which made reading and writing easier to learn.",
+   "turn": null,
+   "base": "soc",
+   "question": "How did a few letters end up writing so many languages?",
+   "today": "Latin, Greek, Cyrillic, Arabic and Hebrew letters trace back through shared ancestors, and each was reshaped to fit the sounds of the language using it.",
+   "ahead": "Scripts keep being reformed, added or invented, and some languages are choosing which script to use for the digital age."
+  },
+  {
+   "id": "paper-books",
+   "type": "idea",
+   "title": "Paper and the book",
+   "aka": [
+    "codex",
+    "parchment and paper",
+    "manuscripts"
+   ],
+   "kind": "idea",
+   "sentence": "Cheap writing surfaces and bound books made knowledge easier to carry, copy and keep.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why did a pile of folded sheets change how people read?",
+   "today": "Paper spread from China across Asia and the Islamic world to Europe, and the bound book gradually replaced the scroll, making it easy to flip to any page.",
+   "ahead": "E-books and screens are changing how people read and how long texts are kept, and archivists worry about whether digital formats will last as long as paper."
+  },
+  {
+   "id": "literacy",
+   "type": "idea",
+   "title": "Literacy",
+   "aka": [
+    "reading and writing skills",
+    "literacy rates",
+    "schooling and reading"
+   ],
+   "kind": "idea",
+   "sentence": "The share of people who can read shapes what a society can do with print, from voting to running a business.",
+   "turn": null,
+   "base": "soc",
+   "question": "What changes when everyone, not just a few, can read?",
+   "today": "Literacy has risen across much of the world through schooling, and it links closely with health, work and taking part in public life.",
+   "ahead": "Many adults still read with difficulty, and people debate how to teach reading best and how to count digital and data literacy too."
+  },
+  {
+   "id": "newspapers",
+   "type": "idea",
+   "title": "Newspapers and public opinion",
+   "aka": [
+    "the press",
+    "public sphere",
+    "journalism history"
+   ],
+   "kind": "idea",
+   "sentence": "Regular printed news created a shared public conversation, so people far apart could read about and argue over the same events.",
+   "turn": null,
+   "base": "soc",
+   "question": "How did strangers come to share one conversation about the news?",
+   "today": "Papers shaped politics through reporting, opinion and advertising, and their business model of selling attention has since moved to websites and platforms.",
+   "ahead": "Many local papers have closed, and societies are weighing how to fund reliable reporting when most readers get news through feeds."
+  },
+  {
+   "id": "telegraph",
+   "type": "idea",
+   "title": "The telegraph",
+   "aka": [
+    "electric telegraph",
+    "Morse code",
+    "wired messages"
+   ],
+   "kind": "idea",
+   "sentence": "Signals sent by wire let messages cross distances faster than any traveller, splitting news from the movement of people.",
+   "turn": null,
+   "base": "soc",
+   "question": "What happened when a message could outrun a horse?",
+   "today": "Telegraph lines changed trade, war and news reporting, and undersea cables later joined continents, with many ideas that modern networks still follow.",
+   "ahead": "Historians still debate how much the telegraph changed society compared with earlier steps, and how it compares with today's internet."
+  },
+  {
+   "id": "broadcasting",
+   "type": "idea",
+   "title": "Radio and television",
+   "aka": [
+    "radio",
+    "television",
+    "mass media"
+   ],
+   "kind": "idea",
+   "sentence": "Broadcasting reached whole nations at once with the same message, which gave people a shared experience of news and culture.",
+   "turn": null,
+   "base": "soc",
+   "question": "What changes when millions hear the same voice at the same moment?",
+   "today": "Public and commercial broadcasters shaped politics, sport and music, and today much viewing has moved to streaming where each person picks their own.",
+   "ahead": "Rules on ownership, balance and local content are being rethought now that streaming and social media compete for the same audience."
+  },
+  {
+   "id": "internet-web",
+   "type": "idea",
+   "title": "The internet and the web",
+   "aka": [
+    "world wide web",
+    "history of the internet",
+    "online publishing"
+   ],
+   "kind": "idea",
+   "sentence": "Linked computers made publishing and finding information open to everyone, not just to those who owned a press or a transmitter.",
+   "turn": null,
+   "base": "soc",
+   "question": "What changed when anyone could publish to everyone?",
+   "today": "The internet carries the data and the web is one service on top of it, and together they run shopping, news, banking and the training data for many AI systems.",
+   "ahead": "People argue over who should run it, how to keep it open and safe, and how to handle false information and control by large firms."
+  },
+  {
+   "id": "censorship",
+   "type": "idea",
+   "title": "Censorship and free expression",
+   "aka": [
+    "freedom of speech",
+    "press freedom",
+    "banned speech"
+   ],
+   "kind": "idea",
+   "sentence": "Societies argue over what may be said and who decides, balancing the freedom to speak against harm that some speech can do.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who should decide what you are allowed to say?",
+   "today": "Most countries limit some speech, such as threats or fraud, but differ widely on politics, religion and online content, and platforms now make many of these decisions.",
+   "ahead": "People disagree about how to set limits for false and harmful content online, and who should hold the power to enforce them."
+  },
+  {
+   "id": "propaganda-media",
+   "type": "idea",
+   "title": "Persuasion by design",
+   "aka": [
+    "propaganda",
+    "public relations",
+    "influence campaigns"
+   ],
+   "kind": "idea",
+   "sentence": "Messages can be built to move opinion rather than to inform, using emotion, repetition and selective facts.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can you tell a message that informs from one built to push you?",
+   "today": "The same methods turn up in wartime posters, adverts, political campaigns and online posts, and generated text and images make large campaigns cheaper to run.",
+   "ahead": "People debate how to teach media skills, how to label persuasion, and where to draw the line between honest advocacy and manipulation."
+  },
+  {
+   "id": "libraries-archives",
+   "type": "idea",
+   "title": "Libraries and archives",
+   "aka": [
+    "record keeping",
+    "museums and collections",
+    "preserving knowledge"
+   ],
+   "kind": "idea",
+   "sentence": "Societies keep records in libraries and archives so that knowledge outlasts the people who made it.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who keeps the past, and how do they choose what to keep?",
+   "today": "Libraries lend books and give access to data, while archives hold records such as letters and official papers, and both now hold large digital collections.",
+   "ahead": "Keeping digital material readable for decades is a real challenge, and archives are deciding what to keep, what to open and what to protect."
+  },
+  {
+   "id": "cryptography-history",
+   "type": "idea",
+   "title": "Secret writing",
+   "aka": [
+    "codes and ciphers",
+    "history of cryptography",
+    "hidden messages"
+   ],
+   "kind": "idea",
+   "sentence": "People have long hidden messages with codes and ciphers, from simple letter swaps to machines that scrambled each letter.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do you send a message that only one person can read?",
+   "today": "The old ideas of substituting and shuffling letters led to modern encryption, which now protects banking, messaging and websites.",
+   "ahead": "Quantum computers may break some current methods, so researchers are building new ones, and governments still argue over access to private messages."
+  },
+  {
+   "id": "what-is-language",
+   "type": "idea",
+   "title": "What language is",
+   "aka": [
+    "human language",
+    "signs and rules",
+    "how language works"
+   ],
+   "kind": "idea",
+   "sentence": "Language is a shared system of signs and rules that lets people say an unlimited number of new things and be understood.",
+   "turn": null,
+   "base": "soc",
+   "question": "What can language do that a bird call or a road sign cannot?",
+   "today": "Linguists study how sounds, words and sentences fit together, and language models now produce fluent text, which has restarted the argument over what it takes to know a language.",
+   "ahead": "Scientists still disagree about how language began, how much of it is inborn, and whether any animal communication comes close."
+  },
+  {
+   "id": "speech-production",
+   "type": "idea",
+   "title": "Making speech sounds",
+   "aka": [
+    "articulation",
+    "the vocal tract",
+    "how sounds are made"
+   ],
+   "kind": "idea",
+   "sentence": "Lungs, throat, tongue and lips shape moving air into the sounds of speech, and each sound is made in a particular place and way.",
+   "turn": null,
+   "base": "soc",
+   "question": "How does one breath turn into a hundred different sounds?",
+   "today": "Phonetics is used in teaching pronunciation, in speech therapy, and in building synthetic voices that need to copy how real mouths shape sound.",
+   "ahead": "Imaging and sensors are giving a clearer picture of how tongues and lips move in real time, and of how speech differs between people."
+  },
+  {
+   "id": "syllables-stress",
+   "type": "idea",
+   "title": "Syllables, stress and rhythm",
+   "aka": [
+    "prosody",
+    "word stress",
+    "speech rhythm"
+   ],
+   "kind": "idea",
+   "sentence": "Sounds group into beats called syllables, and in many languages some beats are said with more force, length or pitch than others.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does the same word sound wrong if you stress the wrong part?",
+   "today": "Stress changes meaning in pairs such as a present and to present, and rhythm differs between languages, which is part of why a foreign accent can be heard.",
+   "ahead": "Researchers are still working out how listeners use rhythm to find word boundaries and why some languages count beats differently from others."
+  },
+  {
+   "id": "intonation",
+   "type": "idea",
+   "title": "Intonation and tone",
+   "aka": [
+    "pitch and meaning",
+    "tone languages",
+    "rising and falling voice"
+   ],
+   "kind": "idea",
+   "sentence": "Pitch carries meaning, from turning a statement into a question in English to telling words apart in Mandarin.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a rising voice change what a sentence means?",
+   "today": "In tone languages the pitch pattern on a syllable is part of the word, while in English it shows mood, questions and emphasis, and voice assistants must learn both.",
+   "ahead": "Researchers are still mapping how pitch carries feeling and meaning in different languages, and how well synthetic voices can copy it."
+  },
+  {
+   "id": "word-classes",
+   "type": "idea",
+   "title": "Word classes",
+   "aka": [
+    "parts of speech",
+    "nouns and verbs",
+    "grammatical categories"
+   ],
+   "kind": "idea",
+   "sentence": "Words fall into groups such as nouns, verbs and adjectives that behave alike in a sentence.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do we know a word is a verb and not a noun?",
+   "today": "Word classes are the first step in teaching grammar, in dictionaries, and in language software that tags each word before doing anything else.",
+   "ahead": "Linguists disagree on how universal these groups are and how best to describe words that sit between two of them."
+  },
+  {
+   "id": "lexicon",
+   "type": "idea",
+   "title": "Words in the mind",
+   "aka": [
+    "mental lexicon",
+    "vocabulary store",
+    "word knowledge"
+   ],
+   "kind": "idea",
+   "sentence": "People store many thousands of words, each with its sound, meaning and uses, and find them in a fraction of a second.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can you find one word among tens of thousands almost instantly?",
+   "today": "The idea guides vocabulary teaching, tests of word knowledge and studies of why some words are slow to recall, and word-meaning programs mimic parts of it.",
+   "ahead": "Researchers still debate how words are organised in the mind, how meanings are linked, and how new words are added and lost."
+  },
+  {
+   "id": "phrases-clauses",
+   "type": "idea",
+   "title": "Phrases and clauses",
+   "aka": [
+    "constituents",
+    "clause structure",
+    "groups of words"
+   ],
+   "kind": "idea",
+   "sentence": "Sentences are built from smaller groups of words nested inside each other, such as a noun phrase inside a longer clause.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can a sentence be long and still make sense?",
+   "today": "Teachers use phrases and clauses to explain punctuation and style, and software that reads text uses them to see who did what.",
+   "ahead": "Linguists still compare different ways to draw sentence structure and ask which one matches what the brain does."
+  },
+  {
+   "id": "word-order-types",
+   "type": "idea",
+   "title": "Word order across languages",
+   "aka": [
+    "subject verb object",
+    "basic word order",
+    "order of sentence parts"
+   ],
+   "kind": "idea",
+   "sentence": "Languages place the subject, verb and object in different orders, and the order often goes together with other patterns.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some languages put the verb last?",
+   "today": "English usually puts the subject first, then the verb, then the object, while Japanese and Turkish put the verb last, and the choice affects how translation works.",
+   "ahead": "Linguists still argue about why certain orders are much more common than others and whether patterns come from the brain or from history."
+  },
+  {
+   "id": "agreement-case",
+   "type": "idea",
+   "title": "Agreement and case",
+   "aka": [
+    "noun endings",
+    "grammatical agreement",
+    "who did what to whom"
+   ],
+   "kind": "idea",
+   "sentence": "Many languages mark word endings to show who did what to whom, and make words in a sentence match each other.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a language let the words move around and still be clear?",
+   "today": "Latin, Russian and German use case endings, and French and Spanish make adjectives agree with nouns, and learners often find these patterns the hardest part of grammar.",
+   "ahead": "Researchers keep studying how learners and computers pick up agreement, and how languages lose or gain such endings over time."
+  },
+  {
+   "id": "parsing",
+   "type": "idea",
+   "title": "Parsing",
+   "aka": [
+    "syntactic analysis",
+    "sentence diagrams",
+    "reading structure"
+   ],
+   "kind": "idea",
+   "sentence": "Parsing is working out the structure of a sentence from its words, so you can tell which words go together and what they relate to.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do you work out which word belongs to which when a sentence is not marked?",
+   "today": "Parsers are used in language tools, in programming-language compilers, and in how people read, and they deal with the many ways one sentence can be grouped.",
+   "ahead": "Parsing remains an active research area, especially for messy text, speech and languages with few written resources."
+  },
+  {
+   "id": "recursion-language",
+   "type": "idea",
+   "title": "Recursion in language",
+   "aka": [
+    "nested phrases",
+    "clauses within clauses",
+    "sentences within sentences"
+   ],
+   "kind": "idea",
+   "sentence": "Phrases can be placed inside phrases without end, which makes it possible to build sentences of any length from a few rules.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why is there no longest sentence?",
+   "today": "Examples such as the cat that chased the mouse that ate the cheese show how clauses nest, and the same idea is used in programming and in grammar tests.",
+   "ahead": "Linguists disagree about whether recursion is the key feature of human language, and whether every language uses it in the same way."
+  },
+  {
+   "id": "universal-grammar",
+   "type": "idea",
+   "title": "Is there a universal grammar?",
+   "aka": [
+    "innate grammar",
+    "language instinct",
+    "Chomskyan linguistics"
+   ],
+   "kind": "idea",
+   "sentence": "Linguists debate whether all languages share an inborn blueprint, or whether general learning and use explain what they have in common.",
+   "turn": null,
+   "base": "soc",
+   "question": "Are all human languages built on the same plan?",
+   "today": "The argument shapes how people study children learning to speak, how languages are compared, and how people judge claims about what language models can learn.",
+   "ahead": "The question is still open, with some researchers pointing to shared structures and others to wide variation and to learning from experience."
+  },
+  {
+   "id": "word-relations",
+   "type": "idea",
+   "title": "Synonyms, opposites and hierarchies",
+   "aka": [
+    "lexical relations",
+    "synonyms and antonyms",
+    "hypernyms"
+   ],
+   "kind": "idea",
+   "sentence": "Words relate to each other as same in meaning, opposite in meaning or as a kind of something, such as a robin being a kind of bird.",
+   "turn": null,
+   "base": "soc",
+   "question": "How are the meanings of words connected to each other?",
+   "today": "Thesauruses, word nets and search tools use these links to find related words, and teachers use them to build vocabulary.",
+   "ahead": "Researchers still ask how many of these links are in people's minds and how they compare to patterns found by counting how words are used."
+  },
+  {
+   "id": "polysemy",
+   "type": "idea",
+   "title": "Words with many senses",
+   "aka": [
+    "multiple meanings",
+    "homonyms",
+    "same word different meaning"
+   ],
+   "kind": "idea",
+   "sentence": "One word, such as bank, can have several related or unrelated meanings, and context tells us which one is meant.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do we know which meaning of a word someone intends?",
+   "today": "Dictionaries list many senses for common words, and search and translation tools often need to pick the right one from the surrounding text.",
+   "ahead": "Linguists disagree on where to draw the line between one word with many senses and several words that happen to sound alike."
+  },
+  {
+   "id": "logic-meaning",
+   "type": "idea",
+   "title": "Meaning and truth conditions",
+   "aka": [
+    "truth-conditional semantics",
+    "formal semantics",
+    "meaning as truth"
+   ],
+   "kind": "idea",
+   "sentence": "One way to give a sentence its meaning is to say when it would be true, then build the meaning of longer sentences from the parts.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can you know what a sentence means by knowing when it would be true?",
+   "today": "Formal semantics uses this idea to write meanings precisely, and it influences how logic-based software represents questions and facts.",
+   "ahead": "Many linguists add context, speaker and use to this picture, and its limits for words like perhaps and ought are still discussed."
+  },
+  {
+   "id": "metaphor",
+   "type": "idea",
+   "title": "Metaphor and figurative speech",
+   "aka": [
+    "conceptual metaphor",
+    "idioms",
+    "speaking in images"
+   ],
+   "kind": "idea",
+   "sentence": "People think and speak about one thing in terms of another, as when they say an argument is won or lost, or time is running out.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do we describe ideas as if they were objects or journeys?",
+   "today": "Metaphor appears in everyday talk, advertising, science and poetry, and in the ways people explain new technology, such as saying a model thinks or learns.",
+   "ahead": "Researchers are still testing how far metaphors shape thought as opposed to just wording, and how people understand them so quickly."
+  },
+  {
+   "id": "speech-acts",
+   "type": "idea",
+   "title": "Doing things with words",
+   "aka": [
+    "performatives",
+    "illocutionary acts",
+    "promising and warning"
+   ],
+   "kind": "idea",
+   "sentence": "Saying something can itself be an act, such as promising, warning, naming or declaring, not just describing the world.",
+   "turn": null,
+   "base": "soc",
+   "question": "When is saying something the same as doing it?",
+   "today": "Vows, verdicts, apologies and orders all work as acts, and voice assistants must tell a question from a command or a request.",
+   "ahead": "Philosophers and linguists still debate how to classify these acts and how different cultures handle them."
+  },
+  {
+   "id": "implicature",
+   "type": "idea",
+   "title": "Meaning beyond the words",
+   "aka": [
+    "reading between the lines",
+    "conversational implicature",
+    "what is meant not said"
+   ],
+   "kind": "idea",
+   "sentence": "Listeners infer more than the words say by assuming the speaker is being helpful, honest and to the point.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do people understand what is meant when it is not said?",
+   "today": "If someone says some of the guests came, you assume not all did, and this kind of inference matters in law, jokes, politeness and chat software.",
+   "ahead": "Researchers are still testing when children learn it, how it varies across cultures, and whether language models handle it as people do."
+  },
+  {
+   "id": "deixis",
+   "type": "idea",
+   "title": "Words that point",
+   "aka": [
+    "pointing words",
+    "here and now words",
+    "indexicals"
+   ],
+   "kind": "idea",
+   "sentence": "Words like here, now, I and you depend on who says them, when and where, so their meaning shifts with the situation.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does the word I mean different people every time it is used?",
+   "today": "These words are why a note saying back in an hour is useless without knowing when it was written, and why text and chat software must keep track of who is speaking.",
+   "ahead": "Linguists are still comparing how languages point, with some marking distance, direction and what the listener can see far more finely than English."
+  },
+  {
+   "id": "conversation",
+   "type": "idea",
+   "title": "Turn-taking and conversation",
+   "aka": [
+    "conversation analysis",
+    "common ground",
+    "repairing misunderstanding"
+   ],
+   "kind": "idea",
+   "sentence": "People take turns, repair misunderstandings and build up a shared set of things they both know, with remarkably little gap or overlap.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do people take turns without a referee?",
+   "today": "Studies of real talk show tiny pauses and repairs, and these patterns matter for call centres, doctors, teaching and for designing voice assistants that do not interrupt.",
+   "ahead": "Researchers are still working out how people predict when a turn will end and how talk differs across languages and settings."
+  },
+  {
+   "id": "politeness",
+   "type": "idea",
+   "title": "Politeness and tone",
+   "aka": [
+    "face-saving",
+    "formal and informal speech",
+    "softening requests"
+   ],
+   "kind": "idea",
+   "sentence": "Speakers soften or sharpen what they say to manage relationships, protect each other's dignity and show respect.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do we say could you possibly instead of just give me?",
+   "today": "Languages mark politeness with special words, endings and forms of address, and it affects how customer messages and automated replies come across.",
+   "ahead": "Researchers are studying how norms of politeness differ across languages and how they change with online talk and new media."
+  },
+  {
+   "id": "discourse",
+   "type": "idea",
+   "title": "Discourse and text",
+   "aka": [
+    "coherence",
+    "reference and cohesion",
+    "how texts hold together"
+   ],
+   "kind": "idea",
+   "sentence": "Sentences link up through reference and order to form a connected text, so a reader knows who he and it refer to.",
+   "turn": null,
+   "base": "soc",
+   "question": "What makes a set of sentences a story instead of a pile?",
+   "today": "Discourse structure matters for essays, summaries, legal documents and software that reads long texts and has to keep track of who is who.",
+   "ahead": "Researchers still disagree on the best way to describe text structure and how readers build it up as they go."
+  },
+  {
+   "id": "world-languages",
+   "type": "idea",
+   "title": "The world's languages",
+   "aka": [
+    "languages of the world",
+    "language diversity",
+    "how many languages"
+   ],
+   "kind": "idea",
+   "sentence": "Thousands of languages are spoken today, and a handful have most of the speakers.",
+   "turn": null,
+   "base": "soc",
+   "question": "How many languages are there, and where are they spoken?",
+   "today": "A few languages such as Mandarin, Spanish, English and Hindi have huge numbers of speakers, while many others are used by small communities, often in places with the most diversity.",
+   "ahead": "Counts depend on where you draw the line between a language and a dialect, so estimates differ, and many languages are poorly documented."
+  },
+  {
+   "id": "language-typology",
+   "type": "idea",
+   "title": "Types of language",
+   "aka": [
+    "linguistic typology",
+    "language classification by structure",
+    "analytic and agglutinative"
+   ],
+   "kind": "idea",
+   "sentence": "Languages can be grouped by how they build words and sentences, such as those with long chained words and those with short unchanging ones.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can you sort the world's languages by how they are built?",
+   "today": "Typology helps compare languages without needing a shared ancestor, and it guides how translation and speech tools are built for many languages at once.",
+   "ahead": "Researchers are testing which patterns are linked to each other, and which are chance of history, and how many real types there are."
+  },
+  {
+   "id": "sound-change",
+   "type": "idea",
+   "title": "Regular sound change",
+   "aka": [
+    "sound laws",
+    "comparative method",
+    "Grimm's law"
+   ],
+   "kind": "idea",
+   "sentence": "Sounds shift in regular ways over time, which lets linguists work out how words in different languages are related.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does Latin pater look like English father?",
+   "today": "The regular patterns are used to rebuild ancient languages that were never written down, and to tell true relatives from words that only look alike.",
+   "ahead": "Scholars still debate exceptions, how far back the method works, and how it can be combined with computer comparisons of word lists."
+  },
+  {
+   "id": "borrowing",
+   "type": "idea",
+   "title": "Borrowed words",
+   "aka": [
+    "loanwords",
+    "word borrowing",
+    "foreign words in a language"
+   ],
+   "kind": "idea",
+   "sentence": "Languages take words from each other whenever their speakers meet, so a language carries traces of its history of contact.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does English have so many words from other languages?",
+   "today": "English holds words from French, Norse, Arabic, Hindi and many more, and today many languages take technology words from English.",
+   "ahead": "People argue over whether borrowing enriches a language or threatens it, and some countries try to guide it with official word lists."
+  },
+  {
+   "id": "dialects",
+   "type": "idea",
+   "title": "Dialects and accents",
+   "aka": [
+    "language variation",
+    "regional speech",
+    "sociolects"
+   ],
+   "kind": "idea",
+   "sentence": "One language varies with place, group and setting, so speakers can sound quite different and still understand each other.",
+   "turn": null,
+   "base": "soc",
+   "question": "When is a way of speaking a dialect and when is it a different language?",
+   "today": "Accents and dialects show where a person is from and what group they belong to, and speech software must cope with all of them.",
+   "ahead": "Researchers watch how dialects mix or fade with travel and media, and how people judge others by how they talk, which is often unfair."
+  },
+  {
+   "id": "language-contact",
+   "type": "idea",
+   "title": "Pidgins and creoles",
+   "aka": [
+    "pidgin languages",
+    "creole languages",
+    "new languages from contact"
+   ],
+   "kind": "idea",
+   "sentence": "When groups with no shared language meet, a simple mixed language can form, and later generations can turn it into a full one.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can a brand new language start from nothing?",
+   "today": "Creoles are full languages used by millions, formed in places shaped by trade and forced movement, and they are studied for clues on how languages begin.",
+   "ahead": "Linguists disagree about how much creoles share with each other and how far they show an inborn ability for language."
+  },
+  {
+   "id": "endangered-languages",
+   "type": "idea",
+   "title": "Endangered languages",
+   "aka": [
+    "language loss",
+    "language death",
+    "language revitalisation"
+   ],
+   "kind": "idea",
+   "sentence": "Many languages are no longer passed on to children and may vanish, taking local knowledge and history with them.",
+   "turn": null,
+   "base": "soc",
+   "question": "What do we lose when a language goes quiet?",
+   "today": "Communities, schools and researchers record words, make learning materials and teach children, and some languages once close to loss now have new speakers.",
+   "ahead": "Estimates of how many languages are at risk vary, and there is debate about how to balance recording languages with helping people keep using them."
+  },
+  {
+   "id": "second-language",
+   "type": "idea",
+   "title": "Learning a second language",
+   "aka": [
+    "foreign language learning",
+    "adult language learning",
+    "second language acquisition"
+   ],
+   "kind": "idea",
+   "sentence": "Adults and older children learn another language by different routes from small children, usually with more study and more effort.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why is learning a language harder later in life?",
+   "today": "Classes, apps and living abroad are common routes, and research looks at which kinds of practice, feedback and exposure work best.",
+   "ahead": "Researchers still argue over whether there is a fixed age after which full mastery is not possible or whether it is about time and use."
+  },
+  {
+   "id": "bilingualism",
+   "type": "idea",
+   "title": "Bilingualism",
+   "aka": [
+    "multilingualism",
+    "code-switching",
+    "speaking two languages"
+   ],
+   "kind": "idea",
+   "sentence": "People who use several languages switch between them with ease, and both languages seem to stay active in the mind.",
+   "turn": null,
+   "base": "soc",
+   "question": "How does one brain keep two languages apart?",
+   "today": "Many people in the world use more than one language daily, and mixing languages within talk is a normal skill in many communities.",
+   "ahead": "Studies of whether being bilingual helps other mental skills have had mixed results, and researchers are still checking."
+  },
+  {
+   "id": "sign-languages",
+   "type": "idea",
+   "title": "Sign languages",
+   "aka": [
+    "British Sign Language",
+    "deaf communities",
+    "visual language"
+   ],
+   "kind": "idea",
+   "sentence": "Deaf communities have full languages made with hands, face and space, with their own grammar and not just gestures for spoken words.",
+   "turn": null,
+   "base": "soc",
+   "question": "Is sign language just speech done with hands?",
+   "today": "There are many separate sign languages around the world, and new ones have arisen when deaf children came together, such as in Nicaragua.",
+   "ahead": "Researchers are using sign languages to study what is shared by all languages, and are building tools that read and make signing."
+  },
+  {
+   "id": "language-brain",
+   "type": "idea",
+   "title": "Language in the brain",
+   "aka": [
+    "neurolinguistics",
+    "Broca and Wernicke",
+    "aphasia"
+   ],
+   "kind": "idea",
+   "sentence": "Particular brain areas handle speech and meaning, and damage to them shows which parts do which job.",
+   "turn": null,
+   "base": "soc",
+   "question": "Where in the brain does language live?",
+   "today": "Studies of people with brain injuries and scans of healthy people show a network, mostly in the left side for most people, and not a single language spot.",
+   "ahead": "The picture is still being refined, with research on how areas work together and how the brain recovers after injury."
+  },
+  {
+   "id": "language-disorders",
+   "type": "idea",
+   "title": "Language difficulties",
+   "aka": [
+    "dyslexia",
+    "aphasia and stammering",
+    "developmental language disorder"
+   ],
+   "kind": "idea",
+   "sentence": "Some people have trouble with speech, reading or understanding for biological reasons, and many can be helped with support.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some bright children find reading or talking much harder than others?",
+   "today": "Teachers, doctors and speech therapists use screening and support, and early help often makes a big difference to school and work.",
+   "ahead": "Researchers are still working out the causes, how to spot difficulties early, and which kinds of help work best for whom."
+  },
+  {
+   "id": "corpus-linguistics",
+   "type": "idea",
+   "title": "Studying language with large text collections",
+   "aka": [
+    "text corpora",
+    "word counts in text",
+    "data-driven linguistics"
+   ],
+   "kind": "idea",
+   "sentence": "Counting patterns in large collections of text shows how language is really used, not just how people think it is used.",
+   "turn": null,
+   "base": "soc",
+   "question": "What can you learn about words by counting them in millions of pages?",
+   "today": "Dictionary makers, teachers and language tools use text collections to find common phrases, changes over time, and differences between speech and writing.",
+   "ahead": "Researchers are working on collections for spoken and under-served languages, and on checking whether collections reflect the whole of society."
+  },
+  {
+   "id": "translation",
+   "type": "idea",
+   "title": "Translation",
+   "aka": [
+    "interpreting",
+    "rendering between languages",
+    "localisation"
+   ],
+   "kind": "idea",
+   "sentence": "Moving meaning from one language to another means more than swapping words, because grammar, tone and culture differ.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can a perfect word-for-word translation still be wrong?",
+   "today": "People use translators, interpreters and machine tools for law, medicine, books and daily life, and machine output is often checked by a person for important work.",
+   "ahead": "Machines now do well on common languages, but quality is uneven for rarer languages, poetry and tricky cultural meaning."
+  },
+  {
+   "id": "lexicography",
+   "type": "idea",
+   "title": "Dictionaries and how they are made",
+   "aka": [
+    "dictionary making",
+    "compiling dictionaries",
+    "word definitions"
+   ],
+   "kind": "idea",
+   "sentence": "Dictionaries record words and meanings from evidence of use, and they change as the way people speak changes.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who decides what counts as a word?",
+   "today": "Modern dictionary makers use large text collections to spot new words and senses, and online dictionaries can be updated much more often than printed ones.",
+   "ahead": "People still argue about whether dictionaries should describe how words are used or guide how they should be used."
+  }
+ ],
+ "edges": [
+  {
+   "from": "public-choice",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Public choice starts from the idea that politicians and officials, like firms, respond to what rewards them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "public-choice",
+   "type": "needs",
+   "to": "voting-systems",
+   "why": "The way votes are counted shapes what politicians must do to win, so the voting rules sit at the centre of the theory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "collective-action",
+   "type": "needs",
+   "to": "public-goods",
+   "why": "The group-sized version of the free-rider problem comes from benefits that cannot be kept from non-contributors.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "collective-action",
+   "type": "needs",
+   "to": "prisoners-dilemma",
+   "why": "Each member choosing to hold back while everyone would gain from joining in has the same shape as the prisoner's dilemma.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-norms",
+   "type": "needs",
+   "to": "conformity",
+   "why": "People follow a norm partly because they copy and want to fit in with others around them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-norms",
+   "type": "needs",
+   "to": "cooperation-evolution",
+   "why": "Norms are one of the ways that human groups keep cooperation going without a central authority.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "contracts",
+   "type": "needs",
+   "to": "property-rights",
+   "why": "A contract mostly promises to hand over, use or pay for something, which only makes sense if people can own things.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "contracts",
+   "type": "needs",
+   "to": "transaction-costs",
+   "why": "Written contracts exist partly to cut the cost of checking, bargaining and policing a deal.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rule-law",
+   "type": "needs",
+   "to": "institutions",
+   "why": "The rule of law is a lasting arrangement of rules and bodies that has to be built and kept up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "legislation",
+   "type": "needs",
+   "to": "institutions",
+   "why": "Lawmaking bodies are institutions with their own rules about who proposes, debates and votes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "legislation",
+   "type": "needs",
+   "to": "rule-law",
+   "why": "Laws only mean something if they are public, clear and apply to everyone.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "courts",
+   "type": "needs",
+   "to": "rule-law",
+   "why": "Courts matter because they apply the same public rules to everyone who comes before them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "courts",
+   "type": "needs",
+   "to": "institutions",
+   "why": "A court is an institution with set procedures, roles and ways to appeal.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "civil-criminal",
+   "type": "needs",
+   "to": "courts",
+   "why": "Both kinds of case are decided in courts, which is where the differences in process and proof show.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "liability",
+   "type": "needs",
+   "to": "civil-criminal",
+   "why": "Liability for harm is mostly a civil matter of compensation between the parties.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "liability",
+   "type": "needs",
+   "to": "externalities",
+   "why": "Liability rules try to make people pay for harm they would otherwise push onto others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "separation-powers",
+   "type": "needs",
+   "to": "constitutions",
+   "why": "The branches and their limits are usually set out in a constitution.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "separation-powers",
+   "type": "needs",
+   "to": "legislation",
+   "why": "One branch writes laws, so you need to know what lawmaking is to see what the others check.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "separation-powers",
+   "type": "needs",
+   "to": "courts",
+   "why": "Judges are the usual third branch, able to review what the others do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "federalism",
+   "type": "needs",
+   "to": "constitutions",
+   "why": "The split of powers between levels is normally written down in a constitution.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "constitutions",
+   "type": "needs",
+   "to": "rule-law",
+   "why": "A constitution is the highest statement of the rule of law, binding rulers as well as citizens.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "constitutions",
+   "type": "needs",
+   "to": "institutions",
+   "why": "It is the main way a country builds its institutions and fixes their powers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "corruption",
+   "type": "needs",
+   "to": "principal-agent",
+   "why": "An official is an agent who is meant to act for the public but may serve themselves instead.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "corruption",
+   "type": "needs",
+   "to": "rule-law",
+   "why": "Corruption is a breach of equal, public rules, so it is hardest to sustain where those rules are enforced.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "international-law",
+   "type": "needs",
+   "to": "rule-law",
+   "why": "International law is an attempt to extend equal public rules from people to states.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "international-law",
+   "type": "needs",
+   "to": "repeated-games",
+   "why": "States tend to keep treaties because they will deal with each other again and a bad name has a cost.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "standards",
+   "type": "needs",
+   "to": "network-effects",
+   "why": "A standard is valuable because more users and makers adopting it makes it worth more to everyone.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "standards",
+   "type": "needs",
+   "to": "transaction-costs",
+   "why": "Agreed standards cut the cost of making each firm negotiate its own format with every other.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oral-cultures",
+   "type": "needs",
+   "to": "what-is-language",
+   "why": "Oral cultures rest on spoken language as the only means of storing and passing on knowledge.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oral-cultures",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Oral knowledge depends on skilled use of long-term memory, helped by rhythm, rhyme and story.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "origin-writing",
+   "type": "needs",
+   "to": "oral-cultures",
+   "why": "Writing arrived in societies that already depended on speech and memory, and it added a way to store records outside heads.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "alphabets-history",
+   "type": "needs",
+   "to": "origin-writing",
+   "why": "Alphabets grew out of earlier systems of marks and signs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "alphabets-history",
+   "type": "needs",
+   "to": "writing-systems",
+   "why": "An alphabet is one kind of writing system, and its history is easier to follow once you know the others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "alphabets-history",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Alphabet letters mostly stand for the sound units of a language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "paper-books",
+   "type": "needs",
+   "to": "origin-writing",
+   "why": "Books and paper only matter once writing already exists to be recorded on them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "literacy",
+   "type": "needs",
+   "to": "origin-writing",
+   "why": "Literacy is the skill of using the writing that people invented.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "literacy",
+   "type": "needs",
+   "to": "paper-books",
+   "why": "Cheaper books and paper made reading practice available to many more people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "newspapers",
+   "type": "needs",
+   "to": "printing-press",
+   "why": "Regular newspapers depend on cheap printing in large numbers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "newspapers",
+   "type": "needs",
+   "to": "literacy",
+   "why": "A paper needs readers, so the spread of reading made the press possible.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "telegraph",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "The telegraph works by switching an electric current on and off along a wire.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "telegraph",
+   "type": "needs",
+   "to": "information-revolutions",
+   "why": "The telegraph was one of the big steps in how cheaply and quickly information could move.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "broadcasting",
+   "type": "needs",
+   "to": "telegraph",
+   "why": "Broadcasting grew out of the earlier work on sending signals over distance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "broadcasting",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "Radio and television send information on waves of particular frequencies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "broadcasting",
+   "type": "needs",
+   "to": "em-light",
+   "why": "Broadcast signals are electromagnetic waves, in the same family as light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "internet-web",
+   "type": "needs",
+   "to": "networks",
+   "why": "The internet is a network of networks, so you need networking first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "internet-web",
+   "type": "needs",
+   "to": "information-revolutions",
+   "why": "It is the latest step in a long run of changes in how information moves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "censorship",
+   "type": "needs",
+   "to": "rights",
+   "why": "Free expression is usually treated as a right, and the debate is over where it should stop.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "censorship",
+   "type": "needs",
+   "to": "printing-press",
+   "why": "Printing made controlling what was said hard, so licensing and censorship grew alongside it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "propaganda-media",
+   "type": "needs",
+   "to": "newspapers",
+   "why": "Mass persuasion grew with newspapers and the public conversation they created.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "propaganda-media",
+   "type": "needs",
+   "to": "broadcasting",
+   "why": "Radio and television made it possible to reach a whole nation with one carefully made message.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "propaganda-media",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Persuaders use predictable mental shortcuts such as repetition, social proof and strong feelings.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "libraries-archives",
+   "type": "needs",
+   "to": "origin-writing",
+   "why": "Archives exist because writing lets records outlive the people who made them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "libraries-archives",
+   "type": "needs",
+   "to": "paper-books",
+   "why": "Books and paper were the main store of knowledge that libraries gathered.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cryptography-history",
+   "type": "needs",
+   "to": "writing-systems",
+   "why": "Ciphers work by changing the letters or symbols of a writing system.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech-production",
+   "type": "needs",
+   "to": "what-is-language",
+   "why": "Speech is the most common way that language is carried from one person to another.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech-production",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "Speech sounds are waves of air with particular frequencies, shaped by the mouth.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "syllables-stress",
+   "type": "needs",
+   "to": "speech-production",
+   "why": "Stress is made by changing how forcefully and for how long a sound is produced.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "syllables-stress",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Syllables are built from the sound units of a language and follow its rules for combining them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intonation",
+   "type": "needs",
+   "to": "speech-production",
+   "why": "Pitch comes from how fast the vocal folds vibrate, controlled by the speaker.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intonation",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "Pitch is how people hear the frequency of a sound wave.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-classes",
+   "type": "needs",
+   "to": "what-is-language",
+   "why": "Word classes are one of the ways language is organised into rules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-classes",
+   "type": "needs",
+   "to": "morphology",
+   "why": "The shape of a word, such as its endings, is one clue to its class.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "lexicon",
+   "type": "needs",
+   "to": "what-is-language",
+   "why": "The mental store of words is one half of language, alongside the rules for combining them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "lexicon",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Word knowledge is kept in long-term memory and recalled when needed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "phrases-clauses",
+   "type": "needs",
+   "to": "word-classes",
+   "why": "Phrases are built around a main word of some class, such as a noun or a verb.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "phrases-clauses",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Phrases and clauses are the pieces that syntax rules put together.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-order-types",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Word order is one of the main ways that syntax marks who did what.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-order-types",
+   "type": "needs",
+   "to": "phrases-clauses",
+   "why": "The order described is of the main parts of a clause.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "agreement-case",
+   "type": "needs",
+   "to": "morphology",
+   "why": "Case and agreement are carried by endings, which are the building blocks studied in morphology.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "agreement-case",
+   "type": "needs",
+   "to": "word-classes",
+   "why": "Agreement links words of particular classes, such as an adjective with its noun.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "parsing",
+   "type": "needs",
+   "to": "phrases-clauses",
+   "why": "A parser's job is to find the phrases and clauses in the string of words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "parsing",
+   "type": "needs",
+   "to": "formal-grammars",
+   "why": "Many parsers work by matching words against the rules of a formal grammar.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "parsing",
+   "type": "needs",
+   "to": "ambiguity",
+   "why": "A parser must choose between several possible readings of the same words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "recursion-language",
+   "type": "needs",
+   "to": "phrases-clauses",
+   "why": "Recursion happens when a phrase or clause sits inside another one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "recursion-language",
+   "type": "needs",
+   "to": "formal-grammars",
+   "why": "Formal grammars show precisely how a few rules can produce endless nesting.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "universal-grammar",
+   "type": "needs",
+   "to": "recursion-language",
+   "why": "A key claim in the debate is that nesting is built into the human capacity for language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "universal-grammar",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "The argument starts from how quickly children learn a language from limited speech.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "universal-grammar",
+   "type": "needs",
+   "to": "language-typology",
+   "why": "Evidence for or against a shared plan comes from comparing the types of language across the world.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-relations",
+   "type": "needs",
+   "to": "semantics",
+   "why": "These relations are some of the basic facts about word meaning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-relations",
+   "type": "needs",
+   "to": "lexicon",
+   "why": "The relations link words that are stored together in the mind.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polysemy",
+   "type": "needs",
+   "to": "semantics",
+   "why": "Polysemy is a puzzle about how words carry meaning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polysemy",
+   "type": "needs",
+   "to": "ambiguity",
+   "why": "A word with several senses makes sentences ambiguous until context helps.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polysemy",
+   "type": "needs",
+   "to": "lexicon",
+   "why": "The several senses of a word are stored together in the mental lexicon.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "logic-meaning",
+   "type": "needs",
+   "to": "semantics",
+   "why": "Truth conditions are one theory of what semantics studies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "logic-meaning",
+   "type": "needs",
+   "to": "compositionality",
+   "why": "The truth of a long sentence is worked out from the parts and how they combine.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "logic-meaning",
+   "type": "needs",
+   "to": "validity-soundness",
+   "why": "Truth conditions give the link between statements that logic uses to test arguments.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metaphor",
+   "type": "needs",
+   "to": "semantics",
+   "why": "A metaphor uses words with one meaning to point at another, which is a question about meaning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metaphor",
+   "type": "needs",
+   "to": "concepts-categories",
+   "why": "Metaphors map the structure of one concept onto another.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech-acts",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "Speech acts are one of the main topics of the study of language in use.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech-acts",
+   "type": "needs",
+   "to": "meaning-as-use",
+   "why": "The idea that words do things comes from thinking of meaning as use.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "implicature",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "Implicature is the central example of meaning beyond the words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "implicature",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "To infer what a speaker meant, you have to model what the speaker knows and wants.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deixis",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "The meaning of a pointing word is fixed only by the situation of use.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deixis",
+   "type": "needs",
+   "to": "semantics",
+   "why": "Pointing words show that part of meaning is a rule for finding the answer in context.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "conversation",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "Conversation is the main setting where language is used in context.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "conversation",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "Building common ground requires keeping track of what the other person knows.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "politeness",
+   "type": "needs",
+   "to": "conversation",
+   "why": "Politeness is shown in how people make requests, answers and refusals in talk.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "politeness",
+   "type": "needs",
+   "to": "social-norms",
+   "why": "What counts as polite depends on unwritten rules about respect and rank.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "discourse",
+   "type": "needs",
+   "to": "semantics",
+   "why": "A text's meaning is built from the meanings of its sentences and the links between them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "discourse",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "Readers use context and guesses about the writer's purpose to link sentences.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "world-languages",
+   "type": "needs",
+   "to": "language-families",
+   "why": "Languages around the world are grouped into families by shared ancestry.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "world-languages",
+   "type": "needs",
+   "to": "what-is-language",
+   "why": "Counting languages starts from being clear on what makes something a language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-typology",
+   "type": "needs",
+   "to": "morphology",
+   "why": "Types such as isolating or agglutinative are defined by how words are built from pieces.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-typology",
+   "type": "needs",
+   "to": "word-order-types",
+   "why": "Word order is another main feature used to sort languages.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-typology",
+   "type": "needs",
+   "to": "world-languages",
+   "why": "Typology depends on a wide sample of the world's languages.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sound-change",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Sound change is a change in the sound units of a language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sound-change",
+   "type": "needs",
+   "to": "language-change",
+   "why": "Regular sound shifts are one of the main kinds of change in a language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "borrowing",
+   "type": "needs",
+   "to": "language-change",
+   "why": "Taking in words from other languages is one way a language changes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "borrowing",
+   "type": "needs",
+   "to": "lexicon",
+   "why": "Borrowed words enter the stock of words that speakers know and use.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dialects",
+   "type": "needs",
+   "to": "language-change",
+   "why": "Dialects are what happens when a language changes in different ways in different places and groups.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-contact",
+   "type": "needs",
+   "to": "borrowing",
+   "why": "Pidgins draw heavily on words from the languages that meet.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-contact",
+   "type": "needs",
+   "to": "dialects",
+   "why": "Both involve groups shaping speech in new directions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "endangered-languages",
+   "type": "needs",
+   "to": "world-languages",
+   "why": "The scale of the risk is clear only when you know how many languages exist and how many speakers each has.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "endangered-languages",
+   "type": "needs",
+   "to": "language-change",
+   "why": "Language loss is an extreme end of language change, when speakers shift to another language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "second-language",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "Second-language learners compare with the way first languages are picked up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "second-language",
+   "type": "needs",
+   "to": "lexicon",
+   "why": "Building a large store of words is a big part of learning another language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bilingualism",
+   "type": "needs",
+   "to": "second-language",
+   "why": "Many bilinguals acquired their second language after the first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bilingualism",
+   "type": "needs",
+   "to": "lexicon",
+   "why": "A bilingual keeps two sets of words that can compete when choosing what to say.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bilingualism",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "Children raised with two languages follow a path from first words in each.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sign-languages",
+   "type": "needs",
+   "to": "what-is-language",
+   "why": "Sign languages show that language does not depend on sound.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sign-languages",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Signs have a small set of building blocks, such as handshape and movement, that work like sounds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-brain",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Language is one of the best-known examples of regions with different jobs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-brain",
+   "type": "needs",
+   "to": "what-is-language",
+   "why": "The brain work only makes sense when you know the parts of language it has to handle.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-disorders",
+   "type": "needs",
+   "to": "language-brain",
+   "why": "These difficulties are linked to differences in how brain areas handle language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-disorders",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "Some are noticed first as delays in learning to talk and read.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "corpus-linguistics",
+   "type": "needs",
+   "to": "zipf-law",
+   "why": "Word counts in a large corpus follow a regular pattern that guides how to read them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "corpus-linguistics",
+   "type": "needs",
+   "to": "lexicon",
+   "why": "Corpora show how words are used, which tells us about the words speakers know.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "corpus-linguistics",
+   "type": "needs",
+   "to": "sampling-stats",
+   "why": "Deciding what a collection of text can tell us about a whole language is a question of sampling.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "translation",
+   "type": "needs",
+   "to": "semantics",
+   "why": "A translator has to keep meaning, not just words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "translation",
+   "type": "needs",
+   "to": "bilingualism",
+   "why": "Translators need deep knowledge of both languages and cultures.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "lexicography",
+   "type": "needs",
+   "to": "lexicon",
+   "why": "A dictionary tries to record the words and senses held by a community of speakers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "lexicography",
+   "type": "needs",
+   "to": "corpus-linguistics",
+   "why": "Evidence from large text collections is the main source for entries.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "lexicography",
+   "type": "needs",
+   "to": "polysemy",
+   "why": "Writing an entry means deciding how to split a word into separate senses.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nlp-tasks",
+   "type": "uses",
+   "to": "parsing",
+   "why": "Classic language tasks such as finding who did what to whom often start by working out the structure of the sentence.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "seq2seq",
+   "type": "uses",
+   "to": "translation",
+   "why": "Encoder-decoder models were first built to turn a sentence in one language into a sentence in another.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "n-grams",
+   "type": "uses",
+   "to": "corpus-linguistics",
+   "why": "Counting word sequences is the same method that corpus linguists use on large text collections.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "web-text",
+   "type": "uses",
+   "to": "internet-web",
+   "why": "Large training sets of text are gathered from pages that the web made it possible to publish.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deepfakes",
+   "type": "uses",
+   "to": "propaganda-media",
+   "why": "Fake media is often made as part of campaigns built to move opinion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ai-law",
+   "type": "uses",
+   "to": "legislation",
+   "why": "Rules on AI come from lawmaking bodies that write them and courts that later interpret them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ai-law",
+   "type": "uses",
+   "to": "liability",
+   "why": "A central question in AI law is who must pay when an automated system causes harm.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mcp",
+   "type": "kind-of",
+   "to": "standards",
+   "why": "The Model Context Protocol is an open shared specification that lets tools from different makers work together.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "multilingual",
+   "type": "uses",
+   "to": "world-languages",
+   "why": "Building one model for many languages starts from how unevenly the world's languages are spread and recorded.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech",
+   "type": "uses",
+   "to": "intonation",
+   "why": "Speech systems must handle pitch patterns to sound natural and to get questions and tone right.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech",
+   "type": "uses",
+   "to": "speech-production",
+   "why": "Making and recognising speech depends on how the mouth shapes sound.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ontologies",
+   "type": "uses",
+   "to": "word-relations",
+   "why": "Ontologies encode relations such as kind-of between concepts, as words do in hierarchies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-grammar",
+   "type": "same-idea",
+   "to": "word-classes",
+   "why": "Grammar lessons on nouns, verbs and adjectives are lessons on word classes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-grammar",
+   "type": "same-idea",
+   "to": "phrases-clauses",
+   "why": "Grammar lessons on clauses and phrases teach how sentences are built from nested groups of words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-vocabulary",
+   "type": "same-idea",
+   "to": "lexicon",
+   "why": "Vocabulary lessons build up the store of words that the mind keeps.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-figurative",
+   "type": "same-idea",
+   "to": "metaphor",
+   "why": "Figurative language lessons cover metaphor and its relatives.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-translation",
+   "type": "same-idea",
+   "to": "second-language",
+   "why": "Learning another language is the school form of second-language learning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hi-propaganda",
+   "type": "same-idea",
+   "to": "propaganda-media",
+   "why": "The history topic on propaganda is about messages built to move opinion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-media",
+   "type": "works-like",
+   "to": "propaganda-media",
+   "why": "Media literacy teaches how to spot messages built to persuade rather than inform.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hi-codebreaking",
+   "type": "origin",
+   "to": "cryptography-history",
+   "why": "Second World War codebreaking built on a long history of codes and ciphers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cs-web",
+   "type": "same-idea",
+   "to": "internet-web",
+   "why": "The web pages topic covers the same web that grew from linked computers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-language",
+   "type": "same-idea",
+   "to": "what-is-language",
+   "why": "The psychology topic on language and thought starts from what language is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-brain",
+   "type": "works-like",
+   "to": "language-brain",
+   "why": "Neuropsychology teaches the link between damage to brain areas and lost abilities, as with language.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tk-rules",
+   "type": "same-idea",
+   "to": "rule-law",
+   "why": "The topic on rules and laws in society covers equal public rules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-persuasive",
+   "type": "works-like",
+   "to": "propaganda-media",
+   "why": "Persuasive writing uses the same devices as messages built to move opinion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

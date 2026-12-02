@@ -114,3 +114,21 @@
 .rch.lv-roots{border-style:dashed;color:var(--tx2)}
 @media (pointer:coarse){.rch{min-height:44px}}
 @media (max-width:640px){.rrow2{grid-template-columns:1fr}.alevel button{padding:8px 10px}}
+
+/* The map's idea sheet: one clear place for an idea's relationships, each with its reason */
+.dvlocal{width:360px;max-height:calc(100dvh - 150px);overflow-y:auto;scrollbar-width:thin;padding:2px}
+.lme{cursor:default}
+.lme span{display:block!important}
+.lact{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.lact .btn{min-height:44px}
+.lrow > div{flex-direction:column;align-items:stretch}
+.lchip{width:100%}
+.lchip small{margin-top:2px;line-height:1.35;white-space:normal}
+.lrow.met,.lrow.rel{display:block}
+@media (max-width:860px){
+  .dive:not(.picking) .dvcap,.dive:not(.picking) .map3d-labels,.dive:not(.picking) .dvhud{display:none!important}
+  .dive:not(.picking) .dvstage{opacity:.16}
+  .dvlocal{top:64px;bottom:0;max-height:none;padding:6px 2px 28px;gap:16px}
+  .lme{padding:16px 18px}
+}
+.lchip small{text-transform:none!important;letter-spacing:0!important;font:400 .8rem/1.4 var(--sans)!important;color:var(--tx2)}

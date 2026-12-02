@@ -1,0 +1,1726 @@
+{
+ "nodes": [
+  {
+   "id": "resistance-ohm",
+   "type": "idea",
+   "title": "Resistance and Ohm's law",
+   "aka": [
+    "voltage and current law",
+    "electrical resistance",
+    "resistors"
+   ],
+   "kind": "idea",
+   "sentence": "For many materials the current is proportional to the voltage, and the ratio is called resistance.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a thin wire get hotter than a thick one carrying the same current?",
+   "today": "Every resistor, heating element and phone charger design starts from the link between voltage, current and resistance.",
+   "ahead": "Researchers keep looking for materials that conduct better, and for tiny electronic parts where Ohm's law stops working."
+  },
+  {
+   "id": "series-parallel",
+   "type": "idea",
+   "title": "Series and parallel circuits",
+   "aka": [
+    "series circuit",
+    "parallel circuit",
+    "circuit layouts"
+   ],
+   "kind": "idea",
+   "sentence": "Components in a line share one current, while components on branches share the same voltage.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does one broken bulb put out the whole string of old fairy lights but not the lamps in your house?",
+   "today": "Fairy lights, house wiring and battery packs all depend on whether parts are joined in a line or on branches.",
+   "ahead": "Designers of large battery packs still work out how to wire thousands of cells so that one weak cell does not spoil the rest."
+  },
+  {
+   "id": "electric-fields",
+   "type": "idea",
+   "title": "Electric fields",
+   "aka": [
+    "field of a charge",
+    "electric field lines",
+    "Coulomb's law"
+   ],
+   "kind": "idea",
+   "sentence": "A charge fills the space around it with a field that pushes on other charges.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a charge push on another charge across empty space?",
+   "today": "Touchscreens, photocopiers and lightning rods all work because charges set up electric fields around themselves.",
+   "ahead": "Some physicists still ask whether the field is just a handy way to calculate or a real thing that fills space."
+  },
+  {
+   "id": "capacitors",
+   "type": "idea",
+   "title": "Capacitors",
+   "aka": [
+    "condenser",
+    "storing charge",
+    "dielectric"
+   ],
+   "kind": "idea",
+   "sentence": "A capacitor stores energy by keeping opposite charges apart on two plates.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can two metal plates with a gap between them store energy?",
+   "today": "Capacitors smooth the power in nearly every electronic device and give the quick burst in a camera flash.",
+   "ahead": "Engineers are working on capacitors that hold much more energy, so they could take over some jobs now done by batteries."
+  },
+  {
+   "id": "induction",
+   "type": "idea",
+   "title": "Electromagnetic induction",
+   "aka": [
+    "Faraday's law",
+    "making current with magnets",
+    "Lenz's law"
+   ],
+   "kind": "idea",
+   "sentence": "A changing magnetic field makes a voltage, which is how generators and transformers work.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a magnet moving past a wire make a current with no battery?",
+   "today": "Wireless phone chargers, induction hobs and the generators in power stations all rely on a changing magnetic field making a voltage.",
+   "ahead": "Wireless charging for electric cars on the move is still being tested, and its cost and efficiency are open questions."
+  },
+  {
+   "id": "motors-generators",
+   "type": "idea",
+   "title": "Motors and generators",
+   "aka": [
+    "electric motor",
+    "dynamo",
+    "alternator"
+   ],
+   "kind": "idea",
+   "sentence": "A motor turns electricity into motion and a generator does the reverse, both using magnets and coils.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is a motor just a generator run backwards?",
+   "today": "Electric cars, washing machines, fans and wind turbines all use coils and magnets to swap electricity and motion.",
+   "ahead": "Motor makers are trying to cut the need for rare-earth magnets without losing power."
+  },
+  {
+   "id": "maxwell",
+   "type": "idea",
+   "title": "Maxwell's equations",
+   "aka": [
+    "Maxwell equations",
+    "electromagnetic theory",
+    "Gauss and Faraday laws"
+   ],
+   "kind": "idea",
+   "sentence": "Four short equations describe all of electricity, magnetism and light together.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can four short equations cover every electric, magnetic and light effect?",
+   "today": "Radio, mobile signals, radar and the design of every antenna and circuit board come from these equations.",
+   "ahead": "They have stood for over a century, but physicists still look for where they must give way to a deeper quantum description of light."
+  },
+  {
+   "id": "ac-power",
+   "type": "idea",
+   "title": "Alternating current and the grid",
+   "aka": [
+    "alternating current",
+    "mains electricity",
+    "the national grid"
+   ],
+   "kind": "idea",
+   "sentence": "Mains electricity swings back and forth many times a second, which makes it easy to step up and down with transformers.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does the mains swing back and forth instead of flowing steadily?",
+   "today": "Power stations send electricity along high-voltage lines because alternating current can be stepped up and down with transformers.",
+   "ahead": "Grids are changing to cope with solar and wind, and long-distance direct-current lines are growing as an alternative."
+  },
+  {
+   "id": "circuits-analysis",
+   "type": "idea",
+   "title": "Analysing circuits",
+   "aka": [
+    "Kirchhoff's laws",
+    "circuit analysis",
+    "nodal analysis"
+   ],
+   "kind": "idea",
+   "sentence": "Kirchhoff's rules, that current and voltage must add up around junctions and loops, let you solve any circuit.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you find the current in every wire of a tangled circuit?",
+   "today": "Circuit simulators used to design phones and chips apply these rules to millions of connections.",
+   "ahead": "Analysing huge circuits quickly is still hard, and engineers keep improving the maths and software that do it."
+  },
+  {
+   "id": "diodes-transistors",
+   "type": "idea",
+   "title": "Diodes and transistors",
+   "aka": [
+    "diode",
+    "transistor",
+    "semiconductor switch"
+   ],
+   "kind": "idea",
+   "sentence": "A diode lets current pass one way, and a transistor lets a small signal switch a bigger one.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a tiny crystal act as a one-way gate or as a switch with no moving parts?",
+   "today": "A modern phone holds billions of transistors, and diodes light screens, charge panels and protect circuits.",
+   "ahead": "Makers keep shrinking transistors, and the limits of size and heat are pushing chip design in new directions."
+  },
+  {
+   "id": "logic-gates-phys",
+   "type": "idea",
+   "title": "Switches that compute",
+   "aka": [
+    "logic gates",
+    "digital electronics",
+    "switching circuits"
+   ],
+   "kind": "idea",
+   "sentence": "Wiring transistors into gates turns electrical switching into logic and arithmetic.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a pile of switches end up doing sums?",
+   "today": "Every processor builds its arithmetic and decisions from small groups of transistors acting as gates.",
+   "ahead": "Researchers are testing gates built from light, magnets or single molecules, though silicon still leads."
+  },
+  {
+   "id": "superconductors",
+   "type": "idea",
+   "title": "Superconductors",
+   "aka": [
+    "zero resistance",
+    "superconductivity",
+    "Meissner effect"
+   ],
+   "kind": "idea",
+   "sentence": "Some materials carry current with no resistance at all when cooled enough.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a current flow for years with no push and lose nothing?",
+   "today": "Superconducting magnets run hospital MRI scanners and particle accelerators, and some quantum computers use superconducting circuits.",
+   "ahead": "Most superconductors need extreme cold, and whether a room-temperature one is possible is still an open and sometimes disputed question."
+  },
+  {
+   "id": "batteries",
+   "type": "idea",
+   "title": "Batteries and chemical cells",
+   "aka": [
+    "electrochemical cell",
+    "battery",
+    "accumulator"
+   ],
+   "kind": "idea",
+   "sentence": "A battery stores energy in chemicals and releases it as electric current.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where is the energy hiding inside a battery, and why does it run out?",
+   "today": "Phones, laptops and electric cars all depend on batteries that store energy in chemicals.",
+   "ahead": "Better storage with cheaper and safer materials is a major open goal, with solid-state and other designs under study."
+  },
+  {
+   "id": "isotopes",
+   "type": "idea",
+   "title": "Isotopes",
+   "aka": [
+    "nuclides",
+    "atomic mass variants",
+    "heavy and light atoms"
+   ],
+   "kind": "idea",
+   "sentence": "Atoms of one element can have different numbers of neutrons, giving different masses.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can two atoms be the same element and still weigh differently?",
+   "today": "Doctors use isotopes as tracers in scans, and scientists use them to date rocks and fossils.",
+   "ahead": "Physicists are still making and studying very short-lived isotopes to find where nuclei stop holding together."
+  },
+  {
+   "id": "atomic-models",
+   "type": "idea",
+   "title": "How the atom model changed",
+   "aka": [
+    "plum pudding model",
+    "Bohr model",
+    "history of the atom"
+   ],
+   "kind": "idea",
+   "sentence": "Ideas about the atom moved from plum puddings to nuclear models to quantum ones as experiments gave new evidence.",
+   "turn": null,
+   "base": "phys",
+   "question": "How did we find out what an atom looks like when no one can see one?",
+   "today": "The story of the atom is a standard example of a scientific model being replaced when new experiments disagree with it.",
+   "ahead": "Even the quantum model is a picture that scientists refine, and they still argue about what it says is real."
+  },
+  {
+   "id": "radioactivity",
+   "type": "idea",
+   "title": "Radioactive decay and half-life",
+   "aka": [
+    "half-life",
+    "radioactive decay",
+    "nuclear decay"
+   ],
+   "kind": "idea",
+   "sentence": "Unstable nuclei break apart at random, and the time for half of them to go is a fixed number for each kind.",
+   "turn": null,
+   "base": "phys",
+   "question": "If you cannot say when one atom will decay, how can you say when half of them will?",
+   "today": "Half-lives are used in carbon dating, in medical tracers and in planning how long nuclear waste must be stored.",
+   "ahead": "Safe long-term storage of nuclear waste is still debated, and physicists keep testing whether decay rates are truly constant."
+  },
+  {
+   "id": "nuclear-forces",
+   "type": "idea",
+   "title": "Strong and weak nuclear forces",
+   "aka": [
+    "strong force",
+    "weak force",
+    "nuclear binding"
+   ],
+   "kind": "idea",
+   "sentence": "Two short-range forces hold nuclei together and let some of them change type.",
+   "turn": null,
+   "base": "phys",
+   "question": "What stops a nucleus full of positive charges from flying apart?",
+   "today": "Nuclear power, the Sun's shining and radioactive decay all come from the strong and weak forces.",
+   "ahead": "Physicists still cannot easily calculate the strong force for whole nuclei, and it remains a hard computing problem."
+  },
+  {
+   "id": "fission-fusion",
+   "type": "idea",
+   "title": "Fission and fusion",
+   "aka": [
+    "nuclear fission",
+    "nuclear fusion",
+    "nuclear power"
+   ],
+   "kind": "idea",
+   "sentence": "Splitting heavy nuclei or joining light ones releases energy because the products are more tightly bound.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can both splitting big atoms and joining small ones release energy?",
+   "today": "Fission powers nuclear stations, and fusion is what powers the Sun and other stars.",
+   "ahead": "Making fusion give out more energy than it uses, steadily and cheaply, is still an unfinished engineering challenge."
+  },
+  {
+   "id": "particles-standard",
+   "type": "idea",
+   "title": "Particles and the Standard Model",
+   "aka": [
+    "Standard Model",
+    "elementary particles",
+    "quarks and leptons"
+   ],
+   "kind": "idea",
+   "sentence": "Everything we know is built from a small set of particles and forces, summed up in one successful theory.",
+   "turn": null,
+   "base": "phys",
+   "question": "What is the smallest set of building blocks that makes everything?",
+   "today": "The Standard Model has passed nearly every test in particle experiments, including the discovery of the Higgs boson.",
+   "ahead": "It leaves out gravity, dark matter and why neutrinos have mass, so physicists expect something deeper."
+  },
+  {
+   "id": "antimatter",
+   "type": "idea",
+   "title": "Antimatter",
+   "aka": [
+    "antiparticles",
+    "positron",
+    "annihilation"
+   ],
+   "kind": "idea",
+   "sentence": "Every particle has a partner of opposite charge, and the two destroy each other on meeting.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where did all the antimatter go?",
+   "today": "Hospitals use positrons in PET scans, where they meet electrons and give off light that shows the body's chemistry.",
+   "ahead": "Why the universe has so much more matter than antimatter is still one of the biggest open questions."
+  },
+  {
+   "id": "accelerators",
+   "type": "idea",
+   "title": "Particle accelerators and detectors",
+   "aka": [
+    "particle colliders",
+    "Large Hadron Collider",
+    "particle detectors"
+   ],
+   "kind": "idea",
+   "sentence": "Machines smash particles together and huge detectors record the debris to test theories.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you look at something far smaller than light can show?",
+   "today": "Accelerators such as the Large Hadron Collider test theories, and smaller ones are used in hospitals for cancer treatment.",
+   "ahead": "Larger and costlier machines are being planned, and whether they are worth the cost is debated."
+  },
+  {
+   "id": "quantum-measurement",
+   "type": "idea",
+   "title": "Measurement in quantum physics",
+   "aka": [
+    "wave function collapse",
+    "the measurement problem",
+    "Born rule"
+   ],
+   "kind": "idea",
+   "sentence": "Measuring a quantum system gives one definite result at random, with odds set by the wave function.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does looking at a quantum thing give one answer when it could have given several?",
+   "today": "Quantum sensors and quantum computers rely on predicting the odds of what a measurement will show.",
+   "ahead": "What really happens during measurement is still contested, and different interpretations disagree while giving the same predictions."
+  },
+  {
+   "id": "tunnelling",
+   "type": "idea",
+   "title": "Quantum tunnelling",
+   "aka": [
+    "quantum tunneling",
+    "barrier penetration",
+    "tunnel effect"
+   ],
+   "kind": "idea",
+   "sentence": "A particle can slip through a barrier it does not have enough energy to climb, with a small chance.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a particle get through a wall it does not have the energy to climb?",
+   "today": "Tunnelling makes the Sun shine, lets flash memory store data and is how scanning tunnelling microscopes see single atoms.",
+   "ahead": "As chips shrink, unwanted tunnelling leaks current, so designers must work around it."
+  },
+  {
+   "id": "exclusion",
+   "type": "idea",
+   "title": "The Pauli exclusion principle",
+   "aka": [
+    "Pauli principle",
+    "fermions",
+    "electron states"
+   ],
+   "kind": "idea",
+   "sentence": "No two electrons can share the same state, which gives atoms their shells and matter its size.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do you not fall through the floor?",
+   "today": "The principle explains the order of the periodic table, and it is what holds up white dwarf and neutron stars.",
+   "ahead": "It is well tested, and physicists still ask for a simpler reason why it must hold."
+  },
+  {
+   "id": "spin-quantum",
+   "type": "idea",
+   "title": "Spin as a quantum property",
+   "aka": [
+    "particle spin",
+    "spin one half",
+    "intrinsic angular momentum"
+   ],
+   "kind": "idea",
+   "sentence": "Particles carry a built-in spin that comes in fixed amounts and affects how they combine.",
+   "turn": null,
+   "base": "phys",
+   "question": "What is spinning when an electron has spin?",
+   "today": "Spin is the basis of MRI scanners, magnetic storage and the new field of spin-based electronics.",
+   "ahead": "Spin is a quantum property with no everyday picture, and scientists are testing it as a way to store quantum information."
+  },
+  {
+   "id": "quantum-superposition-phys",
+   "type": "idea",
+   "title": "States that add",
+   "aka": [
+    "superposition principle",
+    "adding quantum states",
+    "quantum interference"
+   ],
+   "kind": "idea",
+   "sentence": "A quantum state can be a sum of other states, and that sum has real effects such as interference.",
+   "turn": null,
+   "base": "phys",
+   "question": "Can something really be in two states at once?",
+   "today": "The double-slit experiment with single electrons shows interference that only makes sense when states add.",
+   "ahead": "Whether a large object can be put in a superposition is being tested, and the answer bears on where the quantum world ends."
+  },
+  {
+   "id": "quantum-entanglement-phys",
+   "type": "idea",
+   "title": "Linked quantum particles",
+   "aka": [
+    "Bell's theorem",
+    "spooky action",
+    "entangled particles"
+   ],
+   "kind": "idea",
+   "sentence": "Two particles can share one state so that measuring one tells you about the other however far apart they are.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can two particles stay linked however far apart they go?",
+   "today": "Experiments have repeatedly shown links that no ordinary story of hidden messages can explain, and they are used in secure communication tests.",
+   "ahead": "Physicists still disagree on what entanglement says about reality, and building large entangled systems is a hard engineering task."
+  },
+  {
+   "id": "quantum-chemistry",
+   "type": "idea",
+   "title": "Quantum chemistry",
+   "aka": [
+    "computational chemistry",
+    "molecular orbitals",
+    "electronic structure"
+   ],
+   "kind": "idea",
+   "sentence": "The shapes and bonds of molecules come from solving quantum equations for their electrons.",
+   "turn": null,
+   "base": "phys",
+   "question": "Could we predict a molecule's behaviour from its equations alone?",
+   "today": "Chemists use computers to solve approximate quantum equations when designing drugs and materials.",
+   "ahead": "Exact answers for large molecules are far too costly for ordinary computers, which is one hope for quantum computers."
+  },
+  {
+   "id": "quantum-materials",
+   "type": "idea",
+   "title": "Quantum properties of solids",
+   "aka": [
+    "condensed matter physics",
+    "solid state physics",
+    "electrons in solids"
+   ],
+   "kind": "idea",
+   "sentence": "Why metals conduct, magnets stick and superconductors work all comes from many electrons behaving quantum mechanically together.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is copper a conductor, glass an insulator and iron a magnet?",
+   "today": "Chips, magnets, solar cells and superconductors are all designed using the quantum behaviour of electrons in solids.",
+   "ahead": "Why some materials become superconducting at fairly high temperatures is still not agreed."
+  },
+  {
+   "id": "elements-compounds",
+   "type": "idea",
+   "title": "Elements, compounds and mixtures",
+   "aka": [
+    "pure substances",
+    "compound",
+    "mixture"
+   ],
+   "kind": "idea",
+   "sentence": "Elements have one kind of atom, compounds have different atoms joined together, and mixtures are not joined.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a gas and a soft metal join to make table salt?",
+   "today": "Labels on food, medicine and cleaning products name elements and compounds, and labs sort materials into these groups.",
+   "ahead": "Chemists keep making new compounds, and the lines between a compound, an alloy and a mixture can blur in some materials."
+  },
+  {
+   "id": "periodic-table",
+   "type": "idea",
+   "title": "The periodic table of the elements",
+   "aka": [
+    "Mendeleev's table",
+    "groups and periods",
+    "element families"
+   ],
+   "kind": "idea",
+   "sentence": "The periodic table lays out the elements so that those in the same column behave in similar ways because of how their outer electrons are arranged.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do the elements in one column behave alike?",
+   "today": "Chemists use the table to predict how an element will react and to look for new materials.",
+   "ahead": "The heaviest elements have been made only in tiny amounts, and where the table ends is still unknown."
+  },
+  {
+   "id": "electron-shells",
+   "type": "idea",
+   "title": "Electron shells and configuration",
+   "aka": [
+    "electron configuration",
+    "outer electrons",
+    "valence electrons"
+   ],
+   "kind": "idea",
+   "sentence": "Electrons fill shells around the nucleus in order, and the outer shell decides how an atom behaves.",
+   "turn": null,
+   "base": "phys",
+   "question": "What decides how an atom behaves when it meets another?",
+   "today": "Chemistry lessons and chemical design use the pattern of shells to predict bonding and reactions.",
+   "ahead": "The simple shell picture works well for light atoms, but heavier atoms need more careful quantum models."
+  },
+  {
+   "id": "ionic-compounds",
+   "type": "idea",
+   "title": "Ions and ionic compounds",
+   "aka": [
+    "ions",
+    "salts",
+    "ionic bonding"
+   ],
+   "kind": "idea",
+   "sentence": "Atoms that lose or gain electrons become charged ions that stack into salts.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does salt dissolve in water and conduct electricity then, but not as a solid?",
+   "today": "Table salt, batteries and fertilisers all rest on ions, and ions carry the signals in our nerves.",
+   "ahead": "Scientists are working on solid and liquid salts that conduct ions well, for safer batteries."
+  },
+  {
+   "id": "molecular-shape",
+   "type": "idea",
+   "title": "Molecular shapes",
+   "aka": [
+    "VSEPR",
+    "bond angles",
+    "molecule geometry"
+   ],
+   "kind": "idea",
+   "sentence": "Electron pairs push each other apart, giving molecules shapes that decide how they behave.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is a water molecule bent but carbon dioxide straight?",
+   "today": "Drug design depends on molecular shape, since a medicine must fit its target like a key in a lock.",
+   "ahead": "Predicting the shape of very large flexible molecules is still hard, though computers are getting better at it."
+  },
+  {
+   "id": "intermolecular",
+   "type": "idea",
+   "title": "Forces between molecules",
+   "aka": [
+    "van der Waals forces",
+    "boiling points",
+    "sticky molecules"
+   ],
+   "kind": "idea",
+   "sentence": "Weaker attractions between whole molecules decide boiling points, stickiness and how things dissolve.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does one liquid boil at room temperature while another needs a flame?",
+   "today": "These forces explain why geckos cling to walls, why fuels vary and how many medicines dissolve.",
+   "ahead": "Modelling the weak forces between huge numbers of molecules accurately is still a hard task for simulations."
+  },
+  {
+   "id": "polarity-water",
+   "type": "idea",
+   "title": "Polarity and water",
+   "aka": [
+    "polar molecules",
+    "hydrogen bonds",
+    "why water is special"
+   ],
+   "kind": "idea",
+   "sentence": "Uneven sharing of electrons makes some molecules slightly charged at the ends, which gives water its special properties.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does ice float when almost every other solid sinks in its own liquid?",
+   "today": "Water's odd behaviour shapes weather, oceans and life, and it explains why soap and oil are used the way they are.",
+   "ahead": "Water has many strange properties that scientists still study, including how its structure behaves when it is supercooled."
+  },
+  {
+   "id": "metals-alloys",
+   "type": "idea",
+   "title": "Metals and alloys",
+   "aka": [
+    "sea of electrons",
+    "alloy",
+    "steel and brass"
+   ],
+   "kind": "idea",
+   "sentence": "Metal atoms share a sea of electrons, and mixing metals can make them stronger.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is steel stronger than the iron it is made from?",
+   "today": "Steel, brass and aluminium alloys are used in buildings, vehicles and aircraft because their make-up can be tuned.",
+   "ahead": "Researchers are designing new alloys, with computers helping to search the huge range of possible mixtures."
+  },
+  {
+   "id": "carbon-chemistry",
+   "type": "idea",
+   "title": "Carbon and organic molecules",
+   "aka": [
+    "organic chemistry",
+    "hydrocarbons",
+    "carbon compounds"
+   ],
+   "kind": "idea",
+   "sentence": "Carbon forms long chains and rings, which makes it the base of the molecules of life.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is almost everything alive built on carbon?",
+   "today": "Fuels, medicines, plastics and the molecules in your own body are carbon compounds.",
+   "ahead": "Chemists are searching for ways to make useful carbon compounds from waste and carbon dioxide."
+  },
+  {
+   "id": "polymers",
+   "type": "idea",
+   "title": "Polymers and plastics",
+   "aka": [
+    "plastics",
+    "macromolecules",
+    "repeating units"
+   ],
+   "kind": "idea",
+   "sentence": "Long chains built from repeating units give plastics, rubbers and fibres their properties.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can one small molecule repeated thousands of times become a bottle or a rope?",
+   "today": "Plastics, nylon, rubber and even DNA and proteins are chains of repeating units.",
+   "ahead": "Making plastics that can be recycled or break down safely is a major open challenge."
+  },
+  {
+   "id": "moles",
+   "type": "idea",
+   "title": "Moles and amounts",
+   "aka": [
+    "the mole",
+    "Avogadro's number",
+    "amount of substance"
+   ],
+   "kind": "idea",
+   "sentence": "A mole is a fixed, huge number of particles, which lets chemists count atoms by weighing.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you count atoms when there are too many to see?",
+   "today": "Chemists and pharmacists use the mole to measure exact amounts of substances when making medicines and materials.",
+   "ahead": "The mole is now defined by a fixed number, which was a recent change in how scientists define units."
+  },
+  {
+   "id": "chem-equations",
+   "type": "idea",
+   "title": "Balancing equations",
+   "aka": [
+    "word equations",
+    "writing equations",
+    "conservation of mass"
+   ],
+   "kind": "idea",
+   "sentence": "Atoms are never lost in a reaction, so every equation must have the same atoms on both sides.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why must the atoms on each side of an equation match?",
+   "today": "Every chemical process, from baking to industry, is described by an equation that must balance.",
+   "ahead": "Computers can now suggest balanced reactions for new molecules, though a chemist still checks if they really work."
+  },
+  {
+   "id": "stoichiometry",
+   "type": "idea",
+   "title": "Reacting amounts",
+   "aka": [
+    "reacting masses",
+    "limiting reactant",
+    "yield calculation"
+   ],
+   "kind": "idea",
+   "sentence": "From a balanced equation you can work out how much of each substance reacts or forms.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you know how much to mix so that nothing is left over?",
+   "today": "Factories use these sums to decide how much of each ingredient to buy and how much product to expect.",
+   "ahead": "Real reactions rarely give the full amount, and improving yield while wasting less is a constant goal."
+  },
+  {
+   "id": "analysis-chem",
+   "type": "idea",
+   "title": "Analysing a chemical sample",
+   "aka": [
+    "chromatography",
+    "spectroscopy",
+    "mass spectrometry"
+   ],
+   "kind": "idea",
+   "sentence": "Tests, chromatography and spectra reveal what a sample contains and in what amounts.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can you find out what is in a sample without tasting or seeing it?",
+   "today": "Labs use these tests to check food, water and medicines, and to solve crimes.",
+   "ahead": "Smaller and quicker instruments are being built so that tests can be done on the spot instead of in a lab."
+  },
+  {
+   "id": "separation",
+   "type": "idea",
+   "title": "Splitting up mixtures",
+   "aka": [
+    "filtration",
+    "distilling mixtures",
+    "evaporation"
+   ],
+   "kind": "idea",
+   "sentence": "Filtering, distilling and evaporating split mixtures using differences in properties.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you get fresh water back from the sea?",
+   "today": "Desalination plants, oil refineries and water treatment all use the same methods of separating mixtures.",
+   "ahead": "Separating mixtures uses a lot of energy, so cheaper and cleaner methods are being sought."
+  },
+  {
+   "id": "reaction-types",
+   "type": "idea",
+   "title": "Types of reaction",
+   "aka": [
+    "combustion",
+    "neutralisation",
+    "displacement reactions"
+   ],
+   "kind": "idea",
+   "sentence": "Many reactions fall into patterns such as combustion, neutralisation, displacement and redox.",
+   "turn": null,
+   "base": "phys",
+   "question": "Are there only a few kinds of chemical change, hidden under thousands of examples?",
+   "today": "Sorting reactions into types helps chemists predict what will happen when substances meet.",
+   "ahead": "New kinds of reaction, such as those driven by light or electricity, are being explored for cleaner industry."
+  },
+  {
+   "id": "exo-endo",
+   "type": "idea",
+   "title": "Energy in reactions",
+   "aka": [
+    "exothermic reactions",
+    "endothermic reactions",
+    "heat of reaction"
+   ],
+   "kind": "idea",
+   "sentence": "Reactions that release heat are exothermic and those that absorb it are endothermic, because bonds break and form.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a hand warmer heat up while an instant ice pack gets cold?",
+   "today": "Fuels, hand warmers and cold packs all depend on whether a reaction gives out or takes in heat.",
+   "ahead": "Capturing the heat from reactions and storing it for later is an active area of energy research."
+  },
+  {
+   "id": "activation-energy",
+   "type": "idea",
+   "title": "Activation energy",
+   "aka": [
+    "energy barrier",
+    "reaction hump",
+    "ignition energy"
+   ],
+   "kind": "idea",
+   "sentence": "Reactions need a push over an energy hump before they run, which is why a match must be struck.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does paper not burst into flame by itself even though burning releases energy?",
+   "today": "Matches, engines and catalysts all depend on the energy hump a reaction must climb first.",
+   "ahead": "Finding ways to lower the barrier with less waste, as living things do with enzymes, is still being worked on."
+  },
+  {
+   "id": "reaction-rates",
+   "type": "idea",
+   "title": "How fast reactions go",
+   "aka": [
+    "speed of reaction",
+    "collision theory",
+    "rate of reaction"
+   ],
+   "kind": "idea",
+   "sentence": "Heat, concentration, surface area and catalysts all change how quickly a reaction happens.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does food go off faster on a warm day?",
+   "today": "Food storage, medicine doses and industrial plants are all designed around how fast reactions go.",
+   "ahead": "Chemists can now follow reactions that last a tiny fraction of a second, which helps explain how they really proceed."
+  }
+ ],
+ "edges": [
+  {
+   "from": "resistance-ohm",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "Resistance is defined as voltage divided by current, so you must first know what each of those means.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "series-parallel",
+   "type": "needs",
+   "to": "resistance-ohm",
+   "why": "Working out the total resistance of a circuit means applying Ohm's law to each branch and each part in the line.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "electric-fields",
+   "type": "needs",
+   "to": "static-charge",
+   "why": "The field is the way we describe what charges do to each other, so you need to know about charge first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "electric-fields",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "The field is measured by the force it puts on a test charge, which is a Newtonian force.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "capacitors",
+   "type": "needs",
+   "to": "electric-fields",
+   "why": "The stored energy sits in the electric field between the plates.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "capacitors",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "Charging a capacitor is a flow of charge onto the plates.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "induction",
+   "type": "needs",
+   "to": "magnetism-spin",
+   "why": "Induction needs a magnetic field, so you must know what magnets and their fields are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "induction",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "The thing induced is a voltage that drives a current in a loop of wire.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "motors-generators",
+   "type": "needs",
+   "to": "induction",
+   "why": "A generator is induction in action, and a motor is the same arrangement driven the other way.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "motors-generators",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "The energy in must equal the energy out plus losses, which limits how efficient a motor can be.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "maxwell",
+   "type": "needs",
+   "to": "electric-fields",
+   "why": "Two of the equations describe how electric fields come from charge and from changing magnetism.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "maxwell",
+   "type": "needs",
+   "to": "induction",
+   "why": "One equation is Faraday's induction law, and another completes it with a changing electric field making magnetism.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "maxwell",
+   "type": "needs",
+   "to": "pde-fields",
+   "why": "The equations are written as rules for how fields change across space and time.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ac-power",
+   "type": "needs",
+   "to": "induction",
+   "why": "A transformer only works on a changing current, which is why the grid uses alternating current.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ac-power",
+   "type": "needs",
+   "to": "electrical-power",
+   "why": "The grid exists to move power from where it is made to where it is used, with as little wasted as heat as possible.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circuits-analysis",
+   "type": "needs",
+   "to": "series-parallel",
+   "why": "The rules are a general form of what you learn from simple line and branch circuits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "diodes-transistors",
+   "type": "needs",
+   "to": "semiconductor-bands",
+   "why": "A diode is made by joining two doped semiconductors, so you need band gaps and doping first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "diodes-transistors",
+   "type": "needs",
+   "to": "resistance-ohm",
+   "why": "The switching effect is a change in resistance that a small voltage can control.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "logic-gates-phys",
+   "type": "needs",
+   "to": "diodes-transistors",
+   "why": "The gates are built from transistors used as fast switches.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "logic-gates-phys",
+   "type": "needs",
+   "to": "bits",
+   "why": "The two states of a switch stand for the two values of a bit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "superconductors",
+   "type": "needs",
+   "to": "resistance-ohm",
+   "why": "A superconductor is defined by resistance falling to exactly zero.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "superconductors",
+   "type": "needs",
+   "to": "quantum-materials",
+   "why": "The effect comes from electrons pairing up and acting together as a quantum system.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "superconductors",
+   "type": "needs",
+   "to": "phase-transitions",
+   "why": "Becoming superconducting happens suddenly at a set temperature, like a phase change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "batteries",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "A battery drives a current by pushing charge round a circuit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "batteries",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "The stored energy is held in chemical bonds that change when the cell discharges.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "isotopes",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "Isotopes differ only in the number of neutrons in the nucleus, so you need the structure of the atom first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "atomic-models",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "Each model is a different guess at how the nucleus and electrons are arranged.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "atomic-models",
+   "type": "needs",
+   "to": "atomic-energy-levels",
+   "why": "The jump to the quantum model came from the fixed energy levels seen in light from atoms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "radioactivity",
+   "type": "needs",
+   "to": "isotopes",
+   "why": "Only some isotopes have unstable nuclei, and each has its own half-life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "radioactivity",
+   "type": "needs",
+   "to": "probability",
+   "why": "Each nucleus decays by chance, so the half-life is a statement about odds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "radioactivity",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "The number left falls by the same fraction in each equal time, which is exponential decay.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nuclear-forces",
+   "type": "needs",
+   "to": "isotopes",
+   "why": "The forces act inside nuclei, whose make-up differs from one isotope to the next.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nuclear-forces",
+   "type": "needs",
+   "to": "electric-fields",
+   "why": "The strong force has to win against the electric push between protons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fission-fusion",
+   "type": "needs",
+   "to": "nuclear-forces",
+   "why": "The energy comes from how tightly the strong force binds the nuclei before and after.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fission-fusion",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "The energy released is balanced by a small loss of mass in the products.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "particles-standard",
+   "type": "needs",
+   "to": "nuclear-forces",
+   "why": "The model's forces include the strong and weak forces that act in the nucleus.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "particles-standard",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "It explains protons, neutrons and electrons as made of or alongside smaller particles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "antimatter",
+   "type": "needs",
+   "to": "particles-standard",
+   "why": "Antiparticles are part of the list of particles in the Standard Model.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "antimatter",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "When matter and antimatter meet, their mass turns into other forms of energy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "accelerators",
+   "type": "needs",
+   "to": "particles-standard",
+   "why": "Experiments are designed to test the particles and forces the theory predicts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "accelerators",
+   "type": "needs",
+   "to": "electric-fields",
+   "why": "Particles are sped up by electric fields and steered by magnets.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-measurement",
+   "type": "needs",
+   "to": "quantum-wavefunction",
+   "why": "The odds of each result come from the wave function.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-measurement",
+   "type": "needs",
+   "to": "probability",
+   "why": "The result of a single measurement is random and is described only by odds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tunnelling",
+   "type": "needs",
+   "to": "quantum-wavefunction",
+   "why": "The wave function does not stop sharply at a barrier, so there is a small chance of being found beyond it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tunnelling",
+   "type": "needs",
+   "to": "potential-energy",
+   "why": "The barrier is a region of high potential energy that the particle could not climb in classical physics.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exclusion",
+   "type": "needs",
+   "to": "atomic-energy-levels",
+   "why": "The principle decides how electrons fill the energy levels one by one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exclusion",
+   "type": "needs",
+   "to": "spin-quantum",
+   "why": "Two electrons can share an energy level only if their spins point opposite ways.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "spin-quantum",
+   "type": "needs",
+   "to": "quantum-wavefunction",
+   "why": "Spin is one of the quantum properties that a particle's state records.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-superposition-phys",
+   "type": "needs",
+   "to": "quantum-wavefunction",
+   "why": "Wave functions can be added, and this adding is what superposition means.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-superposition-phys",
+   "type": "needs",
+   "to": "wave-interference",
+   "why": "The adding shows up as interference, just like ripples on water but with odds instead of heights.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-entanglement-phys",
+   "type": "needs",
+   "to": "quantum-superposition-phys",
+   "why": "An entangled pair is a superposition of joint states of the two particles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-entanglement-phys",
+   "type": "needs",
+   "to": "quantum-measurement",
+   "why": "The link shows up when the results of measuring each particle are compared.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-chemistry",
+   "type": "needs",
+   "to": "quantum-wavefunction",
+   "why": "The method finds the wave functions of the electrons in a molecule.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-chemistry",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "Bonds appear as the electrons share the space between nuclei.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-chemistry",
+   "type": "needs",
+   "to": "exclusion",
+   "why": "The way electrons fill orbitals follows the exclusion principle.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-materials",
+   "type": "needs",
+   "to": "exclusion",
+   "why": "Electrons in a solid fill energy states one at a time, which decides whether it conducts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-materials",
+   "type": "needs",
+   "to": "crystals-lattices",
+   "why": "The regular pattern of atoms shapes the allowed energies of the electrons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-materials",
+   "type": "needs",
+   "to": "semiconductor-bands",
+   "why": "Band gaps are the standard example of how solids set electron energies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "elements-compounds",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "An element is defined by its atoms, so you need to know what an atom is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "elements-compounds",
+   "type": "needs",
+   "to": "particle-model",
+   "why": "Compounds and mixtures are told apart by whether the particles are bonded or just mingled.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "periodic-table",
+   "type": "needs",
+   "to": "elements-compounds",
+   "why": "The table is a map of all the elements.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "periodic-table",
+   "type": "needs",
+   "to": "electron-shells",
+   "why": "The columns match the number of electrons in the outer shell.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "electron-shells",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "The shells surround the nucleus that you meet in the structure of the atom.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "electron-shells",
+   "type": "needs",
+   "to": "atomic-energy-levels",
+   "why": "Each shell is an energy level that holds a limited number of electrons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ionic-compounds",
+   "type": "needs",
+   "to": "electron-shells",
+   "why": "Atoms gain or lose electrons to reach a full outer shell.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ionic-compounds",
+   "type": "needs",
+   "to": "static-charge",
+   "why": "The ions are held together by the pull between opposite charges.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "molecular-shape",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "The shape comes from where the bonds and spare electron pairs sit around an atom.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "molecular-shape",
+   "type": "needs",
+   "to": "electron-shells",
+   "why": "How many outer electrons an atom has decides how many pairs push apart.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intermolecular",
+   "type": "needs",
+   "to": "polarity-water",
+   "why": "Uneven sharing of electrons gives molecules ends that attract each other.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intermolecular",
+   "type": "needs",
+   "to": "particle-model",
+   "why": "Boiling and melting happen when particles gain enough energy to overcome these attractions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polarity-water",
+   "type": "needs",
+   "to": "molecular-shape",
+   "why": "A bent shape with uneven sharing is what leaves one end of the water molecule slightly negative.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polarity-water",
+   "type": "needs",
+   "to": "static-charge",
+   "why": "The attraction between the slightly charged ends is an electric pull.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metals-alloys",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "Metals have their own kind of bond, where outer electrons are shared across the whole piece.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metals-alloys",
+   "type": "needs",
+   "to": "crystals-lattices",
+   "why": "Alloys are stronger because different-sized atoms disturb the regular layers so they slide less easily.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metals-alloys",
+   "type": "needs",
+   "to": "electron-shells",
+   "why": "Metal atoms give up their loose outer electrons to the shared sea.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "carbon-chemistry",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "Carbon can make four bonds, which is what lets it build chains and rings.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "carbon-chemistry",
+   "type": "needs",
+   "to": "molecular-shape",
+   "why": "The way the four bonds point decides the shape of carbon molecules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polymers",
+   "type": "needs",
+   "to": "carbon-chemistry",
+   "why": "Most polymers are long chains of carbon-based units.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moles",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "The mole counts particles such as atoms, so you need to know what an atom is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moles",
+   "type": "needs",
+   "to": "elements-compounds",
+   "why": "Amounts are worked out from the masses of elements and compounds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "chem-equations",
+   "type": "needs",
+   "to": "elements-compounds",
+   "why": "An equation shows which elements and compounds go in and come out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stoichiometry",
+   "type": "needs",
+   "to": "moles",
+   "why": "Amounts are compared in moles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stoichiometry",
+   "type": "needs",
+   "to": "chem-equations",
+   "why": "The balanced equation gives the ratio in which substances react.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "analysis-chem",
+   "type": "needs",
+   "to": "elements-compounds",
+   "why": "The tests aim to tell which elements and compounds a sample holds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "analysis-chem",
+   "type": "needs",
+   "to": "atomic-energy-levels",
+   "why": "Spectra work because each substance gives out or absorbs light at set energies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "separation",
+   "type": "needs",
+   "to": "elements-compounds",
+   "why": "A mixture is not joined together, so its parts can be pulled apart by physical means.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "separation",
+   "type": "needs",
+   "to": "state-changes",
+   "why": "Distilling and evaporating use differences in boiling points.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reaction-types",
+   "type": "needs",
+   "to": "chem-equations",
+   "why": "Each type has a pattern that shows up when its equation is written out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exo-endo",
+   "type": "needs",
+   "to": "reaction-types",
+   "why": "Combustion and neutralisation are common examples of reactions that give out heat.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exo-endo",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "Energy is taken in to break bonds and given out when new ones form.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exo-endo",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "The heat given out or taken in is the energy balance of the reaction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "activation-energy",
+   "type": "needs",
+   "to": "exo-endo",
+   "why": "The hump sits on top of the overall energy change of the reaction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "activation-energy",
+   "type": "needs",
+   "to": "energy-landscapes",
+   "why": "The barrier is a hill on the landscape between the starting molecules and the products.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reaction-rates",
+   "type": "needs",
+   "to": "activation-energy",
+   "why": "Only collisions with enough energy to pass the barrier lead to a reaction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reaction-rates",
+   "type": "needs",
+   "to": "kinetic-theory",
+   "why": "Heat and crowding change how often and how hard particles collide.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-circuits",
+   "type": "same-idea",
+   "to": "series-parallel",
+   "why": "Electricity and circuits lessons teach how components share current and voltage in line and on branches.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-magnetism",
+   "type": "same-idea",
+   "to": "induction",
+   "why": "Magnetism and electromagnetism lessons cover how a changing field makes a voltage in a coil.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-radioactivity",
+   "type": "same-idea",
+   "to": "radioactivity",
+   "why": "Both teach unstable nuclei, random decay and the half-life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-particles",
+   "type": "same-idea",
+   "to": "particles-standard",
+   "why": "Particles at the school level lead into the full set of particles in the Standard Model.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-elements",
+   "type": "same-idea",
+   "to": "elements-compounds",
+   "why": "Both teach what elements, compounds and mixtures are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-periodic-table",
+   "type": "same-idea",
+   "to": "periodic-table",
+   "why": "Both teach how the table groups elements by similar behaviour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-bonding",
+   "type": "same-idea",
+   "to": "ionic-compounds",
+   "why": "The bonding lesson covers how ions form and stack into salts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-mixtures",
+   "type": "same-idea",
+   "to": "separation",
+   "why": "Both teach filtering, evaporating and distilling to split mixtures.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-reactions",
+   "type": "same-idea",
+   "to": "chem-equations",
+   "why": "Both teach writing and balancing equations for chemical reactions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-rates",
+   "type": "same-idea",
+   "to": "reaction-rates",
+   "why": "Both teach how heat, concentration and catalysts change reaction speed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-analysis",
+   "type": "same-idea",
+   "to": "analysis-chem",
+   "why": "Both teach tests, chromatography and spectra for finding what a sample holds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "superposition",
+   "type": "uses",
+   "to": "quantum-superposition-phys",
+   "why": "Quantum computing uses the physical fact that quantum states can be added.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "entanglement",
+   "type": "uses",
+   "to": "quantum-entanglement-phys",
+   "why": "Entangled qubits rely on the physics of linked particles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measurement-q",
+   "type": "uses",
+   "to": "quantum-measurement",
+   "why": "Reading a qubit is an application of quantum measurement with random results.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-simulation",
+   "type": "uses",
+   "to": "quantum-chemistry",
+   "why": "Simulating molecules on a quantum computer targets the electron problem of quantum chemistry.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "qubit-hardware",
+   "type": "uses",
+   "to": "superconductors",
+   "why": "Some qubits are built from superconducting circuits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "chip-design",
+   "type": "uses",
+   "to": "diodes-transistors",
+   "why": "Chip design is the art of arranging billions of transistors.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "quantum-annealing",
+   "type": "uses",
+   "to": "tunnelling",
+   "why": "Quantum annealing uses tunnelling to pass through energy barriers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

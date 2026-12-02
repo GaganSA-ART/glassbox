@@ -1862,14 +1862,21 @@ function diveLocal(){
   if (!id || (el.dataset.id === id && el.dataset.topic === (dive.topic || ''))) return;
   el.dataset.id = id; el.dataset.topic = dive.topic || '';
   const c = C[id], under = G.req(id), over = G.leadsTo(id), doors = (diveDoors(id).doors || []).slice(0, 3);
-  const row = (cls, label, ids, chip) => ids.length ? `<div class="lrow ${cls}"><small>${label}</small><div>${ids.slice(0, 4).map(chip).join('')}${ids.length > 4 ? `<span class="lmore">and ${ids.length - 4} more</span>` : ''}</div></div>` : '';
+  const typed = Object.keys(O.LINKS).filter(t => t !== 'req').flatMap(t => [
+    ...((G.out[id] && G.out[id][t]) || []).map(x => ({x, label: O.LINKS[t].label, why: whyOf(id, x, t)})),
+    ...((G.inc[id] && G.inc[id][t]) || []).map(x => ({x, label: O.LINKS[t].inverse, why: whyOf(x, id, t)}))]);
+  const groups = {}; typed.forEach(e => { const g = groups[e.label] = groups[e.label] || new Map(); if (!g.has(e.x)) g.set(e.x, e.why); });
+  const more = (n, k) => n > k ? `<span class="lmore">and ${n - k} more on the full page</span>` : '';
+  const idea = (x, why) => `<button class="lchip" data-dive="${x}" style="--c:${nodeColor(x)}"><i></i><span>${esc(nodeTitle(x))}${why ? `<small>${esc(why)}</small>` : ''}</span></button>`;
   const school = w => { const t = WL.byId[w], sj = WL.subjectById[t.s]; return `<button class="lchip" data-dive="${w}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span>${esc(t.t)}<small>${esc(sj.name)}</small></span></button>`; };
-  const idea = x => `<button class="lchip" data-dive="${x}" style="--c:${nodeColor(x)}"><i></i><span>${esc(nodeTitle(x))}</span></button>`;
-  el.innerHTML = `${row('up', 'It opens the way to', over, idea)}
-    <a class="lme" href="#idea/${id}" style="--c:${colorOf(id)}"><b>${esc(c.t)}</b><span>${esc(c.s)}</span></a>
-    ${row('down', 'It stands on', under, idea)}
-    ${G.ancestors(id).size > 2 ? `<a class="lroots" href="#roots/${id}">Down to the roots: all ${G.ancestors(id).size} ideas it rests on →</a>` : ''}
-    ${row('met', 'You have met it at school as', doors.map(d => d.w), school)}`;
+  const row = (cls, label, html, n, k) => n ? `<div class="lrow ${cls}"><small>${label}</small><div>${html}${more(n, k)}</div></div>` : '';
+  el.innerHTML = `<div class="lme" style="--c:${colorOf(id)}"><b>${esc(c.t)}</b><span>${esc(c.s)}</span>
+      <div class="lact"><a class="btn p" href="#idea/${id}">Read it <span class="ar">→</span></a>${G.ancestors(id).size > 2 ? `<a class="btn s" href="#roots/${id}">All ${G.ancestors(id).size} roots</a>` : ''}</div></div>
+    ${row('down', 'It stands on', under.slice(0, 5).map(x => idea(x, whyOf(id, x))).join(''), under.length, 5)}
+    ${row('up', 'It opens the way to', over.slice(0, 5).map(x => idea(x, whyOf(x, id))).join(''), over.length, 5)}
+    ${Object.entries(groups).map(([k, m]) => row('rel', esc(k), [...m].slice(0, 4).map(([x, w]) => idea(x, w)).join(''), m.size, 4)).join('')}
+    ${row('met', 'You met it at school as', doors.map(d => school(d.w)).join(''), doors.length, 3)}`;
+  el.scrollTop = 0;
   el.classList.remove('in'); void el.offsetWidth; el.classList.add('in');
 }
 function diveTrail(){

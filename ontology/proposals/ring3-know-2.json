@@ -1,0 +1,2064 @@
+{
+ "nodes": [
+  {
+   "id": "self-narrative",
+   "type": "idea",
+   "title": "The self as a story",
+   "aka": [
+    "narrative identity",
+    "life story",
+    "telling your own story"
+   ],
+   "kind": "idea",
+   "sentence": "Some thinkers say we are who we are through the story we tell about our lives.",
+   "turn": null,
+   "base": "know",
+   "question": "Are you the person who lived your life, or the person who tells it?",
+   "today": "Therapists, memoir writers and psychologists who study life stories all work with the idea that people make sense of themselves by the story they tell.",
+   "ahead": "Thinkers still disagree whether a life story is the self itself or only one useful way of describing it."
+  },
+  {
+   "id": "compatibilism",
+   "type": "idea",
+   "title": "Freedom without escaping causes",
+   "aka": [
+    "compatibilist free will",
+    "free will despite determinism",
+    "soft determinism"
+   ],
+   "kind": "idea",
+   "sentence": "Compatibilists say free will can exist even if every choice has a cause.",
+   "turn": null,
+   "base": "know",
+   "question": "Can a choice be free even if something caused it?",
+   "today": "Courts and everyday life treat people as responsible for what they choose, and compatibilists say this fits with a world where choices have causes.",
+   "ahead": "Philosophers still dispute whether this is a real kind of freedom or only a change in what the word means."
+  },
+  {
+   "id": "intention-action",
+   "type": "idea",
+   "title": "Intention and action",
+   "aka": [
+    "acting for a reason",
+    "what makes an action",
+    "voluntary action"
+   ],
+   "kind": "idea",
+   "sentence": "An action is something done for a reason, which separates it from a twitch or an accident.",
+   "turn": null,
+   "base": "know",
+   "question": "What is the difference between raising your arm and your arm rising?",
+   "today": "Law, moral blame and the design of AI agents that pursue goals all depend on telling intended acts from accidents.",
+   "ahead": "Philosophers still argue whether reasons are the causes of actions or something else."
+  },
+  {
+   "id": "weakness-of-will",
+   "type": "idea",
+   "title": "Weakness of will",
+   "aka": [
+    "akrasia",
+    "acting against your better judgement",
+    "giving in to temptation"
+   ],
+   "kind": "idea",
+   "sentence": "People sometimes do what they judge they should not, and philosophers ask how that is possible.",
+   "turn": null,
+   "base": "know",
+   "question": "Why do people do what they think is wrong for them?",
+   "today": "Dieting, saving and quitting a habit are everyday cases where people act against their own judgement, and designers build nudges and commitment devices for them.",
+   "ahead": "Philosophers and psychologists still disagree whether such people truly judged it best or only half believed it."
+  },
+  {
+   "id": "autonomy-persons",
+   "type": "idea",
+   "title": "Autonomy of persons",
+   "aka": [
+    "self-government",
+    "personal autonomy",
+    "acting on your own reasons"
+   ],
+   "kind": "idea",
+   "sentence": "To be autonomous is to govern yourself by reasons you can call your own.",
+   "turn": null,
+   "base": "know",
+   "question": "When is a choice really your own?",
+   "today": "Medical consent rules and debates about manipulative advertising or persuasive apps rest on the idea that a person should govern themselves.",
+   "ahead": "Researchers still ask how far a choice can be your own when habits, ads and algorithms shape what you want."
+  },
+  {
+   "id": "names-descriptions",
+   "type": "idea",
+   "title": "Names and descriptions",
+   "aka": [
+    "theories of naming",
+    "descriptivism",
+    "how names refer"
+   ],
+   "kind": "idea",
+   "sentence": "Philosophers ask whether a name is just a label or hides a description of the thing.",
+   "turn": null,
+   "base": "know",
+   "question": "Is a name only a label, or does it secretly carry a description?",
+   "today": "Search engines and knowledge graphs must decide which person or thing a name picks out, and the answer depends on how names refer.",
+   "ahead": "Philosophers still argue between description theories and views where a name links to its bearer through a chain of use."
+  },
+  {
+   "id": "speech-acts",
+   "type": "idea",
+   "title": "Saying as doing",
+   "aka": [
+    "speech act theory",
+    "performative utterances",
+    "doing things with words",
+    "promising and warning"
+   ],
+   "kind": "idea",
+   "sentence": "Saying something can be doing something, as in promising or warning.",
+   "turn": null,
+   "base": "know",
+   "question": "When you say I promise, are you describing something or doing it?",
+   "today": "Chatbots and voice assistants must tell a request from a statement, and contracts and wedding vows work only because saying makes something so.",
+   "ahead": "Researchers still work on how machines can recognise the act a speaker is performing and not only the words."
+  },
+  {
+   "id": "implicature",
+   "type": "idea",
+   "title": "What is meant beyond what is said",
+   "aka": [
+    "conversational implicature",
+    "reading between the lines",
+    "Grice's maxims"
+   ],
+   "kind": "idea",
+   "sentence": "Speakers often mean more than their words state, and listeners use shared rules to work it out.",
+   "turn": null,
+   "base": "know",
+   "question": "How do we understand more than the words say?",
+   "today": "If someone asks if you can pass the salt, you pass it, and chatbots must learn this kind of unstated meaning to sound natural.",
+   "ahead": "Language models handle many implied meanings but still fail on some, and researchers keep testing where."
+  },
+  {
+   "id": "vagueness",
+   "type": "idea",
+   "title": "Vagueness",
+   "aka": [
+    "the sorites paradox",
+    "heap paradox",
+    "fuzzy boundaries of words"
+   ],
+   "kind": "idea",
+   "sentence": "Words such as tall or heap have no sharp edge, which causes puzzles about where they stop applying.",
+   "turn": null,
+   "base": "know",
+   "question": "If one grain is not a heap, and adding one grain never makes a heap, how can heaps exist?",
+   "today": "Laws that use words like reasonable or adult must draw sharp lines through vague terms, and fuzzy logic in engineering copes with degrees.",
+   "ahead": "Philosophers still disagree whether vagueness is in the words, in the world, or only in our knowledge."
+  },
+  {
+   "id": "metaphor",
+   "type": "idea",
+   "title": "Metaphor",
+   "aka": [
+    "figurative thought",
+    "conceptual metaphor",
+    "seeing one thing as another"
+   ],
+   "kind": "idea",
+   "sentence": "A metaphor describes one thing in terms of another and shapes how we think about it.",
+   "turn": null,
+   "base": "know",
+   "question": "Why do we say time is money, and does it change how we think?",
+   "today": "Ads, science teaching and everyday talk use metaphors, and language models must handle them as well as literal speech.",
+   "ahead": "Researchers still argue how much metaphors shape thought and how much they only decorate it."
+  },
+  {
+   "id": "translation-indeterminacy",
+   "type": "idea",
+   "title": "Translation",
+   "aka": [
+    "indeterminacy of translation",
+    "radical translation",
+    "Quine on translation"
+   ],
+   "kind": "idea",
+   "sentence": "W. V. Quine argued that there may be many equally good ways to translate between languages.",
+   "turn": null,
+   "base": "know",
+   "question": "Could two translations both be perfect and yet disagree?",
+   "today": "Machine translation systems pick one rendering among many, and human translators know that some words and ideas have no exact match.",
+   "ahead": "Philosophers still dispute whether Quine was right that facts about meaning leave translation open."
+  },
+  {
+   "id": "private-language",
+   "type": "idea",
+   "title": "Language as shared",
+   "aka": [
+    "private language argument",
+    "Wittgenstein on rules",
+    "meaning needs a community"
+   ],
+   "kind": "idea",
+   "sentence": "Wittgenstein argued that meaning needs shared rules that others can check.",
+   "turn": null,
+   "base": "know",
+   "question": "Could a person invent a language only they could ever understand?",
+   "today": "Shared standards such as dictionaries, protocols and grammar rules reflect the idea that meaning needs checks outside one mind.",
+   "ahead": "Scholars still disagree about what Wittgenstein's argument proves and how far it applies to machines."
+  },
+  {
+   "id": "right-wrong",
+   "type": "idea",
+   "title": "What ethics asks",
+   "aka": [
+    "moral philosophy",
+    "the study of right and wrong",
+    "how should we live"
+   ],
+   "kind": "idea",
+   "sentence": "Ethics asks what makes an act right or wrong and how we should live.",
+   "turn": null,
+   "base": "know",
+   "question": "What makes an act right or wrong, and who gets to say?",
+   "today": "Hospitals, schools, companies and AI teams all write codes of ethics to guide choices that rules alone cannot settle.",
+   "ahead": "Ethics has no agreed answer on its basic questions, so theories keep being tested against new cases."
+  },
+  {
+   "id": "moral-intuitions",
+   "type": "idea",
+   "title": "Moral intuitions",
+   "aka": [
+    "gut feelings about right and wrong",
+    "moral sense",
+    "intuition in ethics"
+   ],
+   "kind": "idea",
+   "sentence": "We often feel strongly that an act is wrong before we have a reason, and we ask how far to trust that feeling.",
+   "turn": null,
+   "base": "know",
+   "question": "Should you trust a strong feeling that something is wrong when you cannot say why?",
+   "today": "Philosophers test theories against strong cases, and psychologists find that quick feelings often come before stated reasons.",
+   "ahead": "Thinkers still disagree whether intuitions track real moral facts or only reflect upbringing and evolution."
+  },
+  {
+   "id": "moral-relativism",
+   "type": "idea",
+   "title": "Moral relativism",
+   "aka": [
+    "cultural relativism in ethics",
+    "right is relative",
+    "ethical relativism"
+   ],
+   "kind": "idea",
+   "sentence": "Relativists say that what is right depends on a culture or a person, while critics say this makes criticism of any practice impossible.",
+   "turn": null,
+   "base": "know",
+   "question": "Is right and wrong just a matter of where you were brought up?",
+   "today": "Debates about universal human rights and respect for other customs often turn on whether any standard applies to every culture.",
+   "ahead": "Relativists and their critics still dispute whether relativism supports tolerance or leaves no way to criticise cruel practices."
+  },
+  {
+   "id": "moral-realism",
+   "type": "idea",
+   "title": "Moral realism",
+   "aka": [
+    "moral facts",
+    "objective morality",
+    "ethical realism"
+   ],
+   "kind": "idea",
+   "sentence": "Realists say there are moral facts that hold whatever anyone thinks.",
+   "turn": null,
+   "base": "know",
+   "question": "Could it be a fact that cruelty is wrong, whatever anyone thinks?",
+   "today": "Arguments about whether moral progress is real or only change often assume a view on whether there are moral facts.",
+   "ahead": "Philosophers remain split between realists, anti-realists and views in between, with no settled answer."
+  },
+  {
+   "id": "moral-motivation",
+   "type": "idea",
+   "title": "Why be moral",
+   "aka": [
+    "why be good",
+    "reasons to be moral",
+    "the question of the ring of Gyges"
+   ],
+   "kind": "idea",
+   "sentence": "This asks what reason a person has to do what is right when it costs them.",
+   "turn": null,
+   "base": "know",
+   "question": "If doing right costs you and nobody would know, why do it anyway?",
+   "today": "Companies and laws use rewards, penalties and reputation to give people reasons to act well, because goodwill alone does not always hold.",
+   "ahead": "Philosophers still argue whether morality gives reasons by itself or only through what people care about."
+  },
+  {
+   "id": "egoism",
+   "type": "idea",
+   "title": "Self-interest and ethics",
+   "aka": [
+    "ethical egoism",
+    "psychological egoism",
+    "enlightened self-interest"
+   ],
+   "kind": "idea",
+   "sentence": "Egoists say we ought to look after our own interests, and others reply that ethics needs concern for others.",
+   "turn": null,
+   "base": "know",
+   "question": "Is looking after yourself the whole of morality, or only part of life?",
+   "today": "Market arguments often assume people follow their own interest, and critics ask what that leaves out in public life.",
+   "ahead": "Thinkers continue to disagree whether helping others is ever fully unselfish and whether it needs to be."
+  },
+  {
+   "id": "ethics-religion",
+   "type": "idea",
+   "title": "Ethics and religion",
+   "aka": [
+    "divine command theory",
+    "religious ethics",
+    "does morality need God"
+   ],
+   "kind": "idea",
+   "sentence": "Some people ground right and wrong in religion, and others ground it in reason or human nature.",
+   "turn": null,
+   "base": "know",
+   "question": "Is something good because it is commanded, or commanded because it is good?",
+   "today": "Many people draw their moral outlook from religion, and public debates on medicine, war and law involve both religious and secular reasoning.",
+   "ahead": "Believers and non-believers hold many different views, and the question of what grounds morality stays open."
+  },
+  {
+   "id": "evolution-morality",
+   "type": "idea",
+   "title": "Where morality comes from",
+   "aka": [
+    "evolutionary ethics",
+    "origins of morality",
+    "evolution of conscience"
+   ],
+   "kind": "idea",
+   "sentence": "Scientists and philosophers ask how caring and fairness arose in humans and what that tells us about their authority.",
+   "turn": null,
+   "base": "know",
+   "question": "If caring and fairness evolved, does that make them less true?",
+   "today": "Studies of animals, children and cultures look for the roots of fairness and help, and some use them to test moral claims.",
+   "ahead": "Scientists and philosophers still dispute whether showing the origin of a moral feeling says anything about whether it is right."
+  },
+  {
+   "id": "hedonic-preference",
+   "type": "idea",
+   "title": "Pleasure or preference",
+   "aka": [
+    "hedonism versus preference",
+    "what makes a life go well",
+    "theories of wellbeing"
+   ],
+   "kind": "idea",
+   "sentence": "Utilitarians disagree about whether the good is pleasure, satisfied wishes, or something wider.",
+   "turn": null,
+   "base": "know",
+   "question": "What is it that makes a life good for the person living it?",
+   "today": "Health economists, policy makers and AI designers must choose whether to count feelings, chosen wishes or something wider.",
+   "ahead": "Researchers continue to disagree on whether wellbeing can be measured by one scale at all."
+  },
+  {
+   "id": "act-rule",
+   "type": "idea",
+   "title": "Act and rule views",
+   "aka": [
+    "act utilitarianism",
+    "rule utilitarianism",
+    "judging rules or acts"
+   ],
+   "kind": "idea",
+   "sentence": "Act views judge each act by its result, while rule views judge the rule that would do most good.",
+   "turn": null,
+   "base": "know",
+   "question": "Should you do the best act each time, or follow the best rules?",
+   "today": "Safety rules, professional codes and AI guidelines are rules chosen because following them tends to do more good than case-by-case choice.",
+   "ahead": "Philosophers still dispute whether rules can be defended without sliding back into act-by-act reasoning."
+  },
+  {
+   "id": "kantian-ethics",
+   "type": "idea",
+   "title": "Kant and respect for persons",
+   "aka": [
+    "categorical imperative",
+    "Kantian ethics",
+    "never treat people as mere means"
+   ],
+   "kind": "idea",
+   "sentence": "Immanuel Kant held that we must act on rules everyone could follow and never treat people only as tools.",
+   "turn": null,
+   "base": "know",
+   "question": "Could everyone follow the rule you are acting on?",
+   "today": "Ideas such as informed consent and human dignity echo Kant's demand that people never be used only as tools.",
+   "ahead": "Scholars still debate how his rules apply when duties clash or when new technology changes what using a person means."
+  },
+  {
+   "id": "duty-conflicts",
+   "type": "idea",
+   "title": "When duties conflict",
+   "aka": [
+    "conflict of duties",
+    "clashing obligations",
+    "duty against duty"
+   ],
+   "kind": "idea",
+   "sentence": "When two duties clash, we need ways to decide which wins.",
+   "turn": null,
+   "base": "know",
+   "question": "What do you do when keeping one promise means breaking another?",
+   "today": "Doctors, lawyers and journalists meet such clashes in their work, and professions write guidance for which duty usually wins.",
+   "ahead": "Ethicists still disagree whether there is always a right answer or whether some conflicts leave a moral cost whatever is chosen."
+  },
+  {
+   "id": "care-ethics",
+   "type": "idea",
+   "title": "Ethics of care",
+   "aka": [
+    "care ethics",
+    "relational ethics",
+    "ethics of responsibility to dependants"
+   ],
+   "kind": "idea",
+   "sentence": "Care ethics stresses relationships and responsibility for those who depend on us.",
+   "turn": null,
+   "base": "know",
+   "question": "Is morality about neutral rules, or about the people who depend on us?",
+   "today": "Nursing, teaching and the design of care services draw on the idea that relationships and need matter morally.",
+   "ahead": "Critics and supporters still debate whether care is a full ethical theory or an addition to other views."
+  },
+  {
+   "id": "contractualism",
+   "type": "idea",
+   "title": "Contractualism",
+   "aka": [
+    "Scanlon's contractualism",
+    "what we owe to each other",
+    "reasonable rejection"
+   ],
+   "kind": "idea",
+   "sentence": "Contractualists say an act is wrong if it breaks rules that no one could reasonably reject.",
+   "turn": null,
+   "base": "know",
+   "question": "Is an act wrong when no one could fairly agree to the rule that allows it?",
+   "today": "Product safety rules and workplace standards are often defended by asking what affected people could reasonably accept.",
+   "ahead": "Philosophers still argue how to count people who cannot take part, such as animals and future generations."
+  },
+  {
+   "id": "double-effect",
+   "type": "idea",
+   "title": "Intended harm and foreseen harm",
+   "aka": [
+    "doctrine of double effect",
+    "side effects versus aims",
+    "intending and foreseeing"
+   ],
+   "kind": "idea",
+   "sentence": "Some hold that harm caused as a side effect is easier to excuse than harm that is aimed at.",
+   "turn": null,
+   "base": "know",
+   "question": "Is it different to cause harm on purpose than to cause it as a known side effect?",
+   "today": "Medical care that eases pain but may shorten life, and rules about harm in war, use the line between aim and side effect.",
+   "ahead": "Critics ask whether the line is real, since a person can often choose how to describe what they intend."
+  },
+  {
+   "id": "supererogation",
+   "type": "idea",
+   "title": "Beyond the call of duty",
+   "aka": [
+    "supererogatory acts",
+    "going above and beyond",
+    "heroism and saintliness"
+   ],
+   "kind": "idea",
+   "sentence": "Some good acts are admirable but not required, and philosophers ask where the line lies.",
+   "turn": null,
+   "base": "know",
+   "question": "Can an act be very good without being required?",
+   "today": "Charity, volunteering and acts of courage are praised but not demanded, and debates about giving to the poor turn on where duty ends.",
+   "ahead": "Some theories, such as strict utilitarianism, have trouble with the idea, and philosophers still argue about how to fit it in."
+  },
+  {
+   "id": "equal-opportunity",
+   "type": "idea",
+   "title": "Fair chances",
+   "aka": [
+    "equal chances in life",
+    "level playing field",
+    "meritocracy and fairness"
+   ],
+   "kind": "idea",
+   "sentence": "This asks whether people should have an equal chance to succeed whatever their background.",
+   "turn": null,
+   "base": "know",
+   "question": "Should where you start in life change how far you can go?",
+   "today": "Schools, hiring rules and scholarships are often judged by whether they give people with different backgrounds a fair chance.",
+   "ahead": "People disagree how much to correct for family and luck, and what counts as an equal chance."
+  },
+  {
+   "id": "desert-merit",
+   "type": "idea",
+   "title": "Desert and merit",
+   "aka": [
+    "what people deserve",
+    "reward for effort",
+    "moral luck in talents"
+   ],
+   "kind": "idea",
+   "sentence": "Some say rewards should follow effort or merit, and others doubt how far anyone deserves their talents.",
+   "turn": null,
+   "base": "know",
+   "question": "Do people deserve their rewards, if even talent and effort come partly from luck?",
+   "today": "Pay, grades and prizes are often defended as deserved, and critics point out how much of success depends on luck and background.",
+   "ahead": "Philosophers still disagree whether anyone can truly deserve anything, and what should guide rewards if not desert."
+  },
+  {
+   "id": "libertarian-justice",
+   "type": "idea",
+   "title": "Justice as fair exchange",
+   "aka": [
+    "entitlement theory",
+    "Nozick on justice",
+    "justice in holdings"
+   ],
+   "kind": "idea",
+   "sentence": "Libertarians say a distribution is just if it came about through free and fair transfers.",
+   "turn": null,
+   "base": "know",
+   "question": "Is a distribution fair just because it came about through free choices?",
+   "today": "Arguments about taxes, inheritance and property often depend on whether fairness lies in how wealth was acquired or in how it is spread.",
+   "ahead": "Supporters and critics still disagree whether free transfers can stay fair when starting points were unequal."
+  },
+  {
+   "id": "procedural-justice",
+   "type": "idea",
+   "title": "Fair procedures",
+   "aka": [
+    "procedural fairness",
+    "due process",
+    "natural justice"
+   ],
+   "kind": "idea",
+   "sentence": "A decision is fairer when made by a process that is open, consistent and lets people be heard.",
+   "turn": null,
+   "base": "know",
+   "question": "Can a decision be fair even if you dislike the result?",
+   "today": "Courts, workplaces and appeals systems use rules like the right to be heard, and automated decisions are now asked to follow them.",
+   "ahead": "Debate continues on how much process is enough and how to give it when an algorithm makes the decision."
+  },
+  {
+   "id": "punishment",
+   "type": "idea",
+   "title": "Punishment",
+   "aka": [
+    "theories of punishment",
+    "retribution and deterrence",
+    "why we punish"
+   ],
+   "kind": "idea",
+   "sentence": "Thinkers disagree whether punishment is for deterrence, for repayment, or for repairing harm.",
+   "turn": null,
+   "base": "know",
+   "question": "What is punishment for: making people pay, putting off others, or mending harm?",
+   "today": "Prisons, fines and restorative justice schemes each reflect a different answer about what punishment is for.",
+   "ahead": "Societies and scholars still disagree about how much weight each aim should get, and the evidence on deterrence is debated."
+  },
+  {
+   "id": "social-contract",
+   "type": "idea",
+   "title": "The social contract",
+   "aka": [
+    "social contract theory",
+    "Hobbes, Locke and Rousseau",
+    "consent of the governed"
+   ],
+   "kind": "idea",
+   "sentence": "Some thinkers explain the state by an agreement among people to live under shared rules.",
+   "turn": null,
+   "base": "know",
+   "question": "Did we ever agree to be ruled, and does it matter if we did not?",
+   "today": "Constitutions and the idea that government rests on the consent of the people draw on social contract thinking.",
+   "ahead": "Critics ask whether a contract no one signed can bind anyone, and whose voices the original story left out."
+  },
+  {
+   "id": "legitimacy",
+   "type": "idea",
+   "title": "Legitimate authority",
+   "aka": [
+    "political legitimacy",
+    "right to rule",
+    "when must we obey"
+   ],
+   "kind": "idea",
+   "sentence": "This asks when a government or an institution has the right to command us.",
+   "turn": null,
+   "base": "know",
+   "question": "What gives anyone the right to tell others what to do?",
+   "today": "Elections, courts and regulators gain their power from being seen as legitimate, and online platforms now face the same question.",
+   "ahead": "Thinkers still argue whether consent, fair process or good results is what makes authority legitimate."
+  },
+  {
+   "id": "civil-disobedience",
+   "type": "idea",
+   "title": "Civil disobedience",
+   "aka": [
+    "peaceful law-breaking",
+    "conscientious protest",
+    "breaking an unjust law"
+   ],
+   "kind": "idea",
+   "sentence": "Breaking a law openly and peacefully to protest an injustice raises questions about duty to the law.",
+   "turn": null,
+   "base": "know",
+   "question": "When is it right to break a law on purpose?",
+   "today": "Protest movements and strike actions raise the question of whether open, peaceful law-breaking can be justified.",
+   "ahead": "People differ on when disobedience is justified, and on whether it should accept punishment."
+  },
+  {
+   "id": "global-justice",
+   "type": "idea",
+   "title": "Justice across borders",
+   "aka": [
+    "global poverty ethics",
+    "duties to distant strangers",
+    "international justice"
+   ],
+   "kind": "idea",
+   "sentence": "This asks what rich and poor countries and people owe each other.",
+   "turn": null,
+   "base": "know",
+   "question": "Do we owe as much to strangers far away as to our neighbours?",
+   "today": "Aid budgets, climate deals and fair trade rules all rest on views about what people and countries owe each other.",
+   "ahead": "Thinkers disagree whether duties are the same inside and across borders, and how much the rich owe."
+  },
+  {
+   "id": "intergenerational-justice",
+   "type": "idea",
+   "title": "Justice between generations",
+   "aka": [
+    "duties to the future",
+    "sustainability ethics",
+    "fairness to descendants"
+   ],
+   "kind": "idea",
+   "sentence": "We ask what we owe people who will live after us.",
+   "turn": null,
+   "base": "know",
+   "question": "What do we owe people who will live after us?",
+   "today": "Climate policy, pensions and national debt all involve trading what we have now against what later people will have.",
+   "ahead": "Economists and philosophers still disagree how to weigh the future, and whether to discount it."
+  },
+  {
+   "id": "negative-positive-rights",
+   "type": "idea",
+   "title": "Freedom from and claims to",
+   "aka": [
+    "negative and positive rights",
+    "liberty rights and welfare rights",
+    "rights to non-interference"
+   ],
+   "kind": "idea",
+   "sentence": "Negative rights stop others interfering, while positive rights give a claim to help.",
+   "turn": null,
+   "base": "know",
+   "question": "Is a right a shield against others, or a claim on them for help?",
+   "today": "The right not to be searched is a negative right, and a right to education or healthcare is a positive one that needs someone to provide it.",
+   "ahead": "Thinkers still dispute whether positive rights are real rights and who must pay for them."
+  },
+  {
+   "id": "consent",
+   "type": "idea",
+   "title": "Consent",
+   "aka": [
+    "informed consent",
+    "agreeing freely",
+    "permission and choice"
+   ],
+   "kind": "idea",
+   "sentence": "Consent changes what it is right to do to someone, and it must be informed and free to count.",
+   "turn": null,
+   "base": "know",
+   "question": "How can saying yes change something wrong into something fine?",
+   "today": "Medical care, research, data sharing and personal contact all rely on consent, and long privacy notices strain how real it is.",
+   "ahead": "Debate continues on what counts as free and informed, especially with complex technology and unequal power."
+  },
+  {
+   "id": "privacy-right",
+   "type": "idea",
+   "title": "Privacy as a right",
+   "aka": [
+    "right to privacy",
+    "control over personal information",
+    "why privacy matters"
+   ],
+   "kind": "idea",
+   "sentence": "This asks why a private sphere matters and how much control people should have over information about themselves.",
+   "turn": null,
+   "base": "know",
+   "question": "Why does it matter who knows things about you, if you have nothing to hide?",
+   "today": "Data protection laws, encryption and debates about cameras and phone data all rest on a claim that people should control information about themselves.",
+   "ahead": "People disagree whether privacy is valued in itself or only for what it protects, and how to balance it with safety."
+  },
+  {
+   "id": "free-speech",
+   "type": "idea",
+   "title": "Freedom of speech",
+   "aka": [
+    "free expression",
+    "limits on speech",
+    "marketplace of ideas"
+   ],
+   "kind": "idea",
+   "sentence": "Defenders say open speech helps truth and freedom, and limits are debated where speech causes harm.",
+   "turn": null,
+   "base": "know",
+   "question": "Should anyone be allowed to say anything, even if it hurts?",
+   "today": "Laws on hate speech, defamation and protest, and rules on social media platforms, all draw lines on what may be said.",
+   "ahead": "Societies differ on where to draw those lines, and online platforms have made the question harder."
+  },
+  {
+   "id": "harm-principle",
+   "type": "idea",
+   "title": "The harm principle",
+   "aka": [
+    "Mill's harm principle",
+    "On Liberty",
+    "liberty and harm to others"
+   ],
+   "kind": "idea",
+   "sentence": "John Stuart Mill argued that power over a person is justified only to prevent harm to others.",
+   "turn": null,
+   "base": "know",
+   "question": "When may anyone stop you from doing what you like?",
+   "today": "Laws on drugs, speech and safety are argued by asking whether they prevent harm to others or only limit a person's own choices.",
+   "ahead": "Critics ask what counts as harm, and whether offence, harm to oneself or harm to society should count."
+  },
+  {
+   "id": "paternalism",
+   "type": "idea",
+   "title": "Paternalism",
+   "aka": [
+    "acting for someone's own good",
+    "nudging versus forcing",
+    "soft paternalism"
+   ],
+   "kind": "idea",
+   "sentence": "Paternalism is overriding someone's choice for their own good, and it is debated when this is fair.",
+   "turn": null,
+   "base": "know",
+   "question": "When is it fair to override someone for their own good?",
+   "today": "Seat belt laws, health warnings and default settings in apps all steer people towards what designers think is good for them.",
+   "ahead": "People disagree whether gentle nudges respect or weaken choice, and who should decide what is good for others."
+  },
+  {
+   "id": "human-dignity",
+   "type": "idea",
+   "title": "Human dignity",
+   "aka": [
+    "inherent worth of persons",
+    "dignity and rights",
+    "respect for persons"
+   ],
+   "kind": "idea",
+   "sentence": "Many thinkers hold that every person has a worth that must be respected and cannot be traded away.",
+   "turn": null,
+   "base": "know",
+   "question": "What does it mean to say a person has worth that cannot be traded away?",
+   "today": "Human rights documents and bans on torture and slavery begin from the claim that every person has dignity.",
+   "ahead": "Scholars still dispute what grounds dignity and whether it is a useful guide or a vague idea."
+  },
+  {
+   "id": "animal-ethics",
+   "type": "idea",
+   "title": "Animals and ethics",
+   "aka": [
+    "animal rights",
+    "animal welfare",
+    "how we should treat animals"
+   ],
+   "kind": "idea",
+   "sentence": "This asks what we owe animals and whether their suffering counts as much as ours.",
+   "turn": null,
+   "base": "know",
+   "question": "Does a pig's suffering count as much as a person's?",
+   "today": "Rules on farming, research and pets, and debates about eating meat, depend on what we owe animals.",
+   "ahead": "Views range widely from animal rights to welfare rules to the belief that humans have special standing, and the matter is still argued."
+  },
+  {
+   "id": "environment-value",
+   "type": "idea",
+   "title": "Valuing nature",
+   "aka": [
+    "environmental ethics",
+    "intrinsic value of nature",
+    "nature for its own sake"
+   ],
+   "kind": "idea",
+   "sentence": "Some say nature has value only for people, and others say it matters in itself.",
+   "turn": null,
+   "base": "know",
+   "question": "Is a forest worth protecting only because people need it?",
+   "today": "Protected areas, climate policy and legal rights for rivers reflect different views on why nature matters.",
+   "ahead": "Philosophers continue to dispute whether non-living things and ecosystems can have value in themselves."
+  },
+  {
+   "id": "future-people",
+   "type": "idea",
+   "title": "Future people",
+   "aka": [
+    "duties to future generations",
+    "non-identity problem",
+    "population ethics"
+   ],
+   "kind": "idea",
+   "sentence": "We ask whether people who do not yet exist have claims on us.",
+   "turn": null,
+   "base": "know",
+   "question": "Can people who do not yet exist be harmed by what we do?",
+   "today": "Climate action, nuclear waste storage and long-term risk planning all affect people who are not yet born.",
+   "ahead": "Philosophers still disagree how to count people whose existence depends on our choices, and how many future lives matter."
+  },
+  {
+   "id": "responsibility-causes",
+   "type": "idea",
+   "title": "Responsibility and knowledge",
+   "aka": [
+    "negligence",
+    "what you knew or should have known",
+    "culpable ignorance"
+   ],
+   "kind": "idea",
+   "sentence": "People are usually held responsible for what they knew or should have known.",
+   "turn": null,
+   "base": "know",
+   "question": "Are you to blame for harm you did not know you were causing?",
+   "today": "Law and professional codes hold people to what a careful person would have known, which matters for those who build and use AI tools.",
+   "ahead": "Thinkers disagree how far people are to blame for ignorance they could have avoided."
+  },
+  {
+   "id": "collective-responsibility",
+   "type": "idea",
+   "title": "Shared responsibility",
+   "aka": [
+    "group responsibility",
+    "the problem of many hands",
+    "corporate responsibility"
+   ],
+   "kind": "idea",
+   "sentence": "When a group acts, it is hard to say who is to blame.",
+   "turn": null,
+   "base": "know",
+   "question": "When a whole group does harm and no one person did it all, who is to blame?",
+   "today": "Financial crashes, pollution and failures in large software systems are often caused by many small decisions across an organisation.",
+   "ahead": "Debate continues on whether groups can be responsible as groups or only through their members."
+  },
+  {
+   "id": "honesty-deception",
+   "type": "idea",
+   "title": "Honesty and deception",
+   "aka": [
+    "lying and misleading",
+    "white lies",
+    "truthfulness"
+   ],
+   "kind": "idea",
+   "sentence": "Lying and misleading are widely seen as wrong, and thinkers argue about when they might be excused.",
+   "turn": null,
+   "base": "know",
+   "question": "Is it worse to lie than to mislead with only true words?",
+   "today": "Rules against fraud, false advertising and deepfakes depend on seeing deception as a wrong, and designers ask whether AI should always tell the truth.",
+   "ahead": "Thinkers disagree whether lies can be right, such as to protect someone, and whether lying differs from misleading."
+  },
+  {
+   "id": "trust-ethics",
+   "type": "idea",
+   "title": "Trust",
+   "aka": [
+    "trust and trustworthiness",
+    "relying on others",
+    "betrayal"
+   ],
+   "kind": "idea",
+   "sentence": "Trust lets us rely on others, and breaking it harms more than the single act.",
+   "turn": null,
+   "base": "know",
+   "question": "What do we risk when we rely on someone else, and what do we owe them back?",
+   "today": "Banking, medicine and the use of AI tools all work only if people can rely on others to act well when not watched.",
+   "ahead": "Scholars still dispute how trust differs from mere reliance, and what makes something worthy of trust."
+  },
+  {
+   "id": "risk-ethics",
+   "type": "idea",
+   "title": "Ethics of risk",
+   "aka": [
+    "imposing risk",
+    "acceptable risk",
+    "consent to risk"
+   ],
+   "kind": "idea",
+   "sentence": "We ask how much risk may be imposed on others and who should decide.",
+   "turn": null,
+   "base": "know",
+   "question": "How much danger may we put other people in, and who decides?",
+   "today": "Safety standards for cars, drugs and new technology are decisions about risk placed on others who may not agree.",
+   "ahead": "Philosophers still disagree how to weigh small chances of great harm and how to count those who did not consent."
+  },
+  {
+   "id": "dual-use",
+   "type": "idea",
+   "title": "Dual use and misuse",
+   "aka": [
+    "dual-use research",
+    "double-edged technology",
+    "misuse of knowledge"
+   ],
+   "kind": "idea",
+   "sentence": "Knowledge and tools made for good can be turned to harm.",
+   "turn": null,
+   "base": "know",
+   "question": "What should we do about knowledge that can heal and harm?",
+   "today": "Research on pathogens, encryption and AI models raises the question of whether to publish, limit or control tools that could be misused.",
+   "ahead": "Experts still debate how much to restrict, since limits slow good uses while openness helps misuse."
+  },
+  {
+   "id": "whistleblowing",
+   "type": "idea",
+   "title": "Whistleblowing",
+   "aka": [
+    "blowing the whistle",
+    "reporting wrongdoing",
+    "insider disclosure"
+   ],
+   "kind": "idea",
+   "sentence": "Revealing wrongdoing from the inside can be a duty and a risk.",
+   "turn": null,
+   "base": "know",
+   "question": "Do you owe loyalty to your employer or to the public when you see harm?",
+   "today": "Laws in many places protect staff who report fraud or danger, and AI lab staff have raised safety concerns publicly.",
+   "ahead": "People disagree on when going public is justified and how to protect those who speak up."
+  },
+  {
+   "id": "bioethics",
+   "type": "idea",
+   "title": "Bioethics",
+   "aka": [
+    "medical ethics",
+    "ethics of health care",
+    "research ethics"
+   ],
+   "kind": "idea",
+   "sentence": "Bioethics covers consent, life and death, and fair care in medicine and research.",
+   "turn": null,
+   "base": "know",
+   "question": "Who decides about life, death and treatment, and how are limited resources shared?",
+   "today": "Consent forms, ethics boards and debates over gene editing and end of life care all come from bioethics.",
+   "ahead": "New technologies such as gene editing and AI in medicine keep raising questions that existing rules did not foresee."
+  },
+  {
+   "id": "tech-ethics",
+   "type": "idea",
+   "title": "Ethics of technology",
+   "aka": [
+    "technology ethics",
+    "ethics of innovation",
+    "who benefits from technology"
+   ],
+   "kind": "idea",
+   "sentence": "This asks who gains and who is harmed when new technology is built and used.",
+   "turn": null,
+   "base": "know",
+   "question": "Who gains and who is harmed when we build something new?",
+   "today": "Companies and universities have ethics reviews and codes for areas such as AI, data and automation.",
+   "ahead": "The pace of new technology keeps outrunning rules, and people disagree on who should set them."
+  }
+ ],
+ "edges": [
+  {
+   "from": "self-narrative",
+   "type": "needs",
+   "to": "personal-identity",
+   "why": "The story view is one answer to what keeps a person the same person over time.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "self-narrative",
+   "type": "needs",
+   "to": "reconstructive-memory",
+   "why": "Life stories are built from memory, and memory is rebuilt each time, so the story can shift.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "compatibilism",
+   "type": "needs",
+   "to": "free-will",
+   "why": "Compatibilism is one major answer to the free will question, so it rests on knowing what the question is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "compatibilism",
+   "type": "needs",
+   "to": "determinism-chance",
+   "why": "The view only matters if every event might have a cause, which is the claim of determinism.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intention-action",
+   "type": "needs",
+   "to": "intentionality",
+   "why": "An intention is a state that is about something and aims at it, which is the idea of aboutness.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intention-action",
+   "type": "needs",
+   "to": "mental-causation",
+   "why": "Saying a reason makes an action happen needs some account of how mental states cause things.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "weakness-of-will",
+   "type": "needs",
+   "to": "intention-action",
+   "why": "The puzzle asks how someone can act on a want that goes against what they judge best.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "weakness-of-will",
+   "type": "needs",
+   "to": "habit-goal-control",
+   "why": "Psychology offers a partial answer in the clash between automatic habits and deliberate goals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "autonomy-persons",
+   "type": "needs",
+   "to": "intention-action",
+   "why": "Self-government means acting on reasons, so it builds on what makes something an action for a reason.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "autonomy-persons",
+   "type": "needs",
+   "to": "free-will",
+   "why": "Autonomy is a kind of freedom, and the free will debate asks what freedom requires.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "alignment",
+   "type": "confused-with",
+   "to": "autonomy-persons",
+   "why": "Autonomy asks whether a person governs themselves, while alignment asks whether an AI follows human goals, and the two get mixed up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "names-descriptions",
+   "type": "needs",
+   "to": "sense-and-reference",
+   "why": "Frege's split between what a name means and what it picks out is where the dispute starts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "names-descriptions",
+   "type": "needs",
+   "to": "semantics",
+   "why": "The question is about how words relate to things, which is a core question of semantics.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech-acts",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "Speech acts are one part of how language works in use, which is the study of pragmatics.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech-acts",
+   "type": "needs",
+   "to": "meaning-as-use",
+   "why": "The view that saying is doing grows from the idea that meaning lies in how words are used.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-persuasive",
+   "type": "works-like",
+   "to": "speech-acts",
+   "why": "Persuasive writing works through speech acts such as urging, warning and promising, where words aim to do something.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "implicature",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "Implicature is the main example of meaning that comes from context and shared expectations.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "implicature",
+   "type": "needs",
+   "to": "semantics",
+   "why": "It is defined by contrast with what the words literally mean, which is semantics.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "implicature",
+   "why": "Language models are tested on implied meaning because they learn it only from patterns in text.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-inference",
+   "type": "works-like",
+   "to": "implicature",
+   "why": "Inferring what a writer implies from what they state is the same skill as working out implicature in speech.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vagueness",
+   "type": "needs",
+   "to": "ambiguity",
+   "why": "Vagueness is a different problem from ambiguity, and seeing the difference needs ambiguity first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vagueness",
+   "type": "needs",
+   "to": "paradoxes",
+   "why": "The heap puzzle is a classic paradox built from small steps that each look sound.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metaphor",
+   "type": "needs",
+   "to": "semantics",
+   "why": "A metaphor says something that is not literally true, so it is set against literal meaning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metaphor",
+   "type": "needs",
+   "to": "concepts-categories",
+   "why": "Many metaphors work by carrying the structure of one concept over to another.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-figurative",
+   "type": "same-idea",
+   "to": "metaphor",
+   "why": "The school topic Figurative language teaches metaphor and its related figures.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "translation-indeterminacy",
+   "type": "needs",
+   "to": "meaning-as-use",
+   "why": "Quine argued that if meaning is use, the behaviour that fixes meaning may fit more than one translation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "translation-indeterminacy",
+   "type": "needs",
+   "to": "sense-and-reference",
+   "why": "His example of a word for rabbit shows that pointing at a thing does not fix what is referred to.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "en-translation",
+   "type": "works-like",
+   "to": "translation-indeterminacy",
+   "why": "Learning another language shows in practice that words rarely match one to one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "private-language",
+   "type": "needs",
+   "to": "meaning-as-use",
+   "why": "The argument continues Wittgenstein's view that meaning lies in shared practice.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "private-language",
+   "type": "needs",
+   "to": "symbol-grounding",
+   "why": "It bears on how symbols can mean something without outside checks.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "right-wrong",
+   "type": "needs",
+   "to": "is-ought",
+   "why": "Ethics deals with what we ought to do, and care is needed in moving from facts to oughts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tk-ethics",
+   "type": "same-idea",
+   "to": "right-wrong",
+   "why": "The school topic Right and wrong teaches the basic questions of ethics.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-intuitions",
+   "type": "needs",
+   "to": "moral-judgement",
+   "why": "The psychology of how people judge right and wrong shows where intuitions come from.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-intuitions",
+   "type": "needs",
+   "to": "reflective-equilibrium",
+   "why": "The method of balancing principles against intuitions treats them as evidence to weigh.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-relativism",
+   "type": "needs",
+   "to": "right-wrong",
+   "why": "The view is an answer to what makes things right or wrong.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-relativism",
+   "type": "needs",
+   "to": "is-ought",
+   "why": "Relativists and their critics both argue about whether facts about cultures settle what is right.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-realism",
+   "type": "needs",
+   "to": "right-wrong",
+   "why": "Realism is a claim about the status of right and wrong.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-realism",
+   "type": "needs",
+   "to": "is-ought",
+   "why": "Realists must explain how moral facts relate to ordinary facts about the world.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-motivation",
+   "type": "needs",
+   "to": "right-wrong",
+   "why": "The question asks what reason there is to follow the answers ethics gives.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-motivation",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Part of the answer is that rewards and penalties can make doing right easier.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "egoism",
+   "type": "needs",
+   "to": "right-wrong",
+   "why": "Egoism is one answer to what we ought to do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "egoism",
+   "type": "needs",
+   "to": "prisoners-dilemma",
+   "why": "The dilemma shows how self-interested choices can leave everyone worse off.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ethics-religion",
+   "type": "needs",
+   "to": "right-wrong",
+   "why": "The topic asks what the source of right and wrong is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ethics-religion",
+   "type": "needs",
+   "to": "moral-realism",
+   "why": "One part of the debate is whether moral facts exist apart from any command.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "evolution-morality",
+   "type": "needs",
+   "to": "cooperation-evolution",
+   "why": "Cooperation and caring can be explained as traits that helped groups survive.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "evolution-morality",
+   "type": "needs",
+   "to": "moral-judgement",
+   "why": "Psychology of moral judgement studies the feelings that evolution may have shaped.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hedonic-preference",
+   "type": "needs",
+   "to": "utilitarianism",
+   "why": "The dispute is inside utilitarianism, over what the good is that should be added up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "utility",
+   "type": "uses",
+   "to": "hedonic-preference",
+   "why": "Utility in AI stands for what an agent prefers, which borrows the preference side of this debate.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "act-rule",
+   "type": "needs",
+   "to": "utilitarianism",
+   "why": "Both versions start from the aim of doing the most good.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "act-rule",
+   "type": "needs",
+   "to": "deontology",
+   "why": "Rule views move towards duties and rules, which is the home ground of deontology.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kantian-ethics",
+   "type": "needs",
+   "to": "deontology",
+   "why": "Kant's view is the best known case of ethics based on duties and rules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kantian-ethics",
+   "type": "needs",
+   "to": "autonomy-persons",
+   "why": "His argument rests on persons being able to govern themselves by reason.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "duty-conflicts",
+   "type": "needs",
+   "to": "deontology",
+   "why": "Conflicts arise because rule-based ethics gives several duties that can pull apart.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "duty-conflicts",
+   "type": "needs",
+   "to": "moral-uncertainty",
+   "why": "Deciding when unsure which duty is correct is a related problem.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "care-ethics",
+   "type": "needs",
+   "to": "virtue-ethics",
+   "why": "Care ethics shares with virtue ethics a focus on character and relationships over fixed rules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "care-ethics",
+   "type": "needs",
+   "to": "moral-status",
+   "why": "It asks us to look at who is dependent and vulnerable, which links to who counts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "contractualism",
+   "type": "needs",
+   "to": "veil-of-ignorance",
+   "why": "Both ask what rules people could accept when they judge fairly.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "contractualism",
+   "type": "needs",
+   "to": "rights",
+   "why": "The view explains duties we owe to each person, which links to rights.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "double-effect",
+   "type": "needs",
+   "to": "intention-action",
+   "why": "The idea depends on what a person intends and how that differs from what they foresee.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "double-effect",
+   "type": "needs",
+   "to": "trolley-problems",
+   "why": "Trolley cases are the usual test of whether aim and side effect matter.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "supererogation",
+   "type": "needs",
+   "to": "deontology",
+   "why": "Duty sets the line that extra acts go beyond.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "supererogation",
+   "type": "needs",
+   "to": "utilitarianism",
+   "why": "Maximising views put pressure on the idea, since they seem to require the best act always.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "equal-opportunity",
+   "type": "needs",
+   "to": "equality-discrimination",
+   "why": "Equal opportunity is one way of saying what equal treatment means.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "equal-opportunity",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "It is one answer to how chances and goods should be shared out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fairness",
+   "type": "uses",
+   "to": "equal-opportunity",
+   "why": "Some fairness measures for AI ask whether people with the same ability get the same chance of a good outcome.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "desert-merit",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "Desert is one view of how rewards should be shared out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "desert-merit",
+   "type": "needs",
+   "to": "moral-responsibility",
+   "why": "Whether people deserve credit depends on how far they are responsible for what they did.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "libertarian-justice",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "It is a rival answer to how goods should be shared out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "libertarian-justice",
+   "type": "needs",
+   "to": "property-rights",
+   "why": "The theory holds that people may rightly own what they gain through just acquisition and exchange.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "procedural-justice",
+   "type": "needs",
+   "to": "institutions",
+   "why": "Fair procedures are set by the rules and bodies that make decisions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "procedural-justice",
+   "type": "needs",
+   "to": "equality-discrimination",
+   "why": "Consistent treatment of like cases is a form of equal treatment.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "governance",
+   "type": "uses",
+   "to": "procedural-justice",
+   "why": "Governance rules for AI often require that affected people can ask for reasons and an appeal.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "punishment",
+   "type": "needs",
+   "to": "moral-responsibility",
+   "why": "Punishing someone assumes they are responsible for what they did.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "punishment",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Deterrence works by changing the costs people face when they choose.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-contract",
+   "type": "needs",
+   "to": "institutions",
+   "why": "The theory explains why shared rules and a state could be justified.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-contract",
+   "type": "needs",
+   "to": "prisoners-dilemma",
+   "why": "One version says people accept rules because acting alone leaves everyone worse off.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "legitimacy",
+   "type": "needs",
+   "to": "social-contract",
+   "why": "Consent is one of the main answers offered for why rule is legitimate.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "legitimacy",
+   "type": "needs",
+   "to": "institutions",
+   "why": "Authority is held by institutions, and their rules and fairness shape how legitimate they seem.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "governance",
+   "type": "uses",
+   "to": "legitimacy",
+   "why": "Debates about who should regulate AI are about who has legitimate authority to set the rules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tk-rules",
+   "type": "works-like",
+   "to": "legitimacy",
+   "why": "The school topic Rules, laws and society teaches why people follow rules and who has the right to make them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "civil-disobedience",
+   "type": "needs",
+   "to": "legitimacy",
+   "why": "The question asks when the duty to obey the law can be outweighed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "civil-disobedience",
+   "type": "needs",
+   "to": "moral-uncertainty",
+   "why": "Deciding whether a law is unjust enough involves weighing uncertain moral claims.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "global-justice",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "It applies questions of fair shares to the whole world.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "global-justice",
+   "type": "needs",
+   "to": "moral-status",
+   "why": "The debate turns on whether distance changes who counts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intergenerational-justice",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "It asks how benefits and burdens should be shared between those alive now and those to come.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intergenerational-justice",
+   "type": "needs",
+   "to": "externalities",
+   "why": "Environmental harm passed to later people is a cost placed on others who had no say.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "es-sustainability",
+   "type": "works-like",
+   "to": "intergenerational-justice",
+   "why": "The school topic Sustainability and resources raises the duty to leave resources for later people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "negative-positive-rights",
+   "type": "needs",
+   "to": "rights",
+   "why": "It divides rights into two main kinds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "negative-positive-rights",
+   "type": "needs",
+   "to": "public-goods",
+   "why": "Positive rights often require resources that the public must provide.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "consent",
+   "type": "needs",
+   "to": "autonomy-persons",
+   "why": "Consent matters because it expresses a person's control over their own life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "consent",
+   "type": "needs",
+   "to": "rights",
+   "why": "Consent is the way a person uses rights over body and property.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "privacy",
+   "type": "uses",
+   "to": "consent",
+   "why": "Privacy rules often depend on consent to collect and use personal data.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "privacy-right",
+   "type": "needs",
+   "to": "rights",
+   "why": "Privacy is argued to be a right of individuals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "privacy-right",
+   "type": "needs",
+   "to": "consent",
+   "why": "Control over personal information is usually exercised by giving or refusing consent.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "privacy",
+   "type": "uses",
+   "to": "privacy-right",
+   "why": "The technical ideas in AI privacy aim to protect a person's claim to control information about themselves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "differential-privacy",
+   "type": "uses",
+   "to": "privacy-right",
+   "why": "Differential privacy is a tool for respecting the privacy claim while still learning from data.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tk-privacy",
+   "type": "same-idea",
+   "to": "privacy-right",
+   "why": "The school topic Privacy and staying safe online teaches why personal information needs protection.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "free-speech",
+   "type": "needs",
+   "to": "rights",
+   "why": "Free speech is among the most cited rights.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "free-speech",
+   "type": "needs",
+   "to": "harm-principle",
+   "why": "Limits on speech are often argued using the idea that harm to others can justify them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "harm-principle",
+   "type": "needs",
+   "to": "utilitarianism",
+   "why": "Mill defended the principle as part of a view that aims at human welfare in the long run.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "harm-principle",
+   "type": "needs",
+   "to": "autonomy-persons",
+   "why": "The principle protects a person's right to run their own life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "paternalism",
+   "type": "needs",
+   "to": "autonomy-persons",
+   "why": "Paternalism is a challenge to a person's right to decide for themselves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "paternalism",
+   "type": "needs",
+   "to": "harm-principle",
+   "why": "The harm principle is the classic argument against interfering for someone's own good.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "human-dignity",
+   "type": "needs",
+   "to": "rights",
+   "why": "Many accounts of human rights begin with dignity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "human-dignity",
+   "type": "needs",
+   "to": "moral-status",
+   "why": "Dignity is a claim about the worth of persons, which links to who has moral standing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "animal-ethics",
+   "type": "needs",
+   "to": "sentience",
+   "why": "Many arguments say that the ability to suffer is what gives a being claims on us.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "animal-ethics",
+   "type": "needs",
+   "to": "moral-status",
+   "why": "The question is what makes a being count for moral purposes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "environment-value",
+   "type": "needs",
+   "to": "moral-status",
+   "why": "The question is whether nature itself has standing or only people and animals do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "environment-value",
+   "type": "needs",
+   "to": "externalities",
+   "why": "Damage to nature is often an unpriced cost that falls on others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "es-sustainability",
+   "type": "works-like",
+   "to": "environment-value",
+   "why": "The school topic Sustainability and resources asks why and how nature should be protected.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "future-people",
+   "type": "needs",
+   "to": "moral-status",
+   "why": "The question is whether those who do not yet exist have standing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "future-people",
+   "type": "needs",
+   "to": "rights",
+   "why": "It asks whether rights can belong to people who are not yet alive.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "responsibility-causes",
+   "type": "needs",
+   "to": "moral-responsibility",
+   "why": "This sharpens the idea of responsibility by adding what a person knew.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "responsibility-causes",
+   "type": "needs",
+   "to": "causes-and-blame",
+   "why": "Blame needs a link between what someone did and what resulted.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "collective-responsibility",
+   "type": "needs",
+   "to": "moral-responsibility",
+   "why": "The question extends responsibility from single persons to groups.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "collective-responsibility",
+   "type": "needs",
+   "to": "institutions",
+   "why": "Companies and governments are organised groups that act through rules and roles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "honesty-deception",
+   "type": "needs",
+   "to": "implicature",
+   "why": "Misleading by implication uses the gap between what is said and what is meant.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "honesty-deception",
+   "type": "needs",
+   "to": "trust-ethics",
+   "why": "Honesty matters because deception damages trust.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "alignment",
+   "type": "uses",
+   "to": "honesty-deception",
+   "why": "A goal in AI alignment work is that systems report truthfully and do not mislead the people they serve.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "trust-ethics",
+   "type": "needs",
+   "to": "testimony-trust",
+   "why": "Believing others is one way we trust.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "trust-ethics",
+   "type": "needs",
+   "to": "repeated-games",
+   "why": "Trust is built and kept through repeated dealings, as in repeated games.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-ethics",
+   "type": "needs",
+   "to": "rights",
+   "why": "A risk to someone can wrong them even if no harm follows, which is why rights matter here.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-ethics",
+   "type": "needs",
+   "to": "consent",
+   "why": "Whether the exposed people agreed changes what risks are acceptable.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-frameworks",
+   "type": "uses",
+   "to": "risk-ethics",
+   "why": "Risk frameworks put into practice the question of what risk is acceptable and who decides.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-uncertainty",
+   "type": "uses",
+   "to": "risk-ethics",
+   "why": "Telling risk from uncertainty affects how decision makers weigh harm to others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dual-use",
+   "type": "needs",
+   "to": "risk-ethics",
+   "why": "Choosing whether to release a tool is a decision about risk to others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dual-use",
+   "type": "needs",
+   "to": "responsibility-causes",
+   "why": "Creators are asked how far they are responsible for foreseeable misuse.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "safety-training",
+   "type": "uses",
+   "to": "dual-use",
+   "why": "Training for safety tries to reduce harm from a system that could be used for good or harm.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "whistleblowing",
+   "type": "needs",
+   "to": "honesty-deception",
+   "why": "Staying silent about known wrongdoing can be a form of concealment.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "whistleblowing",
+   "type": "needs",
+   "to": "duty-conflicts",
+   "why": "The whistleblower faces a clash between loyalty and duty to others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bioethics",
+   "type": "needs",
+   "to": "consent",
+   "why": "Medical ethics is built around informed consent.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bioethics",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "Deciding who gets scarce care is a question of fair shares.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tech-ethics",
+   "type": "needs",
+   "to": "risk-ethics",
+   "why": "Technology brings new risks that others must bear.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tech-ethics",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "The benefits and harms of technology are often unevenly shared.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ai",
+   "type": "uses",
+   "to": "tech-ethics",
+   "why": "Questions about what AI should be used for come from the ethics of technology.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cs-ethics",
+   "type": "same-idea",
+   "to": "tech-ethics",
+   "why": "The school topic Ethics, law and technology teaches how to judge the effects of technology.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

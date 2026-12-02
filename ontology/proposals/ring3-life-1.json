@@ -1,0 +1,1789 @@
+{
+ "nodes": [
+  {
+   "id": "life-features",
+   "type": "idea",
+   "title": "What makes something alive",
+   "aka": [
+    "characteristics of life",
+    "signs of life",
+    "what is life"
+   ],
+   "kind": "idea",
+   "sentence": "Living things grow, use energy, respond to their surroundings, reproduce and change over generations.",
+   "turn": null,
+   "base": "life",
+   "question": "Where exactly is the line between a living thing and a lump of matter?",
+   "today": "Biologists use a checklist of features to decide what counts as alive, and the same questions come up when astronomers look for life on other worlds.",
+   "ahead": "Borderline cases such as viruses and designed cells keep scientists arguing about where a clear line should sit."
+  },
+  {
+   "id": "cells",
+   "type": "idea",
+   "title": "Cells and cell theory",
+   "aka": [
+    "cell theory",
+    "the cell as the unit of life",
+    "cells as building blocks"
+   ],
+   "kind": "idea",
+   "sentence": "All living things are made of cells, and every cell comes from an earlier cell.",
+   "turn": null,
+   "base": "life",
+   "question": "Why is the cell the smallest piece that is truly alive?",
+   "today": "Every medical test that counts blood cells or grows bacteria on a dish rests on the idea that life is made of cells.",
+   "ahead": "Researchers are building simple artificial cells to test which parts of a cell are truly needed."
+  },
+  {
+   "id": "microscopes",
+   "type": "idea",
+   "title": "Seeing the very small",
+   "aka": [
+    "light microscope",
+    "electron microscope",
+    "magnifying cells"
+   ],
+   "kind": "idea",
+   "sentence": "Microscopes use lenses or beams to show cells and their parts that the eye cannot see.",
+   "turn": null,
+   "base": "life",
+   "question": "How do you look at something far too small for the eye?",
+   "today": "Hospitals and labs use light and electron microscopes to spot germs, check tissue samples and study the insides of cells.",
+   "ahead": "Newer methods can image single molecules inside living cells, and software now helps to pick out what the pictures show."
+  },
+  {
+   "id": "prokaryote-eukaryote",
+   "type": "idea",
+   "title": "Simple and complex cells",
+   "aka": [
+    "bacteria and eukaryotes",
+    "cells with and without a nucleus",
+    "prokaryotic cells"
+   ],
+   "kind": "idea",
+   "sentence": "Bacteria have no nucleus, while the cells of animals, plants and fungi keep their DNA inside one.",
+   "turn": null,
+   "base": "life",
+   "question": "Why did some cells wrap their DNA in a nucleus while others never did?",
+   "today": "Doctors rely on the gap between bacterial and human cells, because many antibiotics attack bacterial cells without harming ours.",
+   "ahead": "How and when complex cells first arose from simpler ones is still debated."
+  },
+  {
+   "id": "organelles",
+   "type": "idea",
+   "title": "Parts of a cell",
+   "aka": [
+    "cell structures",
+    "nucleus and mitochondria",
+    "cell compartments"
+   ],
+   "kind": "idea",
+   "sentence": "Inside a cell, small structures such as the nucleus and mitochondria each do a particular job.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a cell run like a tiny factory with no workers?",
+   "today": "Scientists track parts of the cell such as mitochondria to understand diseases that start when one of them fails.",
+   "ahead": "Methods that map every protein to its place in the cell are slowly completing a parts list for the cell."
+  },
+  {
+   "id": "cell-membrane",
+   "type": "idea",
+   "title": "The cell membrane",
+   "aka": [
+    "plasma membrane",
+    "lipid bilayer",
+    "cell boundary"
+   ],
+   "kind": "idea",
+   "sentence": "A thin, oily skin around the cell controls what goes in and out.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a skin only two molecules thick keep a cell separate from the world?",
+   "today": "Many medicines have to cross or act on cell membranes, and soaps and disinfectants work by breaking them up.",
+   "ahead": "Researchers are still learning how crowded and varied the real membrane is compared with the simple textbook picture."
+  },
+  {
+   "id": "transport",
+   "type": "idea",
+   "title": "Moving things in and out of cells",
+   "aka": [
+    "diffusion and osmosis",
+    "active transport",
+    "passive transport"
+   ],
+   "kind": "idea",
+   "sentence": "Substances cross membranes by diffusion, osmosis, and active transport that uses energy.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a cell pull in what it needs and push out what it does not?",
+   "today": "Drips in hospital, salted food and plant wilting all depend on water and dissolved substances moving across membranes.",
+   "ahead": "Designers of new drugs are looking for ways to carry large molecules across membranes safely."
+  },
+  {
+   "id": "cell-division",
+   "type": "idea",
+   "title": "How cells divide",
+   "aka": [
+    "mitosis",
+    "the cell cycle",
+    "cell reproduction"
+   ],
+   "kind": "idea",
+   "sentence": "Cells copy their DNA and split in two, which is how bodies grow and mend themselves.",
+   "turn": null,
+   "base": "life",
+   "question": "How does one cell become two without losing a single copy of its instructions?",
+   "today": "Cancer treatments aim at cells that divide too fast, and wounds heal because nearby cells divide to fill the gap.",
+   "ahead": "Scientists are still working out how cells decide when to start and stop dividing."
+  },
+  {
+   "id": "stem-cells",
+   "type": "idea",
+   "title": "Stem cells and specialisation",
+   "aka": [
+    "cell differentiation",
+    "specialised cells",
+    "pluripotent cells"
+   ],
+   "kind": "idea",
+   "sentence": "Stem cells can turn into many kinds of cell, and specialised cells carry out one job well.",
+   "turn": null,
+   "base": "life",
+   "question": "How do identical cells turn into nerve, muscle and skin?",
+   "today": "Stem cell treatments already help rebuild blood and skin, and labs grow tissue samples from them to test drugs.",
+   "ahead": "Growing whole working organs from stem cells is still far from routine."
+  },
+  {
+   "id": "tissues-organs",
+   "type": "idea",
+   "title": "Tissues, organs and systems",
+   "aka": [
+    "levels of organisation",
+    "organ systems",
+    "body organisation"
+   ],
+   "kind": "idea",
+   "sentence": "Cells of one type form tissues, tissues form organs, and organs work together in systems.",
+   "turn": null,
+   "base": "life",
+   "question": "How do millions of cells act together as a single heart or lung?",
+   "today": "Doctors think of illness as a fault in a cell, a tissue, an organ or a whole system, and scans show each level.",
+   "ahead": "Tissue engineers are learning to build small working organ models in the lab."
+  },
+  {
+   "id": "viruses",
+   "type": "idea",
+   "title": "Viruses",
+   "aka": [
+    "viral replication",
+    "what a virus is",
+    "bacteriophages"
+   ],
+   "kind": "idea",
+   "sentence": "A virus is a packet of genes that can copy itself only by taking over a living cell.",
+   "turn": null,
+   "base": "life",
+   "question": "Is a virus alive if it cannot do anything without a host?",
+   "today": "Vaccines, flu seasons and tools that deliver genes into cells all depend on how viruses work.",
+   "ahead": "Scientists still debate whether viruses count as living and how they first arose."
+  },
+  {
+   "id": "biomolecules",
+   "type": "idea",
+   "title": "Molecules of life",
+   "aka": [
+    "carbohydrates, lipids, proteins and nucleic acids",
+    "organic molecules",
+    "macromolecules"
+   ],
+   "kind": "idea",
+   "sentence": "Living things are built mainly from carbohydrates, fats, proteins and nucleic acids.",
+   "turn": null,
+   "base": "life",
+   "question": "What are living things actually made of?",
+   "today": "Food labels list fats, carbohydrates and proteins, and these four kinds of molecule are the stuff of every body.",
+   "ahead": "Chemists are learning to make some of these molecules from scratch and to design new ones."
+  },
+  {
+   "id": "water-life",
+   "type": "idea",
+   "title": "Water and life",
+   "aka": [
+    "properties of water",
+    "water as a solvent",
+    "why life needs water"
+   ],
+   "kind": "idea",
+   "sentence": "Water's special properties make it the setting for almost all the chemistry of life.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do we look for water first when we search for life elsewhere?",
+   "today": "Because water dissolves so many substances and holds heat well, it shapes weather, blood and the search for life on other planets.",
+   "ahead": "Scientists still ask whether life could use some other liquid in the right conditions."
+  },
+  {
+   "id": "atp",
+   "type": "idea",
+   "title": "ATP, the energy currency",
+   "aka": [
+    "adenosine triphosphate",
+    "cellular energy carrier",
+    "energy molecule"
+   ],
+   "kind": "idea",
+   "sentence": "Cells store and pass on energy in a small molecule called ATP.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a cell carry energy to exactly where it is needed?",
+   "today": "Muscles, nerves and every living cell burn through ATP all day, and fitness and metabolic tests measure how well this works.",
+   "ahead": "Researchers are still working out how cells keep their ATP supply steady when demand changes fast."
+  },
+  {
+   "id": "photosynthesis",
+   "type": "idea",
+   "title": "Photosynthesis",
+   "aka": [
+    "how plants make food",
+    "light reactions",
+    "carbon fixation"
+   ],
+   "kind": "idea",
+   "sentence": "Plants and some microbes capture light to turn water and carbon dioxide into sugar and oxygen.",
+   "turn": null,
+   "base": "life",
+   "question": "How can light, air and water become a leaf?",
+   "today": "Crops, forests and algae all run on photosynthesis, and engineers copy it when they design artificial leaves and solar fuels.",
+   "ahead": "Scientists are trying to make the process more efficient in crops to help feed more people."
+  },
+  {
+   "id": "respiration",
+   "type": "idea",
+   "title": "Cell respiration",
+   "aka": [
+    "aerobic respiration",
+    "cellular respiration",
+    "glucose breakdown"
+   ],
+   "kind": "idea",
+   "sentence": "Cells break down sugar with oxygen to release the energy they need.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do we breathe in oxygen and where does it go?",
+   "today": "Athletes, doctors measuring oxygen use and gardeners composting all meet cell respiration in daily life.",
+   "ahead": "Researchers continue to study how faults in mitochondria lead to disease and ageing."
+  },
+  {
+   "id": "fermentation",
+   "type": "idea",
+   "title": "Fermentation",
+   "aka": [
+    "anaerobic respiration",
+    "lactic acid and alcohol production",
+    "yeast fermentation"
+   ],
+   "kind": "idea",
+   "sentence": "Without oxygen, cells can release a little energy from sugar and make by-products such as alcohol or lactic acid.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a cell get energy with no oxygen at all?",
+   "today": "Bread, yoghurt, beer and biofuels all rely on microbes that ferment sugar, and tired muscles make lactic acid the same way.",
+   "ahead": "Engineers are designing microbes that ferment waste into fuels and useful chemicals."
+  },
+  {
+   "id": "metabolism",
+   "type": "idea",
+   "title": "Metabolism",
+   "aka": [
+    "metabolic pathways",
+    "chemical reactions of life",
+    "anabolism and catabolism"
+   ],
+   "kind": "idea",
+   "sentence": "Metabolism is the whole web of chemical reactions that keeps a cell alive.",
+   "turn": null,
+   "base": "life",
+   "question": "How do thousands of reactions run side by side without chaos?",
+   "today": "Diabetes, weight and many drugs involve changes in metabolism, and doctors measure metabolites in the blood to follow it.",
+   "ahead": "Large maps of cell chemistry are being used to predict how a cell will react to a drug or a change of food."
+  },
+  {
+   "id": "digestion",
+   "type": "idea",
+   "title": "Digestion and nutrition",
+   "aka": [
+    "the digestive system",
+    "food breakdown",
+    "nutrients and diet"
+   ],
+   "kind": "idea",
+   "sentence": "The gut breaks food into small molecules the body can absorb and use.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a sandwich become part of you?",
+   "today": "Diet advice, food allergies and gut disorders all come from how digestion works.",
+   "ahead": "Researchers are still learning how food, gut microbes and health affect one another."
+  },
+  {
+   "id": "breathing-circulation",
+   "type": "idea",
+   "title": "Breathing and blood",
+   "aka": [
+    "gas exchange",
+    "the circulatory system",
+    "heart and lungs"
+   ],
+   "kind": "idea",
+   "sentence": "Lungs bring in oxygen and blood carries it, with food and waste, around the body.",
+   "turn": null,
+   "base": "life",
+   "question": "How does oxygen get from the air to a toe?",
+   "today": "Heart rate monitors, asthma inhalers and blood oxygen clips all measure or help this delivery system.",
+   "ahead": "Scientists are working on artificial lungs and blood vessels that can take over for damaged ones."
+  },
+  {
+   "id": "chromosomes",
+   "type": "idea",
+   "title": "Chromosomes and the genome",
+   "aka": [
+    "genome",
+    "packing of DNA",
+    "chromosome sets"
+   ],
+   "kind": "idea",
+   "sentence": "DNA is packed into chromosomes, and the full set of DNA in an organism is its genome.",
+   "turn": null,
+   "base": "life",
+   "question": "How is two metres of DNA packed into a cell far too small to see?",
+   "today": "Genetic counselling and tests for conditions such as Down syndrome read chromosomes and counts.",
+   "ahead": "Scientists are still mapping how the folded shape of the genome affects which genes are used."
+  },
+  {
+   "id": "dna-replication",
+   "type": "idea",
+   "title": "How DNA is copied",
+   "aka": [
+    "semi-conservative replication",
+    "copying the genome",
+    "DNA polymerase"
+   ],
+   "kind": "idea",
+   "sentence": "The two strands separate and each acts as a template for a new partner strand.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a cell copy billions of letters and make almost no mistakes?",
+   "today": "The same copying idea is used in labs to make many copies of a DNA sample for tests and crime investigations.",
+   "ahead": "Researchers keep studying how cells fix the rare errors that slip through, since this matters for cancer."
+  },
+  {
+   "id": "transcription",
+   "type": "idea",
+   "title": "Making RNA from DNA",
+   "aka": [
+    "gene transcription",
+    "RNA polymerase",
+    "copying a gene into RNA"
+   ],
+   "kind": "idea",
+   "sentence": "A gene is first copied into a messenger molecule called RNA.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a cell copy a gene instead of using the original?",
+   "today": "Some modern vaccines and drugs work by giving cells RNA instructions, which is the same kind of message transcription makes.",
+   "ahead": "Scientists are still mapping how the many switches around a gene decide how much RNA is made."
+  },
+  {
+   "id": "translation",
+   "type": "idea",
+   "title": "Making protein from RNA",
+   "aka": [
+    "protein synthesis",
+    "ribosomes at work",
+    "reading the genetic message"
+   ],
+   "kind": "idea",
+   "sentence": "Ribosomes read the RNA message and join amino acids in order to build a protein.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a cell read a message and build a protein from it?",
+   "today": "Several antibiotics work by blocking bacterial ribosomes, and RNA vaccines rely on our own ribosomes making a protein.",
+   "ahead": "Researchers study how ribosomes slow down and speed up, which can change how a protein folds."
+  },
+  {
+   "id": "rna-roles",
+   "type": "idea",
+   "title": "The roles of RNA",
+   "aka": [
+    "messenger, transfer and ribosomal RNA",
+    "non-coding RNA",
+    "RNA as an enzyme"
+   ],
+   "kind": "idea",
+   "sentence": "RNA carries messages, builds proteins and, in some cases, works as a tool inside the cell.",
+   "turn": null,
+   "base": "life",
+   "question": "Is RNA only a messenger, or can it do jobs of its own?",
+   "today": "RNA tests for viruses and RNA-based medicines show how many roles this molecule has.",
+   "ahead": "Many small RNAs of unknown purpose are still being found and studied."
+  },
+  {
+   "id": "protein-roles",
+   "type": "idea",
+   "title": "What proteins do",
+   "aka": [
+    "enzymes, hormones and antibodies",
+    "structural proteins",
+    "protein functions"
+   ],
+   "kind": "idea",
+   "sentence": "Proteins build structures, carry messages, move things and defend the body.",
+   "turn": null,
+   "base": "life",
+   "question": "How can one kind of molecule be both a muscle fibre and a messenger?",
+   "today": "Blood tests, hair, muscle and many medicines all depend on proteins and what they do.",
+   "ahead": "Protein design tools are starting to create new proteins for medicines and materials."
+  },
+  {
+   "id": "epigenetics",
+   "type": "idea",
+   "title": "Marks on genes",
+   "aka": [
+    "epigenetic tags",
+    "DNA methylation",
+    "gene marking"
+   ],
+   "kind": "idea",
+   "sentence": "Chemical tags on DNA can change how active a gene is without changing its letters.",
+   "turn": null,
+   "base": "life",
+   "question": "Can experience leave a mark on how genes are used?",
+   "today": "Epigenetic marks help explain why identical twins can differ, and some tests use them to estimate biological age.",
+   "ahead": "How far such marks pass to children, and how often, is still debated."
+  },
+  {
+   "id": "sequencing",
+   "type": "idea",
+   "title": "Reading DNA",
+   "aka": [
+    "DNA sequencing",
+    "genome sequencing",
+    "gene reading"
+   ],
+   "kind": "idea",
+   "sentence": "Sequencing machines read the order of letters in a piece of DNA.",
+   "turn": null,
+   "base": "life",
+   "question": "How do you read letters that are far too small to see?",
+   "today": "Sequencing is used to diagnose rare diseases, track virus variants and trace family history.",
+   "ahead": "Sequencing keeps getting cheaper, which raises new questions about who should hold and use such data."
+  },
+  {
+   "id": "genomics",
+   "type": "idea",
+   "title": "Genomes compared",
+   "aka": [
+    "comparative genomics",
+    "comparing species genomes",
+    "genome analysis"
+   ],
+   "kind": "idea",
+   "sentence": "Comparing whole genomes shows which genes are shared between species and which are unique.",
+   "turn": null,
+   "base": "life",
+   "question": "What do the genomes of a human, a mouse and a banana have in common?",
+   "today": "Comparing genomes helps find genes behind diseases and follow how germs and species are related.",
+   "ahead": "Scientists are still working out what much of the genome does and how genes differ in function between species."
+  },
+  {
+   "id": "dominance",
+   "type": "idea",
+   "title": "Dominant and recessive",
+   "aka": [
+    "dominant and recessive alleles",
+    "dominant traits",
+    "recessive traits"
+   ],
+   "kind": "idea",
+   "sentence": "A dominant version of a gene shows in a trait even with one copy, while a recessive one needs two.",
+   "turn": null,
+   "base": "life",
+   "question": "Why can a trait skip a generation and then come back?",
+   "today": "Genetic counsellors use these patterns to explain the chance that a family passes on a condition.",
+   "ahead": "Many traits are not simply dominant or recessive, and scientists are still mapping the partial cases."
+  },
+  {
+   "id": "punnett",
+   "type": "idea",
+   "title": "Predicting crosses",
+   "aka": [
+    "Punnett square",
+    "genetic crosses",
+    "inheritance ratios"
+   ],
+   "kind": "idea",
+   "sentence": "A Punnett square lists the chances of each combination of gene versions in offspring.",
+   "turn": null,
+   "base": "life",
+   "question": "Can you work out the chances of a child's traits from the parents?",
+   "today": "Breeders and genetic counsellors use the same chance-based reasoning to estimate what offspring may inherit.",
+   "ahead": "Simple squares fit single genes well, but traits shaped by many genes need bigger statistical models."
+  },
+  {
+   "id": "meiosis",
+   "type": "idea",
+   "title": "Making sex cells",
+   "aka": [
+    "gamete formation",
+    "reduction division",
+    "crossing over"
+   ],
+   "kind": "idea",
+   "sentence": "Meiosis halves the number of chromosomes and shuffles genes to make eggs and sperm.",
+   "turn": null,
+   "base": "life",
+   "question": "Why are no two siblings exactly alike?",
+   "today": "Fertility doctors and genetic tests look at errors in meiosis, since these can cause conditions such as Down syndrome.",
+   "ahead": "Scientists are still studying why meiosis goes wrong more often as parents get older."
+  },
+  {
+   "id": "sex-linkage",
+   "type": "idea",
+   "title": "Sex chromosomes and linked traits",
+   "aka": [
+    "X-linked inheritance",
+    "sex determination",
+    "colour blindness inheritance"
+   ],
+   "kind": "idea",
+   "sentence": "Genes on the X and Y chromosomes pass on in patterns that differ between sexes.",
+   "turn": null,
+   "base": "life",
+   "question": "Why are some conditions far more common in boys than in girls?",
+   "today": "Doctors use sex linkage to explain why conditions such as red-green colour blindness and haemophilia show up more often in males.",
+   "ahead": "Researchers are still working out how genes on the sex chromosomes affect health in different ways."
+  },
+  {
+   "id": "polygenic",
+   "type": "idea",
+   "title": "Traits with many genes",
+   "aka": [
+    "quantitative traits",
+    "multifactorial inheritance",
+    "polygenic scores"
+   ],
+   "kind": "idea",
+   "sentence": "Height and many other traits are shaped by many genes together, plus the environment.",
+   "turn": null,
+   "base": "life",
+   "question": "If many genes shape height, why are tall parents not sure to have tall children?",
+   "today": "Doctors now use scores that add up many small gene effects to estimate the risk of conditions such as heart disease.",
+   "ahead": "How well these scores work across different groups of people is still being studied."
+  },
+  {
+   "id": "heritability",
+   "type": "idea",
+   "title": "Heritability",
+   "aka": [
+    "nature and nurture",
+    "twin studies",
+    "genetic share of variation"
+   ],
+   "kind": "idea",
+   "sentence": "Heritability measures how much of the difference between people in a trait is linked to genes in a given group.",
+   "turn": null,
+   "base": "life",
+   "question": "When people say a trait is 60 percent genetic, what do they really mean?",
+   "today": "Twin and family studies use heritability to compare the effect of genes and surroundings, though the figure is often misread.",
+   "ahead": "Scientists still debate how to read heritability and how far it can be used to explain individual people."
+  },
+  {
+   "id": "genetic-disease",
+   "type": "idea",
+   "title": "Inherited disorders",
+   "aka": [
+    "genetic disorders",
+    "cystic fibrosis and sickle cell",
+    "hereditary conditions"
+   ],
+   "kind": "idea",
+   "sentence": "Some illnesses come from a change in one gene, others from many small effects.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a single changed letter in DNA cause a serious illness?",
+   "today": "Newborn screening and carrier tests look for inherited disorders so that families and doctors can act early.",
+   "ahead": "Gene therapies are starting to treat a few such disorders, and many more remain without a cure."
+  },
+  {
+   "id": "gene-editing",
+   "type": "idea",
+   "title": "Gene editing",
+   "aka": [
+    "CRISPR",
+    "genome editing",
+    "molecular scissors"
+   ],
+   "kind": "idea",
+   "sentence": "Tools such as CRISPR can cut DNA at a chosen place so that a gene can be changed.",
+   "turn": null,
+   "base": "life",
+   "question": "Can we rewrite DNA the way we edit a sentence?",
+   "today": "CRISPR is used in labs worldwide and has been approved in at least one treatment for an inherited blood disorder.",
+   "ahead": "Debate continues over which edits are safe and fair, and especially over changes that could be passed to children."
+  },
+  {
+   "id": "genetic-modification",
+   "type": "idea",
+   "title": "Making genetically modified organisms",
+   "aka": [
+    "GM crops",
+    "transgenic organisms",
+    "genetic engineering"
+   ],
+   "kind": "idea",
+   "sentence": "Moving or changing genes in crops and animals can give them new traits.",
+   "turn": null,
+   "base": "life",
+   "question": "What happens when a gene from one species is put into another?",
+   "today": "GM crops, insulin made by bacteria and glowing lab animals all come from moving genes between species.",
+   "ahead": "People still disagree about how to regulate GM foods and who should benefit from them."
+  },
+  {
+   "id": "cloning",
+   "type": "idea",
+   "title": "Cloning",
+   "aka": [
+    "somatic cell nuclear transfer",
+    "Dolly the sheep",
+    "cloned organisms"
+   ],
+   "kind": "idea",
+   "sentence": "A clone is an organism or cell with the same DNA as another.",
+   "turn": null,
+   "base": "life",
+   "question": "Can you make an exact genetic copy of a living thing?",
+   "today": "Plants are cloned from cuttings every day, and animal cloning has been used in farming and research.",
+   "ahead": "Cloning of people raises deep ethical questions and remains banned or restricted in many places."
+  },
+  {
+   "id": "fossils",
+   "type": "idea",
+   "title": "Fossils and deep time",
+   "aka": [
+    "the fossil record",
+    "geological time",
+    "how fossils form"
+   ],
+   "kind": "idea",
+   "sentence": "Fossils in layered rock record how life has changed over a very long time.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a stone tell us about an animal that died millions of years ago?",
+   "today": "Fossil fuels, museum skeletons and rock dating all depend on reading the fossil record.",
+   "ahead": "New finds keep filling in gaps in the record, and new methods can sometimes recover ancient proteins."
+  },
+  {
+   "id": "speciation",
+   "type": "idea",
+   "title": "How new species form",
+   "aka": [
+    "origin of species",
+    "reproductive isolation",
+    "splitting of species"
+   ],
+   "kind": "idea",
+   "sentence": "When groups of one species stay apart and diverge, they may become unable to interbreed.",
+   "turn": null,
+   "base": "life",
+   "question": "At what point does one kind of animal become two?",
+   "today": "Conservation work and pest control need to know whether two populations are separate species.",
+   "ahead": "Biologists still debate how to define a species, especially for microbes and plants that can interbreed."
+  },
+  {
+   "id": "adaptation",
+   "type": "idea",
+   "title": "Adaptation",
+   "aka": [
+    "adaptive traits",
+    "camouflage and mimicry",
+    "evolutionary adaptation"
+   ],
+   "kind": "idea",
+   "sentence": "An adaptation is a trait that helps a living thing survive in its surroundings.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a cactus look so unlike a rainforest plant?",
+   "today": "Studies of how animals and plants fit their surroundings guide conservation and inspire designs such as gripping surfaces.",
+   "ahead": "Scientists are watching how quickly living things can adapt as the climate changes."
+  },
+  {
+   "id": "sexual-selection",
+   "type": "idea",
+   "title": "Sexual selection",
+   "aka": [
+    "mate choice",
+    "peacock tail",
+    "competition for mates"
+   ],
+   "kind": "idea",
+   "sentence": "Traits can spread because they help win a mate, even if they cost survival.",
+   "turn": null,
+   "base": "life",
+   "question": "Why would an animal grow a feature that makes it easier to catch?",
+   "today": "Studies of mate choice help explain bright colours and songs in birds and many other animals.",
+   "ahead": "Biologists still debate how much sexual selection explains differences in behaviour between the sexes."
+  },
+  {
+   "id": "convergent-evolution",
+   "type": "idea",
+   "title": "Convergent evolution",
+   "aka": [
+    "similar features in unrelated species",
+    "analogous structures",
+    "independent evolution"
+   ],
+   "kind": "idea",
+   "sentence": "Unrelated species can evolve alike features when they face similar problems.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do sharks and dolphins have such alike bodies?",
+   "today": "Biologists use convergence to spot which traits are tied to a way of life, and engineers borrow the shared solutions.",
+   "ahead": "Gene studies are showing how often similar features arise from the same or different changes in DNA."
+  },
+  {
+   "id": "antibiotic-resistance",
+   "type": "idea",
+   "title": "Antibiotic resistance",
+   "aka": [
+    "drug-resistant bacteria",
+    "superbugs",
+    "resistant infections"
+   ],
+   "kind": "idea",
+   "sentence": "Germs that survive a drug pass on their resistance, so overuse of antibiotics breeds resistant strains.",
+   "turn": null,
+   "base": "life",
+   "question": "How do bacteria learn to survive the drugs made to kill them?",
+   "today": "Hospitals limit antibiotic use and track resistant infections, because some can no longer be treated with common drugs.",
+   "ahead": "Finding new antibiotics and slowing the spread of resistance is a major unsolved health problem."
+  },
+  {
+   "id": "extinction",
+   "type": "idea",
+   "title": "Extinction",
+   "aka": [
+    "mass extinctions",
+    "species loss",
+    "endangered species"
+   ],
+   "kind": "idea",
+   "sentence": "A species dies out when its last members die, and mass extinctions have reshaped life.",
+   "turn": null,
+   "base": "life",
+   "question": "What happens to life when a species is gone for good?",
+   "today": "Conservation groups track endangered species, and many scientists warn that species are being lost faster than normal.",
+   "ahead": "Researchers are working out how fast species are being lost now and which ones can still be saved."
+  },
+  {
+   "id": "human-evolution",
+   "type": "idea",
+   "title": "Human evolution",
+   "aka": [
+    "origins of humans",
+    "hominins",
+    "human ancestry"
+   ],
+   "kind": "idea",
+   "sentence": "Humans share ancestors with the other apes and evolved over millions of years.",
+   "turn": null,
+   "base": "life",
+   "question": "How did a small ape in Africa become a species that lives everywhere?",
+   "today": "Fossils and ancient DNA are used to reconstruct how modern humans are related to extinct relatives.",
+   "ahead": "New fossil and DNA finds keep changing the picture of how human groups met and mixed."
+  },
+  {
+   "id": "molecular-clock",
+   "type": "idea",
+   "title": "Molecular clocks",
+   "aka": [
+    "DNA dating of splits",
+    "genetic clock",
+    "divergence time"
+   ],
+   "kind": "idea",
+   "sentence": "Counting DNA differences between species can estimate how long ago they split.",
+   "turn": null,
+   "base": "life",
+   "question": "Can DNA tell us when two species last shared an ancestor?",
+   "today": "Scientists use molecular clocks to date the spread of viruses and the splits between species.",
+   "ahead": "Clocks do not tick at a steady rate, so researchers keep refining how they are calibrated with fossils."
+  },
+  {
+   "id": "origin-of-life",
+   "type": "idea",
+   "title": "The origin of life",
+   "aka": [
+    "abiogenesis",
+    "first living things",
+    "early Earth chemistry"
+   ],
+   "kind": "idea",
+   "sentence": "Life began from non-living chemistry on the early Earth, and how is still studied.",
+   "turn": null,
+   "base": "life",
+   "question": "How did chemistry turn into biology?",
+   "today": "Labs test how simple molecules might have formed on the early Earth, and the same ideas guide the search for life on other worlds.",
+   "ahead": "No one has yet shown how the first living cell arose, and several rival ideas are still tested."
+  },
+  {
+   "id": "habitats",
+   "type": "idea",
+   "title": "Habitats and populations",
+   "aka": [
+    "ecosystems",
+    "communities and populations",
+    "where species live"
+   ],
+   "kind": "idea",
+   "sentence": "A population is one species in one place, and a habitat is where it lives.",
+   "turn": null,
+   "base": "life",
+   "question": "What decides where a species can live?",
+   "today": "Conservation planners map habitats to decide where to protect land and to track changes in wildlife.",
+   "ahead": "Climate change and building are shrinking and moving habitats, and scientists are tracking the effects."
+  },
+  {
+   "id": "food-webs",
+   "type": "idea",
+   "title": "Producers, consumers and decomposers",
+   "aka": [
+    "food chains",
+    "trophic levels",
+    "food webs"
+   ],
+   "kind": "idea",
+   "sentence": "Energy and matter pass from producers to consumers and decomposers along food chains.",
+   "turn": null,
+   "base": "life",
+   "question": "Who eats whom, and what happens when one link disappears?",
+   "today": "Fisheries and farms use food web knowledge to decide how much can be harvested without harming other species.",
+   "ahead": "Scientists are still working out how food webs respond when species are lost or arrive from elsewhere."
+  },
+  {
+   "id": "energy-flow",
+   "type": "idea",
+   "title": "Energy flow in ecosystems",
+   "aka": [
+    "energy pyramids",
+    "ecological efficiency",
+    "trophic energy transfer"
+   ],
+   "kind": "idea",
+   "sentence": "Only a small part of the energy at each step is passed on to the next.",
+   "turn": null,
+   "base": "life",
+   "question": "Why are there far fewer lions than zebras?",
+   "today": "Farming and fishing choices depend on this loss of energy at each step, which is why eating plants feeds more people per field.",
+   "ahead": "Researchers keep measuring how energy moves in oceans and soils, where much of it is hard to see."
+  },
+  {
+   "id": "nutrient-cycles",
+   "type": "idea",
+   "title": "Carbon and nitrogen cycles",
+   "aka": [
+    "carbon cycle",
+    "nitrogen cycle",
+    "recycling in nature"
+   ],
+   "kind": "idea",
+   "sentence": "The same atoms are used again and again as they pass between living things, air, water and soil.",
+   "turn": null,
+   "base": "life",
+   "question": "Where does a tree get the carbon it is built from?",
+   "today": "Climate science tracks the carbon cycle, and fertiliser use has changed the nitrogen cycle across farmland and rivers.",
+   "ahead": "Scientists are still measuring how much carbon forests and oceans will keep taking up as the planet warms."
+  },
+  {
+   "id": "population-growth",
+   "type": "idea",
+   "title": "Population growth and limits",
+   "aka": [
+    "carrying capacity",
+    "exponential and logistic growth",
+    "population dynamics"
+   ],
+   "kind": "idea",
+   "sentence": "Populations grow fast at first and then level off as food and space run short.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do populations not grow forever?",
+   "today": "Wildlife managers, fisheries and public health planners use growth models to forecast numbers and set limits.",
+   "ahead": "Predicting how real populations behave is hard because food, disease and weather all change together."
+  },
+  {
+   "id": "competition-symbiosis",
+   "type": "idea",
+   "title": "Competition and partnership",
+   "aka": [
+    "symbiosis",
+    "mutualism and parasitism",
+    "species interactions"
+   ],
+   "kind": "idea",
+   "sentence": "Species compete for resources, and some also live together in ways that help one or both.",
+   "turn": null,
+   "base": "life",
+   "question": "When do two species fight and when do they help each other?",
+   "today": "Bees and flowers, gut bacteria and crops with root fungi all depend on partnerships between species.",
+   "ahead": "Researchers are still working out how often partnerships turn into competition when conditions change."
+  }
+ ],
+ "edges": [
+  {
+   "from": "cells",
+   "type": "needs",
+   "to": "life-features",
+   "why": "A cell is the smallest unit that meets the checklist of life, so you need that checklist first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "microscopes",
+   "type": "needs",
+   "to": "cells",
+   "why": "Microscopes matter because cells are too small to see, so you need to know what is being looked for.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "microscopes",
+   "type": "needs",
+   "to": "optics-lenses",
+   "why": "Light microscopes use lenses to bend light and magnify, the same optics as in cameras and the eye.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "prokaryote-eukaryote",
+   "type": "needs",
+   "to": "cells",
+   "why": "Comparing two kinds of cell only makes sense once you know what a cell is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "organelles",
+   "type": "needs",
+   "to": "cells",
+   "why": "Organelles are the working parts inside a cell, so the cell comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cell-membrane",
+   "type": "needs",
+   "to": "cells",
+   "why": "The membrane is the boundary of the cell, so you need the idea of a cell to see why a boundary matters.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cell-membrane",
+   "type": "needs",
+   "to": "biomolecules",
+   "why": "Membranes are built mostly from fats and proteins, two of the molecule families of life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "transport",
+   "type": "needs",
+   "to": "cell-membrane",
+   "why": "Transport is about what crosses the membrane, so the membrane's structure comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "transport",
+   "type": "needs",
+   "to": "brownian-motion",
+   "why": "Diffusion is the result of molecules jostling at random, which is what Brownian motion describes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cell-division",
+   "type": "needs",
+   "to": "cells",
+   "why": "Division is how one cell becomes two, so you need to know what a cell holds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cell-division",
+   "type": "needs",
+   "to": "chromosomes",
+   "why": "Each new cell must receive a full set of chromosomes, which is the heart of division.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cell-division",
+   "type": "needs",
+   "to": "dna-replication",
+   "why": "A cell copies its DNA before it splits, so copying has to be understood first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stem-cells",
+   "type": "needs",
+   "to": "cell-division",
+   "why": "Stem cells make new cells by dividing, so division comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stem-cells",
+   "type": "needs",
+   "to": "gene-regulation",
+   "why": "Cells become different types because different genes are switched on, which is gene regulation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tissues-organs",
+   "type": "needs",
+   "to": "cells",
+   "why": "Tissues are groups of cells working together, so cells come first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tissues-organs",
+   "type": "needs",
+   "to": "stem-cells",
+   "why": "Tissues contain specialised cells that grew from stem cells, so specialisation helps explain them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "viruses",
+   "type": "needs",
+   "to": "cells",
+   "why": "A virus only copies itself inside a host cell, so you must know what a cell offers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "viruses",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "A virus carries its genes as DNA or RNA, so you need to know how genetic material stores a code.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "biomolecules",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "Carbohydrates, fats and proteins are held together by chemical bonds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "water-life",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "The special behaviour of water comes from the bonds between its molecules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "water-life",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "Water's high heat capacity is part of why it steadies temperatures in living things.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "atp",
+   "type": "needs",
+   "to": "biomolecules",
+   "why": "ATP is a small molecule built from the same kinds of parts as other biomolecules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "atp",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "ATP stores energy that is released rather than created, which follows from conservation of energy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "photosynthesis",
+   "type": "needs",
+   "to": "atp",
+   "why": "Light is first used to make ATP, which then powers sugar production.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "photosynthesis",
+   "type": "needs",
+   "to": "organelles",
+   "why": "Photosynthesis takes place in chloroplasts, so you need to know what organelles are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "photosynthesis",
+   "type": "needs",
+   "to": "em-light",
+   "why": "Photosynthesis runs on light, so knowing light as a wave with energy helps.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "respiration",
+   "type": "needs",
+   "to": "atp",
+   "why": "The point of respiration is to make ATP, so ATP is the target to understand first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "respiration",
+   "type": "needs",
+   "to": "organelles",
+   "why": "Most respiration happens in mitochondria, one of the organelles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fermentation",
+   "type": "needs",
+   "to": "respiration",
+   "why": "Fermentation is the no-oxygen alternative to respiration, so respiration is the reference point.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metabolism",
+   "type": "needs",
+   "to": "enzymes",
+   "why": "Each step of metabolism is sped up by an enzyme.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "metabolism",
+   "type": "needs",
+   "to": "atp",
+   "why": "Metabolism is a balance of reactions that make and use ATP.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "digestion",
+   "type": "needs",
+   "to": "biomolecules",
+   "why": "Digestion breaks food into the building blocks of the main biomolecules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "digestion",
+   "type": "needs",
+   "to": "enzymes",
+   "why": "Digestive enzymes cut large molecules into small ones the body can absorb.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "digestion",
+   "type": "needs",
+   "to": "tissues-organs",
+   "why": "The gut is a system of organs, so organ organisation comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "breathing-circulation",
+   "type": "needs",
+   "to": "respiration",
+   "why": "Oxygen is carried round the body because cells need it for respiration.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "breathing-circulation",
+   "type": "needs",
+   "to": "tissues-organs",
+   "why": "Lungs, heart and vessels are organs working as a system.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "breathing-circulation",
+   "type": "needs",
+   "to": "transport",
+   "why": "Gas exchange in the lungs happens by diffusion across thin surfaces.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "chromosomes",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "A chromosome is one long DNA molecule wrapped with proteins, so DNA's structure comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "chromosomes",
+   "type": "needs",
+   "to": "cells",
+   "why": "Chromosomes sit inside the nucleus of a cell, so the cell comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dna-replication",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "Each strand of the double helix serves as a template, so the structure explains the copying.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "transcription",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "Transcription reads one DNA strand as a template, so you need to know how DNA stores letters.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "translation",
+   "type": "needs",
+   "to": "transcription",
+   "why": "The message read by ribosomes is the RNA made in transcription.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "translation",
+   "type": "needs",
+   "to": "genetic-code",
+   "why": "Ribosomes use the genetic code to turn three-letter codons into amino acids.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "translation",
+   "type": "needs",
+   "to": "organelles",
+   "why": "Translation takes place on ribosomes, which are small structures in the cell.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rna-roles",
+   "type": "needs",
+   "to": "transcription",
+   "why": "All RNA is made by copying DNA, so transcription comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rna-roles",
+   "type": "needs",
+   "to": "translation",
+   "why": "Messenger, transfer and ribosomal RNA each play a part in building proteins.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "protein-roles",
+   "type": "needs",
+   "to": "protein-structure",
+   "why": "A protein's job depends on its folded shape.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "epigenetics",
+   "type": "needs",
+   "to": "gene-regulation",
+   "why": "Epigenetic tags are one way a cell turns genes up or down.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "epigenetics",
+   "type": "needs",
+   "to": "chromosomes",
+   "why": "Many marks are placed on the DNA and the proteins that package it in chromosomes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sequencing",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "Sequencing reads the order of the four DNA letters, so you need to know DNA is a letter code.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genomics",
+   "type": "needs",
+   "to": "sequencing",
+   "why": "Genomes can only be compared once they have been read by sequencing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genomics",
+   "type": "needs",
+   "to": "chromosomes",
+   "why": "A genome is the full set of chromosomes, so how they are organised comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dominance",
+   "type": "needs",
+   "to": "inheritance",
+   "why": "Dominance describes how two alleles combine, so alleles and inheritance come first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "punnett",
+   "type": "needs",
+   "to": "dominance",
+   "why": "A Punnett square needs to know which allele wins when two meet.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "punnett",
+   "type": "needs",
+   "to": "probability",
+   "why": "Each cell in the square is a chance, so the square uses basic probability.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "meiosis",
+   "type": "needs",
+   "to": "cell-division",
+   "why": "Meiosis is a special version of cell division.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "meiosis",
+   "type": "needs",
+   "to": "chromosomes",
+   "why": "Meiosis halves the chromosome number and swaps pieces, so you need to know what chromosomes are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sex-linkage",
+   "type": "needs",
+   "to": "meiosis",
+   "why": "Sex chromosomes are shared out into eggs and sperm during meiosis.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sex-linkage",
+   "type": "needs",
+   "to": "inheritance",
+   "why": "Linked traits follow the same alleles-and-parents rules, only on the sex chromosomes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polygenic",
+   "type": "needs",
+   "to": "inheritance",
+   "why": "Many-gene traits build on the idea that each gene has versions passed down from parents.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polygenic",
+   "type": "needs",
+   "to": "genetic-variation",
+   "why": "Each gene adds a small effect through the differences between people at that gene.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "heritability",
+   "type": "needs",
+   "to": "polygenic",
+   "why": "Heritability is mostly asked about traits shaped by many small gene effects and surroundings.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genetic-disease",
+   "type": "needs",
+   "to": "mutation",
+   "why": "Inherited disorders start from a change in DNA, so mutation comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genetic-disease",
+   "type": "needs",
+   "to": "inheritance",
+   "why": "How a disorder passes through families follows the rules of inheritance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gene-editing",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "Editing means changing particular DNA letters, so you need to know how DNA is laid out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gene-editing",
+   "type": "needs",
+   "to": "enzymes",
+   "why": "CRISPR uses an enzyme that cuts DNA at a chosen place.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genetic-modification",
+   "type": "needs",
+   "to": "genetic-code",
+   "why": "A gene moved between species still works because the genetic code is shared across life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genetic-modification",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "Moving genes means cutting and joining DNA, so DNA's structure comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cloning",
+   "type": "needs",
+   "to": "cell-division",
+   "why": "A clone grows by repeated cell division from one starting cell.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cloning",
+   "type": "needs",
+   "to": "gene-regulation",
+   "why": "Cloning works only because a specialised cell can be reset so its genes switch on again.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speciation",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Groups drift apart in part because selection favours different traits in different places.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speciation",
+   "type": "needs",
+   "to": "genetic-drift",
+   "why": "Chance changes in small separated groups also push them apart.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "adaptation",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "An adaptation is a trait that spread because selection favoured it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sexual-selection",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Sexual selection is a special case of selection, where success in finding mates drives change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "convergent-evolution",
+   "type": "needs",
+   "to": "adaptation",
+   "why": "Unrelated species end up alike when similar problems produce similar adaptations.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "convergent-evolution",
+   "type": "needs",
+   "to": "phylogeny",
+   "why": "To call a likeness convergent you must show the species are not close relatives, which needs the family tree.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "antibiotic-resistance",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Resistant germs survive the drug and multiply, which is selection in action.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "antibiotic-resistance",
+   "type": "needs",
+   "to": "mutation",
+   "why": "Resistance starts when a random change in a germ's DNA lets it survive a drug.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "extinction",
+   "type": "needs",
+   "to": "fossils",
+   "why": "Most of what we know about past mass extinctions comes from the fossil record.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "extinction",
+   "type": "needs",
+   "to": "habitats",
+   "why": "Species mostly die out when their habitat is lost or changed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "human-evolution",
+   "type": "needs",
+   "to": "fossils",
+   "why": "Bones and tools of early humans are the main direct evidence for our history.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "human-evolution",
+   "type": "needs",
+   "to": "phylogeny",
+   "why": "Placing humans among the apes uses the same family-tree reasoning as for other species.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "molecular-clock",
+   "type": "needs",
+   "to": "mutation",
+   "why": "The clock counts DNA changes that build up at a roughly regular rate.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "molecular-clock",
+   "type": "needs",
+   "to": "phylogeny",
+   "why": "The clock dates the branch points on a family tree of species.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "molecular-clock",
+   "type": "needs",
+   "to": "genomics",
+   "why": "Dating splits needs the DNA of the species being compared.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "origin-of-life",
+   "type": "needs",
+   "to": "biomolecules",
+   "why": "Any account of how life began must explain how the first biomolecules formed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "origin-of-life",
+   "type": "needs",
+   "to": "water-life",
+   "why": "Most theories place the first chemistry of life in water.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "habitats",
+   "type": "needs",
+   "to": "life-features",
+   "why": "Habitats are the places living things occupy, so you need to know what counts as a living thing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "food-webs",
+   "type": "needs",
+   "to": "habitats",
+   "why": "A food web describes feeding links among the species living in one habitat.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "food-webs",
+   "type": "needs",
+   "to": "photosynthesis",
+   "why": "Producers start every food chain by turning sunlight into food.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "energy-flow",
+   "type": "needs",
+   "to": "food-webs",
+   "why": "Energy passes along the feeding links of a food web.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "energy-flow",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "The energy lost at each step goes out as heat, which follows from energy being conserved.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nutrient-cycles",
+   "type": "needs",
+   "to": "food-webs",
+   "why": "Atoms move between living things along the food web and back through decomposers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "population-growth",
+   "type": "needs",
+   "to": "habitats",
+   "why": "Limits to growth come from the food and space in a population's habitat.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "population-growth",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "Fast early growth is exponential, so exponentials help describe it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "competition-symbiosis",
+   "type": "needs",
+   "to": "habitats",
+   "why": "Species meet and compete or cooperate because they share a habitat.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-cells",
+   "type": "same-idea",
+   "to": "cells",
+   "why": "The school topic Cells and microscopes teaches cells and cell theory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-cells",
+   "type": "same-idea",
+   "to": "microscopes",
+   "why": "The school topic Cells and microscopes teaches seeing the very small.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-dna",
+   "type": "same-idea",
+   "to": "chromosomes",
+   "why": "The school topic DNA and genes teaches chromosomes and the genome.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-proteins",
+   "type": "same-idea",
+   "to": "protein-roles",
+   "why": "The school topic Proteins and enzymes teaches what proteins do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-evolution",
+   "type": "same-idea",
+   "to": "adaptation",
+   "why": "The school topic Evolution and natural selection teaches adaptation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-evolution",
+   "type": "same-idea",
+   "to": "speciation",
+   "why": "The school topic Evolution and natural selection teaches how new species form.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-gm",
+   "type": "same-idea",
+   "to": "genetic-modification",
+   "why": "The school topic Genetic modification teaches making genetically modified organisms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-food-webs",
+   "type": "same-idea",
+   "to": "food-webs",
+   "why": "The school topic Food chains and webs teaches producers, consumers and decomposers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-diffusion",
+   "type": "works-like",
+   "to": "transport",
+   "why": "The school topic Diffusion teaches moving things in and out of cells.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "es-modelling",
+   "type": "works-like",
+   "to": "population-growth",
+   "why": "The school topic Modelling populations and climate teaches population growth and limits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

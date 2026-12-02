@@ -1,0 +1,1994 @@
+{
+ "nodes": [
+  {
+   "id": "biodiversity",
+   "type": "idea",
+   "title": "Biodiversity",
+   "aka": [
+    "variety of life",
+    "species richness",
+    "range of species"
+   ],
+   "kind": "idea",
+   "sentence": "Biodiversity is the variety of living things, from genes to species to whole ecosystems, and a richer mix usually helps an ecosystem recover from shocks.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a meadow with many kinds of plants cope better with a dry summer than a field of one crop?",
+   "today": "Conservation groups track species counts and habitat loss to decide where to protect land, and farmers weigh diverse crops against single-crop efficiency.",
+   "ahead": "Scientists are still working out how much variety is enough, and how to measure it for tiny organisms such as soil microbes."
+  },
+  {
+   "id": "succession",
+   "type": "idea",
+   "title": "Ecological succession",
+   "aka": [
+    "how communities change over time",
+    "pioneer species",
+    "regrowth after disturbance"
+   ],
+   "kind": "idea",
+   "sentence": "A bare or damaged area is colonised in stages, first by hardy pioneer species and later by more complex communities, until a fairly stable one forms.",
+   "turn": null,
+   "base": "life",
+   "question": "How does bare rock or a burnt forest turn back into a living place?",
+   "today": "Land managers use succession to plan the recovery of mines, burnt woodland and abandoned fields, and to decide when to leave nature alone.",
+   "ahead": "Ecologists debate whether there is one final stable community or many possible end states, especially as the climate shifts."
+  },
+  {
+   "id": "climate-life",
+   "type": "idea",
+   "title": "Climate change and living things",
+   "aka": [
+    "species range shifts",
+    "effects of warming on ecosystems",
+    "ecological impacts of climate change"
+   ],
+   "kind": "idea",
+   "sentence": "A warming climate changes where species can live, when seasons begin and how they interact, so some thrive, some move and some are lost.",
+   "turn": null,
+   "base": "life",
+   "question": "What happens to a plant or animal when its home gets warmer than it can stand?",
+   "today": "Surveys show many species moving towards cooler places, and models of habitats help plan reserves and monitor coral reefs and forests.",
+   "ahead": "It is hard to predict which ecosystems will adapt and which will tip into something new, because many changes act together."
+  },
+  {
+   "id": "sampling-habitats",
+   "type": "idea",
+   "title": "Sampling a habitat",
+   "aka": [
+    "quadrats and transects",
+    "field survey methods",
+    "estimating population size"
+   ],
+   "kind": "idea",
+   "sentence": "Counting every living thing is impossible, so scientists count small samples with quadrats or along transect lines and scale the result up to the whole area.",
+   "turn": null,
+   "base": "life",
+   "question": "How do you count the daisies on a whole playing field without picking each one?",
+   "today": "Field surveys and school fieldwork use these methods, and camera traps, drones and sound recorders now add to them.",
+   "ahead": "Automated recorders and image tools can survey far more ground, but checking their accuracy against careful human counts remains important."
+  },
+  {
+   "id": "hormones",
+   "type": "idea",
+   "title": "Hormones",
+   "aka": [
+    "chemical messengers in the blood",
+    "endocrine system",
+    "glands and hormones"
+   ],
+   "kind": "idea",
+   "sentence": "Hormones are chemicals released by glands into the blood, and each one tells certain cells in distant organs to change what they are doing.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a tiny amount of chemical in the blood change how your whole body behaves?",
+   "today": "Doctors measure hormones to diagnose conditions of growth, the thyroid and puberty, and treat shortages with medicines such as insulin or thyroid tablets.",
+   "ahead": "Researchers are still mapping how hormones interact with each other, with the nervous system and with the gut."
+  },
+  {
+   "id": "blood-sugar",
+   "type": "idea",
+   "title": "Blood sugar control",
+   "aka": [
+    "insulin and glucagon",
+    "glucose regulation",
+    "diabetes basics"
+   ],
+   "kind": "idea",
+   "sentence": "After a meal, insulin tells cells to take up sugar from the blood, and between meals glucagon releases stored sugar, keeping the level within narrow limits.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does your body not run out of sugar between meals or flood with it after a sweet snack?",
+   "today": "People with diabetes check their blood sugar and use insulin or other treatment, and wearable sensors now track levels through the day.",
+   "ahead": "Automated insulin pumps that adjust doses from a sensor reading are improving, and better ways to protect or replace insulin-making cells are being tested."
+  },
+  {
+   "id": "temperature-control",
+   "type": "idea",
+   "title": "Body temperature",
+   "aka": [
+    "thermoregulation",
+    "sweating and shivering",
+    "keeping warm and cool"
+   ],
+   "kind": "idea",
+   "sentence": "Sensors in the skin and brain detect temperature, and the body sweats, shivers or changes blood flow near the skin to hold the core close to a steady value.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does your body stay near the same temperature on a freezing morning and in a hot desert?",
+   "today": "Doctors use fever to judge illness, and sports and workplace guidance on heat and cold rely on how the body regulates itself.",
+   "ahead": "Rising heat waves raise questions about how much heat people and animals can tolerate before this control fails."
+  },
+  {
+   "id": "kidneys",
+   "type": "idea",
+   "title": "Kidneys and water balance",
+   "aka": [
+    "urine and filtering the blood",
+    "excretion",
+    "dialysis"
+   ],
+   "kind": "idea",
+   "sentence": "The kidneys filter the blood, then take back what the body needs and pass the rest as urine, which keeps water, salt and waste in balance.",
+   "turn": null,
+   "base": "life",
+   "question": "How does your body decide how much water to keep and how much to let go?",
+   "today": "Doctors check kidney function with blood and urine tests, and people whose kidneys fail rely on dialysis or a transplant.",
+   "ahead": "Researchers are working on better artificial kidneys and ways to spot kidney damage earlier."
+  },
+  {
+   "id": "allergy-autoimmunity",
+   "type": "idea",
+   "title": "Allergy and autoimmunity",
+   "aka": [
+    "hay fever and food allergy",
+    "immune system attacking the body",
+    "hypersensitivity"
+   ],
+   "kind": "idea",
+   "sentence": "Sometimes the immune system overreacts to a harmless thing such as pollen, or turns on the body's own cells, and either can cause real illness.",
+   "turn": null,
+   "base": "life",
+   "question": "Why would your own defences ever attack something that is not a danger?",
+   "today": "Allergy tests, antihistamines and treatments that calm the immune system help people with asthma, eczema, type 1 diabetes and rheumatoid arthritis.",
+   "ahead": "Why allergies and autoimmune diseases are becoming more common is still debated, and new drugs aim to retrain the immune system rather than just suppress it."
+  },
+  {
+   "id": "inflammation",
+   "type": "idea",
+   "title": "Inflammation",
+   "aka": [
+    "swelling and redness",
+    "the body's alarm response",
+    "immune response to injury"
+   ],
+   "kind": "idea",
+   "sentence": "After an injury or infection, blood vessels widen and defence cells rush in, causing heat, redness and swelling that helps healing but can cause harm if it never stops.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a sprained ankle swell and feel hot?",
+   "today": "Anti-inflammatory medicines ease pain and swelling, and long-lasting inflammation is linked to many diseases.",
+   "ahead": "Researchers are studying how to tame harmful inflammation without weakening the defence against germs."
+  },
+  {
+   "id": "microbiome",
+   "type": "idea",
+   "title": "The microbiome",
+   "aka": [
+    "gut bacteria",
+    "microbes in and on the body",
+    "gut flora"
+   ],
+   "kind": "idea",
+   "sentence": "Trillions of bacteria and other microbes live in and on the body, especially the gut, where many help to digest food and train the immune system.",
+   "turn": null,
+   "base": "life",
+   "question": "Why are there more microbial cells in and on you than you might guess, and what are they doing?",
+   "today": "Gut microbes are studied in digestion, allergy and mood, and doctors can sometimes treat a severe gut infection by transferring healthy microbes from a donor.",
+   "ahead": "Scientists are still sorting which links between microbes and health are cause and which are just correlation."
+  },
+  {
+   "id": "reproduction-development",
+   "type": "idea",
+   "title": "Reproduction and growth",
+   "aka": [
+    "from egg to embryo",
+    "embryo development",
+    "how a baby forms"
+   ],
+   "kind": "idea",
+   "sentence": "A fertilised egg divides again and again, and its cells take on different jobs as the embryo grows into a body with organs and limbs.",
+   "turn": null,
+   "base": "life",
+   "question": "How does one cell become a whole person with a heart, eyes and hands in the right places?",
+   "today": "Antenatal scans, fertility treatments and studies of birth defects all rest on how a body develops.",
+   "ahead": "Scientists are growing tiny organ models from stem cells to study development, which also raises ethical questions."
+  },
+  {
+   "id": "ageing",
+   "type": "idea",
+   "title": "Ageing",
+   "aka": [
+    "senescence",
+    "why we grow old",
+    "cellular ageing"
+   ],
+   "kind": "idea",
+   "sentence": "As years pass, cells collect damage and repair less well, tissues wear down and the risk of many diseases rises.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do bodies wear out when they are so good at repairing themselves while young?",
+   "today": "Medicine focuses on keeping people healthy for longer, and research looks at diet, exercise, sleep and the biology of ageing cells.",
+   "ahead": "Whether ageing itself can be slowed by treatment, rather than treating each disease one by one, is an open and debated question."
+  },
+  {
+   "id": "action-potential",
+   "type": "idea",
+   "title": "The nerve impulse",
+   "aka": [
+    "action potential",
+    "nerve signal",
+    "neuron firing"
+   ],
+   "kind": "idea",
+   "sentence": "A neuron fires a brief electrical pulse that runs along its fibre at a steady strength, and the pulse is either sent in full or not at all.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a signal travel down a nerve without fading?",
+   "today": "Doctors record nerve and heart signals to find faults, and local anaesthetics work by blocking these pulses.",
+   "ahead": "How much extra computing goes on inside single neurons, beyond simple pulse sending, is still being worked out."
+  },
+  {
+   "id": "ion-channels",
+   "type": "idea",
+   "title": "Ion channels",
+   "aka": [
+    "membrane channels",
+    "sodium and potassium channels",
+    "voltage-gated channels"
+   ],
+   "kind": "idea",
+   "sentence": "Ion channels are tiny gated pores in the cell membrane that let charged particles through, and their opening and closing creates electrical signals.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a thin skin of fat around a cell make electricity?",
+   "today": "Many medicines, such as some heart drugs and anaesthetics, act on ion channels, and some animal venoms work by jamming them.",
+   "ahead": "Researchers are designing drugs that target single kinds of channel to treat pain and epilepsy with fewer side effects."
+  },
+  {
+   "id": "synapse",
+   "type": "idea",
+   "title": "The synapse",
+   "aka": [
+    "gap between neurons",
+    "chemical synapse",
+    "nerve junction"
+   ],
+   "kind": "idea",
+   "sentence": "At a synapse, one neuron releases chemical messengers that cross a tiny gap and make the next cell more or less likely to fire.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a message jump from one nerve cell to the next?",
+   "today": "Many drugs for depression, pain and epilepsy change how synapses work, and studying them is central to understanding learning.",
+   "ahead": "Mapping every synapse in a brain is a huge challenge, and what the strengths of all those connections mean is still under study."
+  },
+  {
+   "id": "neurotransmitters",
+   "type": "idea",
+   "title": "Neurotransmitters",
+   "aka": [
+    "chemical messengers in the brain",
+    "excitatory and inhibitory signals",
+    "brain chemicals"
+   ],
+   "kind": "idea",
+   "sentence": "Neurotransmitters such as glutamate and GABA excite or calm the next cell, and each works by fitting its own receptors.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does one chemical wake a cell up while another quietens it?",
+   "today": "Medicines for anxiety, depression and Parkinson's disease alter neurotransmitter levels or their receptors.",
+   "ahead": "Brain chemistry is more tangled than the popular idea of one chemical for one mood, and researchers are still untangling it."
+  },
+  {
+   "id": "glia",
+   "type": "idea",
+   "title": "Glial cells",
+   "aka": [
+    "support cells of the brain",
+    "astrocytes and myelin",
+    "non-neuron brain cells"
+   ],
+   "kind": "idea",
+   "sentence": "Glial cells feed, insulate and clean up around neurons, and they also shape how signals pass, so the brain is more than its neurons.",
+   "turn": null,
+   "base": "life",
+   "question": "If neurons do the thinking, what are all the other brain cells for?",
+   "today": "Damage to the insulating myelin layer causes diseases such as multiple sclerosis, and glia are studied in injury and ageing.",
+   "ahead": "Scientists are still finding out how far glial cells take part in signalling and memory themselves."
+  },
+  {
+   "id": "neural-circuits",
+   "type": "idea",
+   "title": "Small circuits of neurons",
+   "aka": [
+    "groups of neurons",
+    "brain networks",
+    "reflex arcs and loops"
+   ],
+   "kind": "idea",
+   "sentence": "Small groups of connected neurons form circuits that do simple jobs, such as turning a sensor signal into a muscle movement.",
+   "turn": null,
+   "base": "life",
+   "question": "How do a few cells wired together do something useful?",
+   "today": "Studies of small circuits in worms, flies and mice show how wiring gives rise to behaviour, and they inspired artificial neural networks.",
+   "ahead": "Researchers are trying to follow whole circuits in action, which is far harder in large brains."
+  },
+  {
+   "id": "neural-development",
+   "type": "idea",
+   "title": "How the brain wires itself",
+   "aka": [
+    "brain development",
+    "growing connections",
+    "pruning of synapses"
+   ],
+   "kind": "idea",
+   "sentence": "The brain makes far more neurons and connections than it keeps, and experience helps decide which connections are strengthened and which fade away.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a brain with no manual end up wired to see, move and speak?",
+   "today": "Understanding brain development helps explain conditions that appear in childhood and why early years matter for learning.",
+   "ahead": "How much of the wiring comes from genes and how much from experience is still being mapped in detail."
+  },
+  {
+   "id": "spinal-reflex",
+   "type": "idea",
+   "title": "Reflexes and the spinal cord",
+   "aka": [
+    "knee jerk",
+    "withdrawal reflex",
+    "reflex arc"
+   ],
+   "kind": "idea",
+   "sentence": "The spinal cord can produce a quick reaction, such as pulling a hand from a hot pan, before the brain has even registered the pain.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do you pull your hand away before you feel the heat?",
+   "today": "Doctors tap reflexes to test whether nerves and the spinal cord are working, and some robots copy reflex-style control.",
+   "ahead": "Treatments that restore movement after spinal cord injury try to use and rebuild these circuits."
+  },
+  {
+   "id": "neuro-methods",
+   "type": "idea",
+   "title": "Recording the brain",
+   "aka": [
+    "EEG",
+    "brain scans",
+    "fMRI and electrodes"
+   ],
+   "kind": "idea",
+   "sentence": "Scientists measure brain activity with electrodes, with scalp recordings called EEG and with scans such as fMRI, each trading detail for ease.",
+   "turn": null,
+   "base": "life",
+   "question": "How can anyone see what a brain is doing without opening the skull?",
+   "today": "Doctors use EEG to study epilepsy and sleep, and researchers use scans to see which areas are busy during a task.",
+   "ahead": "Better sensors and new ways of reading the signals are improving what can be measured without surgery, though scans remain indirect."
+  },
+  {
+   "id": "neural-coding-rates",
+   "type": "idea",
+   "title": "Rate and timing codes",
+   "aka": [
+    "spike rate",
+    "spike timing",
+    "how neurons carry information"
+   ],
+   "kind": "idea",
+   "sentence": "A neuron may carry information in how often it fires, in the exact timing of its pulses, or both, and which matters most depends on the brain area.",
+   "turn": null,
+   "base": "life",
+   "question": "When a neuron fires, what is the message: how many pulses or when they came?",
+   "today": "Brain-computer interfaces decode intended movement from neuron firing, and spiking chips copy the idea.",
+   "ahead": "How the brain reads these codes, and which code it really uses, remains an open question."
+  },
+  {
+   "id": "brainstem-cerebellum",
+   "type": "idea",
+   "title": "Brainstem and cerebellum",
+   "aka": [
+    "hindbrain",
+    "balance and breathing control",
+    "little brain"
+   ],
+   "kind": "idea",
+   "sentence": "The brainstem keeps basic things such as breathing and heartbeat going, and the cerebellum fine-tunes movement and balance.",
+   "turn": null,
+   "base": "life",
+   "question": "What keeps you breathing and upright when you are not thinking about it?",
+   "today": "Doctors test brainstem reflexes in emergency care, and damage to the cerebellum leads to clumsy, shaky movement.",
+   "ahead": "The cerebellum is also linked to thinking and timing, and researchers are still exploring this wider role."
+  },
+  {
+   "id": "thalamus-hubs",
+   "type": "idea",
+   "title": "Relay and hub areas",
+   "aka": [
+    "thalamus",
+    "sensory relay",
+    "brain hubs"
+   ],
+   "kind": "idea",
+   "sentence": "The thalamus sends most sensory signals on to the cortex and also controls what gets through, acting like a busy switching station.",
+   "turn": null,
+   "base": "life",
+   "question": "Why would the brain need a middle station between the senses and the cortex?",
+   "today": "Damage to the thalamus can change attention, sleep and awareness, and deep brain stimulation sometimes targets it.",
+   "ahead": "Scientists are studying how hubs like this decide what reaches awareness, and how loops between thalamus and cortex shape thinking."
+  },
+  {
+   "id": "eye",
+   "type": "idea",
+   "title": "The eye",
+   "aka": [
+    "how we see",
+    "lens and retina",
+    "eyeball"
+   ],
+   "kind": "idea",
+   "sentence": "The cornea and lens bend light to focus an image on the retina at the back of the eye, where light-sensitive cells turn it into nerve signals.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a wobbly ball of jelly make a sharp picture of the world?",
+   "today": "Glasses, contact lenses and laser surgery fix focus problems, and eye tests catch diseases such as glaucoma early.",
+   "ahead": "Researchers are working on ways to restore sight with retinal implants and gene therapy, and each has limits so far."
+  },
+  {
+   "id": "retina",
+   "type": "idea",
+   "title": "The retina",
+   "aka": [
+    "rods and cones",
+    "light-sensitive cells",
+    "retinal cells"
+   ],
+   "kind": "idea",
+   "sentence": "The retina has rods for dim light and cones for colour, and its cells begin sorting the picture before any signal reaches the brain.",
+   "turn": null,
+   "base": "life",
+   "question": "Why can you see in a dim room but lose colour when the light drops?",
+   "today": "Scans of the retina help doctors spot eye disease and signs of conditions elsewhere in the body.",
+   "ahead": "Research on repairing or replacing damaged retinal cells, including with stem cells, is moving but not yet routine."
+  },
+  {
+   "id": "colour-depth",
+   "type": "idea",
+   "title": "Colour and depth",
+   "aka": [
+    "colour vision",
+    "stereo vision",
+    "seeing in three dimensions"
+   ],
+   "kind": "idea",
+   "sentence": "The brain compares signals from three kinds of cone cell to build colour, and compares the views from two eyes to judge how far away things are.",
+   "turn": null,
+   "base": "life",
+   "question": "How do two flat images from your eyes become a world with depth and colour?",
+   "today": "Colour blindness tests, 3D films and virtual reality headsets all work with how the brain builds colour and depth.",
+   "ahead": "Why people sometimes see colours differently, and how the brain handles unusual light, still draws research."
+  },
+  {
+   "id": "touch-pain",
+   "type": "idea",
+   "title": "Touch and pain",
+   "aka": [
+    "somatosensation",
+    "pain signals",
+    "skin senses"
+   ],
+   "kind": "idea",
+   "sentence": "Sensors in the skin and body detect touch, heat and damage and send signals to maps of the body in the brain, and the brain decides how much it hurts.",
+   "turn": null,
+   "base": "life",
+   "question": "Why can pain be worse when you are worried and milder when you are distracted?",
+   "today": "Pain relief ranges from simple medicines to nerve blocks, and artificial limbs are being given touch feedback.",
+   "ahead": "Long-lasting pain is not fully understood, and safer treatments than strong painkillers are still needed."
+  },
+  {
+   "id": "smell-taste",
+   "type": "idea",
+   "title": "Smell and taste",
+   "aka": [
+    "flavour",
+    "chemical senses",
+    "olfaction"
+   ],
+   "kind": "idea",
+   "sentence": "Receptors in the nose and tongue detect molecules, and the brain combines them into the flavour of food.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does food taste dull when your nose is blocked?",
+   "today": "Losing smell or taste can be a sign of illness, and food makers use these senses in testing new products.",
+   "ahead": "Electronic noses and better treatments for lost smell are being developed, and how the brain codes smell is still being worked out."
+  },
+  {
+   "id": "movement-control",
+   "type": "idea",
+   "title": "Controlling movement",
+   "aka": [
+    "motor cortex",
+    "motor control",
+    "voluntary movement"
+   ],
+   "kind": "idea",
+   "sentence": "Motor areas of the brain plan a movement and send commands down the spinal cord, while feedback from the body keeps adjusting it.",
+   "turn": null,
+   "base": "life",
+   "question": "How do you pick up a cup without crushing it or dropping it?",
+   "today": "Rehabilitation after a stroke and the design of artificial limbs and robots depend on how the brain controls movement.",
+   "ahead": "Brain implants that let paralysed people move a cursor or a limb are improving, but they are still experimental."
+  },
+  {
+   "id": "forgetting",
+   "type": "idea",
+   "title": "Forgetting",
+   "aka": [
+    "memory decay",
+    "why we forget",
+    "interference in memory"
+   ],
+   "kind": "idea",
+   "sentence": "Memories fade or become hard to reach when they are not used or when similar memories get in the way, and some forgetting helps the mind work well.",
+   "turn": null,
+   "base": "life",
+   "question": "Why can you remember a song from years ago but not where you left your keys?",
+   "today": "Students use spaced revision to fight forgetting, and doctors watch for unusual memory loss as a sign of illness.",
+   "ahead": "Scientists debate whether forgotten memories are lost or only hard to retrieve, and how much forgetting is active."
+  },
+  {
+   "id": "sleep-stages",
+   "type": "idea",
+   "title": "Sleep and its stages",
+   "aka": [
+    "REM sleep",
+    "deep sleep",
+    "sleep cycles"
+   ],
+   "kind": "idea",
+   "sentence": "Sleep moves through cycles of light, deep and dreaming stages, and during it the brain restores itself and sorts the day's memories.",
+   "turn": null,
+   "base": "life",
+   "question": "What is your brain doing all night while you lie still?",
+   "today": "Sleep clinics record brain waves to diagnose problems such as sleep apnoea, and many studies link poor sleep to health and learning.",
+   "ahead": "Exactly why we need sleep, and what each stage does, is still debated."
+  },
+  {
+   "id": "circadian",
+   "type": "idea",
+   "title": "The body clock",
+   "aka": [
+    "circadian rhythm",
+    "sleep wake cycle",
+    "jet lag"
+   ],
+   "kind": "idea",
+   "sentence": "A daily rhythm, set by a clock in the brain and tuned by light, tells the body when to feel awake, sleepy or hungry.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do you feel so odd after flying across several time zones?",
+   "today": "Shift work and jet lag disturb the body clock, and doctors time some medicines to the day cycle.",
+   "ahead": "Researchers are exploring how clocks in many organs keep in step, and how light at night affects health."
+  },
+  {
+   "id": "dreaming",
+   "type": "idea",
+   "title": "Dreaming",
+   "aka": [
+    "REM dreams",
+    "why we dream",
+    "dream theories"
+   ],
+   "kind": "idea",
+   "sentence": "Vivid dreams are most common in REM sleep, and what they are for is still debated.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does the sleeping brain invent whole stories?",
+   "today": "Sleep scientists study dreams to learn about memory and emotion, and some therapies use dream reports.",
+   "ahead": "Whether dreams do any job at all, or are a by-product of the sleeping brain, remains unsettled."
+  },
+  {
+   "id": "learning-brain",
+   "type": "idea",
+   "title": "Learning and practice",
+   "aka": [
+    "spaced practice",
+    "how skills improve",
+    "practice and feedback"
+   ],
+   "kind": "idea",
+   "sentence": "Skills improve with repeated practice that is spaced out and gets feedback, as connections between neurons gradually change.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does practising a little each day beat cramming everything in one night?",
+   "today": "Teachers, musicians and athletes use spacing and feedback, and many learning apps are built around them.",
+   "ahead": "Researchers are testing how best to tailor practice to each person, and which tips from lab studies hold up in real classrooms."
+  },
+  {
+   "id": "emotion",
+   "type": "idea",
+   "title": "Emotion and the amygdala",
+   "aka": [
+    "fear circuits",
+    "limbic system",
+    "emotion in the brain"
+   ],
+   "kind": "idea",
+   "sentence": "Brain circuits, including the amygdala, judge threat and reward quickly, and they shape how we feel and what we remember.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a sudden scare make your heart race before you know what happened?",
+   "today": "Treatments for anxiety and phobia work on these circuits, and games and adverts are tuned to trigger emotion.",
+   "ahead": "Scientists disagree about whether emotions are built in or built by the brain from experience."
+  },
+  {
+   "id": "language-areas",
+   "type": "idea",
+   "title": "Language in the brain",
+   "aka": [
+    "Broca and Wernicke",
+    "speech areas",
+    "aphasia"
+   ],
+   "kind": "idea",
+   "sentence": "Language uses a network of brain areas, with some more involved in understanding speech and others in producing it.",
+   "turn": null,
+   "base": "life",
+   "question": "What happens in the brain when someone knows what they want to say but cannot say it?",
+   "today": "Doctors study aphasia after a stroke, and surgeons map language areas before brain operations.",
+   "ahead": "Studies with scans and with language models are refining the old picture of a few simple language regions."
+  },
+  {
+   "id": "plasticity-recovery",
+   "type": "idea",
+   "title": "Plasticity and recovery",
+   "aka": [
+    "brain rewiring",
+    "stroke recovery",
+    "neuroplasticity"
+   ],
+   "kind": "idea",
+   "sentence": "The brain can partly rewire after injury, with healthy areas taking over some lost jobs, and it changes most in young people.",
+   "turn": null,
+   "base": "life",
+   "question": "How can someone learn to walk or talk again after a stroke?",
+   "today": "Therapists use repeated practice to help stroke patients, and some people use brain stimulation to support recovery.",
+   "ahead": "How far adult brains can be pushed to recover, and with what treatments, is still being tested."
+  },
+  {
+   "id": "critical-periods",
+   "type": "idea",
+   "title": "Critical periods",
+   "aka": [
+    "sensitive periods",
+    "learning windows",
+    "accents and early language"
+   ],
+   "kind": "idea",
+   "sentence": "Some abilities, such as sight and the sounds of a first language, are learned most easily in certain early periods of life.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do children pick up accents and new languages more easily than adults?",
+   "today": "Children with a squint or cataract are treated early so that their vision develops, and language teaching often starts young.",
+   "ahead": "How rigid these windows are, and whether they can be reopened in adults, is still researched."
+  },
+  {
+   "id": "health-disease",
+   "type": "idea",
+   "title": "What disease is",
+   "aka": [
+    "causes of illness",
+    "infectious and non-infectious disease",
+    "risk factors"
+   ],
+   "kind": "idea",
+   "sentence": "Disease can come from germs, genes, lifestyle, injury or a mix, and telling the causes apart helps decide how to prevent or treat it.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does one person fall ill while another in the same house stays well?",
+   "today": "Health services sort illnesses into infectious and non-infectious ones, and studies of risk factors such as smoking guide advice.",
+   "ahead": "Many modern illnesses have tangled causes, and researchers are trying to untangle genes, surroundings and chance."
+  },
+  {
+   "id": "pathogens",
+   "type": "idea",
+   "title": "Germs that cause disease",
+   "aka": [
+    "bacteria viruses fungi parasites",
+    "infectious agents",
+    "microbes that cause illness"
+   ],
+   "kind": "idea",
+   "sentence": "Bacteria, viruses, fungi and parasites can invade the body, multiply and cause illness, and they spread in different ways.",
+   "turn": null,
+   "base": "life",
+   "question": "What makes some microbes harmless and others dangerous?",
+   "today": "Hand washing, clean water and masks cut the spread of germs, and labs identify them to guide treatment.",
+   "ahead": "New infections keep appearing and old ones change, so surveillance and fast detection stay important."
+  },
+  {
+   "id": "antibiotics-antivirals",
+   "type": "idea",
+   "title": "Antibiotics and antivirals",
+   "aka": [
+    "killing bacteria",
+    "drugs for viruses",
+    "treating infection"
+   ],
+   "kind": "idea",
+   "sentence": "Antibiotics act on bacteria and antivirals act on viruses, and neither works on the wrong kind of germ.",
+   "turn": null,
+   "base": "life",
+   "question": "Why will an antibiotic do nothing for a cold?",
+   "today": "Doctors choose the drug to match the germ, and are asked to use antibiotics carefully because misuse helps resistance spread.",
+   "ahead": "New antibiotics are hard to find, and researchers are testing other approaches such as phages and AI-guided drug search."
+  },
+  {
+   "id": "vaccines-programmes",
+   "type": "idea",
+   "title": "Vaccination programmes",
+   "aka": [
+    "herd immunity",
+    "immunisation schedule",
+    "community protection"
+   ],
+   "kind": "idea",
+   "sentence": "When enough people in a community are immune, an infection finds it hard to spread, which also protects people who cannot be vaccinated.",
+   "turn": null,
+   "base": "life",
+   "question": "How can your vaccine protect a baby who is too young to have one?",
+   "today": "Vaccination programmes have wiped out smallpox and greatly reduced diseases such as polio and measles.",
+   "ahead": "Keeping coverage high, reaching remote places and building trust are ongoing challenges, and new vaccines are in development."
+  },
+  {
+   "id": "public-health",
+   "type": "idea",
+   "title": "Public health",
+   "aka": [
+    "sanitation and clean water",
+    "prevention",
+    "health of populations"
+   ],
+   "kind": "idea",
+   "sentence": "Clean water, sanitation, good food and prevention often save more lives than treating people one by one.",
+   "turn": null,
+   "base": "life",
+   "question": "Why did cities become much healthier once they built sewers?",
+   "today": "Health agencies track outbreaks, run screening and promote exercise and safer food, and data on whole populations guide their choices.",
+   "ahead": "Ageing populations, rising chronic disease and unequal access to care are pressing questions for the field."
+  },
+  {
+   "id": "diagnosis-tests",
+   "type": "idea",
+   "title": "How doctors reach a diagnosis",
+   "aka": [
+    "blood tests and swabs",
+    "clinical examination",
+    "tests and symptoms"
+   ],
+   "kind": "idea",
+   "sentence": "A doctor combines symptoms, an examination and tests such as blood samples and swabs, and weighs the clues to reach the most likely diagnosis.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a doctor work out what is wrong from a few clues?",
+   "today": "Labs run blood counts and swabs every day, and software that reads test results and records supports many clinics.",
+   "ahead": "Tests that give answers quickly at home or in the clinic are spreading, and doctors still have to judge how far to trust each result."
+  },
+  {
+   "id": "medical-imaging",
+   "type": "idea",
+   "title": "Medical imaging",
+   "aka": [
+    "X-ray CT MRI",
+    "ultrasound",
+    "body scans"
+   ],
+   "kind": "idea",
+   "sentence": "X-rays, ultrasound, CT and MRI show the inside of the body in different ways, using radiation, sound or magnetism.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a doctor see a broken bone or a baby without cutting anyone open?",
+   "today": "Scans help find fractures, tumours and heart disease, and software that flags suspicious areas is being added to radiology.",
+   "ahead": "Faster scans with lower doses and better checking of automated readers are active areas of work."
+  },
+  {
+   "id": "dose-response",
+   "type": "idea",
+   "title": "Dose and response",
+   "aka": [
+    "how much of a drug",
+    "therapeutic window",
+    "dose and effect"
+   ],
+   "kind": "idea",
+   "sentence": "The effect of a drug depends on how much is taken and how the body absorbs, spreads and clears it, so too little does nothing and too much harms.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does the dose on a medicine matter so much?",
+   "today": "Doctors set doses by age, weight and kidney function, and drug makers test a range of doses in early trials.",
+   "ahead": "Tailoring doses to each person using genes and blood levels is slowly becoming more common."
+  },
+  {
+   "id": "side-effects",
+   "type": "idea",
+   "title": "Side effects and safety",
+   "aka": [
+    "adverse reactions",
+    "drug safety",
+    "pharmacovigilance"
+   ],
+   "kind": "idea",
+   "sentence": "Every drug acts on more than one target in the body, so safety must be tested as carefully as benefit, and unwanted effects tracked after approval.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a medicine that fixes one problem sometimes cause another?",
+   "today": "Trials record side effects, and regulators keep collecting reports from doctors and patients after a drug is on sale.",
+   "ahead": "Computer models to predict side effects earlier, and better tracking of rare ones, are being developed."
+  },
+  {
+   "id": "cancer",
+   "type": "idea",
+   "title": "Cancer",
+   "aka": [
+    "tumours",
+    "uncontrolled cell growth",
+    "how cancers start"
+   ],
+   "kind": "idea",
+   "sentence": "Cancer begins when changes to a cell's genes let it divide out of control, and it can spread to other parts of the body.",
+   "turn": null,
+   "base": "life",
+   "question": "Why can a single damaged cell grow into a life-threatening illness?",
+   "today": "Treatments include surgery, radiation and drugs, and screening aims to find some cancers early.",
+   "ahead": "Treatments that train the immune system or target the specific changes in a tumour are growing, and cancers that resist treatment remain a challenge."
+  },
+  {
+   "id": "personalised-medicine",
+   "type": "idea",
+   "title": "Personalised medicine",
+   "aka": [
+    "precision medicine",
+    "genetic testing for treatment",
+    "targeted therapy"
+   ],
+   "kind": "idea",
+   "sentence": "Doctors can choose or adjust treatment using a person's genes, or the genes of their tumour, instead of giving everyone the same one.",
+   "turn": null,
+   "base": "life",
+   "question": "Why might the same drug help one person and not another?",
+   "today": "Genetic tests guide some cancer drugs and help doctors avoid medicines that a person's body handles badly.",
+   "ahead": "Costs, fairness of access and the privacy of genetic data are open questions as the approach spreads."
+  },
+  {
+   "id": "medical-ethics",
+   "type": "idea",
+   "title": "Medical ethics and consent",
+   "aka": [
+    "informed consent",
+    "patient confidentiality",
+    "ethics in healthcare"
+   ],
+   "kind": "idea",
+   "sentence": "Patients must be told the benefits and risks of a treatment and choose freely, and their health information must be kept private.",
+   "turn": null,
+   "base": "life",
+   "question": "Who should decide what happens to your body and your medical records?",
+   "today": "Hospitals ask for consent before operations and trials, and health data rules govern how records can be shared.",
+   "ahead": "Questions about using patient data for research and about fair access to scarce treatments remain debated."
+  }
+ ],
+ "edges": [
+  {
+   "from": "biodiversity",
+   "type": "needs",
+   "to": "habitats",
+   "why": "Variety of life is counted within and across habitats, so you need to know what a habitat is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "biodiversity",
+   "type": "needs",
+   "to": "food-webs",
+   "why": "Food webs show how losing one species ripples through the others, which is why variety matters.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "succession",
+   "type": "needs",
+   "to": "habitats",
+   "why": "Each stage of succession is a different community in the same place, so habitats come first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "succession",
+   "type": "needs",
+   "to": "competition-symbiosis",
+   "why": "Pioneer species give way to later ones through competition and helpful partnerships.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "climate-life",
+   "type": "needs",
+   "to": "habitats",
+   "why": "Species respond to warming by losing or gaining suitable habitat.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "climate-life",
+   "type": "needs",
+   "to": "nutrient-cycles",
+   "why": "Warming alters the carbon and nitrogen cycles that living things depend on.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sampling-habitats",
+   "type": "needs",
+   "to": "habitats",
+   "why": "You sample a habitat, so you need to know what one is and what lives in it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sampling-habitats",
+   "type": "needs",
+   "to": "sampling-stats",
+   "why": "Scaling a small sample up to a whole area is the idea of estimating a population from a sample.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hormones",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Hormones are the body's way of sending corrective signals in feedback loops.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hormones",
+   "type": "needs",
+   "to": "breathing-circulation",
+   "why": "Blood carries hormones from glands to their target organs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "blood-sugar",
+   "type": "needs",
+   "to": "hormones",
+   "why": "Insulin and glucagon are the hormones that do the work.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "blood-sugar",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Blood sugar control is a standard example of negative feedback.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "blood-sugar",
+   "type": "needs",
+   "to": "digestion",
+   "why": "The sugar in the blood comes from digested food.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "temperature-control",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Holding temperature steady is a feedback loop of sensing and correcting.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "temperature-control",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "Sweating and shivering make sense once you know what heat and temperature are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kidneys",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Kidneys keep water and salt balanced, which is feedback control of the body.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kidneys",
+   "type": "needs",
+   "to": "transport",
+   "why": "Kidneys move water and salts across membranes in both directions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kidneys",
+   "type": "needs",
+   "to": "breathing-circulation",
+   "why": "Kidneys filter the blood, which is supplied by the circulation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "allergy-autoimmunity",
+   "type": "needs",
+   "to": "innate-adaptive",
+   "why": "Allergy and autoimmunity are the immune system working against the wrong target.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "allergy-autoimmunity",
+   "type": "needs",
+   "to": "antibodies",
+   "why": "Antibodies are the molecules that wrongly bind pollen or the body's own cells.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inflammation",
+   "type": "needs",
+   "to": "innate-adaptive",
+   "why": "Inflammation is a fast general response of the innate immune system.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inflammation",
+   "type": "needs",
+   "to": "pathogens",
+   "why": "Infection by germs is a main trigger for inflammation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "microbiome",
+   "type": "needs",
+   "to": "prokaryote-eukaryote",
+   "why": "Gut microbes are mostly bacteria, so you need to know what simple cells are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "microbiome",
+   "type": "needs",
+   "to": "digestion",
+   "why": "Many gut microbes help break down food that the body cannot digest alone.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reproduction-development",
+   "type": "needs",
+   "to": "cell-division",
+   "why": "Growth of the embryo is repeated cell division.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reproduction-development",
+   "type": "needs",
+   "to": "stem-cells",
+   "why": "Cells in the embryo specialise as they divide, as in stem cells.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reproduction-development",
+   "type": "needs",
+   "to": "meiosis",
+   "why": "Sex cells made by meiosis join to start a new life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ageing",
+   "type": "needs",
+   "to": "cell-division",
+   "why": "Tissues age as cell division becomes less reliable over time.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ageing",
+   "type": "needs",
+   "to": "mutation",
+   "why": "Collected DNA damage and copying errors are part of why cells age.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "action-potential",
+   "type": "needs",
+   "to": "ion-channels",
+   "why": "The pulse is made by ion channels opening and closing in turn.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "action-potential",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "The pulse travels along the fibre of a neuron.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ion-channels",
+   "type": "needs",
+   "to": "cell-membrane",
+   "why": "Channels are proteins set into the cell membrane.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ion-channels",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "Ions are moving charges, so the signal is an electric current.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "synapse",
+   "type": "needs",
+   "to": "action-potential",
+   "why": "A synapse starts when a nerve impulse reaches the end of the fibre.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "synapse",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "A synapse is the meeting point between two neurons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neurotransmitters",
+   "type": "needs",
+   "to": "synapse",
+   "why": "Neurotransmitters are the messengers that cross the synapse.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "glia",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Glia sit alongside neurons and support them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "glia",
+   "type": "needs",
+   "to": "tissues-organs",
+   "why": "Glia are a kind of tissue that forms part of the nervous system.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neural-circuits",
+   "type": "needs",
+   "to": "synapse",
+   "why": "Circuits are built from linked synapses.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neural-circuits",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Circuits are made of neurons that pass signals along.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neural-development",
+   "type": "needs",
+   "to": "stem-cells",
+   "why": "New neurons come from dividing stem cells.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neural-development",
+   "type": "needs",
+   "to": "neural-circuits",
+   "why": "Development is the process that builds the circuits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "spinal-reflex",
+   "type": "needs",
+   "to": "neural-circuits",
+   "why": "A reflex is a very short circuit of sensory, spinal and motor neurons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neuro-methods",
+   "type": "needs",
+   "to": "action-potential",
+   "why": "EEG and electrodes pick up the electrical activity of neurons firing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neuro-methods",
+   "type": "needs",
+   "to": "noise-signal",
+   "why": "Brain signals are tiny and mixed with other signals, so separating signal from noise is key.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neural-coding-rates",
+   "type": "needs",
+   "to": "action-potential",
+   "why": "Pulses are the signals that carry the code.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neural-coding-rates",
+   "type": "needs",
+   "to": "information",
+   "why": "A code is a way of carrying information, which needs the idea of information.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "brainstem-cerebellum",
+   "type": "needs",
+   "to": "neural-circuits",
+   "why": "These areas run reflex-like loops for breathing and balance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "brainstem-cerebellum",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "They are two of the main brain regions with their own jobs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "thalamus-hubs",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "The thalamus is one of the brain regions, with a special relay role.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "thalamus-hubs",
+   "type": "needs",
+   "to": "cortex-layers",
+   "why": "It passes signals up to and back from the layers of the cortex.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "eye",
+   "type": "needs",
+   "to": "optics-lenses",
+   "why": "Focusing light with lenses is the core of how the eye works.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "eye",
+   "type": "needs",
+   "to": "tissues-organs",
+   "why": "The eye is an organ made of several tissues.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "retina",
+   "type": "needs",
+   "to": "eye",
+   "why": "The retina is the light-sensitive layer at the back of the eye.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "retina",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Retinal cells are neurons that begin processing the image.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "colour-depth",
+   "type": "needs",
+   "to": "retina",
+   "why": "Cone cells in the retina carry the colour signals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "colour-depth",
+   "type": "needs",
+   "to": "em-light",
+   "why": "Colour depends on the wavelength of light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "touch-pain",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Touch and pain signals travel along sensory neurons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "touch-pain",
+   "type": "needs",
+   "to": "tissues-organs",
+   "why": "The skin is an organ with several tissues and sensors.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "smell-taste",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Smell and taste signals are carried by sensory neurons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "smell-taste",
+   "type": "needs",
+   "to": "protein-roles",
+   "why": "Receptors are proteins that bind specific molecules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "movement-control",
+   "type": "needs",
+   "to": "neural-circuits",
+   "why": "Motor commands pass through neural circuits to muscles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "movement-control",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Planning movement involves several brain regions working together.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "movement-control",
+   "type": "needs",
+   "to": "spinal-reflex",
+   "why": "Reflexes are the simplest form of the same control.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "forgetting",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Forgetting is a loss in lasting memory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "forgetting",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "Forgetting follows weakening or competing connections between neurons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sleep-stages",
+   "type": "needs",
+   "to": "circadian",
+   "why": "The body clock sets when sleep comes and cycles through the night.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sleep-stages",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Different sleep stages involve different brain regions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circadian",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "The body clock is another example of the body keeping a steady rhythm through control.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circadian",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "A clock in a small brain region sets the daily rhythm.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dreaming",
+   "type": "needs",
+   "to": "sleep-stages",
+   "why": "Vivid dreams occur in particular sleep stages.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dreaming",
+   "type": "needs",
+   "to": "memory-consolidation",
+   "why": "One idea is that dreams link to the sorting of memories during sleep.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "learning-brain",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "Practice works by changing synapses.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "learning-brain",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "What is learned must be kept in lasting memory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "emotion",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "The amygdala and its links are specific brain regions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "emotion",
+   "type": "needs",
+   "to": "neural-circuits",
+   "why": "Emotions arise from connected circuits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-areas",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Language relies on several brain regions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-areas",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "Learning a first language shows what the language network has to achieve.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "plasticity-recovery",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "Recovery relies on connections changing strength.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "plasticity-recovery",
+   "type": "needs",
+   "to": "neural-development",
+   "why": "Rewiring after injury echoes how the brain wired itself in early life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "critical-periods",
+   "type": "needs",
+   "to": "neural-development",
+   "why": "Sensitive periods come from how the developing brain wires itself.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "critical-periods",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "Windows open and close as synapse changes become harder to make.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "health-disease",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Illness is often a failure of the body's balance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "health-disease",
+   "type": "needs",
+   "to": "cells",
+   "why": "Disease starts with problems in the cells.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "pathogens",
+   "type": "needs",
+   "to": "prokaryote-eukaryote",
+   "why": "Bacteria are simple cells, and germs differ from body cells in important ways.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "pathogens",
+   "type": "needs",
+   "to": "viruses",
+   "why": "Viruses are a main group of germs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "antibiotics-antivirals",
+   "type": "needs",
+   "to": "pathogens",
+   "why": "The drugs only make sense once you know which germs they target.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "antibiotics-antivirals",
+   "type": "needs",
+   "to": "enzymes",
+   "why": "Many antibiotics work by blocking an enzyme that the germ needs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vaccines-programmes",
+   "type": "needs",
+   "to": "immune-memory",
+   "why": "Vaccines rely on the immune system remembering a germ.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vaccines-programmes",
+   "type": "needs",
+   "to": "epidemic-models",
+   "why": "The spread of infection through a group follows epidemic models.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "public-health",
+   "type": "needs",
+   "to": "pathogens",
+   "why": "Prevention works by breaking the ways that germs spread.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "public-health",
+   "type": "needs",
+   "to": "epidemic-models",
+   "why": "Outbreak models show where a measure will help most.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "diagnosis-tests",
+   "type": "needs",
+   "to": "health-disease",
+   "why": "Doctors look for signs that the body has departed from health.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "medical-imaging",
+   "type": "needs",
+   "to": "em-light",
+   "why": "X-rays and CT use electromagnetic radiation to see through the body.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "medical-imaging",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "Ultrasound uses sound waves reflected from tissue boundaries.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dose-response",
+   "type": "needs",
+   "to": "drug-action",
+   "why": "The size of the effect follows how a drug binds its target.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dose-response",
+   "type": "needs",
+   "to": "kidneys",
+   "why": "The kidneys clear many drugs, which changes how long a dose lasts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "side-effects",
+   "type": "needs",
+   "to": "drug-action",
+   "why": "Side effects come from a drug binding unintended targets.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "side-effects",
+   "type": "needs",
+   "to": "clinical-trial",
+   "why": "Trials are how safety is measured before a drug is approved.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cancer",
+   "type": "needs",
+   "to": "cell-division",
+   "why": "Cancer is cell division that has lost its controls.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cancer",
+   "type": "needs",
+   "to": "mutation",
+   "why": "Damaging changes to genes start the process.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "personalised-medicine",
+   "type": "needs",
+   "to": "genomics",
+   "why": "Reading a person's genome shows which treatments are likely to work.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "personalised-medicine",
+   "type": "needs",
+   "to": "drug-action",
+   "why": "Genetic differences change how a drug binds or is cleared.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "medical-ethics",
+   "type": "needs",
+   "to": "health-disease",
+   "why": "Ethics begins with what harms or helps a patient's health.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "medical-ethics",
+   "type": "needs",
+   "to": "rights",
+   "why": "Consent rests on the right to decide about your own body.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-neurons",
+   "type": "same-idea",
+   "to": "action-potential",
+   "why": "The school topic on neurons teaches how a nerve cell fires its pulse.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-neurons",
+   "type": "same-idea",
+   "to": "synapse",
+   "why": "Neurons and synapses are taught together, with the gap between cells as the key idea.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-neurons",
+   "type": "same-idea",
+   "to": "neurotransmitters",
+   "why": "The topic covers chemical messengers crossing the synapse.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-nervous",
+   "type": "same-idea",
+   "to": "neural-circuits",
+   "why": "The nervous system topic shows signals running through linked neurons.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-nervous",
+   "type": "same-idea",
+   "to": "spinal-reflex",
+   "why": "Reflex arcs are the standard example in the nervous system topic.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-nervous",
+   "type": "same-idea",
+   "to": "brainstem-cerebellum",
+   "why": "The topic names the brain parts that control breathing and balance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-eye",
+   "type": "same-idea",
+   "to": "eye",
+   "why": "The eye and vision topic teaches how the lens focuses light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-eye",
+   "type": "same-idea",
+   "to": "retina",
+   "why": "The topic covers rods and cones in the retina.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-eye",
+   "type": "same-idea",
+   "to": "colour-depth",
+   "why": "The topic explains how cone types and two eyes give colour and depth.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-light",
+   "type": "works-like",
+   "to": "eye",
+   "why": "The eye is the lens-and-screen example in the physics of light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-homeostasis",
+   "type": "same-idea",
+   "to": "temperature-control",
+   "why": "Body temperature is the standard feedback example in the topic.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-homeostasis",
+   "type": "same-idea",
+   "to": "blood-sugar",
+   "why": "Insulin and glucagon are the other standard feedback example.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-homeostasis",
+   "type": "same-idea",
+   "to": "kidneys",
+   "why": "Water balance by the kidneys is taught as control by feedback.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-immune",
+   "type": "same-idea",
+   "to": "inflammation",
+   "why": "The immune topic describes the swelling and heat after injury or infection.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-immune",
+   "type": "same-idea",
+   "to": "allergy-autoimmunity",
+   "why": "The immune topic covers what happens when defences react wrongly.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-health",
+   "type": "same-idea",
+   "to": "health-disease",
+   "why": "The topic sorts illness by its causes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-health",
+   "type": "same-idea",
+   "to": "pathogens",
+   "why": "The topic names the kinds of germs that cause infection.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-health",
+   "type": "same-idea",
+   "to": "public-health",
+   "why": "The topic covers prevention at the level of whole populations.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-health",
+   "type": "same-idea",
+   "to": "cancer",
+   "why": "Cancer is a named non-infectious disease in the topic.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-sampling",
+   "type": "same-idea",
+   "to": "sampling-habitats",
+   "why": "The sampling topic teaches quadrats and transects.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gg-fieldwork",
+   "type": "works-like",
+   "to": "sampling-habitats",
+   "why": "Geography fieldwork uses the same sampling lines and squares.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-sleep",
+   "type": "same-idea",
+   "to": "sleep-stages",
+   "why": "The sleep topic teaches the cycle of sleep stages.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-sleep",
+   "type": "same-idea",
+   "to": "dreaming",
+   "why": "The topic covers REM sleep and theories of dreams.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-brain",
+   "type": "same-idea",
+   "to": "neuro-methods",
+   "why": "The topic introduces scans and recordings used in neuropsychology.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-brain",
+   "type": "same-idea",
+   "to": "emotion",
+   "why": "The topic links brain areas such as the amygdala to emotion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "forgetting",
+   "why": "The memory topic includes why memories fade.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-perception",
+   "type": "same-idea",
+   "to": "colour-depth",
+   "why": "The perception topic includes depth cues and colour vision.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-development",
+   "type": "same-idea",
+   "to": "critical-periods",
+   "why": "The development topic covers sensitive periods in early life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-language",
+   "type": "same-idea",
+   "to": "language-areas",
+   "why": "The topic links language to specific brain areas.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "pe-practice",
+   "type": "same-idea",
+   "to": "learning-brain",
+   "why": "Training topics teach spaced practice and feedback.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "pe-biomechanics",
+   "type": "works-like",
+   "to": "movement-control",
+   "why": "Moving the body is a matter of brain commands and body feedback.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neuron",
+   "type": "confused-with",
+   "to": "action-potential",
+   "why": "An artificial neuron is only loosely like a real one, which sends pulses, so the two are often mixed up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "segmentation",
+   "type": "uses",
+   "to": "medical-imaging",
+   "why": "Pixel labelling is used to outline organs and tumours in scans.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

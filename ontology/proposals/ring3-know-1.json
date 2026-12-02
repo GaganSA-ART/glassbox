@@ -1,0 +1,1855 @@
+{
+ "nodes": [
+  {
+   "id": "statements-claims",
+   "type": "idea",
+   "title": "Statements and claims",
+   "aka": [
+    "propositions",
+    "truth-apt sentences",
+    "assertions"
+   ],
+   "kind": "idea",
+   "sentence": "A claim is a sentence that says how things are, so it can be true or false, which a question or a command cannot be.",
+   "turn": null,
+   "base": "know",
+   "question": "Why can we say that a claim is false, but not that a question is?",
+   "today": "Fact-checkers, courts and search engines all start by pulling out the claims in a text and leaving the rest aside.",
+   "ahead": "Philosophers still disagree about what a claim really is: the sentence itself, or the meaning that different sentences can share."
+  },
+  {
+   "id": "argument-structure",
+   "type": "idea",
+   "title": "Premises and conclusions",
+   "aka": [
+    "reasons and conclusions",
+    "parts of an argument",
+    "argument anatomy"
+   ],
+   "kind": "idea",
+   "sentence": "An argument offers some claims, the premises, as reasons to accept another claim, the conclusion.",
+   "turn": null,
+   "base": "know",
+   "question": "How do you tell a real argument from someone just stating an opinion?",
+   "today": "Argument mapping tools and essay marking schemes ask students to label the premises and the conclusion before judging the reasoning.",
+   "ahead": "Researchers are trying to teach software to find and label arguments in long texts, and it remains hard when the reasoning is only hinted at."
+  },
+  {
+   "id": "necessary-sufficient",
+   "type": "idea",
+   "title": "Needed or enough",
+   "aka": [
+    "necessary condition",
+    "sufficient condition",
+    "necessary versus sufficient"
+   ],
+   "kind": "idea",
+   "sentence": "A condition is necessary if the thing cannot happen without it, and sufficient if having it guarantees the thing.",
+   "turn": null,
+   "base": "know",
+   "question": "Oxygen is needed for a fire, but is oxygen enough to make one?",
+   "today": "Laws, safety rules and recipes all use this pattern, for example a licence is needed to drive but does not by itself make you a safe driver.",
+   "ahead": "People mix up the two all the time, and untangling them is still one of the quickest ways to spot a weak argument."
+  },
+  {
+   "id": "conditionals",
+   "type": "idea",
+   "title": "If and only if",
+   "aka": [
+    "if-then claims",
+    "biconditional",
+    "converse of a claim"
+   ],
+   "kind": "idea",
+   "sentence": "An if-then claim is false only when its first part is true and its second part is false, and the reverse claim must be checked separately.",
+   "turn": null,
+   "base": "know",
+   "question": "If all cats are animals, does it follow that all animals are cats?",
+   "today": "Every program has if-then rules in it, and legal contracts and terms of service are full of if and only if wording.",
+   "ahead": "Logicians still argue about how everyday if-then talk, which often means more than this rule, should be written down."
+  },
+  {
+   "id": "deduction-induction",
+   "type": "idea",
+   "title": "Deduction and induction",
+   "aka": [
+    "deductive reasoning",
+    "inductive reasoning",
+    "certain versus likely reasoning"
+   ],
+   "kind": "idea",
+   "sentence": "Deduction guarantees its conclusion from its premises, while induction only makes the conclusion likely.",
+   "turn": null,
+   "base": "know",
+   "question": "Why can a mathematical proof be certain when a weather forecast never can?",
+   "today": "Maths and computer checking rely on deduction, while science, medicine and machine learning rely on induction from past cases.",
+   "ahead": "How far induction can be justified at all is an old puzzle, and different schools of thought still answer it in different ways."
+  },
+  {
+   "id": "counterexamples",
+   "type": "idea",
+   "title": "Counterexamples",
+   "aka": [
+    "disproof by example",
+    "a case that breaks the rule",
+    "testing a rule with a case"
+   ],
+   "kind": "method",
+   "sentence": "One case that fits the premises but breaks the conclusion shows that an argument or a rule fails.",
+   "turn": null,
+   "base": "know",
+   "question": "How can one odd case defeat a rule that works a thousand times?",
+   "today": "Software testers, mathematicians and lawyers all hunt for the one awkward case that a general rule has missed.",
+   "ahead": "Automated tools now search for counterexamples to programs and proofs, but picking which cases to try is still a matter of judgement."
+  },
+  {
+   "id": "reductio",
+   "type": "idea",
+   "title": "Proof by contradiction",
+   "aka": [
+    "reductio ad absurdum",
+    "indirect proof",
+    "reasoning to an absurdity"
+   ],
+   "kind": "method",
+   "sentence": "To show a claim is false, assume it is true and show that something impossible follows from it.",
+   "turn": null,
+   "base": "know",
+   "question": "Can you prove something by first pretending it is false?",
+   "today": "Mathematicians use it for results such as the square root of two being irrational, and debaters use it to show a view leads somewhere absurd.",
+   "ahead": "A small group of mathematicians prefers proofs that build the thing directly, and the debate about when this method is acceptable continues."
+  },
+  {
+   "id": "informal-fallacies",
+   "type": "idea",
+   "title": "Common fallacies",
+   "aka": [
+    "bad reasoning patterns",
+    "logical fallacies",
+    "ad hominem and straw man"
+   ],
+   "kind": "idea",
+   "sentence": "Fallacies are patterns of poor reasoning that look convincing, such as attacking the speaker instead of the argument.",
+   "turn": null,
+   "base": "know",
+   "question": "Why do some weak arguments feel so persuasive?",
+   "today": "Debate coaches, media literacy lessons and fact-checkers keep lists of fallacies to help people spot weak reasoning in adverts and politics.",
+   "ahead": "Experts disagree about how useful lists of named fallacies are, since whether a move is faulty often depends on its context."
+  },
+  {
+   "id": "circular-reasoning",
+   "type": "idea",
+   "title": "Circular reasoning",
+   "aka": [
+    "begging the question",
+    "arguing in a circle",
+    "assuming what you set out to prove"
+   ],
+   "kind": "idea",
+   "sentence": "An argument is circular when its conclusion is already assumed in its premises, so it gives no new reason to believe it.",
+   "turn": null,
+   "base": "know",
+   "question": "Why does proving a claim with itself prove nothing?",
+   "today": "You meet it when a source is vouched for only by itself, or when an answer is justified by repeating the question in other words.",
+   "ahead": "Some philosophers say a little circularity is unavoidable when we defend our basic ways of reasoning, and that question is still discussed."
+  },
+  {
+   "id": "false-dilemma",
+   "type": "idea",
+   "title": "False dilemmas",
+   "aka": [
+    "false dichotomy",
+    "either-or fallacy",
+    "black and white thinking"
+   ],
+   "kind": "idea",
+   "sentence": "A false dilemma presents two options as the only ones when other options exist.",
+   "turn": null,
+   "base": "know",
+   "question": "Who benefits when a choice is described as only two options?",
+   "today": "Adverts, political slogans and online arguments often squeeze a complex choice into two sides.",
+   "ahead": "Spotting a false dilemma is easy once you look, but deciding which options are truly open is often the hard and contested part."
+  },
+  {
+   "id": "formal-systems",
+   "type": "idea",
+   "title": "Formal systems",
+   "aka": [
+    "symbolic logic",
+    "rule-based proof systems",
+    "axioms and rules"
+   ],
+   "kind": "idea",
+   "sentence": "A formal system is a set of symbols and rules for combining them, so that checking a proof means only checking that each step follows a rule.",
+   "turn": null,
+   "base": "know",
+   "question": "Could a machine check a proof without understanding what it is about?",
+   "today": "Proof checkers and programming language type systems are formal systems, and they catch errors that people miss.",
+   "ahead": "Work continues on proofs written so a computer can verify them fully, and on how to combine them with learned systems that guess steps."
+  },
+  {
+   "id": "paradoxes",
+   "type": "idea",
+   "title": "Paradoxes",
+   "aka": [
+    "apparent contradictions",
+    "liar paradox",
+    "sorites paradox"
+   ],
+   "kind": "idea",
+   "sentence": "A paradox is a set of apparently sound steps that ends in a contradiction, which signals that a hidden assumption is wrong.",
+   "turn": null,
+   "base": "know",
+   "question": "If every step looks fine, how can the ending be impossible?",
+   "today": "Puzzles such as the liar sentence and the heap puzzle pushed logicians to build careful theories of truth and of vague words.",
+   "ahead": "There is no agreed fix for some paradoxes, and thinkers disagree about which assumption to give up."
+  },
+  {
+   "id": "possible-worlds",
+   "type": "idea",
+   "title": "Possibility and necessity",
+   "aka": [
+    "modal logic",
+    "what could have been",
+    "possible worlds"
+   ],
+   "kind": "idea",
+   "sentence": "Philosophers talk about what could have been and what must be by imagining other possible ways the world might have been.",
+   "turn": null,
+   "base": "know",
+   "question": "What does it mean to say that something could have happened but did not?",
+   "today": "Planners, game designers and software verifiers all reason about what might happen across several different possible futures.",
+   "ahead": "Philosophers disagree whether other possible worlds are real things, useful fictions, or just a convenient way to talk."
+  },
+  {
+   "id": "truth-theories",
+   "type": "idea",
+   "title": "What truth is",
+   "aka": [
+    "correspondence theory",
+    "coherence theory",
+    "pragmatic theory of truth"
+   ],
+   "kind": "idea",
+   "sentence": "Theories of truth say that a claim is true because it matches the facts, because it fits with other claims, or because it works in practice.",
+   "turn": null,
+   "base": "know",
+   "question": "What is it about a claim that makes it true?",
+   "today": "Courts, newsrooms and scientists each lean on a working idea of truth, and online debates about misinformation bring the question into daily life.",
+   "ahead": "The theories compete, and some thinkers argue that truth needs no deep theory at all."
+  },
+  {
+   "id": "gettier-cases",
+   "type": "idea",
+   "title": "Gettier cases",
+   "aka": [
+    "Gettier problem",
+    "justified true belief problem",
+    "lucky true belief"
+   ],
+   "kind": "idea",
+   "sentence": "These examples describe someone with a justified true belief that seems to be right only by luck, which suggests that knowledge needs more than three parts.",
+   "turn": null,
+   "base": "know",
+   "question": "If you are right by luck, do you really know?",
+   "today": "The cases are a staple of philosophy courses, and they remind us how a correct answer can come from a faulty route.",
+   "ahead": "Philosophers have offered many repairs, and some doubt that any simple definition of knowledge will ever fit every case."
+  },
+  {
+   "id": "reliable-processes",
+   "type": "idea",
+   "title": "Reliable processes",
+   "aka": [
+    "reliabilism",
+    "knowledge as reliable belief",
+    "process reliabilism"
+   ],
+   "kind": "idea",
+   "sentence": "Some philosophers say a belief counts as knowledge if it was produced by a method that usually gets things right, whether or not the person can explain why.",
+   "turn": null,
+   "base": "know",
+   "question": "Does a person need to know why their method works for it to give them knowledge?",
+   "today": "The idea fits how we treat thermometers, trained dogs and expert radiologists, whose judgements we trust because of their track record.",
+   "ahead": "Critics ask how to pick which method counts, since the same belief can be described as coming from many different processes."
+  },
+  {
+   "id": "a-priori-empirical",
+   "type": "idea",
+   "title": "Known by thought or by experience",
+   "aka": [
+    "a priori and a posteriori",
+    "knowledge without observation",
+    "analytic and synthetic"
+   ],
+   "kind": "idea",
+   "sentence": "Some things can be known by thinking alone, such as arithmetic, while others need observation of the world.",
+   "turn": null,
+   "base": "know",
+   "question": "Can you find out that two plus two is four by looking around you?",
+   "today": "Mathematics is the usual example of thought alone, while physics, history and medicine all depend on checking the world.",
+   "ahead": "Empiricist thinkers deny that anything is known by thought alone beyond the meanings of words, and the argument is still open."
+  },
+  {
+   "id": "knowing-how",
+   "type": "idea",
+   "title": "Knowing how and knowing that",
+   "aka": [
+    "procedural knowledge",
+    "skill versus fact",
+    "practical knowledge"
+   ],
+   "kind": "idea",
+   "sentence": "Knowing how to ride a bike is a different thing from knowing facts about bikes, since you can have one without the other.",
+   "turn": null,
+   "base": "know",
+   "question": "Can you know how to do something that you cannot explain?",
+   "today": "Sports coaching, craft training and medical practice rely on skill that is learned by doing and is hard to put into words.",
+   "ahead": "Philosophers still disagree about whether knowing how is just another kind of knowing that, and robotics researchers face the same split when teaching skills to machines."
+  },
+  {
+   "id": "perception-knowledge",
+   "type": "idea",
+   "title": "Knowing through the senses",
+   "aka": [
+    "seeing is believing",
+    "sense perception",
+    "illusion and knowledge"
+   ],
+   "kind": "idea",
+   "sentence": "Seeing is a main route to knowledge, yet illusions show that appearances can mislead.",
+   "turn": null,
+   "base": "know",
+   "question": "If your eyes can fool you, why do we trust them at all?",
+   "today": "Eyewitness testimony, camera evidence and now fake images all raise the question of when seeing is a good reason to believe.",
+   "ahead": "Debate continues about whether we see the world directly or only through inner pictures, and image fakery is forcing the question into public life."
+  },
+  {
+   "id": "testimony-trust",
+   "type": "idea",
+   "title": "Knowing from what others say",
+   "aka": [
+    "testimony",
+    "trusting sources",
+    "second-hand knowledge"
+   ],
+   "kind": "idea",
+   "sentence": "Much of what we know comes from other people, so we need ways to judge whom to trust.",
+   "turn": null,
+   "base": "know",
+   "question": "How much of what you know have you checked yourself?",
+   "today": "Most of what anyone knows about history, geography and science comes from books, teachers and news, and trust in sources is now a daily concern.",
+   "ahead": "Thinkers disagree whether we should trust others by default or only when we have reasons, and AI answers add a new kind of source to judge."
+  },
+  {
+   "id": "expertise-authority",
+   "type": "idea",
+   "title": "Expertise and authority",
+   "aka": [
+    "trusting experts",
+    "epistemic authority",
+    "deferring to experts"
+   ],
+   "kind": "idea",
+   "sentence": "Experts know more in their field, and we must decide when to defer to them and when to ask for reasons.",
+   "turn": null,
+   "base": "know",
+   "question": "How can someone who is not a doctor judge whether a doctor is right?",
+   "today": "Public debates about health, climate and economics often turn on who counts as an expert and how far to follow their advice.",
+   "ahead": "Scholars disagree about how a non-expert should choose between experts who disagree, and the question matters more as information spreads faster."
+  },
+  {
+   "id": "epistemic-virtues",
+   "type": "idea",
+   "title": "Habits of a good thinker",
+   "aka": [
+    "intellectual virtues",
+    "open-mindedness",
+    "good thinking habits"
+   ],
+   "kind": "idea",
+   "sentence": "Curiosity, care and fairness to other views are habits that help us form better beliefs.",
+   "turn": null,
+   "base": "know",
+   "question": "Is thinking well a skill that can be practised like a sport?",
+   "today": "Schools, newsrooms and research labs try to build these habits, for example by asking people to state the best form of a view they reject.",
+   "ahead": "Researchers are still testing which habits can be taught, and whether they carry over from one subject to another."
+  },
+  {
+   "id": "disagreement",
+   "type": "idea",
+   "title": "Disagreement",
+   "aka": [
+    "peer disagreement",
+    "conflicting views",
+    "when experts disagree"
+   ],
+   "kind": "idea",
+   "sentence": "When equally careful people disagree, we ask whether that should shake our confidence.",
+   "turn": null,
+   "base": "know",
+   "question": "If someone as smart as you thinks you are wrong, should you change your mind?",
+   "today": "The question comes up in science panels, juries and in any family argument about facts.",
+   "ahead": "Some philosophers say you should move towards the other view, while others say you may hold your ground, and the matter is unsettled."
+  },
+  {
+   "id": "epistemic-injustice",
+   "type": "idea",
+   "title": "Unfairness about knowledge",
+   "aka": [
+    "testimonial injustice",
+    "hermeneutical injustice",
+    "being unfairly disbelieved"
+   ],
+   "kind": "idea",
+   "sentence": "People can be unfairly doubted or left without the words to describe their experience, which harms them as knowers.",
+   "turn": null,
+   "base": "know",
+   "question": "What goes wrong when someone is not believed because of who they are?",
+   "today": "It is discussed in medicine, where patients' reports may be dismissed, and in law and schools, and in debates about who is heard online.",
+   "ahead": "Writers are asking whether automated systems that learn from past data repeat these unfair patterns, and how to check for it."
+  },
+  {
+   "id": "observation-theory",
+   "type": "idea",
+   "title": "Observation and theory",
+   "aka": [
+    "theory-laden observation",
+    "seeing as",
+    "what we see depends on what we expect"
+   ],
+   "kind": "idea",
+   "sentence": "What we see is shaped by what we expect, so observation and theory are tied together.",
+   "turn": null,
+   "base": "know",
+   "question": "Can you make an observation without any ideas in your head?",
+   "today": "A trained doctor reads an X-ray differently from a novice, and a physicist reads a particle track as a particle.",
+   "ahead": "Thinkers disagree about how deep this goes, and some argue that observation still gives theories a fair test."
+  },
+  {
+   "id": "underdetermination",
+   "type": "idea",
+   "title": "Evidence that leaves choices open",
+   "aka": [
+    "theory choice",
+    "empirical equivalence",
+    "more than one theory fits"
+   ],
+   "kind": "idea",
+   "sentence": "The same evidence can fit more than one theory, so other reasons must help us choose.",
+   "turn": null,
+   "base": "know",
+   "question": "If two theories explain the data equally well, which should we pick and why?",
+   "today": "Scientists often live with rival models for years, and choose using simplicity, fit with other knowledge and usefulness.",
+   "ahead": "Whether such ties are common or rare in real science is argued over, as are the extra reasons we may use to break them."
+  },
+  {
+   "id": "paradigms",
+   "type": "idea",
+   "title": "Paradigms and revolutions",
+   "aka": [
+    "Kuhn",
+    "scientific revolutions",
+    "paradigm shift"
+   ],
+   "kind": "idea",
+   "sentence": "Thomas Kuhn argued that science runs inside shared frameworks that are sometimes replaced in sudden shifts.",
+   "turn": null,
+   "base": "know",
+   "question": "Does science grow steadily, or does it jump when whole ways of seeing change?",
+   "today": "The phrase paradigm shift is now used far beyond science, and many historians of science still use Kuhn as a starting point.",
+   "ahead": "Critics say real change is more gradual than Kuhn claimed, and others think he understated how rational the shifts are."
+  },
+  {
+   "id": "scientific-realism",
+   "type": "idea",
+   "title": "Do theories describe reality",
+   "aka": [
+    "realism and anti-realism",
+    "instrumentalism",
+    "are unobservables real"
+   ],
+   "kind": "idea",
+   "sentence": "Realists say successful theories are roughly true of the world, while others say they are only useful tools for prediction.",
+   "turn": null,
+   "base": "know",
+   "question": "Are electrons real things, or just a handy way to organise results?",
+   "today": "The debate shows up when we ask whether things we cannot see, such as atoms or dark matter, are discovered or merely modelled.",
+   "ahead": "Both camps have strong arguments, and many thinkers take a middle position that is real about some parts of theories only."
+  },
+  {
+   "id": "models-idealisation",
+   "type": "idea",
+   "title": "Models and idealisation",
+   "aka": [
+    "scientific models",
+    "simplifying assumptions",
+    "useful falsehoods"
+   ],
+   "kind": "idea",
+   "sentence": "A scientific model leaves out detail on purpose so that something can be understood or predicted.",
+   "turn": null,
+   "base": "know",
+   "question": "Why would scientists use a picture of the world that they know is wrong?",
+   "today": "Weather maps, traffic simulations and economic models all simplify, and so do the machine learning models that predict from data.",
+   "ahead": "People debate how to judge a model that is useful but not literally true, and how to say when it can no longer be trusted."
+  },
+  {
+   "id": "laws-of-nature",
+   "type": "idea",
+   "title": "Laws of nature",
+   "aka": [
+    "natural laws",
+    "scientific laws",
+    "are laws patterns or forces"
+   ],
+   "kind": "idea",
+   "sentence": "Philosophers ask whether laws of nature are just patterns that we have found, or something that makes events happen that way.",
+   "turn": null,
+   "base": "know",
+   "question": "Is a law of nature a description of what happens, or a rule that things must obey?",
+   "today": "Physics teaches laws such as gravity as exact rules, and engineers rely on them without worrying about the philosophy.",
+   "ahead": "The two broad views, laws as patterns and laws as real governing features, are both still defended."
+  },
+  {
+   "id": "measurement-validity",
+   "type": "idea",
+   "title": "Measurement and validity",
+   "aka": [
+    "measuring what you mean to",
+    "measurement problem in science"
+   ],
+   "kind": "idea",
+   "sentence": "A measurement is useful only if it captures the thing we mean to measure, not just something easy to count.",
+   "turn": null,
+   "base": "know",
+   "question": "Does a test score measure intelligence, or just skill at that test?",
+   "today": "Exam grades, happiness surveys, hospital league tables and AI benchmark scores all raise the question of what is really being measured.",
+   "ahead": "When a number becomes a target people start to game it, and finding measures that stay honest is an open problem."
+  },
+  {
+   "id": "pseudoscience",
+   "type": "idea",
+   "title": "Science and pseudoscience",
+   "aka": [
+    "demarcation problem",
+    "fake science",
+    "what makes something scientific"
+   ],
+   "kind": "idea",
+   "sentence": "Pseudoscience looks like science but avoids tests that could show it wrong.",
+   "turn": null,
+   "base": "know",
+   "question": "How can you tell real science from something that only sounds scientific?",
+   "today": "Health fads and miracle product claims often borrow the look of science, so spotting them is a useful everyday skill.",
+   "ahead": "Philosophers have found it hard to give one clean rule that separates the two, and some think there is only a spectrum of cases."
+  },
+  {
+   "id": "peer-review",
+   "type": "idea",
+   "title": "Peer review and trust in science",
+   "aka": [
+    "refereeing",
+    "scientific publishing",
+    "trust in published research"
+   ],
+   "kind": "idea",
+   "sentence": "Scientific claims gain trust when other experts check them, though the system has weaknesses.",
+   "turn": null,
+   "base": "know",
+   "question": "If experts check each other's work, why do mistakes still get through?",
+   "today": "Journals send papers to outside experts, and some fields have found that many published results fail when repeated.",
+   "ahead": "Reforms such as sharing data, registering plans in advance and publishing negative results are being tried, and their value is being studied."
+  },
+  {
+   "id": "statistical-evidence",
+   "type": "idea",
+   "title": "Statistics as evidence",
+   "aka": [
+    "sampling and inference",
+    "evidence from samples",
+    "reading numbers critically"
+   ],
+   "kind": "idea",
+   "sentence": "Numbers from samples support claims only as far as the sample and method allow.",
+   "turn": null,
+   "base": "know",
+   "question": "When is a survey of a thousand people enough to speak for millions?",
+   "today": "News about polls, medical studies and opinion surveys depends on whether the sample was chosen fairly and the result was reported honestly.",
+   "ahead": "Statisticians still debate how best to measure the strength of evidence, and widely used tests are being rethought."
+  },
+  {
+   "id": "regularity-theory",
+   "type": "idea",
+   "title": "Causes as regular patterns",
+   "aka": [
+    "Humean causation",
+    "constant conjunction",
+    "cause as regular succession"
+   ],
+   "kind": "idea",
+   "sentence": "One view, from David Hume, says that a cause is just the kind of event that is always followed by its effect.",
+   "turn": null,
+   "base": "know",
+   "question": "Do we ever see causing, or only one thing following another?",
+   "today": "The view lies behind data-driven science, where patterns across many cases are taken as the sign of a cause.",
+   "ahead": "Critics say patterns alone cannot separate causes from coincidences, and the view has many modern rivals."
+  },
+  {
+   "id": "correlation-cause",
+   "type": "idea",
+   "title": "Correlation is not causation",
+   "aka": [
+    "spurious correlation",
+    "association versus cause",
+    "things that move together"
+   ],
+   "kind": "idea",
+   "sentence": "Two things moving together may be linked by a third thing or by chance, not by one causing the other.",
+   "turn": null,
+   "base": "know",
+   "question": "Ice cream sales and drownings rise together, so does one cause the other?",
+   "today": "Headlines about foods and health often report correlations as if they were causes, and data tools can find spurious patterns very easily.",
+   "ahead": "Methods for drawing causal conclusions from messy real-world data are an active research area."
+  },
+  {
+   "id": "confounders",
+   "type": "idea",
+   "title": "Hidden common causes",
+   "aka": [
+    "confounding",
+    "lurking variables",
+    "third variable problem"
+   ],
+   "kind": "idea",
+   "sentence": "A hidden cause behind two things can make them look linked when neither affects the other.",
+   "turn": null,
+   "base": "know",
+   "question": "What might be hiding behind two things that seem to move together?",
+   "today": "Studies of diet, exercise and health must account for age, income and many other factors that affect both sides.",
+   "ahead": "Some confounders can never be measured, so researchers use design tricks and argue about how much they can rule out."
+  },
+  {
+   "id": "mechanisms",
+   "type": "idea",
+   "title": "Mechanisms",
+   "aka": [
+    "causal mechanisms",
+    "how a cause works",
+    "explaining by steps"
+   ],
+   "kind": "idea",
+   "sentence": "Explaining a cause often means showing the steps by which it brings about its effect.",
+   "turn": null,
+   "base": "know",
+   "question": "Is it enough to know that something works, or must we know how?",
+   "today": "Doctors want a mechanism as well as a trial result, and engineers draw one to find where a system fails.",
+   "ahead": "Some scientists think good explanations in biology and social science are mostly mechanisms, and others think this is too narrow."
+  },
+  {
+   "id": "probabilistic-causation",
+   "type": "idea",
+   "title": "Causes that raise chances",
+   "aka": [
+    "chancy causes",
+    "probabilistic cause",
+    "risk factors"
+   ],
+   "kind": "idea",
+   "sentence": "Many causes only make an effect more likely, such as smoking and illness, rather than always bringing it about.",
+   "turn": null,
+   "base": "know",
+   "question": "If smoking does not always cause cancer, in what sense does it cause it?",
+   "today": "Medicine and public health speak in risks and probabilities, and insurers price them.",
+   "ahead": "Philosophers still debate how to define a cause that only raises the chance, especially when it can also lower it in some cases."
+  },
+  {
+   "id": "interventions",
+   "type": "idea",
+   "title": "Intervening to test",
+   "aka": [
+    "controlled experiments",
+    "randomised trials",
+    "do-operator"
+   ],
+   "kind": "method",
+   "sentence": "Changing one thing on purpose and seeing what follows is the surest way to find a cause.",
+   "turn": null,
+   "base": "know",
+   "question": "Why is making a change more convincing than just watching?",
+   "today": "Drug trials, website tests and policy pilots all rely on changing one thing and comparing the result with a group left alone.",
+   "ahead": "Where experiments are impossible or wrong to run, researchers look for natural experiments and argue about how reliable they are."
+  },
+  {
+   "id": "causal-graphs",
+   "type": "idea",
+   "title": "Causal diagrams",
+   "aka": [
+    "causal models",
+    "directed graphs of causes",
+    "structural causal models"
+   ],
+   "kind": "method",
+   "sentence": "Arrows between variables can show which things cause which and what to adjust for when estimating an effect.",
+   "turn": null,
+   "base": "know",
+   "question": "Can a drawing of arrows help you decide what to control for?",
+   "today": "Epidemiologists and economists draw such diagrams before analysing data, and the method is also used in work on fairer machine learning.",
+   "ahead": "Building the right diagram still depends on knowledge of the subject, and some researchers want to learn it from data."
+  },
+  {
+   "id": "causes-and-blame",
+   "type": "idea",
+   "title": "Causes and blame",
+   "aka": [
+    "causal responsibility",
+    "legal causation",
+    "fault and cause"
+   ],
+   "kind": "idea",
+   "sentence": "Saying something caused a harm is different from saying someone is to blame for it.",
+   "turn": null,
+   "base": "know",
+   "question": "If a storm and a careless driver both play a part in a crash, who is responsible?",
+   "today": "Courts weigh causation and fault separately, and similar questions arise over harms where a person and an automated system both took part.",
+   "ahead": "Lawyers and philosophers still disagree about how to share responsibility when many causes combine."
+  },
+  {
+   "id": "explaining-history",
+   "type": "idea",
+   "title": "Causes in history and society",
+   "aka": [
+    "historical causation",
+    "social explanation",
+    "why events happen"
+   ],
+   "kind": "idea",
+   "sentence": "Historians and social scientists look for causes in settings where experiments are rare and each event happens only once.",
+   "turn": null,
+   "base": "know",
+   "question": "How can we know why a war began when we cannot run it again?",
+   "today": "History books, economics papers and policy reviews all build causal stories from sources and comparisons.",
+   "ahead": "Methods that compare similar cases or use natural experiments are growing, but disagreement about what drives events remains."
+  },
+  {
+   "id": "mind-body",
+   "type": "idea",
+   "title": "The mind-body problem",
+   "aka": [
+    "relation of mind to brain",
+    "mental and physical",
+    "philosophy of mind"
+   ],
+   "kind": "idea",
+   "sentence": "This asks how mental life, such as thinking and feeling, relates to the physical brain.",
+   "turn": null,
+   "base": "know",
+   "question": "How can a lump of tissue produce thoughts and feelings?",
+   "today": "Brain scans link mental activity to brain activity, but the scans do not by themselves settle what the link is.",
+   "ahead": "There is no agreed answer, and neuroscience, philosophy and now AI research keep bringing it back."
+  },
+  {
+   "id": "dualism",
+   "type": "idea",
+   "title": "Dualism",
+   "aka": [
+    "substance dualism",
+    "Descartes on the mind",
+    "mind and body are separate"
+   ],
+   "kind": "idea",
+   "sentence": "Dualists hold that mind and body are different kinds of thing, as René Descartes argued.",
+   "turn": null,
+   "base": "know",
+   "question": "Could a mind exist without a body?",
+   "today": "Many people's everyday view and many religious traditions treat the mind or soul as more than the body.",
+   "ahead": "Few scientists hold it today, but its defenders say that experience resists physical explanation, and the dispute continues."
+  },
+  {
+   "id": "physicalism",
+   "type": "idea",
+   "title": "Physicalism",
+   "aka": [
+    "materialism",
+    "mind is the brain",
+    "identity theory"
+   ],
+   "kind": "idea",
+   "sentence": "Physicalists hold that everything about the mind is in the end physical, so that mental events are brain events or depend wholly on them.",
+   "turn": null,
+   "base": "know",
+   "question": "If a complete physical story is told, is anything about the mind left out?",
+   "today": "It is the working assumption of most neuroscience, which looks for brain activity behind every mental ability.",
+   "ahead": "Critics argue that feelings are left out, and physicalists reply in different ways, so the debate is unsettled."
+  },
+  {
+   "id": "behaviourism",
+   "type": "idea",
+   "title": "Behaviourism",
+   "aka": [
+    "logical behaviourism",
+    "stimulus and response psychology",
+    "mind as behaviour"
+   ],
+   "kind": "idea",
+   "sentence": "Behaviourists say that talk about the mind can be turned into talk about behaviour, since only behaviour can be observed.",
+   "turn": null,
+   "base": "know",
+   "question": "Is thinking nothing more than how you act?",
+   "today": "It shaped early psychology and training methods, and the Turing test has a behaviourist flavour.",
+   "ahead": "Most researchers now think inner states matter, though some still think behaviour is the right place to start."
+  },
+  {
+   "id": "mental-states",
+   "type": "idea",
+   "title": "Mental states",
+   "aka": [
+    "beliefs and desires",
+    "propositional attitudes",
+    "inner states"
+   ],
+   "kind": "idea",
+   "sentence": "Beliefs, desires and feelings are called mental states, and philosophers ask what they are and how they lead to action.",
+   "turn": null,
+   "base": "know",
+   "question": "What is a belief, and where would you find one?",
+   "today": "Everyday explanations of behaviour, and the way AI systems are described as knowing or wanting, use this kind of talk.",
+   "ahead": "People disagree whether such states are real inner things or only a useful way of describing behaviour, and the question reaches machines too."
+  },
+  {
+   "id": "qualia",
+   "type": "idea",
+   "title": "Qualia",
+   "aka": [
+    "the felt side of experience",
+    "felt qualities",
+    "subjective experience of red"
+   ],
+   "kind": "idea",
+   "sentence": "Qualia are the felt qualities of experience, such as how red looks, and some argue they cannot be captured by physical description.",
+   "turn": null,
+   "base": "know",
+   "question": "Could someone know every fact about colour and still not know what red looks like?",
+   "today": "The question comes up in debates about whether animals or machines have experience, and in thought experiments such as the colour scientist Mary.",
+   "ahead": "Some philosophers think qualia show that physicalism fails, and others deny that they are a separate thing at all."
+  },
+  {
+   "id": "other-minds",
+   "type": "idea",
+   "title": "Other minds",
+   "aka": [
+    "problem of other minds",
+    "how do we know others feel",
+    "solipsism"
+   ],
+   "kind": "idea",
+   "sentence": "We cannot directly see anyone else's experience, so we ask how we know that others have minds.",
+   "turn": null,
+   "base": "know",
+   "question": "How do you know that other people are not just acting?",
+   "today": "We judge it from behaviour and similarity to ourselves, and the same judgement is now being made about animals and chatbots.",
+   "ahead": "Different thinkers rely on analogy, on best explanation or on shared life, and none of these is accepted by everyone."
+  },
+  {
+   "id": "emotion-theory",
+   "type": "idea",
+   "title": "What emotions are",
+   "aka": [
+    "theories of emotion",
+    "feeling versus judgement",
+    "affect"
+   ],
+   "kind": "idea",
+   "sentence": "Emotions have been seen as feelings, as judgements, and as bodily responses, and views differ on how these connect.",
+   "turn": null,
+   "base": "know",
+   "question": "Is fear a feeling, a thought about danger, or a state of the body?",
+   "today": "Therapists, designers and people building emotion-reading software all rely on some view of what an emotion is.",
+   "ahead": "Researchers disagree whether basic emotions are shared by all humans or built by culture and the brain's guesses."
+  },
+  {
+   "id": "animal-minds",
+   "type": "idea",
+   "title": "Animal minds",
+   "aka": [
+    "animal cognition",
+    "do animals think",
+    "animal consciousness"
+   ],
+   "kind": "idea",
+   "sentence": "We ask which animals think and feel, and how we could tell from their behaviour and their bodies.",
+   "turn": null,
+   "base": "know",
+   "question": "How can we tell what it is like to be a crow or an octopus?",
+   "today": "Animal welfare law and farming rules depend on judgements about which animals can suffer.",
+   "ahead": "Scientists and philosophers disagree about where to draw the line, and new evidence keeps moving it for some animals."
+  },
+  {
+   "id": "extended-mind",
+   "type": "idea",
+   "title": "The extended mind",
+   "aka": [
+    "extended cognition",
+    "mind beyond the head",
+    "notebook thesis"
+   ],
+   "kind": "idea",
+   "sentence": "Some argue that tools such as notebooks can become part of a thinking process, so that the mind reaches beyond the skull.",
+   "turn": null,
+   "base": "know",
+   "question": "When you use a phone to remember things, is the phone part of your memory?",
+   "today": "People now lean on search engines and assistants for memory and planning, which makes the idea feel close to daily life.",
+   "ahead": "Many philosophers reject it and say that the tool only helps the mind, so the claim is still contested."
+  },
+  {
+   "id": "embodied-cognition",
+   "type": "idea",
+   "title": "Embodied cognition",
+   "aka": [
+    "thinking with the body",
+    "situated cognition",
+    "enactivism"
+   ],
+   "kind": "idea",
+   "sentence": "This view says that thinking depends on having a body that acts in the world, so the brain alone does not do all the work.",
+   "turn": null,
+   "base": "know",
+   "question": "Could a mind that never had a body think the way we do?",
+   "today": "Robotics and sports science use it, and it shapes arguments about whether text-only systems can understand the world.",
+   "ahead": "Supporters and critics disagree about how much of thought needs a body, and experiments are still being argued over."
+  },
+  {
+   "id": "machine-minds",
+   "type": "idea",
+   "title": "Could a machine have a mind",
+   "aka": [
+    "artificial consciousness",
+    "strong AI",
+    "can computers think"
+   ],
+   "kind": "idea",
+   "sentence": "The question is whether any system built by people could think or feel, and philosophers are divided on the answer.",
+   "turn": null,
+   "base": "know",
+   "question": "If a machine said it was in pain, would you believe it?",
+   "today": "Chatbots that talk fluently have made the question public, and researchers argue over what tests, if any, could settle it.",
+   "ahead": "No agreed test exists, and views range from yes in principle to no for any computer."
+  },
+  {
+   "id": "mental-causation",
+   "type": "idea",
+   "title": "Mental causation",
+   "aka": [
+    "how thoughts cause actions",
+    "exclusion problem",
+    "mind and action"
+   ],
+   "kind": "idea",
+   "sentence": "If a mind is not a physical thing, it is hard to see how a thought could make an arm move, and if it is physical, it is hard to say what the thought adds.",
+   "turn": null,
+   "base": "know",
+   "question": "When you decide to lift your hand, what exactly does the deciding?",
+   "today": "It matters for law and medicine, which treat decisions as causes of actions, and for debates about free will and brain science.",
+   "ahead": "Philosophers have several proposals, none accepted by all, and each depends on a view of the mind-body relation."
+  },
+  {
+   "id": "ship-of-theseus",
+   "type": "idea",
+   "title": "The ship of Theseus",
+   "aka": [
+    "identity over time",
+    "replacement paradox",
+    "same thing after changing parts"
+   ],
+   "kind": "idea",
+   "sentence": "If every part of a thing is replaced one by one, we can ask whether it is still the same thing, and what would make it so.",
+   "turn": null,
+   "base": "know",
+   "question": "If you replace every plank of a ship, is it still the same ship?",
+   "today": "It appears in law and engineering, for example when a rebuilt building or a software system with every line changed is still called the same one.",
+   "ahead": "Philosophers hold rival views, from sameness by continuous history to sameness by shape or by purpose, and none has won."
+  },
+  {
+   "id": "teletransport",
+   "type": "idea",
+   "title": "Copies and the self",
+   "aka": [
+    "teleporter thought experiment",
+    "duplicate persons",
+    "branching identity"
+   ],
+   "kind": "idea",
+   "sentence": "Thought experiments about perfect copies ask whether a copy of you would be you, and what would count as surviving.",
+   "turn": null,
+   "base": "know",
+   "question": "If a machine made a perfect copy of you and destroyed the original, would you have survived?",
+   "today": "The thought experiments come up when people discuss uploading minds, backing up digital agents and copying digital personalities.",
+   "ahead": "Philosophers disagree about whether a copy is you, a new person, or something the question cannot settle, and technology may soon make it less abstract."
+  }
+ ],
+ "edges": [
+  {
+   "from": "argument-structure",
+   "type": "needs",
+   "to": "statements-claims",
+   "why": "Premises and conclusions are both claims, so you need to know what a claim is first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "necessary-sufficient",
+   "type": "needs",
+   "to": "statements-claims",
+   "why": "Each condition is a claim whose truth depends on another claim.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "conditionals",
+   "type": "needs",
+   "to": "statements-claims",
+   "why": "An if-then claim joins two claims, so you need to know what a claim is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "conditionals",
+   "type": "needs",
+   "to": "necessary-sufficient",
+   "why": "If A then B says that A is enough for B and B is needed for A.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deduction-induction",
+   "type": "needs",
+   "to": "argument-structure",
+   "why": "Both kinds of reasoning move from premises to a conclusion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deduction-induction",
+   "type": "needs",
+   "to": "validity-soundness",
+   "why": "Deduction is the case where the argument is valid.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "counterexamples",
+   "type": "needs",
+   "to": "argument-structure",
+   "why": "A counterexample attacks the link between premises and conclusion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "counterexamples",
+   "type": "needs",
+   "to": "validity-soundness",
+   "why": "An argument is valid only if no case makes the premises true and the conclusion false.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reductio",
+   "type": "needs",
+   "to": "validity-soundness",
+   "why": "The method works because a valid argument from a true claim cannot reach something impossible.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reductio",
+   "type": "needs",
+   "to": "conditionals",
+   "why": "Assuming a claim and drawing out what follows is an if-then step.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "informal-fallacies",
+   "type": "needs",
+   "to": "argument-structure",
+   "why": "A fallacy is a flaw in how premises support a conclusion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circular-reasoning",
+   "type": "needs",
+   "to": "informal-fallacies",
+   "why": "Circularity is one of the standard named fallacies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circular-reasoning",
+   "type": "needs",
+   "to": "validity-soundness",
+   "why": "A circular argument can be valid yet give no one a reason to accept it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "false-dilemma",
+   "type": "needs",
+   "to": "informal-fallacies",
+   "why": "It is a named fallacy of leaving out possibilities.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "formal-systems",
+   "type": "needs",
+   "to": "deduction-induction",
+   "why": "A formal system is a way of making deduction mechanical.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "formal-systems",
+   "type": "needs",
+   "to": "validity-soundness",
+   "why": "Its rules are designed to keep valid steps valid.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "paradoxes",
+   "type": "needs",
+   "to": "argument-structure",
+   "why": "A paradox is an argument whose conclusion we cannot accept.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "paradoxes",
+   "type": "needs",
+   "to": "reductio",
+   "why": "Showing the premises lead to a contradiction is the same shape as proof by contradiction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "possible-worlds",
+   "type": "needs",
+   "to": "statements-claims",
+   "why": "Possibility and necessity are ways a claim can be true.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "possible-worlds",
+   "type": "needs",
+   "to": "counterfactuals",
+   "why": "Thinking about what would have happened uses the same idea of other ways things could be.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "truth-theories",
+   "type": "needs",
+   "to": "statements-claims",
+   "why": "Truth is the property that a claim has or lacks.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gettier-cases",
+   "type": "needs",
+   "to": "what-is-knowledge",
+   "why": "The cases are aimed at the idea that knowledge is justified true belief.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gettier-cases",
+   "type": "needs",
+   "to": "justification",
+   "why": "Each case turns on a belief that is justified yet still lucky.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reliable-processes",
+   "type": "needs",
+   "to": "justification",
+   "why": "It is one answer to what makes a belief justified.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reliable-processes",
+   "type": "needs",
+   "to": "gettier-cases",
+   "why": "It is one of the ideas offered to handle lucky true beliefs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "a-priori-empirical",
+   "type": "needs",
+   "to": "what-is-knowledge",
+   "why": "The split is a way of sorting the sources of knowledge.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "a-priori-empirical",
+   "type": "needs",
+   "to": "rationalism-empiricism",
+   "why": "Rationalists and empiricists disagree about how far thought alone can take us.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "knowing-how",
+   "type": "needs",
+   "to": "what-is-knowledge",
+   "why": "It asks whether skill is a kind of knowledge at all.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "perception-knowledge",
+   "type": "needs",
+   "to": "what-is-knowledge",
+   "why": "Perception is one of the sources that might give us knowledge.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "perception-knowledge",
+   "type": "needs",
+   "to": "scepticism",
+   "why": "Illusions are the sceptic's first reason to doubt the senses.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "testimony-trust",
+   "type": "needs",
+   "to": "what-is-knowledge",
+   "why": "It treats other people as a source of knowledge.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "testimony-trust",
+   "type": "needs",
+   "to": "justification",
+   "why": "Trusting a source needs some reason to count as justified.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expertise-authority",
+   "type": "needs",
+   "to": "testimony-trust",
+   "why": "Deferring to an expert is a special case of trusting what others say.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "epistemic-virtues",
+   "type": "needs",
+   "to": "justification",
+   "why": "These habits are what good justification looks like in a person.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "disagreement",
+   "type": "needs",
+   "to": "degrees-of-belief",
+   "why": "The question is how much our confidence should change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "disagreement",
+   "type": "needs",
+   "to": "testimony-trust",
+   "why": "Another person's view is itself a piece of evidence from a source.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "epistemic-injustice",
+   "type": "needs",
+   "to": "testimony-trust",
+   "why": "The harm arises when trust in a speaker is wrongly lowered.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "observation-theory",
+   "type": "needs",
+   "to": "perception-knowledge",
+   "why": "Observation is a use of perception.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "observation-theory",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "The tie matters because science tests theories against observations.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "underdetermination",
+   "type": "needs",
+   "to": "evidence-confirmation",
+   "why": "The idea is that confirmation by evidence can leave rival theories standing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "underdetermination",
+   "type": "needs",
+   "to": "observation-theory",
+   "why": "Our observations are read through theories, which feeds the problem.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "paradigms",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Kuhn's account is a challenge to the simple picture of the method.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "paradigms",
+   "type": "needs",
+   "to": "observation-theory",
+   "why": "He argued that scientists in different frameworks see the evidence differently.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "scientific-realism",
+   "type": "needs",
+   "to": "scientific-explanation",
+   "why": "The argument is about whether explanations in science are literally true.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "scientific-realism",
+   "type": "needs",
+   "to": "underdetermination",
+   "why": "Anti-realists point to rival theories that fit the same evidence.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "models-idealisation",
+   "type": "needs",
+   "to": "scientific-explanation",
+   "why": "Models are one of the main ways science explains things.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "models-idealisation",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Models are built, tested and revised as part of the method.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "laws-of-nature",
+   "type": "needs",
+   "to": "scientific-explanation",
+   "why": "Laws are often what scientific explanations appeal to.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "laws-of-nature",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "The question of whether laws make things happen links straight to what causing is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measurement-validity",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Measurement is how theories are connected to the world.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measurement-validity",
+   "type": "needs",
+   "to": "measurement-error",
+   "why": "A valid measure still has error, and the two problems are different.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "pseudoscience",
+   "type": "needs",
+   "to": "falsification",
+   "why": "One proposed test is whether a claim could be shown wrong.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "pseudoscience",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Pseudoscience is defined by contrast with the method.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "peer-review",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Checking by others is part of how the method works in practice.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "peer-review",
+   "type": "needs",
+   "to": "testimony-trust",
+   "why": "Trust in published science is trust in a chain of sources.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "statistical-evidence",
+   "type": "needs",
+   "to": "evidence-confirmation",
+   "why": "Statistics is a careful way of saying how much evidence supports a claim.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "statistical-evidence",
+   "type": "needs",
+   "to": "sampling-distribution",
+   "why": "The reach of a sample is described by how results vary from sample to sample.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "regularity-theory",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "It is one answer to what causing means.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "correlation-cause",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "The point is a distinction inside the meaning of causing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "correlation-cause",
+   "type": "needs",
+   "to": "correlation",
+   "why": "Correlation is the statistical measure that is being warned about.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "confounders",
+   "type": "needs",
+   "to": "correlation-cause",
+   "why": "Confounding is the most common reason a correlation misleads.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mechanisms",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "A mechanism is a detailed account of how one thing causes another.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "probabilistic-causation",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "It extends the idea of causing to cases without certainty.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "probabilistic-causation",
+   "type": "needs",
+   "to": "probability",
+   "why": "The idea is stated using conditional chances.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "interventions",
+   "type": "needs",
+   "to": "correlation-cause",
+   "why": "Interventions are the way round the problem of mere correlation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "interventions",
+   "type": "needs",
+   "to": "confounders",
+   "why": "Random assignment breaks the link between the change and hidden causes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "causal-graphs",
+   "type": "needs",
+   "to": "graphs",
+   "why": "The diagram is a directed graph of variables.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "causal-graphs",
+   "type": "needs",
+   "to": "interventions",
+   "why": "The arrows are read as what would change if we intervened.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "causal-graphs",
+   "type": "needs",
+   "to": "confounders",
+   "why": "The diagram shows where hidden causes sit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "causes-and-blame",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "Blame is claimed on the basis of a causal story.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "causes-and-blame",
+   "type": "needs",
+   "to": "moral-responsibility",
+   "why": "Blame needs more than cause: it depends on what the person knew and could do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "explaining-history",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "It applies the idea of causing to large human events.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "explaining-history",
+   "type": "needs",
+   "to": "counterfactuals",
+   "why": "Historians often ask what would have happened if one thing had gone differently.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mind-body",
+   "type": "needs",
+   "to": "consciousness",
+   "why": "The puzzle is sharpest for conscious experience.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dualism",
+   "type": "needs",
+   "to": "mind-body",
+   "why": "It is one of the main answers to the mind-body problem.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "physicalism",
+   "type": "needs",
+   "to": "mind-body",
+   "why": "It is one of the main answers to the mind-body problem.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "behaviourism",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "It is a claim about what mental states really are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "behaviourism",
+   "type": "needs",
+   "to": "mind-body",
+   "why": "It is an attempt to answer the mind-body problem without a hidden inner world.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mental-states",
+   "type": "needs",
+   "to": "mind-body",
+   "why": "The question of what mental states are is part of the mind-body problem.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "qualia",
+   "type": "needs",
+   "to": "consciousness",
+   "why": "Qualia are what makes up the content of conscious experience.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "qualia",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "They are proposed as one feature of mental states.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "other-minds",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "The question is whether others have the states we know in ourselves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "other-minds",
+   "type": "needs",
+   "to": "scepticism",
+   "why": "It is a case of the general worry that we may be wrong about what we cannot check.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "emotion-theory",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "Emotions are one kind of mental state.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "animal-minds",
+   "type": "needs",
+   "to": "sentience",
+   "why": "Which animals can feel is the question of animal sentience.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "animal-minds",
+   "type": "needs",
+   "to": "other-minds",
+   "why": "We have only behaviour and biology to judge by, as with any other mind.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "extended-mind",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "It claims that mental states can be partly outside the body.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "extended-mind",
+   "type": "needs",
+   "to": "functionalism",
+   "why": "The argument rests on counting by what a part does, not what it is made of.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "embodied-cognition",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "It is a claim about what lies behind mental states.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "machine-minds",
+   "type": "needs",
+   "to": "functionalism",
+   "why": "One main view says a mind is a matter of what a system does.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "machine-minds",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "The question is whether a machine could have beliefs, desires or feelings.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "machine-minds",
+   "type": "needs",
+   "to": "other-minds",
+   "why": "We face the same problem of checking from outside, as we do with other people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mental-causation",
+   "type": "needs",
+   "to": "mental-states",
+   "why": "The question is how mental states can cause things.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mental-causation",
+   "type": "needs",
+   "to": "dualism",
+   "why": "It is the classic objection to dualism.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mental-causation",
+   "type": "needs",
+   "to": "physicalism",
+   "why": "Physicalists face a related worry about what the mental adds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "teletransport",
+   "type": "needs",
+   "to": "personal-identity",
+   "why": "It tests the views on what makes a person the same person.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "teletransport",
+   "type": "needs",
+   "to": "ship-of-theseus",
+   "why": "It is the same puzzle about replacement, applied to a person.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ab-test",
+   "type": "uses",
+   "to": "interventions",
+   "why": "An A/B test is an intervention: it changes one thing for one group and compares the result.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "benchmarks",
+   "type": "uses",
+   "to": "measurement-validity",
+   "why": "A benchmark score is only useful if it really measures the ability it claims to.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "model",
+   "type": "kind-of",
+   "to": "models-idealisation",
+   "why": "A machine learning model is a deliberate simplification of the world, like a scientific model.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tk-certainty",
+   "type": "same-idea",
+   "to": "truth-theories",
+   "why": "The topic on truth, belief and certainty covers the question of what makes a claim true.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hi-causes",
+   "type": "same-idea",
+   "to": "explaining-history",
+   "why": "Both ask how historians find and rank the causes of events.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ma-scatter",
+   "type": "works-like",
+   "to": "correlation-cause",
+   "why": "Scatter graphs are where students first see that correlation does not show cause.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ma-proof",
+   "type": "works-like",
+   "to": "reductio",
+   "why": "Proof by contradiction is one of the standard proof methods taught in school maths.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cs-logic",
+   "type": "works-like",
+   "to": "conditionals",
+   "why": "Boolean logic uses the same truth rules for if-then and if and only if.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-perception",
+   "type": "works-like",
+   "to": "perception-knowledge",
+   "why": "The perception and illusions topic shows how the senses can mislead us about the world.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hi-sources",
+   "type": "works-like",
+   "to": "testimony-trust",
+   "why": "Judging a historical source is judging how far to trust what someone else reports.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hi-propaganda",
+   "type": "works-like",
+   "to": "informal-fallacies",
+   "why": "Propaganda often works through the fallacies, such as false dilemmas and attacks on the speaker.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

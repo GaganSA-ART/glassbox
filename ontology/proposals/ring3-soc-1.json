@@ -1,0 +1,2257 @@
+{
+ "nodes": [
+  {
+   "id": "scarcity",
+   "type": "idea",
+   "title": "Scarcity",
+   "aka": [
+    "limited resources",
+    "never enough",
+    "the economic problem"
+   ],
+   "kind": "idea",
+   "sentence": "There is never enough of everything, so every society and person has to choose.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why can no society, however rich, have everything it wants?",
+   "today": "Scarcity shows up in every budget, from a family deciding on a holiday to a government choosing between hospitals and schools.",
+   "ahead": "Technology can make some things far cheaper, but time, attention and natural resources stay limited, and people still disagree on how to share them out."
+  },
+  {
+   "id": "needs-wants",
+   "type": "idea",
+   "title": "Needs, wants and resources",
+   "aka": [
+    "wants and needs",
+    "human wants",
+    "limited means"
+   ],
+   "kind": "idea",
+   "sentence": "People want more than the land, labour and tools available can provide.",
+   "turn": null,
+   "base": "soc",
+   "question": "Where does a need stop and a want begin?",
+   "today": "Shops, adverts and public services all deal with the gap between what people would like and what can be supplied.",
+   "ahead": "People argue about which wants count as needs, and that argument shapes debates on housing, food and basic services."
+  },
+  {
+   "id": "factors-production",
+   "type": "idea",
+   "title": "Land, labour and capital",
+   "aka": [
+    "land labour capital",
+    "inputs to production",
+    "factors of production"
+   ],
+   "kind": "idea",
+   "sentence": "Goods are made by combining natural resources, human effort and equipment.",
+   "turn": null,
+   "base": "soc",
+   "question": "What do you need to gather before anything can be made?",
+   "today": "Farms, factories and software firms all combine natural resources, workers and equipment, and they differ in how much of each they use.",
+   "ahead": "Economists still debate how to count things like knowledge, data and entrepreneurial skill alongside the classic three."
+  },
+  {
+   "id": "econ-models",
+   "type": "idea",
+   "title": "Economic models",
+   "aka": [
+    "economic modelling",
+    "simplifying assumptions",
+    "ceteris paribus"
+   ],
+   "kind": "method",
+   "sentence": "Economists use simple pictures of the world to see how choices fit together.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a deliberately wrong picture of the world help us understand it?",
+   "today": "Central banks, treasuries and firms use models to test what might happen if prices, rates or taxes change.",
+   "ahead": "Models are being checked against richer data and tested with computer simulation, but economists still disagree about which simplifications are acceptable."
+  },
+  {
+   "id": "positive-normative",
+   "type": "idea",
+   "title": "Facts and values in economics",
+   "aka": [
+    "positive and normative",
+    "facts versus values",
+    "what is versus what ought to be"
+   ],
+   "kind": "idea",
+   "sentence": "Saying what is happening differs from saying what ought to happen.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can an economist tell you what to do, or only what will happen?",
+   "today": "News reports on tax or minimum wage often mix claims about what will happen with claims about what should happen.",
+   "ahead": "Many thinkers argue the line is blurry, because values influence which questions get asked and how evidence is read."
+  },
+  {
+   "id": "utility-econ",
+   "type": "idea",
+   "title": "Value and preference",
+   "aka": [
+    "preferences",
+    "satisfaction and choice",
+    "ordering of outcomes"
+   ],
+   "kind": "idea",
+   "sentence": "People rank outcomes by how much they matter to them.",
+   "turn": null,
+   "base": "soc",
+   "question": "How would you rank the things you might choose, and does a number capture that?",
+   "today": "Shops, apps and public bodies guess what people prefer from what they choose, and use those guesses to set prices and design services.",
+   "ahead": "Whether satisfaction can be measured, and compared between people, remains contested."
+  },
+  {
+   "id": "risk-choice",
+   "type": "idea",
+   "title": "Choosing under risk",
+   "aka": [
+    "expected value",
+    "gambles and insurance",
+    "attitudes to risk"
+   ],
+   "kind": "idea",
+   "sentence": "When outcomes are uncertain, people weigh chances as well as prizes.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do people buy insurance and lottery tickets, which seem to point in opposite directions?",
+   "today": "Insurance, pensions, savings and investment all involve weighing a chance of loss against a chance of gain.",
+   "ahead": "Researchers keep refining how people really judge small and large chances, and how that differs from the tidy textbook rule."
+  },
+  {
+   "id": "time-preference",
+   "type": "idea",
+   "title": "Now or later",
+   "aka": [
+    "discounting",
+    "patience",
+    "present bias"
+   ],
+   "kind": "idea",
+   "sentence": "People usually prefer a reward sooner to the same reward later.",
+   "turn": null,
+   "base": "soc",
+   "question": "Would you take a smaller prize today over a larger one next year?",
+   "today": "Loans, savings plans, pensions and climate policy all depend on how much weight we give to the future compared with now.",
+   "ahead": "How heavily society should weigh future generations is still argued over, especially for long-run problems."
+  },
+  {
+   "id": "behavioural-econ",
+   "type": "idea",
+   "title": "Behavioural economics",
+   "aka": [
+    "nudges",
+    "irrational choice",
+    "psychology and economics"
+   ],
+   "kind": "idea",
+   "sentence": "Real people follow patterns of choice that differ from the tidy models.",
+   "turn": null,
+   "base": "soc",
+   "question": "If people are not perfectly rational, how should shops, banks and governments design their choices?",
+   "today": "Default options in pension schemes and the layout of online checkouts use findings from behavioural economics.",
+   "ahead": "Researchers are still testing which findings hold across cultures and how far gentle nudges can change behaviour over time."
+  },
+  {
+   "id": "demand-shifts",
+   "type": "idea",
+   "title": "What moves demand",
+   "aka": [
+    "demand curve shifts",
+    "changes in demand",
+    "what makes demand rise"
+   ],
+   "kind": "idea",
+   "sentence": "Income, tastes and the prices of other goods shift how much people want to buy.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does a heatwave sell more ice cream even though the price has not changed?",
+   "today": "Retailers plan stock and prices around changes in incomes, fashions, seasons and the prices of related goods.",
+   "ahead": "Online data now lets sellers spot shifts in demand quickly, but sudden shocks are still hard to forecast."
+  },
+  {
+   "id": "supply-shifts",
+   "type": "idea",
+   "title": "What moves supply",
+   "aka": [
+    "supply curve shifts",
+    "changes in supply",
+    "what makes supply rise"
+   ],
+   "kind": "idea",
+   "sentence": "Costs, technology and the number of sellers shift how much is offered.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some goods get cheaper as better machines arrive?",
+   "today": "Farm harvests, new factories, rising wages and supply disruptions all move how much is offered at a given price.",
+   "ahead": "Climate events, trade disputes and new technology keep changing what producers can supply, and how quickly they can adjust."
+  },
+  {
+   "id": "price-controls",
+   "type": "idea",
+   "title": "Price ceilings and floors",
+   "aka": [
+    "rent control",
+    "minimum price",
+    "price cap"
+   ],
+   "kind": "idea",
+   "sentence": "Laws that fix a price above or below its natural level cause shortages or surpluses.",
+   "turn": null,
+   "base": "soc",
+   "question": "What happens when a law says a price must be lower or higher than the market would set?",
+   "today": "Rent caps, minimum wages and fuel price limits are all forms of price control, and each has supporters and critics.",
+   "ahead": "Economists disagree about how large the side effects are in practice, and evidence varies with the design and the market."
+  },
+  {
+   "id": "substitutes-complements",
+   "type": "idea",
+   "title": "Substitutes and complements",
+   "aka": [
+    "cross elasticity",
+    "goods that go together",
+    "alternative goods"
+   ],
+   "kind": "idea",
+   "sentence": "Goods can replace each other or be used together, which links their prices.",
+   "turn": null,
+   "base": "soc",
+   "question": "If tea becomes dearer, why might coffee sales rise and biscuit sales fall?",
+   "today": "Shops bundle goods that go together, and sellers watch rival products because a change in one price moves the other.",
+   "ahead": "Digital goods and subscriptions blur the lines, and firms keep finding new ways to tie products together."
+  },
+  {
+   "id": "consumer-producer-surplus",
+   "type": "idea",
+   "title": "Surplus",
+   "aka": [
+    "buyer and seller gains",
+    "consumer surplus",
+    "producer surplus"
+   ],
+   "kind": "idea",
+   "sentence": "Buyers and sellers each gain when a deal is better for them than their next option.",
+   "turn": null,
+   "base": "soc",
+   "question": "When you buy something for less than you would have paid, who gained what?",
+   "today": "Economists use surplus to judge whether a tax, a merger or a new rule leaves buyers and sellers better or worse off.",
+   "ahead": "Measuring surplus is hard when goods are free to users or when buyers do not know their own valuations."
+  },
+  {
+   "id": "competition",
+   "type": "idea",
+   "title": "Competition",
+   "aka": [
+    "perfect competition",
+    "rival firms",
+    "free market competition"
+   ],
+   "kind": "idea",
+   "sentence": "Many rival sellers push prices towards cost and push firms to improve.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do shops near each other tend to keep prices low?",
+   "today": "Competition between supermarkets, airlines and phone networks pushes firms to cut prices and improve service.",
+   "ahead": "Economists debate how much real markets match the ideal and how to judge competition among a few giant digital firms."
+  },
+  {
+   "id": "monopoly",
+   "type": "idea",
+   "title": "Monopoly and market power",
+   "aka": [
+    "market power",
+    "sole seller",
+    "price setter"
+   ],
+   "kind": "idea",
+   "sentence": "A single seller can charge more and supply less than a competitive market.",
+   "turn": null,
+   "base": "soc",
+   "question": "What changes when there is only one place to buy something?",
+   "today": "Utilities, patents and some online platforms give a seller power over price, which is why they are often watched or regulated.",
+   "ahead": "People disagree about how to judge firms that are dominant but charge users nothing, as with some digital services."
+  },
+  {
+   "id": "oligopoly",
+   "type": "idea",
+   "title": "Few big firms",
+   "aka": [
+    "a few big sellers",
+    "cartel",
+    "strategic rivals"
+   ],
+   "kind": "idea",
+   "sentence": "When a few firms dominate, each one's choices depend on what the others do.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do petrol stations or airlines often seem to change prices together?",
+   "today": "Mobile networks, airlines and supermarkets are often dominated by a few firms who watch each other closely.",
+   "ahead": "Regulators still struggle to tell when firms are only reacting to each other and when they are quietly working together."
+  },
+  {
+   "id": "barriers-entry",
+   "type": "idea",
+   "title": "Barriers to entry",
+   "aka": [
+    "entry barriers",
+    "why newcomers struggle",
+    "market entry costs"
+   ],
+   "kind": "idea",
+   "sentence": "Costs and rules that keep newcomers out protect firms already in a market.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why is it so hard to start a rival to a big company?",
+   "today": "High start-up costs, licences, patents and loyal customers all make it harder to challenge firms that are already established.",
+   "ahead": "Cheap software has lowered some barriers, while data, networks and legal rules have raised others, and people disagree about which matter most."
+  },
+  {
+   "id": "labour-market",
+   "type": "idea",
+   "title": "Labour markets and wages",
+   "aka": [
+    "wages",
+    "jobs market",
+    "pay and employment"
+   ],
+   "kind": "idea",
+   "sentence": "Wages are set where the supply of workers meets firms' demand for them.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who decides what a job is worth?",
+   "today": "Pay is shaped by skills, bargaining power, laws like minimum wages, and the number of people looking for the same work.",
+   "ahead": "Remote work, ageing populations and new technology are changing where the demand for workers is, and economists disagree about how much wages respond to each."
+  },
+  {
+   "id": "capital-markets",
+   "type": "idea",
+   "title": "Saving, investing and finance",
+   "aka": [
+    "finance",
+    "saving and investment",
+    "financial markets"
+   ],
+   "kind": "idea",
+   "sentence": "Finance moves money from people who save to people who can use it.",
+   "turn": null,
+   "base": "soc",
+   "question": "How does money saved by one person end up building a factory for another?",
+   "today": "Banks, pension funds, bond markets and share markets connect savers with firms and governments that need funds.",
+   "ahead": "People debate how much of finance helps the wider economy and how much only shifts money between traders."
+  },
+  {
+   "id": "stock-markets",
+   "type": "idea",
+   "title": "Stocks and shares",
+   "aka": [
+    "shares",
+    "equity markets",
+    "stock exchange"
+   ],
+   "kind": "idea",
+   "sentence": "A share is a small ownership stake in a company that can be bought and sold.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why would anyone pay for a tiny slice of a company?",
+   "today": "Companies raise money by selling shares, and people save for retirement by holding them, often through funds.",
+   "ahead": "Economists disagree about how well prices reflect real value, and about how much trading by computers changes the market."
+  },
+  {
+   "id": "absolute-advantage",
+   "type": "idea",
+   "title": "Absolute advantage",
+   "aka": [
+    "being the best producer",
+    "lowest-cost producer",
+    "more efficient producer"
+   ],
+   "kind": "idea",
+   "sentence": "One producer can be simply better at making something than another.",
+   "turn": null,
+   "base": "soc",
+   "question": "If you are better at everything than your neighbour, is there any reason to trade?",
+   "today": "A country or firm that makes something with fewer resources has an absolute advantage, and the idea is a starting point for talking about trade.",
+   "ahead": "The lesson that absolute advantage is not enough to explain who trades what is still being tested against real trade patterns."
+  },
+  {
+   "id": "costs-curves",
+   "type": "idea",
+   "title": "Costs and revenue",
+   "aka": [
+    "profit and loss",
+    "fixed and variable cost",
+    "revenue and cost"
+   ],
+   "kind": "idea",
+   "sentence": "A firm's profit is what is left when its costs are taken from its sales.",
+   "turn": null,
+   "base": "soc",
+   "question": "How does a firm know whether it is making money?",
+   "today": "Every business, from a corner shop to a cloud company, tracks the costs of making things against the money coming in.",
+   "ahead": "Digital firms often have very low extra costs per customer, which changes how they price and grow."
+  },
+  {
+   "id": "division-labour",
+   "type": "idea",
+   "title": "Division of labour",
+   "aka": [
+    "specialisation of work",
+    "assembly line",
+    "pin factory"
+   ],
+   "kind": "idea",
+   "sentence": "Splitting a job into steps done by specialists raises output.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do ten people each doing one step make more than ten people each doing the whole job?",
+   "today": "Factories, kitchens and software teams all split work into specialised parts so that each person gets quick and skilled at a step.",
+   "ahead": "Debates continue about how far splitting work helps, and when it makes jobs dull or leaves workers short of broader skills."
+  },
+  {
+   "id": "entrepreneurship",
+   "type": "idea",
+   "title": "Entrepreneurship and innovation",
+   "aka": [
+    "start-ups",
+    "innovation and new firms",
+    "risk-taking in business"
+   ],
+   "kind": "idea",
+   "sentence": "New firms try new ways of making and selling, and some of them win.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some people risk their savings on an idea that may fail?",
+   "today": "New firms introduce new products and methods, and most of them fail while a few grow very large.",
+   "ahead": "Researchers still disagree about what makes some places produce more successful start-ups than others."
+  },
+  {
+   "id": "automation-jobs",
+   "type": "idea",
+   "title": "Automation and jobs",
+   "aka": [
+    "technology and employment",
+    "job displacement",
+    "machines and work"
+   ],
+   "kind": "idea",
+   "sentence": "Machines take over some tasks, change others and create new ones.",
+   "turn": null,
+   "base": "soc",
+   "question": "When a machine takes over a task, what happens to the people who used to do it?",
+   "today": "Robots in factories, self-service tills and software tools change which tasks people do, and new kinds of work appear alongside.",
+   "ahead": "Economists disagree about whether new technology will create as much work as it removes, and how quickly people can retrain."
+  },
+  {
+   "id": "human-capital",
+   "type": "idea",
+   "title": "Skills and education",
+   "aka": [
+    "education and earnings",
+    "skills as an asset",
+    "investment in people"
+   ],
+   "kind": "idea",
+   "sentence": "Learning raises what a person can produce and so what they can earn.",
+   "turn": null,
+   "base": "soc",
+   "question": "Is going to school an investment, and who gets the return?",
+   "today": "Schools, training and work experience raise skills, and economies with more skilled workers tend to produce more.",
+   "ahead": "People argue about how much education builds skill and how much it only signals ability to employers."
+  },
+  {
+   "id": "supply-chains",
+   "type": "idea",
+   "title": "Supply chains",
+   "aka": [
+    "global supply chains",
+    "value chains",
+    "how goods reach shops"
+   ],
+   "kind": "idea",
+   "sentence": "Goods pass through many firms and countries before they reach a buyer.",
+   "turn": null,
+   "base": "soc",
+   "question": "How many countries touched the phone in your pocket before you owned it?",
+   "today": "A single product can involve mining, factories and shipping in many countries, and a hold-up in one place can cause shortages elsewhere.",
+   "ahead": "Firms and governments are weighing efficiency against resilience, and are still deciding how much production to bring closer to home."
+  },
+  {
+   "id": "trade",
+   "type": "idea",
+   "title": "International trade",
+   "aka": [
+    "imports and exports",
+    "global trade",
+    "trading between countries"
+   ],
+   "kind": "idea",
+   "sentence": "Countries swap goods and services and can all gain by doing so.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do countries buy things from each other that they could make at home?",
+   "today": "Most goods and services we use involve imports or exports somewhere along the line, from food to software.",
+   "ahead": "People disagree about who gains and loses from trade within a country, and how far rules should protect local workers."
+  },
+  {
+   "id": "tariffs",
+   "type": "idea",
+   "title": "Tariffs and trade barriers",
+   "aka": [
+    "import taxes",
+    "trade barriers",
+    "protectionism"
+   ],
+   "kind": "idea",
+   "sentence": "Taxes and limits on imports protect some producers and raise prices for others.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why would a government make foreign goods more expensive on purpose?",
+   "today": "Governments use import taxes and quotas to protect certain industries, raise money, or put pressure on other countries.",
+   "ahead": "Economists and politicians disagree about when tariffs help a country and how much of the cost falls on consumers."
+  },
+  {
+   "id": "gdp",
+   "type": "idea",
+   "title": "GDP and growth",
+   "aka": [
+    "gross domestic product",
+    "national output",
+    "economic growth"
+   ],
+   "kind": "idea",
+   "sentence": "National output measures how much a country produces, and growth is how fast it rises.",
+   "turn": null,
+   "base": "soc",
+   "question": "What does it mean when we say an economy grew by two per cent?",
+   "today": "News reports, budgets and central banks all lean on GDP growth to say whether an economy is doing well.",
+   "ahead": "GDP leaves out unpaid work and environmental damage, and people keep proposing broader ways to measure well-being."
+  },
+  {
+   "id": "inflation",
+   "type": "idea",
+   "title": "Inflation",
+   "aka": [
+    "rising prices",
+    "cost of living",
+    "price level"
+   ],
+   "kind": "idea",
+   "sentence": "When prices rise across the economy, each unit of money buys less.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does the same pound buy less than it did years ago?",
+   "today": "Wages, rents, savings and loan rates all respond to inflation, and central banks aim to keep it low and steady.",
+   "ahead": "Economists still disagree about the main causes of particular bursts of inflation and how best to bring them down."
+  },
+  {
+   "id": "money",
+   "type": "idea",
+   "title": "Money",
+   "aka": [
+    "currency",
+    "medium of exchange",
+    "store of value"
+   ],
+   "kind": "idea",
+   "sentence": "Money works as a way to pay, a way to measure value and a way to store it.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do we all accept paper, plastic or numbers on a screen in return for real goods?",
+   "today": "Cash, bank balances and mobile payments all work as money because people trust that others will accept them.",
+   "ahead": "Digital currencies, both private and issued by central banks, raise open questions about trust, privacy and control."
+  },
+  {
+   "id": "banks-credit",
+   "type": "idea",
+   "title": "Banks and credit",
+   "aka": [
+    "lending",
+    "fractional reserve",
+    "bank loans"
+   ],
+   "kind": "idea",
+   "sentence": "Banks lend out savings, which creates credit and risk.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a bank lend money that it also owes back to savers?",
+   "today": "Banks take deposits and make loans for homes and businesses, and a bank that is trusted holds only part of its deposits as cash at any moment.",
+   "ahead": "Regulators still debate how much capital banks should hold and how to handle those too big to fail."
+  },
+  {
+   "id": "interest-rates",
+   "type": "idea",
+   "title": "Interest rates",
+   "aka": [
+    "cost of borrowing",
+    "price of money",
+    "return on saving"
+   ],
+   "kind": "idea",
+   "sentence": "The interest rate is the price of borrowing and the reward for saving.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does a loan cost more than the amount borrowed?",
+   "today": "Mortgages, savings accounts and government debt all depend on interest rates, which rise and fall with the economy and with central bank decisions.",
+   "ahead": "Economists disagree about what keeps rates low or high over long periods and how they will move in future."
+  },
+  {
+   "id": "business-cycle",
+   "type": "idea",
+   "title": "Booms and recessions",
+   "aka": [
+    "recession",
+    "boom and bust",
+    "economic cycles"
+   ],
+   "kind": "idea",
+   "sentence": "Economies swing between periods of fast and slow activity.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does growth speed up and slow down instead of staying steady?",
+   "today": "Shops, builders and banks feel the swings between busy times and slumps, and governments and central banks try to soften them.",
+   "ahead": "Economists still argue about what causes downturns and how far policy can smooth them without causing other problems."
+  },
+  {
+   "id": "unemployment",
+   "type": "idea",
+   "title": "Unemployment",
+   "aka": [
+    "jobless",
+    "out of work",
+    "joblessness"
+   ],
+   "kind": "idea",
+   "sentence": "Some people who want work cannot find it, for several different reasons.",
+   "turn": null,
+   "base": "soc",
+   "question": "If there are jobs and there are people without jobs, why do the two not meet?",
+   "today": "Governments publish unemployment figures and offer training and benefits, since the causes range from a weak economy to skills that no longer match the jobs.",
+   "ahead": "People disagree about how much benefits, minimum wages and new technology affect how long people stay out of work."
+  },
+  {
+   "id": "fiscal-policy",
+   "type": "idea",
+   "title": "Taxes and public spending",
+   "aka": [
+    "government budget",
+    "taxes and spending",
+    "public finances"
+   ],
+   "kind": "idea",
+   "sentence": "Governments raise money and spend it to shape the economy and provide services.",
+   "turn": null,
+   "base": "soc",
+   "question": "Where does a government get its money, and how should it spend it?",
+   "today": "Budgets set what is taxed and what is spent on schools, health and defence, and borrowing fills any gap.",
+   "ahead": "How much debt is too much, and how far spending can help in a slump, are among the most argued questions in economics."
+  },
+  {
+   "id": "monetary-policy",
+   "type": "idea",
+   "title": "Central banks",
+   "aka": [
+    "central bank policy",
+    "setting interest rates",
+    "inflation targeting"
+   ],
+   "kind": "idea",
+   "sentence": "A central bank steers borrowing costs to keep prices steady and the economy stable.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who decides how expensive it is to borrow, and why?",
+   "today": "Central banks adjust short-term interest rates and sometimes buy bonds to influence prices and jobs.",
+   "ahead": "Experts disagree about how much central banks can achieve and how to unwind the large tools used after crises."
+  },
+  {
+   "id": "inequality",
+   "type": "idea",
+   "title": "Inequality",
+   "aka": [
+    "income inequality",
+    "wealth gap",
+    "distribution of income"
+   ],
+   "kind": "idea",
+   "sentence": "Income and wealth are spread unevenly among people.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some people end up with far more than others, and does it matter?",
+   "today": "Tax systems, wages and benefits shape how income and wealth are shared, and the picture differs a great deal between countries.",
+   "ahead": "People disagree about the causes of inequality, how much of it is fair, and what governments should do about it."
+  },
+  {
+   "id": "development-econ",
+   "type": "idea",
+   "title": "Growth and development",
+   "aka": [
+    "economic development",
+    "why countries are poor",
+    "growth theory"
+   ],
+   "kind": "idea",
+   "sentence": "Countries become richer through savings, skills, ideas and good institutions.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why did some countries become rich earlier than others?",
+   "today": "Governments and aid bodies study what helps poorer countries grow, from schooling and roads to stable laws and trade.",
+   "ahead": "Economists still disagree about which factors matter most and how outsiders can best help."
+  },
+  {
+   "id": "economic-history",
+   "type": "idea",
+   "title": "Economic history",
+   "aka": [
+    "history of living standards",
+    "industrial revolution and growth",
+    "long-run growth"
+   ],
+   "kind": "idea",
+   "sentence": "Long records show how living standards were nearly flat and then rose sharply.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why did living standards stay almost flat for most of history and then rise so quickly?",
+   "today": "Historians of the economy use old records to compare wages, prices and output across centuries and countries.",
+   "ahead": "Explanations for the start of modern growth, from ideas to institutions to energy, are still debated."
+  },
+  {
+   "id": "measuring-economy",
+   "type": "idea",
+   "title": "Measuring an economy",
+   "aka": [
+    "economic statistics",
+    "national accounts",
+    "official statistics"
+   ],
+   "kind": "method",
+   "sentence": "Statistics on output, prices and jobs are estimates built from surveys and records.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can anyone know how big a whole economy is, or how many people are out of work?",
+   "today": "Statistics offices combine surveys, tax records and business reports to estimate output, prices and jobs, and the figures are often revised later.",
+   "ahead": "New data sources such as card payments and online prices are being tested, though they bring their own gaps and biases."
+  },
+  {
+   "id": "information-asymmetry",
+   "type": "idea",
+   "title": "Unequal information",
+   "aka": [
+    "lemons problem",
+    "hidden information",
+    "one side knows more"
+   ],
+   "kind": "idea",
+   "sentence": "When one side knows more, trades can go wrong, as with used cars.",
+   "turn": null,
+   "base": "soc",
+   "question": "Would you pay a fair price for a used car if only the seller knew its faults?",
+   "today": "Insurance, second-hand markets and loans all face the problem that one side knows more than the other, which is why we have warranties, checks and reviews.",
+   "ahead": "Online reviews, data and testing are changing who knows what, though new forms of hidden information keep appearing."
+  },
+  {
+   "id": "taxes-subsidies",
+   "type": "idea",
+   "title": "Taxes and subsidies",
+   "aka": [
+    "Pigouvian tax",
+    "carbon tax",
+    "government subsidies"
+   ],
+   "kind": "idea",
+   "sentence": "Governments change prices to make people bear or enjoy outside effects.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a tax or a payment make people take account of harm or benefit to others?",
+   "today": "Taxes on tobacco or carbon and payments for clean energy or vaccines try to bring the wider costs and benefits into people's choices.",
+   "ahead": "People disagree about how high such taxes should be, who should bear them and whether subsidies reach those they are meant for."
+  },
+  {
+   "id": "regulation",
+   "type": "idea",
+   "title": "Regulation",
+   "aka": [
+    "rules for business",
+    "consumer protection",
+    "safety standards"
+   ],
+   "kind": "idea",
+   "sentence": "Rules limit what firms may do to protect buyers, workers and others.",
+   "turn": null,
+   "base": "soc",
+   "question": "Who stops firms from selling unsafe food or hiding charges?",
+   "today": "Safety standards, financial rules and consumer law set limits on what firms can do, and agencies check that firms follow them.",
+   "ahead": "Lawmakers keep debating how to balance protection against cost and red tape, and how to regulate fast-moving technology."
+  },
+  {
+   "id": "competition-policy",
+   "type": "idea",
+   "title": "Competition policy",
+   "aka": [
+    "antitrust",
+    "merger control",
+    "competition law"
+   ],
+   "kind": "idea",
+   "sentence": "Authorities act to stop firms from abusing market power.",
+   "turn": null,
+   "base": "soc",
+   "question": "When should a government stop two companies from joining, or break one up?",
+   "today": "Competition authorities review mergers and investigate firms accused of unfair pricing or of blocking rivals.",
+   "ahead": "Regulators are still working out how to judge giant digital firms, whose services are often free to users."
+  },
+  {
+   "id": "welfare-state",
+   "type": "idea",
+   "title": "Welfare and safety nets",
+   "aka": [
+    "social security",
+    "safety net",
+    "benefits system"
+   ],
+   "kind": "idea",
+   "sentence": "Public schemes protect people from poverty, illness and job loss.",
+   "turn": null,
+   "base": "soc",
+   "question": "What should society do for someone who loses their job or falls ill?",
+   "today": "Pensions, health care, unemployment benefits and child support are paid for by taxes or insurance contributions in many countries.",
+   "ahead": "Countries differ on how generous and how targeted support should be, and ageing populations raise questions about paying for it."
+  },
+  {
+   "id": "environmental-econ",
+   "type": "idea",
+   "title": "Environment and resources",
+   "aka": [
+    "natural capital",
+    "pollution pricing",
+    "resource economics"
+   ],
+   "kind": "idea",
+   "sentence": "Pricing and rules try to keep air, water and fish stocks from being overused.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do you put a price on clean air or a healthy ocean?",
+   "today": "Emission trading, fishing quotas and pollution fines try to make people take account of damage to shared resources.",
+   "ahead": "Economists and others disagree about how to value nature and how fast economies should change course."
+  },
+  {
+   "id": "cost-benefit",
+   "type": "idea",
+   "title": "Cost-benefit analysis",
+   "aka": [
+    "cost benefit analysis",
+    "weighing a policy",
+    "appraisal"
+   ],
+   "kind": "method",
+   "sentence": "Policies are compared by adding up what they gain and what they cost.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a government decide whether a new railway is worth building?",
+   "today": "Governments weigh costs against benefits for roads, health programmes and rules, often turning gains and losses into money values.",
+   "ahead": "Valuing things like lives, nature and the far future in money remains one of the most argued parts of the method."
+  },
+  {
+   "id": "games-basics",
+   "type": "idea",
+   "title": "Games and strategies",
+   "aka": [
+    "strategic thinking",
+    "game theory basics",
+    "interdependent choices"
+   ],
+   "kind": "idea",
+   "sentence": "A game is any situation where each person's result depends on others' choices.",
+   "turn": null,
+   "base": "soc",
+   "question": "How should you choose when the best move depends on what everyone else does?",
+   "today": "Rival firms, negotiators and even drivers at a junction face choices where each side's result depends on the others.",
+   "ahead": "Researchers are still extending the theory to cases with many players, incomplete information and people who do not act perfectly rationally."
+  },
+  {
+   "id": "payoff-matrix",
+   "type": "idea",
+   "title": "Payoff tables",
+   "aka": [
+    "game table",
+    "normal form",
+    "strategy table"
+   ],
+   "kind": "method",
+   "sentence": "A table shows what each player gets from every pair of choices.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can a whole situation of choices be drawn as a small grid of numbers?",
+   "today": "Textbooks, negotiators and analysts use grids of payoffs to lay out options and see what each side stands to gain.",
+   "ahead": "Large real situations have too many options for a simple table, so analysts turn to simulation and other tools."
+  },
+  {
+   "id": "dominant-strategy",
+   "type": "idea",
+   "title": "Dominant strategies",
+   "aka": [
+    "best whatever others do",
+    "strictly dominant",
+    "no-regret choice"
+   ],
+   "kind": "idea",
+   "sentence": "A choice that is best whatever the other player does needs no guesswork.",
+   "turn": null,
+   "base": "soc",
+   "question": "When is it easy to know what to do, even without guessing what others will choose?",
+   "today": "Some online auctions are designed so that honest bidding is the best move whatever rivals do, which makes them simple to take part in.",
+   "ahead": "Few real situations have a dominant choice, so researchers study what happens when none exists."
+  },
+  {
+   "id": "zero-sum",
+   "type": "idea",
+   "title": "Zero-sum games",
+   "aka": [
+    "win-lose game",
+    "fixed pie",
+    "constant-sum game"
+   ],
+   "kind": "idea",
+   "sentence": "In some games one player's gain is exactly the other's loss.",
+   "turn": null,
+   "base": "soc",
+   "question": "Is every gain really somebody else's loss?",
+   "today": "Chess, poker and many sports are zero-sum, while trade and cooperation are often not, so it matters which kind of situation you are in.",
+   "ahead": "People often wrongly treat positive-sum situations as zero-sum, and researchers study when and why that happens."
+  },
+  {
+   "id": "mixed-strategies",
+   "type": "idea",
+   "title": "Mixing choices at random",
+   "aka": [
+    "randomised play",
+    "being unpredictable",
+    "bluffing and penalties"
+   ],
+   "kind": "idea",
+   "sentence": "Sometimes the best play is to be unpredictable, as in penalty kicks.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why would a goalkeeper or a poker player want to be unpredictable?",
+   "today": "Football penalty takers, tennis servers and poker players mix their choices so that rivals cannot exploit a pattern.",
+   "ahead": "Studies of real players find they roughly mix as theory predicts, but also show that people find true randomness hard."
+  },
+  {
+   "id": "sequential-games",
+   "type": "idea",
+   "title": "Taking turns",
+   "aka": [
+    "backward induction",
+    "game trees",
+    "moving in turns"
+   ],
+   "kind": "idea",
+   "sentence": "When players move in turn, thinking ahead and working backwards shows the best move.",
+   "turn": null,
+   "base": "soc",
+   "question": "If you can see the other player move first, how should you plan your reply?",
+   "today": "Negotiations, chess and business moves like entering a market are often turns in sequence, and planners work backwards from the end.",
+   "ahead": "People often do not look as far ahead as the theory says, so experiments study how far real players reason."
+  },
+  {
+   "id": "coordination",
+   "type": "idea",
+   "title": "Coordination games",
+   "aka": [
+    "focal points",
+    "matching games",
+    "convention"
+   ],
+   "kind": "idea",
+   "sentence": "Players do best when they pick the same option, whichever it is.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do we all drive on the same side of the road?",
+   "today": "Standards such as plug shapes, languages and which side to drive on work because everyone benefits from picking the same one.",
+   "ahead": "Researchers study how groups settle on one option, and why they sometimes get stuck on a worse one."
+  },
+  {
+   "id": "signalling",
+   "type": "idea",
+   "title": "Signalling",
+   "aka": [
+    "costly signals",
+    "credentials as proof",
+    "proving quality"
+   ],
+   "kind": "idea",
+   "sentence": "Costly actions can prove a hidden quality, such as a degree showing ability.",
+   "turn": null,
+   "base": "soc",
+   "question": "How can you prove something about yourself that others cannot check directly?",
+   "today": "Degrees, brand names and warranties can show hidden quality because they are costly or hard to fake.",
+   "ahead": "Debate continues about how much education builds skills and how much it only signals them."
+  },
+  {
+   "id": "evolutionary-games",
+   "type": "idea",
+   "title": "Games and evolution",
+   "aka": [
+    "evolutionarily stable strategy",
+    "hawk and dove",
+    "strategies that spread"
+   ],
+   "kind": "idea",
+   "sentence": "Strategies that do well spread in a population over time.",
+   "turn": null,
+   "base": "soc",
+   "question": "Can strategies compete and spread like species, without anyone choosing them?",
+   "today": "Biologists use game ideas to explain animal conflict and cooperation, and economists use them to study habits and customs spreading.",
+   "ahead": "Researchers are still exploring how these models fit real populations, where players learn and copy in many different ways."
+  },
+  {
+   "id": "bargaining",
+   "type": "idea",
+   "title": "Bargaining",
+   "aka": [
+    "negotiation",
+    "splitting the gain",
+    "outside options"
+   ],
+   "kind": "idea",
+   "sentence": "Two sides split a gain, and their fallback options shape the split.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why does the person who can walk away most easily often get the better deal?",
+   "today": "Pay talks, house sales and trade deals all involve two sides splitting a gain, and each side's fallback shapes the outcome.",
+   "ahead": "Real negotiations also depend on patience, reputation and fairness, which simple models only partly capture."
+  },
+  {
+   "id": "social-ties",
+   "type": "idea",
+   "title": "Social ties",
+   "aka": [
+    "social networks",
+    "friendship links",
+    "connections between people"
+   ],
+   "kind": "idea",
+   "sentence": "People are connected by friendships, work and family, and those links carry help and news.",
+   "turn": null,
+   "base": "soc",
+   "question": "How much of what you know and get comes through the people you are connected to?",
+   "today": "Many people find jobs, news and advice through friends and acquaintances, and online platforms make such links visible as data.",
+   "ahead": "Researchers are studying how online and offline ties differ and how they shape trust, work and health."
+  },
+  {
+   "id": "hubs",
+   "type": "idea",
+   "title": "Hubs and popularity",
+   "aka": [
+    "popular nodes",
+    "rich get richer",
+    "scale-free networks"
+   ],
+   "kind": "idea",
+   "sentence": "In many networks a few nodes gain most of the links.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do a few websites, airports or people end up with most of the connections?",
+   "today": "Big airports, popular accounts and busy websites attract new links because they are already well connected.",
+   "ahead": "Researchers still debate how common such patterns are and what exactly makes them form."
+  },
+  {
+   "id": "contagion",
+   "type": "idea",
+   "title": "Spread through networks",
+   "aka": [
+    "viral spread",
+    "spread of ideas",
+    "information cascades through networks"
+   ],
+   "kind": "idea",
+   "sentence": "Ideas, diseases and habits pass along links from person to person.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some jokes, rumours and habits sweep through a population while others die out?",
+   "today": "Diseases, rumours, fashions and online posts spread along links between people, and the shape of the network affects how far they get.",
+   "ahead": "Separating real influence from the tendency of similar people to be linked is still hard."
+  },
+  {
+   "id": "platforms",
+   "type": "idea",
+   "title": "Platforms and two-sided markets",
+   "aka": [
+    "two-sided markets",
+    "marketplaces",
+    "matchmaking platforms"
+   ],
+   "kind": "idea",
+   "sentence": "Some firms connect two groups, each of whom wants the other.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do shopping apps, card networks and dating sites need two groups at once?",
+   "today": "Marketplaces, ride apps and payment cards connect two groups who each want the other, and they often charge one side less to attract the other.",
+   "ahead": "Regulators are still deciding how to treat platforms that both run a market and compete in it."
+  },
+  {
+   "id": "herding",
+   "type": "idea",
+   "title": "Herding and cascades",
+   "aka": [
+    "following the crowd",
+    "information cascade",
+    "bandwagon effect"
+   ],
+   "kind": "idea",
+   "sentence": "People copy what others do, which can start a sudden wave.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do people pick the busy restaurant over the empty one, even if the empty one is good?",
+   "today": "People copy popular choices in fashion, investing and online ratings, which can start sudden waves and bubbles.",
+   "ahead": "Researchers are still studying how to tell wise copying from foolish copying, and how to design systems that limit runaway cascades."
+  },
+  {
+   "id": "majority-rule",
+   "type": "idea",
+   "title": "Majority rule and minorities",
+   "aka": [
+    "tyranny of the majority",
+    "minority rights",
+    "simple majority"
+   ],
+   "kind": "idea",
+   "sentence": "Counting heads is simple but can ignore people who lose every time.",
+   "turn": null,
+   "base": "soc",
+   "question": "If the majority always wins, what protects the people who always lose?",
+   "today": "Elections, committees and referendums often use majority rule, and many countries add rights and rules to protect minorities.",
+   "ahead": "People still debate when majorities should be limited, and how to give lasting minorities a fair say."
+  },
+  {
+   "id": "median-voter",
+   "type": "idea",
+   "title": "The median voter",
+   "aka": [
+    "middle voter",
+    "Downs model",
+    "centre ground"
+   ],
+   "kind": "idea",
+   "sentence": "In a one-line choice, the middle voter often decides the outcome.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do parties in a two-sided race so often chase the middle?",
+   "today": "Analysts use the median voter idea to explain why rival parties often move towards the centre of opinion.",
+   "ahead": "The idea works best in simple races, and researchers study how it changes with many parties, strong activists and many issues."
+  }
+ ],
+ "edges": [
+  {
+   "from": "needs-wants",
+   "type": "needs",
+   "to": "scarcity",
+   "why": "Wants only collide with what is available because resources are limited.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "factors-production",
+   "type": "needs",
+   "to": "needs-wants",
+   "why": "The inputs are named by asking what is needed to meet wants.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "econ-models",
+   "type": "needs",
+   "to": "scarcity",
+   "why": "Most simple models start by picking how people use limited means.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "econ-models",
+   "type": "needs",
+   "to": "function",
+   "why": "Models state how one quantity depends on another, which is what a function describes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "positive-normative",
+   "type": "needs",
+   "to": "econ-models",
+   "why": "The distinction matters once models are used to describe results and then to recommend action.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "utility-econ",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "Ranking outcomes is how you tell which option is the best one given up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "utility-econ",
+   "type": "needs",
+   "to": "needs-wants",
+   "why": "Preferences are the ordered form of what people want.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-choice",
+   "type": "needs",
+   "to": "probability",
+   "why": "Weighing chances against prizes needs a number for how likely each outcome is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-choice",
+   "type": "needs",
+   "to": "utility-econ",
+   "why": "How much a prize is worth to someone decides whether a gamble is attractive.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "time-preference",
+   "type": "needs",
+   "to": "utility-econ",
+   "why": "Preferring sooner to later is a pattern in how people rank outcomes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "behavioural-econ",
+   "type": "needs",
+   "to": "utility-econ",
+   "why": "It is defined by where real choices depart from the standard model of ranked preferences.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "behavioural-econ",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Many of its findings come from the mental shortcuts that psychologists first catalogued.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "behavioural-econ",
+   "type": "needs",
+   "to": "bounded-rationality",
+   "why": "It accepts that people have limited time and attention when they choose.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "demand-shifts",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "A shift is a move of the demand curve in the basic model.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "demand-shifts",
+   "type": "needs",
+   "to": "needs-wants",
+   "why": "Changes in tastes and incomes work by changing what people want and can pay for.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "supply-shifts",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "A shift is a move of the supply curve in the basic model.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "supply-shifts",
+   "type": "needs",
+   "to": "factors-production",
+   "why": "Costs of land, labour and equipment decide how much sellers offer.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "price-controls",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "Shortages and surpluses appear where a fixed price differs from the level that clears the market.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "price-controls",
+   "type": "needs",
+   "to": "price-signals",
+   "why": "A fixed price stops the price carrying its message about scarcity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "substitutes-complements",
+   "type": "needs",
+   "to": "demand-shifts",
+   "why": "A change in another good's price is one of the causes that moves demand.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "consumer-producer-surplus",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "Surplus is read off as areas between the demand and supply curves and the price.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "consumer-producer-surplus",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "A gain is measured against the next best option the person gives up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "competition",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "Competitive markets are the setting where price and quantity settle by many buyers and sellers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "competition",
+   "type": "needs",
+   "to": "costs-curves",
+   "why": "Rivalry pushes price towards cost, so the firm's costs sit at its centre.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "monopoly",
+   "type": "needs",
+   "to": "barriers-entry",
+   "why": "A seller stays alone in a market only if something keeps rivals out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "monopoly",
+   "type": "needs",
+   "to": "consumer-producer-surplus",
+   "why": "The harm of market power is shown as lost surplus compared with competition.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oligopoly",
+   "type": "needs",
+   "to": "monopoly",
+   "why": "Few sellers sit between one seller and many, and share some market power.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oligopoly",
+   "type": "needs",
+   "to": "nash-equilibrium",
+   "why": "Each firm's best price or output depends on its rivals', which is a Nash setting.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "barriers-entry",
+   "type": "needs",
+   "to": "competition",
+   "why": "Barriers matter because they stop rivals from entering and competing prices down.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "barriers-entry",
+   "type": "needs",
+   "to": "economies-of-scale",
+   "why": "Falling average cost with size is a main reason a newcomer cannot match an incumbent.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "labour-market",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "Wages are a price found where worker supply meets demand from firms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "labour-market",
+   "type": "needs",
+   "to": "factors-production",
+   "why": "Labour is one of the inputs firms combine, so demand for it comes from production.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "capital-markets",
+   "type": "needs",
+   "to": "time-preference",
+   "why": "Savers give up spending now for more later, and the price of waiting shapes finance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "capital-markets",
+   "type": "needs",
+   "to": "risk-choice",
+   "why": "Lenders and investors decide how much risk they will take for a given return.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stock-markets",
+   "type": "needs",
+   "to": "capital-markets",
+   "why": "Shares are one of the main ways finance moves from savers to firms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stock-markets",
+   "type": "needs",
+   "to": "price-signals",
+   "why": "Share prices gather what many buyers and sellers think about a firm's prospects.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "absolute-advantage",
+   "type": "needs",
+   "to": "productivity",
+   "why": "Being better at making something means producing more with the same inputs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "costs-curves",
+   "type": "needs",
+   "to": "marginal-thinking",
+   "why": "The cost of one more unit is the key figure in choosing how much to make.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "costs-curves",
+   "type": "needs",
+   "to": "factors-production",
+   "why": "Costs come from paying for the land, workers and equipment used.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "division-labour",
+   "type": "needs",
+   "to": "productivity",
+   "why": "The point of specialising is to raise output per worker.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "division-labour",
+   "type": "needs",
+   "to": "factors-production",
+   "why": "It is a way of organising labour and tools more effectively.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "entrepreneurship",
+   "type": "needs",
+   "to": "incentives",
+   "why": "People take the risk of starting a firm because of the profit and status they hope for.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "entrepreneurship",
+   "type": "needs",
+   "to": "costs-curves",
+   "why": "A new firm survives only if its sales can cover its costs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "automation-jobs",
+   "type": "needs",
+   "to": "productivity",
+   "why": "Machines are adopted because they raise output per hour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "automation-jobs",
+   "type": "needs",
+   "to": "labour-market",
+   "why": "What happens to workers depends on how demand for different skills changes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "human-capital",
+   "type": "needs",
+   "to": "labour-market",
+   "why": "Higher skills show up as better pay and different job demand.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "human-capital",
+   "type": "needs",
+   "to": "productivity",
+   "why": "Skills raise what a worker produces per hour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "supply-chains",
+   "type": "needs",
+   "to": "trade",
+   "why": "Chains cross borders, so they are made of international trade in parts and goods.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "supply-chains",
+   "type": "needs",
+   "to": "division-labour",
+   "why": "Each firm in the chain specialises in one step of making a product.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "trade",
+   "type": "needs",
+   "to": "comparative-advantage",
+   "why": "Countries gain from trade when each focuses on what it gives up least to make.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "trade",
+   "type": "needs",
+   "to": "absolute-advantage",
+   "why": "Trade is easiest to grasp by first seeing why being best at everything does not end it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tariffs",
+   "type": "needs",
+   "to": "trade",
+   "why": "A tariff is a tax on trade, so it needs the picture of how trade works.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "tariffs",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "A tariff shifts supply and raises the price paid by buyers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gdp",
+   "type": "needs",
+   "to": "measuring-economy",
+   "why": "GDP is a statistical estimate built from surveys and records.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gdp",
+   "type": "needs",
+   "to": "factors-production",
+   "why": "Output comes from combining land, labour and capital.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inflation",
+   "type": "needs",
+   "to": "money",
+   "why": "Inflation is a fall in what a unit of money can buy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inflation",
+   "type": "needs",
+   "to": "measuring-economy",
+   "why": "It is tracked through price statistics gathered by official bodies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "money",
+   "type": "needs",
+   "to": "transaction-costs",
+   "why": "Money exists because swapping goods directly is costly and slow.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "banks-credit",
+   "type": "needs",
+   "to": "money",
+   "why": "Banks create and move the money that people use to pay.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "banks-credit",
+   "type": "needs",
+   "to": "interest-rates",
+   "why": "Lending is priced through the rate charged to borrowers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "interest-rates",
+   "type": "needs",
+   "to": "time-preference",
+   "why": "The rate reflects how much people prefer money now to money later.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "interest-rates",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "The rate settles where the supply of savings meets the demand for loans.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "business-cycle",
+   "type": "needs",
+   "to": "gdp",
+   "why": "Booms and slumps are the rises and falls of national output.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "business-cycle",
+   "type": "needs",
+   "to": "banks-credit",
+   "why": "Swings in lending often make booms bigger and slumps deeper.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "unemployment",
+   "type": "needs",
+   "to": "labour-market",
+   "why": "Unemployment is a result of how workers and jobs match up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "unemployment",
+   "type": "needs",
+   "to": "business-cycle",
+   "why": "Joblessness rises in slumps, which is one of its main causes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fiscal-policy",
+   "type": "needs",
+   "to": "gdp",
+   "why": "Government spending and taxes are used to influence national output.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fiscal-policy",
+   "type": "needs",
+   "to": "public-goods",
+   "why": "Many things governments pay for are shared goods that markets under-supply.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "monetary-policy",
+   "type": "needs",
+   "to": "interest-rates",
+   "why": "Central banks work mainly by moving short-term interest rates.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "monetary-policy",
+   "type": "needs",
+   "to": "inflation",
+   "why": "Keeping prices steady is the main goal in most cases.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "monetary-policy",
+   "type": "needs",
+   "to": "banks-credit",
+   "why": "Rate changes reach the economy through bank lending.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inequality",
+   "type": "needs",
+   "to": "average",
+   "why": "Describing how incomes spread needs averages and measures of spread.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inequality",
+   "type": "needs",
+   "to": "labour-market",
+   "why": "Pay differences are a large part of why incomes differ.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "development-econ",
+   "type": "needs",
+   "to": "gdp",
+   "why": "Growth in output per person is the usual measure of becoming richer.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "development-econ",
+   "type": "needs",
+   "to": "human-capital",
+   "why": "Schooling and health are widely seen as sources of growth.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "development-econ",
+   "type": "needs",
+   "to": "institutions",
+   "why": "Courts, property rules and government quality are argued to shape growth.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "economic-history",
+   "type": "needs",
+   "to": "gdp",
+   "why": "The long records are series of output and income.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "economic-history",
+   "type": "needs",
+   "to": "general-purpose-tech",
+   "why": "Steam, electricity and similar technologies are central in accounts of the rise in living standards.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measuring-economy",
+   "type": "needs",
+   "to": "sampling-stats",
+   "why": "Many figures come from surveys of a sample of people and firms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measuring-economy",
+   "type": "needs",
+   "to": "average",
+   "why": "Prices and incomes are summed up with averages and indices.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "information-asymmetry",
+   "type": "needs",
+   "to": "price-signals",
+   "why": "The trouble arises when prices fail to reveal what one side knows about quality.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "taxes-subsidies",
+   "type": "needs",
+   "to": "externalities",
+   "why": "They are the standard tool for making people bear or enjoy outside effects.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "taxes-subsidies",
+   "type": "needs",
+   "to": "supply-demand",
+   "why": "A tax or subsidy shifts a curve and changes price and quantity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "regulation",
+   "type": "needs",
+   "to": "externalities",
+   "why": "Rules often limit harm that firms would otherwise pass on to others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "regulation",
+   "type": "needs",
+   "to": "information-asymmetry",
+   "why": "Safety and disclosure rules protect buyers who cannot judge quality themselves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "competition-policy",
+   "type": "needs",
+   "to": "monopoly",
+   "why": "The policy exists to check firms with market power.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "competition-policy",
+   "type": "needs",
+   "to": "regulation",
+   "why": "It is a branch of the wider rules that govern business behaviour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "welfare-state",
+   "type": "needs",
+   "to": "inequality",
+   "why": "Many schemes aim to reduce hardship and gaps in income.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "welfare-state",
+   "type": "needs",
+   "to": "fiscal-policy",
+   "why": "They are paid for through taxes and public spending.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "environmental-econ",
+   "type": "needs",
+   "to": "commons",
+   "why": "Shared air, water and fish stocks are classic cases of overuse.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "environmental-econ",
+   "type": "needs",
+   "to": "externalities",
+   "why": "Pollution is the standard example of a cost that falls on others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cost-benefit",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "Costs are counted as what is given up by choosing the policy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cost-benefit",
+   "type": "needs",
+   "to": "time-preference",
+   "why": "Benefits that come later are weighed against those that come sooner.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "games-basics",
+   "type": "needs",
+   "to": "utility-econ",
+   "why": "Each player's payoffs come from how they rank outcomes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "games-basics",
+   "type": "needs",
+   "to": "incentives",
+   "why": "What players choose depends on what rewards and penalties they face.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "payoff-matrix",
+   "type": "needs",
+   "to": "games-basics",
+   "why": "The table is a way to write down a game once its players and choices are set.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dominant-strategy",
+   "type": "needs",
+   "to": "payoff-matrix",
+   "why": "You find a dominant choice by comparing rows or columns of the payoff table.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "zero-sum",
+   "type": "needs",
+   "to": "payoff-matrix",
+   "why": "A zero-sum game is one whose payoffs in each cell add to nothing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mixed-strategies",
+   "type": "needs",
+   "to": "nash-equilibrium",
+   "why": "Randomising is how an equilibrium can exist when no single choice is stable.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mixed-strategies",
+   "type": "needs",
+   "to": "probability",
+   "why": "The best mix is a set of probabilities that leaves the opponent indifferent.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sequential-games",
+   "type": "needs",
+   "to": "payoff-matrix",
+   "why": "A game in turns is solved by working back through the payoffs at each step.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "coordination",
+   "type": "needs",
+   "to": "nash-equilibrium",
+   "why": "Each matching choice is an equilibrium, so players must pick which one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "signalling",
+   "type": "needs",
+   "to": "information-asymmetry",
+   "why": "Signals matter because one side holds information the other cannot see.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "signalling",
+   "type": "needs",
+   "to": "sequential-games",
+   "why": "The informed side acts first and the other side reads the action.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "evolutionary-games",
+   "type": "needs",
+   "to": "nash-equilibrium",
+   "why": "A strategy that cannot be beaten by a rare rival is a refined kind of equilibrium.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "evolutionary-games",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Strategies spread by the same process that spreads successful traits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bargaining",
+   "type": "needs",
+   "to": "sequential-games",
+   "why": "Offers and counter-offers happen in turns, so backward reasoning applies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bargaining",
+   "type": "needs",
+   "to": "consumer-producer-surplus",
+   "why": "Bargaining is about how the gain from a deal is divided.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-ties",
+   "type": "needs",
+   "to": "graphs",
+   "why": "A network of people is a graph of nodes and links.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hubs",
+   "type": "needs",
+   "to": "social-ties",
+   "why": "Hubs are the people or places with an unusually large number of links.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hubs",
+   "type": "needs",
+   "to": "power-laws",
+   "why": "The spread of link counts often follows a power law with a long tail.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "contagion",
+   "type": "needs",
+   "to": "social-ties",
+   "why": "Spread follows the links people have with each other.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "contagion",
+   "type": "needs",
+   "to": "epidemic-models",
+   "why": "Models of disease spread are the template used for rumours and habits too.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "platforms",
+   "type": "needs",
+   "to": "network-effects",
+   "why": "A platform grows more useful to one group as the other group grows.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "platforms",
+   "type": "needs",
+   "to": "transaction-costs",
+   "why": "Platforms exist largely to cut the cost of finding and trusting a trading partner.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "herding",
+   "type": "needs",
+   "to": "social-learning",
+   "why": "Copying others is a form of learning from what they do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "herding",
+   "type": "needs",
+   "to": "contagion",
+   "why": "A cascade is a spread of a behaviour through a population.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "majority-rule",
+   "type": "needs",
+   "to": "voting-systems",
+   "why": "Majority rule is one rule among the possible ways to turn votes into a result.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "median-voter",
+   "type": "needs",
+   "to": "majority-rule",
+   "why": "The median voter result follows from how majority votes pick between options.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "utility",
+   "type": "uses",
+   "to": "utility-econ",
+   "why": "Decision-making in AI borrows the economist's idea of ranking outcomes by value.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rational-agent",
+   "type": "uses",
+   "to": "utility-econ",
+   "why": "A rational agent in AI is defined as one that acts to get the outcome it ranks highest.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "multi-goal",
+   "type": "uses",
+   "to": "utility-econ",
+   "why": "Weighing several goals at once relies on turning different preferences into a single ranking.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "game-theory",
+   "type": "uses",
+   "to": "games-basics",
+   "why": "Work on many agents with different goals starts from the basic game-theory setup.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "game-theory",
+   "type": "uses",
+   "to": "payoff-matrix",
+   "why": "Multi-agent work often writes interactions down as payoff tables.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "game-search",
+   "type": "uses",
+   "to": "zero-sum",
+   "why": "Minimax search for board games relies on one player's gain being the other's loss.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "chance-games",
+   "type": "uses",
+   "to": "risk-choice",
+   "why": "Games with dice or cards are played by weighing chances against prizes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mdp",
+   "type": "uses",
+   "to": "time-preference",
+   "why": "The discount factor in sequential decisions puts a weight on later rewards, as people do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "unit-economics",
+   "type": "uses",
+   "to": "costs-curves",
+   "why": "Cost per answer is a costs-and-revenue calculation for an AI service.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cost-sensitive",
+   "type": "uses",
+   "to": "cost-benefit",
+   "why": "Choosing a model by the cost of different mistakes follows the weigh-up of costs and benefits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "graph-data",
+   "type": "uses",
+   "to": "social-ties",
+   "why": "Social networks are a common example of data stored as people and links.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "governance",
+   "type": "uses",
+   "to": "regulation",
+   "why": "Rules for AI are a case of the wider ways governments regulate products and firms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ec-choice",
+   "type": "same-idea",
+   "to": "scarcity",
+   "why": "Both are about limited resources forcing choices.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ec-profit",
+   "type": "same-idea",
+   "to": "costs-curves",
+   "why": "Both cover revenue, costs and profit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ec-automation",
+   "type": "same-idea",
+   "to": "automation-jobs",
+   "why": "Both cover how machines change which jobs exist.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ec-games",
+   "type": "same-idea",
+   "to": "games-basics",
+   "why": "Both cover choices that depend on what others do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ec-banking",
+   "type": "same-idea",
+   "to": "banks-credit",
+   "why": "Both cover how banks take deposits and lend.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ec-interest",
+   "type": "same-idea",
+   "to": "interest-rates",
+   "why": "Both cover the price of borrowing and the reward for saving.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gg-development",
+   "type": "same-idea",
+   "to": "development-econ",
+   "why": "Both ask why some countries are richer than others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "es-sustainability",
+   "type": "works-like",
+   "to": "environmental-econ",
+   "why": "Both deal with keeping shared resources from being overused.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

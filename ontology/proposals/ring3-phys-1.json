@@ -1,0 +1,1678 @@
+{
+ "nodes": [
+  {
+   "id": "units-si",
+   "type": "idea",
+   "title": "Units and the SI system",
+   "aka": [
+    "SI units",
+    "metric system",
+    "base units"
+   ],
+   "kind": "idea",
+   "sentence": "Physics uses an agreed set of units, such as metres, kilograms and seconds, so that everyone's numbers can be compared.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do scientists everywhere agree to measure in the same units?",
+   "today": "Every lab, factory and satellite team works in SI units, and mixing units has caused real engineering mistakes.",
+   "ahead": "The official definitions of the base units keep being tied to constants of nature instead of physical objects."
+  },
+  {
+   "id": "scalars-vectors",
+   "type": "idea",
+   "title": "Scalars and vectors in physics",
+   "aka": [
+    "size and direction",
+    "scalar quantity",
+    "vector quantity"
+   ],
+   "kind": "idea",
+   "sentence": "Some quantities, like mass, have only a size, while others, like velocity, also have a direction.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does it matter which way something is pushed, as well as how hard?",
+   "today": "Forces, velocities and fields in physics, games and navigation are all handled as vectors.",
+   "ahead": "Physics keeps finding richer quantities than vectors, such as tensors, when one direction is not enough."
+  },
+  {
+   "id": "dimensional-analysis",
+   "type": "idea",
+   "title": "Dimensional analysis",
+   "aka": [
+    "unit checking",
+    "checking units",
+    "dimensions of a quantity"
+   ],
+   "kind": "idea",
+   "sentence": "Checking the units on both sides of an equation catches mistakes and can even hint at the form of a law.",
+   "turn": null,
+   "base": "phys",
+   "question": "Can you spot a wrong formula just by looking at its units?",
+   "today": "Engineers and students use unit checks to catch errors, and scale models of ships and planes rely on matching dimensionless numbers.",
+   "ahead": "It still guides guesses about new laws, though it cannot give pure numbers such as the constant in front of a formula."
+  },
+  {
+   "id": "orders-of-magnitude",
+   "type": "idea",
+   "title": "Orders of magnitude",
+   "aka": [
+    "powers of ten",
+    "rough estimates",
+    "Fermi estimates"
+   ],
+   "kind": "idea",
+   "sentence": "Estimating a quantity to the nearest power of ten is often enough to tell whether an answer is sensible.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a rough guess be more useful than a careful calculation?",
+   "today": "Scientists and engineers use quick estimates to check a result before trusting it, and the same habit helps in everyday sums.",
+   "ahead": "Estimating well still takes practice, and it is a skill that machines do not yet do reliably on open questions."
+  },
+  {
+   "id": "graphs-in-science",
+   "type": "idea",
+   "title": "Graphs and fitting in experiments",
+   "aka": [
+    "plotting data",
+    "line of best fit",
+    "curve fitting"
+   ],
+   "kind": "idea",
+   "sentence": "Plotting results and fitting a line or curve shows the pattern in measurements and how well a theory matches them.",
+   "turn": null,
+   "base": "phys",
+   "question": "What can a picture of your results tell you that a table cannot?",
+   "today": "Almost every experiment ends in a plot with a fitted line or curve, from school labs to particle detectors.",
+   "ahead": "Choosing the right shape of curve is still a judgement call, and automated tools now propose candidate laws from data."
+  },
+  {
+   "id": "models-in-physics",
+   "type": "idea",
+   "title": "Models and approximations",
+   "aka": [
+    "idealisation",
+    "simplified model",
+    "approximation in physics"
+   ],
+   "kind": "idea",
+   "sentence": "Physicists replace messy reality with simple models, and the skill is knowing when the simplification is good enough.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do physicists happily pretend a cow is a sphere?",
+   "today": "Weather forecasts, bridge designs and circuit diagrams all rest on models that ignore most of the real detail.",
+   "ahead": "Deciding how much detail a model needs is still a human skill, and tools that choose it automatically are an open research area."
+  },
+  {
+   "id": "speed-velocity",
+   "type": "idea",
+   "title": "Speed and velocity",
+   "aka": [
+    "speed versus velocity",
+    "rate of travel",
+    "average speed"
+   ],
+   "kind": "idea",
+   "sentence": "Speed says how fast something moves, and velocity adds the direction.",
+   "turn": null,
+   "base": "phys",
+   "question": "If you run once round a track and finish where you began, was your velocity zero?",
+   "today": "Speed limits, sports timing and satellite tracking all rest on measuring how position changes with time.",
+   "ahead": "Measuring velocity exactly gets harder at tiny scales, where position and motion cannot both be known sharply."
+  },
+  {
+   "id": "acceleration",
+   "type": "idea",
+   "title": "Acceleration and change of velocity",
+   "aka": [
+    "rate of change of velocity",
+    "speeding up and slowing down",
+    "g-force"
+   ],
+   "kind": "idea",
+   "sentence": "Acceleration is how quickly velocity changes, whether by speeding up, slowing down or turning.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do you feel pushed back in your seat when a car pulls away?",
+   "today": "Phone motion sensors, car airbags and rocket launches all measure or manage acceleration.",
+   "ahead": "Gravity and acceleration turn out to be deeply linked in relativity, and that link is still tested with ever finer instruments."
+  },
+  {
+   "id": "motion-graphs",
+   "type": "idea",
+   "title": "Motion graphs",
+   "aka": [
+    "distance-time graph",
+    "velocity-time graph",
+    "slope and area"
+   ],
+   "kind": "idea",
+   "sentence": "Distance-time and velocity-time graphs show a journey, with slope and area giving speed and distance.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a single line on a graph tell you the whole story of a journey?",
+   "today": "Sports analysts, traffic planners and anyone reading a car's trip log read motion from graphs.",
+   "ahead": "Tools now turn raw sensor tracks into such graphs automatically, but judging odd-looking ones still needs a person."
+  },
+  {
+   "id": "friction-drag",
+   "type": "idea",
+   "title": "Friction and drag",
+   "aka": [
+    "air resistance",
+    "sliding friction",
+    "resistive forces"
+   ],
+   "kind": "idea",
+   "sentence": "Friction and drag are forces that resist motion and turn movement into heat.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a ball always stop rolling in the end?",
+   "today": "Brakes, tyres, parachutes and streamlined cars are all designed around friction and drag.",
+   "ahead": "Friction between surfaces is still not fully explained from first principles, and reducing it saves a great deal of energy in machines."
+  },
+  {
+   "id": "gravity-weight",
+   "type": "idea",
+   "title": "Gravity and weight",
+   "aka": [
+    "gravitational force",
+    "mass versus weight",
+    "gravitational field strength"
+   ],
+   "kind": "idea",
+   "sentence": "Gravity pulls masses together, and weight is the pull of a planet on an object.",
+   "turn": null,
+   "base": "phys",
+   "question": "Would you weigh the same on the Moon, and would you still have the same mass?",
+   "today": "Scales, rockets and tide tables all depend on how gravity pulls on mass, and astronauts feel the difference between mass and weight.",
+   "ahead": "What gravity is at the smallest scales is still open, because it has not yet been joined with quantum physics."
+  },
+  {
+   "id": "projectiles",
+   "type": "idea",
+   "title": "Projectile motion",
+   "aka": [
+    "thrown objects",
+    "parabolic path",
+    "trajectory"
+   ],
+   "kind": "idea",
+   "sentence": "A thrown object moves steadily sideways while gravity pulls it down, tracing a curved path.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do a dropped ball and a ball fired sideways hit the ground together?",
+   "today": "Sports, fountains, artillery tables and video game physics all use the sideways-and-falling picture of a thrown object.",
+   "ahead": "Real flight adds spin and air drag, and predicting it exactly is still done with computer simulation rather than a tidy formula."
+  },
+  {
+   "id": "collisions",
+   "type": "idea",
+   "title": "Collisions",
+   "aka": [
+    "elastic and inelastic collisions",
+    "crash physics",
+    "bouncing"
+   ],
+   "kind": "idea",
+   "sentence": "In a collision momentum is always conserved, and kinetic energy is conserved only in perfectly bouncy ones.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where does the energy go when two cars crumple together?",
+   "today": "Crash test design, billiards, and the detectors that study particle smash-ups all use the same two conservation rules.",
+   "ahead": "Messy collisions, such as cracking or granular flow, are still hard to predict in detail."
+  },
+  {
+   "id": "work-energy",
+   "type": "idea",
+   "title": "Work and kinetic energy",
+   "aka": [
+    "work done by a force",
+    "energy of motion",
+    "work-energy theorem"
+   ],
+   "kind": "idea",
+   "sentence": "Doing work on an object by pushing it over a distance changes its energy of motion.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does pushing for longer make something go faster?",
+   "today": "Brake design, roller coasters and the energy rating of machines all rest on counting work done by forces.",
+   "ahead": "Counting work and energy in complex, changing systems such as turbulent flow is still done by simulation."
+  },
+  {
+   "id": "potential-energy",
+   "type": "idea",
+   "title": "Potential energy",
+   "aka": [
+    "gravitational potential energy",
+    "elastic energy",
+    "stored energy"
+   ],
+   "kind": "idea",
+   "sentence": "Energy can be stored by lifting something or stretching a spring, ready to turn back into motion.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where is the energy while a stretched catapult waits?",
+   "today": "Hydro dams, pumped storage, springs and batteries all keep energy in a stored form to release later.",
+   "ahead": "Large-scale storage that keeps energy cheaply for months is still an engineering challenge for power grids."
+  },
+  {
+   "id": "power-efficiency",
+   "type": "idea",
+   "title": "Power and efficiency",
+   "aka": [
+    "rate of energy use",
+    "useful energy output",
+    "energy efficiency"
+   ],
+   "kind": "idea",
+   "sentence": "Power is energy used per second, and efficiency tells you how much of it does the job you wanted.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is a lamp that gets hot a poor way to make light?",
+   "today": "Energy labels on appliances, electric car range and data centre running costs all come down to power and efficiency.",
+   "ahead": "Raising efficiency is a main route to cutting energy use, and some losses cannot be removed completely."
+  },
+  {
+   "id": "circular-motion",
+   "type": "idea",
+   "title": "Circular motion",
+   "aka": [
+    "centripetal force",
+    "going round a bend",
+    "uniform circular motion"
+   ],
+   "kind": "idea",
+   "sentence": "Moving in a circle needs a force pointing towards the centre, even at constant speed.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a car turning a corner make you slide towards the outside?",
+   "today": "Bends in roads, washing machine spin cycles and centrifuges in labs all depend on this inward force.",
+   "ahead": "Feeling a push outwards is really inertia, and explaining it cleanly is still a common stumbling block when teaching."
+  },
+  {
+   "id": "oscillations",
+   "type": "idea",
+   "title": "Springs, pendulums and oscillations",
+   "aka": [
+    "simple harmonic motion",
+    "pendulum",
+    "vibration"
+   ],
+   "kind": "idea",
+   "sentence": "Systems with a restoring force swing back and forth at a steady rhythm.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a pendulum keep swinging at the same rhythm as it slows down?",
+   "today": "Clocks, car suspension, guitar strings and the vibrating crystal in a watch all rely on steady swings.",
+   "ahead": "Real oscillators lose energy and can behave wildly when pushed hard, and controlling that is still an active topic."
+  },
+  {
+   "id": "resonance",
+   "type": "idea",
+   "title": "Resonance",
+   "aka": [
+    "natural frequency",
+    "driven oscillation",
+    "resonant frequency"
+   ],
+   "kind": "idea",
+   "sentence": "Pushing something in time with its natural rhythm makes the swings grow bigger and bigger.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a singer shatter a glass without touching it?",
+   "today": "Radio tuning, microwave ovens, MRI scanners and swings in a playground use resonance, and engineers design bridges to avoid it.",
+   "ahead": "Resonance is being used to build sensitive detectors, including those meant to spot tiny vibrations."
+  },
+  {
+   "id": "rotation-torque",
+   "type": "idea",
+   "title": "Torque and spinning",
+   "aka": [
+    "moment of inertia",
+    "turning force",
+    "angular acceleration"
+   ],
+   "kind": "idea",
+   "sentence": "A twisting force called torque changes how fast something rotates, and heavy parts far from the centre resist it more.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a figure skater spin faster when she pulls her arms in?",
+   "today": "Spanners, wheels, gears, turbines and the flywheels that store energy in some machines all depend on torque.",
+   "ahead": "Controlling the spin of spacecraft and tiny robots with great precision is still an active engineering field."
+  },
+  {
+   "id": "gravity-orbits",
+   "type": "idea",
+   "title": "Gravity and orbits",
+   "aka": [
+    "orbital motion",
+    "satellites",
+    "Kepler's laws"
+   ],
+   "kind": "idea",
+   "sentence": "A satellite or planet stays in orbit because it keeps falling around the thing it circles instead of into it.",
+   "turn": null,
+   "base": "phys",
+   "question": "If gravity pulls the Moon, why does it not crash into the Earth?",
+   "today": "Satellites for navigation, weather and communication, and the paths of space probes, all follow orbit physics.",
+   "ahead": "Crowded orbits and space debris are a growing concern, and plotting safe paths is an active task."
+  },
+  {
+   "id": "particle-model",
+   "type": "idea",
+   "title": "The particle model",
+   "aka": [
+    "states of matter",
+    "particles in solids liquids gases",
+    "kinetic model"
+   ],
+   "kind": "idea",
+   "sentence": "Solids, liquids and gases are explained by how closely and how freely their tiny particles move.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can you pour water but not a brick?",
+   "today": "Chemistry, cooking, weather and materials design all use the picture of matter as moving particles.",
+   "ahead": "Some matter, such as glass, gels and plasma, does not fit neatly into three states and is still being studied."
+  },
+  {
+   "id": "specific-heat",
+   "type": "idea",
+   "title": "Specific heat capacity",
+   "aka": [
+    "heat capacity",
+    "warming a material",
+    "thermal capacity"
+   ],
+   "kind": "idea",
+   "sentence": "Different materials need different amounts of energy to warm up by one degree.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does sand burn your feet at the beach while the sea stays cool?",
+   "today": "Cooling systems, storage heaters, cooking pans and climate itself, with oceans warming slowly, depend on how much heat a material holds.",
+   "ahead": "Finding materials that store lots of heat cheaply is an open task for energy storage and cooling."
+  },
+  {
+   "id": "state-changes",
+   "type": "idea",
+   "title": "Changes of state and latent heat",
+   "aka": [
+    "melting and boiling",
+    "latent heat",
+    "evaporation"
+   ],
+   "kind": "idea",
+   "sentence": "Melting and boiling take in energy without raising the temperature, because the energy goes into loosening the particles.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does the temperature of boiling water stop rising while the heat is still on?",
+   "today": "Steam power, refrigerators, air conditioning and sweating all work through latent heat.",
+   "ahead": "Phase-change materials that soak up heat as they melt are being tried to keep buildings and electronics cool."
+  },
+  {
+   "id": "gas-laws",
+   "type": "idea",
+   "title": "The gas laws",
+   "aka": [
+    "Boyle's law",
+    "pressure and volume of a gas",
+    "ideal gas law"
+   ],
+   "kind": "idea",
+   "sentence": "The pressure, volume and temperature of a gas are linked by simple rules that follow from particles bouncing off walls.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a sealed bag of crisps swell up on a mountain?",
+   "today": "Tyres, scuba tanks, weather balloons and engines use these rules every day.",
+   "ahead": "Real gases at high pressure or low temperature depart from the simple rules, and better equations for them are still refined."
+  },
+  {
+   "id": "kinetic-theory",
+   "type": "idea",
+   "title": "Kinetic theory of gases",
+   "aka": [
+    "molecular theory of gases",
+    "random molecular motion",
+    "pressure from collisions"
+   ],
+   "kind": "idea",
+   "sentence": "The behaviour of a gas can be worked out by averaging over the motions of enormous numbers of molecules.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can the random motion of countless molecules give such steady pressure and temperature?",
+   "today": "Kinetic theory explains pressure, temperature and how heat spreads, and it is the base for many simulations of gases.",
+   "ahead": "Extending the same approach to dense, fast or thin gases in space and engines is still ongoing."
+  },
+  {
+   "id": "first-law",
+   "type": "idea",
+   "title": "The first law of thermodynamics",
+   "aka": [
+    "energy balance of a system",
+    "heat and work",
+    "conservation of energy in heat"
+   ],
+   "kind": "idea",
+   "sentence": "The change in a system's energy equals the heat added to it plus the work done on it.",
+   "turn": null,
+   "base": "phys",
+   "question": "If energy cannot be created, where does the heat from rubbing your hands come from?",
+   "today": "Engine designers, refrigerator makers and power station engineers keep an energy account using this law.",
+   "ahead": "At very small scales the law is being rewritten for single molecules and quantum devices, where heat and work are hard to separate."
+  },
+  {
+   "id": "heat-engines",
+   "type": "idea",
+   "title": "Heat engines",
+   "aka": [
+    "Carnot engine",
+    "engine efficiency",
+    "turning heat into work"
+   ],
+   "kind": "idea",
+   "sentence": "An engine turns some heat into work, but it must always release the rest to something colder.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can no engine turn all its fuel's heat into motion?",
+   "today": "Car engines, power stations and jet engines are heat engines, and refrigerators and heat pumps run the same cycle backwards.",
+   "ahead": "Making engines nearer the best possible efficiency, and harvesting low-grade waste heat, are active engineering goals."
+  },
+  {
+   "id": "second-law",
+   "type": "idea",
+   "title": "The second law of thermodynamics",
+   "aka": [
+    "arrow of time",
+    "heat flows hot to cold",
+    "entropy never decreases"
+   ],
+   "kind": "idea",
+   "sentence": "Overall disorder never decreases, which is why heat flows from hot to cold and time seems to have a direction.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do broken eggs never put themselves back together?",
+   "today": "The law limits every engine and refrigerator, and it is the reason a hot drink always cools to the temperature of the room.",
+   "ahead": "Why the early universe began in such an orderly state, giving time its direction, remains a deep open question."
+  },
+  {
+   "id": "microstates",
+   "type": "idea",
+   "title": "Microstates and macrostates",
+   "aka": [
+    "counting arrangements",
+    "statistical mechanics basics",
+    "macroscopic state"
+   ],
+   "kind": "idea",
+   "sentence": "A macrostate is what you can measure, and a microstate is one exact arrangement of every particle that gives that measurement.",
+   "turn": null,
+   "base": "phys",
+   "question": "How many different ways can the same pressure and temperature be made?",
+   "today": "Statistical physics counts arrangements to explain why gases spread out, and the same counting idea appears in information theory.",
+   "ahead": "For systems that are far from settled, how to count and weigh arrangements is still being worked out."
+  },
+  {
+   "id": "equilibrium-thermal",
+   "type": "idea",
+   "title": "Thermal equilibrium",
+   "aka": [
+    "same temperature",
+    "zeroth law of thermodynamics",
+    "heat flow stops"
+   ],
+   "kind": "idea",
+   "sentence": "Things in contact for long enough reach the same temperature and stop exchanging net heat.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a hot cup of tea always end up the same temperature as the room?",
+   "today": "Thermometers work because they settle to the temperature of what they touch, and ovens and fridges aim to hold a steady state.",
+   "ahead": "Whether and how small quantum systems reach equilibrium at all is a lively research question."
+  },
+  {
+   "id": "partition-function",
+   "type": "idea",
+   "title": "The partition function",
+   "aka": [
+    "canonical ensemble",
+    "Boltzmann sum",
+    "statistical sum over states"
+   ],
+   "kind": "idea",
+   "sentence": "One sum over all states, weighted by the Boltzmann factor, holds nearly everything you want to know about a system.",
+   "turn": null,
+   "base": "phys",
+   "question": "Can a single number really hold the secrets of a whole system?",
+   "today": "It is used to predict the properties of gases, magnets and molecules, and the same sum appears in the energy-based models of machine learning.",
+   "ahead": "For large and interacting systems the sum is almost always too hard to compute exactly, so clever approximations remain an active field."
+  },
+  {
+   "id": "nonequilibrium",
+   "type": "idea",
+   "title": "Systems away from equilibrium",
+   "aka": [
+    "dissipative structures",
+    "open systems",
+    "far from equilibrium"
+   ],
+   "kind": "idea",
+   "sentence": "Most interesting things, from storms to living cells, keep going only because energy keeps flowing through them.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can a living thing keep its order when everything else seems to fall into disorder?",
+   "today": "Weather, ecosystems, cells and engines are driven systems, and they are central to studying life and climate.",
+   "ahead": "There is no complete theory for systems far from equilibrium, and finding general laws for them is a major open problem."
+  },
+  {
+   "id": "third-law",
+   "type": "idea",
+   "title": "Absolute zero and the third law",
+   "aka": [
+    "absolute zero",
+    "lowest temperature",
+    "Kelvin scale zero"
+   ],
+   "kind": "idea",
+   "sentence": "There is a lowest possible temperature, which can be approached but never reached.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can nothing ever be cooled all the way to absolute zero?",
+   "today": "Physicists chill atoms to a tiny fraction of a degree above zero to study quantum effects, and some sensors and computers work at very low temperatures.",
+   "ahead": "Getting colder keeps opening new physics, though each step closer takes more effort and cleverness."
+  },
+  {
+   "id": "wave-types",
+   "type": "idea",
+   "title": "Transverse and longitudinal waves",
+   "aka": [
+    "transverse waves",
+    "longitudinal waves",
+    "compression waves"
+   ],
+   "kind": "idea",
+   "sentence": "Waves can wiggle across their direction of travel, like light, or along it, like sound.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can light be polarised but sound cannot?",
+   "today": "Earthquakes send both kinds of wave through the Earth, and scientists use them to see inside it.",
+   "ahead": "Some materials, such as certain crystals and fluids, carry waves with mixed behaviour that is still being mapped."
+  },
+  {
+   "id": "wave-speed",
+   "type": "idea",
+   "title": "Wave speed, wavelength and frequency",
+   "aka": [
+    "wave equation v = f lambda",
+    "speed of a wave",
+    "frequency and speed"
+   ],
+   "kind": "idea",
+   "sentence": "The speed of a wave equals its frequency times its wavelength.",
+   "turn": null,
+   "base": "phys",
+   "question": "If you double a wave's frequency, what happens to its wavelength?",
+   "today": "Radio stations, mobile networks and musical instruments are set up using this one relationship.",
+   "ahead": "Speeds of waves in new materials, such as metamaterials, can be shaped in ways nature does not offer, and this is an active research area."
+  },
+  {
+   "id": "reflection-refraction",
+   "type": "idea",
+   "title": "Reflection and refraction",
+   "aka": [
+    "bending of light",
+    "law of reflection",
+    "Snell's law"
+   ],
+   "kind": "idea",
+   "sentence": "Waves bounce off surfaces and change direction when they pass into a different material.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a straw look bent in a glass of water?",
+   "today": "Mirrors, lenses, rainbows, fibre-optic cables and ultrasound scans all use bouncing and bending waves.",
+   "ahead": "Materials that bend waves in unusual ways, such as invisibility cloak prototypes, are still at the research stage."
+  },
+  {
+   "id": "sound",
+   "type": "idea",
+   "title": "Sound and hearing",
+   "aka": [
+    "pressure waves in air",
+    "pitch and loudness",
+    "how we hear"
+   ],
+   "kind": "idea",
+   "sentence": "Sound is a pressure wave through air or another material, and ears turn it into signals for the brain.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can you hear a friend through a wall but not in outer space?",
+   "today": "Speech, music, sonar, ultrasound scans and noise control all depend on sound, and voice assistants must decode it.",
+   "ahead": "How the brain turns vibrations into meaning is still not fully understood, and hearing aids are getting smarter."
+  },
+  {
+   "id": "doppler",
+   "type": "idea",
+   "title": "The Doppler effect",
+   "aka": [
+    "Doppler shift",
+    "siren pitch change",
+    "redshift from motion"
+   ],
+   "kind": "idea",
+   "sentence": "A moving source makes waves bunch up in front and stretch out behind, changing the pitch or colour.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does an ambulance siren drop in pitch as it passes you?",
+   "today": "Police speed guns, weather radar, medical blood-flow scans and the search for planets around other stars all use the shift.",
+   "ahead": "Measuring tiny shifts in light is how astronomers track how fast distant galaxies move, and the measurements keep getting sharper."
+  },
+  {
+   "id": "standing-waves",
+   "type": "idea",
+   "title": "Standing waves and harmonics",
+   "aka": [
+    "harmonics",
+    "overtones",
+    "resonant modes of a string"
+   ],
+   "kind": "idea",
+   "sentence": "Waves trapped between two ends build fixed patterns, which is how musical instruments choose their notes.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a guitar string make one note and a mix of higher notes at once?",
+   "today": "Every stringed and wind instrument works this way, as do microwave ovens and laser cavities.",
+   "ahead": "The same patterns appear for electrons in atoms and are used to design tiny structures that trap waves."
+  },
+  {
+   "id": "fourier-physics",
+   "type": "idea",
+   "title": "Waves as sums of simple waves",
+   "aka": [
+    "Fourier synthesis",
+    "harmonic analysis of sound",
+    "spectrum of a signal"
+   ],
+   "kind": "idea",
+   "sentence": "Any wave shape can be built by adding plain sine waves of different frequencies.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can the sound of a whole orchestra be written as a list of pure tones?",
+   "today": "Music software, audio compression, image formats, MRI and speech recognition all split signals into pure frequencies.",
+   "ahead": "Better ways to split changing signals, where pitch and timing both matter, are still being developed."
+  },
+  {
+   "id": "em-spectrum-bands",
+   "type": "idea",
+   "title": "Bands of the spectrum",
+   "aka": [
+    "radio waves to gamma rays",
+    "types of electromagnetic radiation",
+    "microwaves and X-rays"
+   ],
+   "kind": "idea",
+   "sentence": "Radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays differ only in wavelength and energy.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is one kind of ray safe for a phone and another needs a lead apron?",
+   "today": "Wi-fi, remote controls, medical imaging, sunscreen and telescopes each use a different band.",
+   "ahead": "Opening up the least-used bands, such as terahertz waves, is still a goal for imaging and wireless links."
+  },
+  {
+   "id": "colour-vision",
+   "type": "idea",
+   "title": "Colour and how we see it",
+   "aka": [
+    "trichromatic vision",
+    "cone cells",
+    "colour mixing"
+   ],
+   "kind": "idea",
+   "sentence": "Colour comes from the mix of wavelengths reaching the eye, and three kinds of cell in the retina turn it into signals.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can three colours on a screen make every other colour?",
+   "today": "Screens, printing, paint, cameras and colour-blindness tests all rest on how three kinds of cell sense colour.",
+   "ahead": "How the brain builds colour experience, and why people may see the same colour differently, is still debated."
+  },
+  {
+   "id": "polarisation",
+   "type": "idea",
+   "title": "Polarisation",
+   "aka": [
+    "polarised light",
+    "polarising filter",
+    "light wiggle direction"
+   ],
+   "kind": "idea",
+   "sentence": "Light waves can wiggle in one chosen direction, which sunglasses and screens use.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do polarised sunglasses cut the glare off water?",
+   "today": "Sunglasses, camera filters, LCD screens and 3D cinema glasses all use polarisation.",
+   "ahead": "Polarised light is being used to read tiny stresses in materials and to carry information in quantum communication."
+  },
+  {
+   "id": "diffraction-gratings",
+   "type": "idea",
+   "title": "Diffraction gratings and spectra",
+   "aka": [
+    "spectroscopy",
+    "spectral lines",
+    "emission spectrum"
+   ],
+   "kind": "idea",
+   "sentence": "A finely ruled surface splits light into colours, letting scientists read what a light source is made of.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can we know what a star is made of without going there?",
+   "today": "Astronomers, chemists and forensic labs read spectral lines to identify elements, and the same idea is behind a rainbow on a CD.",
+   "ahead": "Smaller and cheaper spectrometers are bringing this kind of analysis into phones and handheld devices."
+  },
+  {
+   "id": "photoelectric",
+   "type": "idea",
+   "title": "The photoelectric effect",
+   "aka": [
+    "light quanta",
+    "photons knocking out electrons",
+    "Einstein 1905 light packets"
+   ],
+   "kind": "idea",
+   "sentence": "Light knocks electrons out of metal only if each packet of light has enough energy, which showed that light comes in particles.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does very bright red light fail to do what faint blue light can?",
+   "today": "Solar panels, camera sensors and light detectors all turn light into electric signals in related ways.",
+   "ahead": "Light acting as both wave and particle remains strange, and it still drives new ideas in quantum technology."
+  },
+  {
+   "id": "blackbody",
+   "type": "idea",
+   "title": "Black-body radiation",
+   "aka": [
+    "thermal glow",
+    "colour of hot objects",
+    "Planck radiation law"
+   ],
+   "kind": "idea",
+   "sentence": "Every hot object glows with a colour set by its temperature, from red embers to blue-white stars.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a heated poker glow red and then white?",
+   "today": "Infrared cameras, thermometers that read temperature from a distance and the study of star temperatures use it.",
+   "ahead": "Measuring the faint glow left over from the early universe is a continuing way to test cosmology."
+  },
+  {
+   "id": "static-charge",
+   "type": "idea",
+   "title": "Static electricity",
+   "aka": [
+    "electric charge",
+    "rubbing balloons",
+    "like and unlike charges"
+   ],
+   "kind": "idea",
+   "sentence": "Rubbing can move electrons between objects, leaving opposite charges that attract and like charges that repel.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a balloon stick to the wall after you rub it on your hair?",
+   "today": "Lightning, photocopiers, dust filters and the sparks that can harm electronics all come from static charge.",
+   "ahead": "Exactly how charge moves between touching materials is still not fully settled."
+  }
+ ],
+ "edges": [
+  {
+   "from": "scalars-vectors",
+   "type": "needs",
+   "to": "vector",
+   "why": "A physical vector is the maths idea of an arrow with length and direction, applied to forces and motion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dimensional-analysis",
+   "type": "needs",
+   "to": "units-si",
+   "why": "You can only compare the dimensions of two sides of an equation once the units are agreed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "orders-of-magnitude",
+   "type": "needs",
+   "to": "units-si",
+   "why": "A power-of-ten estimate needs quantities written in a clear, agreed unit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "orders-of-magnitude",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "Powers of ten are the idea of logarithms in everyday form.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "graphs-in-science",
+   "type": "needs",
+   "to": "line",
+   "why": "The simplest fit is a straight line, so slope and intercept come first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "graphs-in-science",
+   "type": "needs",
+   "to": "measurement-error",
+   "why": "A fit is only believable when each point comes with an honest error bar.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "models-in-physics",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Models are the testable guesses that the scientific method sets against measurements.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speed-velocity",
+   "type": "needs",
+   "to": "scalars-vectors",
+   "why": "Velocity is the vector version of speed, so the idea of direction comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speed-velocity",
+   "type": "needs",
+   "to": "units-si",
+   "why": "Speed is a distance divided by a time, so it needs agreed units of both.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "acceleration",
+   "type": "needs",
+   "to": "speed-velocity",
+   "why": "Acceleration is the rate at which velocity changes, so velocity has to be clear first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "motion-graphs",
+   "type": "needs",
+   "to": "acceleration",
+   "why": "The slope of a velocity-time graph is acceleration, so that idea is needed first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "motion-graphs",
+   "type": "needs",
+   "to": "graphs-in-science",
+   "why": "Reading a motion graph is a case of reading any experimental graph.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "motion-graphs",
+   "type": "needs",
+   "to": "line",
+   "why": "Slope and straight sections are the language of motion graphs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "friction-drag",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "Friction and drag are forces, so they are described with Newton's laws.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gravity-weight",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "Weight is a force, and gravity is the force that Newton's laws were first used to describe.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "projectiles",
+   "type": "needs",
+   "to": "acceleration",
+   "why": "The downward part of the path is steady acceleration from gravity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "projectiles",
+   "type": "needs",
+   "to": "gravity-weight",
+   "why": "Gravity is the only force in the ideal version of the problem.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "projectiles",
+   "type": "needs",
+   "to": "scalars-vectors",
+   "why": "The motion is split into a sideways part and a downward part, which is vector thinking.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "collisions",
+   "type": "needs",
+   "to": "momentum",
+   "why": "The first rule of any collision is that total momentum stays the same.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "collisions",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "Energy is still conserved overall, even when it changes into heat and sound.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "work-energy",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "Work is the way energy is moved into or out of an object.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "work-energy",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "The link between force, distance and speed change comes straight from Newton's second law.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "potential-energy",
+   "type": "needs",
+   "to": "work-energy",
+   "why": "Stored energy is the work done to lift or stretch something, so work comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "potential-energy",
+   "type": "needs",
+   "to": "gravity-weight",
+   "why": "Lifting energy depends on the pull of gravity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "power-efficiency",
+   "type": "needs",
+   "to": "work-energy",
+   "why": "Power is work or energy divided by time, so work comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circular-motion",
+   "type": "needs",
+   "to": "acceleration",
+   "why": "Turning counts as accelerating even at constant speed, because direction changes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circular-motion",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "An inward force is needed to bend the path, which is Newton's first and second laws at work.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "circular-motion",
+   "type": "needs",
+   "to": "scalars-vectors",
+   "why": "The inward direction changes all the time, so vector thinking is needed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oscillations",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "A restoring force gives the acceleration that makes the swing, which is Newton's second law.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oscillations",
+   "type": "needs",
+   "to": "potential-energy",
+   "why": "Energy trades between stored form and motion on every swing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "resonance",
+   "type": "needs",
+   "to": "oscillations",
+   "why": "Resonance is what happens when a driving push matches an oscillator's own rhythm.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rotation-torque",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "Torque is the turning version of force, and the spinning version of the second law follows the same pattern.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rotation-torque",
+   "type": "needs",
+   "to": "circular-motion",
+   "why": "Rotation builds on how every part of a spinning object goes round a circle.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gravity-orbits",
+   "type": "needs",
+   "to": "circular-motion",
+   "why": "An orbit is a circular or oval path held in by an inward force.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gravity-orbits",
+   "type": "needs",
+   "to": "gravity-weight",
+   "why": "Gravity supplies that inward force.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gravity-orbits",
+   "type": "needs",
+   "to": "projectiles",
+   "why": "An orbit is a projectile that is thrown so fast the ground curves away beneath it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "particle-model",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "The particles are atoms and molecules, so their make-up comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "particle-model",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "How hot something is shows how fast its particles move.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "specific-heat",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "The idea measures how much energy changes a temperature, so heat and temperature come first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "specific-heat",
+   "type": "needs",
+   "to": "particle-model",
+   "why": "Capacity depends on how many ways the particles can store energy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "state-changes",
+   "type": "needs",
+   "to": "particle-model",
+   "why": "The energy goes into freeing particles from each other, so the particle picture is needed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "state-changes",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "The odd part is that heat is added while temperature stays put.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gas-laws",
+   "type": "needs",
+   "to": "particle-model",
+   "why": "Pressure comes from particles hitting walls, so the particle picture is needed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gas-laws",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "Temperature is one of the three linked quantities.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kinetic-theory",
+   "type": "needs",
+   "to": "gas-laws",
+   "why": "The theory explains why the gas laws hold.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kinetic-theory",
+   "type": "needs",
+   "to": "momentum",
+   "why": "Pressure comes from the momentum the molecules hand to a wall.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kinetic-theory",
+   "type": "needs",
+   "to": "average",
+   "why": "The tidy gas laws come from averaging over huge numbers of molecules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "first-law",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "This law is the conservation of energy written for heat as well as work.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "first-law",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "Heat is one of the two ways energy enters the account.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "first-law",
+   "type": "needs",
+   "to": "work-energy",
+   "why": "Work is the other way energy enters the account.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "heat-engines",
+   "type": "needs",
+   "to": "first-law",
+   "why": "An engine is an energy account where heat in equals work out plus heat rejected.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "heat-engines",
+   "type": "needs",
+   "to": "power-efficiency",
+   "why": "The question of how much of the input becomes useful work is efficiency.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "second-law",
+   "type": "needs",
+   "to": "entropy-physics",
+   "why": "The law is the statement that entropy does not decrease overall.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "second-law",
+   "type": "needs",
+   "to": "first-law",
+   "why": "The second law adds a one-way rule to the energy account of the first law.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "microstates",
+   "type": "needs",
+   "to": "probability",
+   "why": "Counting arrangements and comparing their chances is probability.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "microstates",
+   "type": "needs",
+   "to": "particle-model",
+   "why": "Each microstate is a specific arrangement of the particles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "equilibrium-thermal",
+   "type": "needs",
+   "to": "heat-and-temperature",
+   "why": "The idea is about how temperatures even out, so heat and temperature come first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "equilibrium-thermal",
+   "type": "needs",
+   "to": "heat-transfer",
+   "why": "Reaching equilibrium happens through conduction, convection and radiation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "partition-function",
+   "type": "needs",
+   "to": "boltzmann-distribution",
+   "why": "Each term in the sum is the Boltzmann weight of one state.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "partition-function",
+   "type": "needs",
+   "to": "microstates",
+   "why": "The sum runs over all the possible arrangements of the system.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nonequilibrium",
+   "type": "needs",
+   "to": "second-law",
+   "why": "These systems only appear to beat the second law because they export disorder into their surroundings.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nonequilibrium",
+   "type": "needs",
+   "to": "equilibrium-thermal",
+   "why": "They are best understood against the quiet state of equilibrium that they never reach.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "third-law",
+   "type": "needs",
+   "to": "second-law",
+   "why": "Each step of cooling needs a colder place to dump heat, which is the second law at work.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "third-law",
+   "type": "needs",
+   "to": "microstates",
+   "why": "At absolute zero a system has very few arrangements, which is how entropy is understood there.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "wave-types",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "Both kinds of wave share the basic ideas of frequency and wavelength.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "wave-speed",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "The rule links the wave basics of frequency and wavelength.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "wave-speed",
+   "type": "needs",
+   "to": "speed-velocity",
+   "why": "Wave speed is a speed like any other, distance over time.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reflection-refraction",
+   "type": "needs",
+   "to": "wave-speed",
+   "why": "Refraction happens because a wave changes speed when it enters a new material.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sound",
+   "type": "needs",
+   "to": "wave-types",
+   "why": "Sound is the main everyday example of a longitudinal wave.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sound",
+   "type": "needs",
+   "to": "wave-speed",
+   "why": "Pitch and loudness link to the frequency and strength of the wave.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "doppler",
+   "type": "needs",
+   "to": "wave-speed",
+   "why": "The shift comes from how wavelength and frequency change when the source moves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "doppler",
+   "type": "needs",
+   "to": "speed-velocity",
+   "why": "The size of the shift depends on how fast the source moves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "standing-waves",
+   "type": "needs",
+   "to": "wave-interference",
+   "why": "A standing wave is made when waves going each way add together.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "standing-waves",
+   "type": "needs",
+   "to": "wave-speed",
+   "why": "The notes allowed depend on wave speed and the length of the space.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fourier-physics",
+   "type": "needs",
+   "to": "fourier",
+   "why": "This is the Fourier idea from maths, applied to real waves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fourier-physics",
+   "type": "needs",
+   "to": "standing-waves",
+   "why": "Harmonics on a string are the plainest example of a wave built from sine waves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "em-spectrum-bands",
+   "type": "needs",
+   "to": "em-light",
+   "why": "All the bands are the same kind of wave as light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "em-spectrum-bands",
+   "type": "needs",
+   "to": "wave-speed",
+   "why": "They all travel at the same speed in empty space, so wavelength and frequency set them apart.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "colour-vision",
+   "type": "needs",
+   "to": "em-spectrum-bands",
+   "why": "Visible colour is one band of the spectrum, with each colour a range of wavelengths.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "colour-vision",
+   "type": "needs",
+   "to": "optics-lenses",
+   "why": "The eye focuses light onto the retina before the cells sense it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polarisation",
+   "type": "needs",
+   "to": "wave-types",
+   "why": "Polarisation only makes sense for waves that wiggle across their travel, like light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "polarisation",
+   "type": "needs",
+   "to": "em-light",
+   "why": "It describes the direction in which the electric field of light wiggles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "diffraction-gratings",
+   "type": "needs",
+   "to": "wave-interference",
+   "why": "A grating works by waves from many slits interfering.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "diffraction-gratings",
+   "type": "needs",
+   "to": "em-spectrum-bands",
+   "why": "The pattern spreads the bands of light into a spectrum.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "photoelectric",
+   "type": "needs",
+   "to": "em-spectrum-bands",
+   "why": "The effect depends on the colour of the light, which is its frequency.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "photoelectric",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "Each light packet gives up its energy to one electron, which must cover what it takes to escape.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "photoelectric",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "The electrons come from atoms in the metal.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "blackbody",
+   "type": "needs",
+   "to": "heat-transfer",
+   "why": "Glowing is radiation, one of the three ways heat moves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "blackbody",
+   "type": "needs",
+   "to": "em-spectrum-bands",
+   "why": "The glow spreads across the bands of the spectrum, peaking at a colour set by temperature.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "static-charge",
+   "type": "needs",
+   "to": "atoms-structure",
+   "why": "The charge comes from electrons that can be moved off atoms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cooling",
+   "type": "uses",
+   "to": "specific-heat",
+   "why": "Cooling a chip or a data hall depends on how much heat the coolant can carry per degree.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "energy",
+   "type": "uses",
+   "to": "power-efficiency",
+   "why": "Counting the energy cost of AI means measuring power drawn and how efficiently it is used.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "datacentres",
+   "type": "uses",
+   "to": "power-efficiency",
+   "why": "A data centre is judged by how much of its power reaches the computers instead of being wasted.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "energy-models",
+   "type": "uses",
+   "to": "partition-function",
+   "why": "Boltzmann machines define probabilities with the same energy-weighted sum.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "diffusion",
+   "type": "uses",
+   "to": "nonequilibrium",
+   "why": "Diffusion models took their idea of gradual noising and reversing from non-equilibrium physics.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "speech",
+   "type": "uses",
+   "to": "sound",
+   "why": "Speech systems work on sound waves turned into frequency patterns.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-speed",
+   "type": "same-idea",
+   "to": "speed-velocity",
+   "why": "Both are about how fast something moves, and school speed leads straight into velocity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-displacement",
+   "type": "same-idea",
+   "to": "speed-velocity",
+   "why": "Displacement over time gives velocity, the direction-aware version of speed.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-acceleration",
+   "type": "same-idea",
+   "to": "acceleration",
+   "why": "The school topic and this idea are both about how velocity changes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-spectrum",
+   "type": "same-idea",
+   "to": "em-spectrum-bands",
+   "why": "Both cover the bands from radio waves to gamma rays and how they differ.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-particles",
+   "type": "same-idea",
+   "to": "particle-model",
+   "why": "The school topic teaches solids, liquids and gases as moving particles.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-entropy",
+   "type": "same-idea",
+   "to": "second-law",
+   "why": "School entropy and thermodynamics build to the rule that disorder overall does not fall.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-waves",
+   "type": "works-like",
+   "to": "wave-speed",
+   "why": "School waves teach the link between speed, frequency and wavelength.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ma-estimation",
+   "type": "works-like",
+   "to": "orders-of-magnitude",
+   "why": "Rounding and estimating is the same habit as checking an answer to the nearest power of ten.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mu-pitch",
+   "type": "same-idea",
+   "to": "sound",
+   "why": "Pitch and loudness are properties of the sound wave.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ar-colour",
+   "type": "works-like",
+   "to": "colour-vision",
+   "why": "Mixing colours in art matches how three kinds of cell in the eye sense colour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-uncertainty",
+   "type": "works-like",
+   "to": "graphs-in-science",
+   "why": "Plotting measurements with error bars is the school way to show how well results fit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

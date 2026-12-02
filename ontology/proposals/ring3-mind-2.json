@@ -1,0 +1,1594 @@
+{
+ "nodes": [
+  {
+   "id": "shaping-chaining",
+   "type": "idea",
+   "title": "Shaping and chaining",
+   "aka": [
+    "successive approximation",
+    "behaviour shaping",
+    "training by small steps"
+   ],
+   "kind": "idea",
+   "sentence": "Complex behaviour can be built step by step by rewarding small moves towards the goal, then linking the steps into a chain.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you teach an animal a trick it would never do by itself?",
+   "today": "Animal trainers, speech therapists and games that teach players through small rewarded steps all use shaping, and so does reward shaping when training AI agents.",
+   "ahead": "Researchers still ask how far shaping explains human skill and how best to fade rewards once a behaviour has been built."
+  },
+  {
+   "id": "cognitive-maps",
+   "type": "idea",
+   "title": "Cognitive maps and insight",
+   "aka": [
+    "latent learning",
+    "Tolman's rats",
+    "sudden insight in animals"
+   ],
+   "kind": "idea",
+   "sentence": "Animals seem to build inner maps of their surroundings and sometimes solve problems suddenly, which simple chains of rewards struggle to explain.",
+   "turn": null,
+   "base": "mind",
+   "question": "How did a rat that had never been rewarded still learn the layout of a maze?",
+   "today": "Brain recordings found cells that fire at particular places, and maps and navigation are now studied in people, animals and robots.",
+   "ahead": "It is still debated how the brain turns places into more general mental maps, and whether abstract ideas are stored in a map-like way."
+  },
+  {
+   "id": "learned-helplessness",
+   "type": "idea",
+   "title": "Learned helplessness",
+   "aka": [
+    "giving up after uncontrollable events",
+    "Seligman's dogs",
+    "learned passivity"
+   ],
+   "kind": "idea",
+   "sentence": "Animals and people who learn that nothing they do matters may stop trying, though later work suggests passivity is the default and learning that you do have control is the active part.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why would someone stop trying even when a way out has appeared?",
+   "today": "The idea shaped therapies for low mood and talk about school and work, though human results are mixed and it is not the whole story of depression.",
+   "ahead": "Researchers are still working out which brain circuits detect control, and how far the animal findings carry over to people."
+  },
+  {
+   "id": "skill-acquisition",
+   "type": "idea",
+   "title": "Skill acquisition and practice",
+   "aka": [
+    "power law of practice",
+    "learning curve in people",
+    "deliberate practice"
+   ],
+   "kind": "idea",
+   "sentence": "Skill grows with practice, quickly at first and then more slowly, and good feedback shapes how well it grows.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does improvement slow down the better you get?",
+   "today": "Sports coaching, music teaching and flight training all rest on this pattern, and practice schedules are designed with it in mind.",
+   "ahead": "The popular rule of ten thousand hours is contested: studies find that practice matters a lot but explains only part of the differences between people."
+  },
+  {
+   "id": "transfer-of-learning",
+   "type": "idea",
+   "title": "Transfer of learning",
+   "aka": [
+    "learning transfer",
+    "far and near transfer",
+    "using skills in new settings"
+   ],
+   "kind": "idea",
+   "sentence": "What is learned in one setting helps in another only when the settings share enough, which is often less than hoped.",
+   "turn": null,
+   "base": "mind",
+   "question": "If you learn chess, do you become better at thinking in general?",
+   "today": "Schools and employers ask whether training in one thing helps with another, and brain-training games have mostly shown gains only on tasks close to the training.",
+   "ahead": "Researchers still look for teaching methods that make transfer to new problems more likely, such as varied examples and explicit comparison."
+  },
+  {
+   "id": "behaviour-change",
+   "type": "idea",
+   "title": "Habits and behaviour change",
+   "aka": [
+    "building a habit",
+    "habit formation",
+    "changing behaviour"
+   ],
+   "kind": "idea",
+   "sentence": "A new habit sticks best with a clear cue, an easy action and a reward, and the time it takes varies a lot between people and tasks.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why is it so hard to keep a good resolution?",
+   "today": "Health campaigns, fitness apps and workplace schemes use cues, small steps and nudges, with mixed evidence on how long the effects last.",
+   "ahead": "Researchers are still testing which nudges last and which fade, and the often quoted figure of a few weeks to form a habit is not a rule."
+  },
+  {
+   "id": "problem-solving",
+   "type": "idea",
+   "title": "Problem solving",
+   "aka": [
+    "means-ends analysis",
+    "insight problems",
+    "how people solve problems"
+   ],
+   "kind": "idea",
+   "sentence": "People solve problems by breaking them into smaller steps, using rules of thumb, and sometimes by suddenly seeing the problem in a new way.",
+   "turn": null,
+   "base": "mind",
+   "question": "What happens in your head when you suddenly see how to solve a puzzle?",
+   "today": "Puzzle design, engineering practice and teaching in maths all draw on studies of how people search for solutions and get stuck.",
+   "ahead": "Researchers still debate whether sudden insight is a special process or ordinary step-by-step thinking that feels sudden."
+  },
+  {
+   "id": "analogy",
+   "type": "idea",
+   "title": "Reasoning by analogy",
+   "aka": [
+    "analogical reasoning",
+    "structure mapping",
+    "learning by comparison"
+   ],
+   "kind": "idea",
+   "sentence": "We solve new problems by noticing that they share a structure with something we already understand, even when the surface details look different.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can a story about a castle help you solve a medical puzzle?",
+   "today": "Teachers use worked examples and comparisons, scientists borrow models from other fields, and lawyers argue from earlier cases.",
+   "ahead": "Experts still disagree about how the mind finds a useful analogy among everything it knows, since people often fail to notice them unprompted."
+  },
+  {
+   "id": "deductive-reasoning",
+   "type": "idea",
+   "title": "Deductive reasoning",
+   "aka": [
+    "logical reasoning in people",
+    "syllogisms",
+    "Wason selection task"
+   ],
+   "kind": "idea",
+   "sentence": "People follow logic well in familiar settings and badly in abstract ones, which tells us how reasoning actually works.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can people spot a cheat easily but fail an abstract logic puzzle with the same shape?",
+   "today": "Psychologists use logic puzzles to study thinking, and the findings feed into how reasoning is taught and how arguments are tested.",
+   "ahead": "Researchers still debate whether people reason with rules of logic, with mental pictures of cases, or with something closer to probability."
+  },
+  {
+   "id": "inductive-causal-reasoning",
+   "type": "idea",
+   "title": "Causal and inductive reasoning",
+   "aka": [
+    "causal judgement",
+    "generalising from cases",
+    "how we judge what caused what"
+   ],
+   "kind": "idea",
+   "sentence": "We draw general conclusions from cases and judge what caused what, often relying on timing, mechanism and what we would expect to happen otherwise.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do we decide that one thing made another happen?",
+   "today": "Medical advice, courtroom decisions and everyday blame all depend on causal judgements, and AI work on cause and effect borrows from this research.",
+   "ahead": "Researchers still ask whether people reason about cause like a statistician or by picturing mechanisms, and how they go wrong when correlation is tempting."
+  },
+  {
+   "id": "anchoring-framing",
+   "type": "idea",
+   "title": "Anchoring and framing",
+   "aka": [
+    "anchoring effect",
+    "framing effect",
+    "how wording changes choices"
+   ],
+   "kind": "idea",
+   "sentence": "A starting number or the way a choice is worded can shift judgements, though the strength of such effects varies between studies.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can a random number you just saw change what you think something is worth?",
+   "today": "Shops, negotiators and health messages use starting prices and wording, and some anchoring results have held up better than others in large replication projects.",
+   "ahead": "Researchers are still working out which framing effects are large and which are small or fragile, and when experts are as affected as novices."
+  },
+  {
+   "id": "overconfidence-hindsight",
+   "type": "idea",
+   "title": "Overconfidence and hindsight",
+   "aka": [
+    "hindsight bias",
+    "knew it all along",
+    "calibration in people"
+   ],
+   "kind": "idea",
+   "sentence": "People tend to be surer than their accuracy warrants and to feel after the fact that they knew it all along.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does the past always seem more predictable than it was?",
+   "today": "Forecasters, doctors and investors are trained to record their predictions in advance, partly to defeat hindsight and partly to measure overconfidence.",
+   "ahead": "Researchers debate how much overconfidence is a general trait and how much depends on how questions are asked and how people are scored."
+  },
+  {
+   "id": "risk-time-choice",
+   "type": "idea",
+   "title": "Risk and time in choice",
+   "aka": [
+    "temporal discounting",
+    "delay discounting",
+    "choosing between now and later"
+   ],
+   "kind": "idea",
+   "sentence": "People weigh chances and delays unevenly, often preferring a smaller reward now to a larger one later.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why is a sure small prize so tempting compared with a bigger one next month?",
+   "today": "Savings plans, loan pricing and health behaviour such as smoking all trade on how people weigh now against later and sure against uncertain.",
+   "ahead": "The classic claim that people discount the future in a special curved way is debated, and new work asks how much of it is about uncertainty and context."
+  },
+  {
+   "id": "expertise",
+   "type": "idea",
+   "title": "Expertise",
+   "aka": [
+    "expert performance",
+    "chess masters",
+    "novice versus expert"
+   ],
+   "kind": "idea",
+   "sentence": "Experts see patterns in their field that novices do not, built up from many hours of practice and stored as large familiar chunks.",
+   "turn": null,
+   "base": "mind",
+   "question": "What does a chess master see on the board that you do not?",
+   "today": "Hospitals, airlines and sports clubs study experts to train beginners, and some systems learn from expert decisions.",
+   "ahead": "Researchers still argue about how much practice, talent and starting age each explain, and how experts decide what to ignore."
+  },
+  {
+   "id": "creativity",
+   "type": "idea",
+   "title": "Creativity",
+   "aka": [
+    "creative thinking",
+    "divergent thinking",
+    "incubation and insight"
+   ],
+   "kind": "idea",
+   "sentence": "Creative thinking combines ideas in new and useful ways and draws on both knowledge and flexible search.",
+   "turn": null,
+   "base": "mind",
+   "question": "Where do new ideas come from?",
+   "today": "Companies run brainstorming and design sessions, and AI image and text tools now produce work that people judge to be creative.",
+   "ahead": "Researchers still debate whether tests of divergent thinking capture real creativity and whether stepping away from a problem helps, since results are mixed."
+  },
+  {
+   "id": "judgement-forecasting",
+   "type": "idea",
+   "title": "Judgement and forecasting",
+   "aka": [
+    "superforecasting",
+    "expert political judgement",
+    "forecasting tournaments"
+   ],
+   "kind": "idea",
+   "sentence": "Some people predict events better than others, and training, tracking and averaging many forecasts can improve results.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can ordinary people learn to predict the future better than experts?",
+   "today": "Governments and firms run forecasting tournaments and ask for numeric probabilities, then score them after the event.",
+   "ahead": "Researchers are still testing how well skill carries over between topics and how far results on short questions apply to long-range ones."
+  },
+  {
+   "id": "intuition-expert",
+   "type": "idea",
+   "title": "When to trust intuition",
+   "aka": [
+    "expert intuition",
+    "gut feeling",
+    "skilled intuition"
+   ],
+   "kind": "idea",
+   "sentence": "Gut feeling can be reliable where feedback is quick and the world is regular, and unreliable where it is not.",
+   "turn": null,
+   "base": "mind",
+   "question": "When is it fine to go with your gut, and when is it a trap?",
+   "today": "Firefighters and nurses rely on trained hunches, while investors and interviewers often feel sure without the feedback to deserve it.",
+   "ahead": "Researchers continue to map which fields give the quick, clear feedback that lets real intuition form."
+  },
+  {
+   "id": "language-structure",
+   "type": "idea",
+   "title": "Sounds, words and sentences",
+   "aka": [
+    "layers of language",
+    "levels of language",
+    "language as a system"
+   ],
+   "kind": "idea",
+   "sentence": "Language works in layers, from sounds to meaningful words to sentences with grammar, and each layer is built from the one below.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does a small set of sounds turn into endless sentences?",
+   "today": "Speech tools, spelling and grammar teaching, and language models all have to deal with these layers in some way.",
+   "ahead": "Linguists still disagree about how separate the layers really are and how much of grammar is built in rather than learned."
+  },
+  {
+   "id": "critical-period-language",
+   "type": "idea",
+   "title": "Sensitive periods for language",
+   "aka": [
+    "critical period hypothesis",
+    "age and language learning",
+    "learning languages young"
+   ],
+   "kind": "idea",
+   "sentence": "Children seem to learn languages more easily than adults, though how sharply this depends on age is debated.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is there a time window after which a language is harder to learn?",
+   "today": "Schools decide when to start foreign languages, and support for deaf children turns on early access to a language.",
+   "ahead": "Researchers argue over whether there is a hard cut-off or a slow decline, and how much is due to the brain rather than to time and practice."
+  },
+  {
+   "id": "bilingualism",
+   "type": "idea",
+   "title": "Bilingualism",
+   "aka": [
+    "knowing two languages",
+    "multilingual minds",
+    "second language in the brain"
+   ],
+   "kind": "idea",
+   "sentence": "Knowing two languages is common worldwide, and bilinguals manage the two in the same mind, with both active at once.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does a bilingual brain keep two languages apart?",
+   "today": "Many families, schools and cities run on more than one language, and translation and learning tools are designed for them.",
+   "ahead": "A claimed bilingual boost to general attention skills has not held up well in large studies, so the evidence is contested."
+  },
+  {
+   "id": "word-recognition",
+   "type": "idea",
+   "title": "Reading and word recognition",
+   "aka": [
+    "how we read",
+    "visual word recognition",
+    "dual route reading"
+   ],
+   "kind": "idea",
+   "sentence": "Skilled readers recognise words almost at once, using sound, spelling and meaning together.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can you read a word faster than you could sound it out?",
+   "today": "Phonics teaching, tests for dyslexia and reading apps all build on studies of how readers link print to sound and meaning.",
+   "ahead": "Researchers still debate how best to model reading and which teaching mix suits each child."
+  },
+  {
+   "id": "language-comprehension",
+   "type": "idea",
+   "title": "Understanding sentences",
+   "aka": [
+    "sentence processing",
+    "parsing",
+    "garden path sentences"
+   ],
+   "kind": "idea",
+   "sentence": "Listeners build meaning as words arrive, guessing ahead and revising when they are wrong.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you understand a sentence before it has ended?",
+   "today": "Speech assistants, captions and reading tools all have to cope with word-by-word understanding, and language models also predict upcoming words.",
+   "ahead": "Researchers still ask whether people build one best reading at a time or keep several open, and how much grammar matters compared with meaning."
+  },
+  {
+   "id": "language-thought",
+   "type": "idea",
+   "title": "Does language shape thought",
+   "aka": [
+    "linguistic relativity",
+    "Sapir-Whorf hypothesis",
+    "does language change how we think"
+   ],
+   "kind": "idea",
+   "sentence": "Whether the language we speak shapes how we think is debated, with modest effects found in some areas such as colour and direction.",
+   "turn": null,
+   "base": "mind",
+   "question": "Would you think differently if you spoke another language?",
+   "today": "Translators, advertisers and researchers of cultures take an interest, and studies compare speakers of languages that divide colour or space differently.",
+   "ahead": "Strong claims that language fixes thought are widely rejected, and researchers are still sorting out how large the small effects are."
+  },
+  {
+   "id": "language-brain",
+   "type": "idea",
+   "title": "Language in the brain",
+   "aka": [
+    "Broca and Wernicke",
+    "aphasia",
+    "brain areas for language"
+   ],
+   "kind": "idea",
+   "sentence": "Damage to certain left-hemisphere regions disrupts speaking or understanding in different ways, though language uses a wider network than the old two-area picture.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can a stroke take away someone's speech but leave their thinking?",
+   "today": "Doctors use language tests before brain surgery and in stroke recovery, and brain scans of language guide therapy.",
+   "ahead": "Researchers are still mapping how the network divides the work and how the brain reorganises after injury."
+  },
+  {
+   "id": "conversation",
+   "type": "idea",
+   "title": "Conversation and turn-taking",
+   "aka": [
+    "turn-taking",
+    "how conversations work",
+    "talking in turns"
+   ],
+   "kind": "idea",
+   "sentence": "People swap turns in conversation with tiny gaps, which requires predicting what the other will say and when they will finish.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do two people know exactly when to start talking?",
+   "today": "Voice assistants and chatbots often feel awkward because of gaps and interruptions, and conversation analysts study how people repair misunderstandings.",
+   "ahead": "Researchers still ask how we plan a reply while still listening, and how much timing differs across languages and cultures."
+  },
+  {
+   "id": "animal-communication",
+   "type": "idea",
+   "title": "Animal communication",
+   "aka": [
+    "animal language",
+    "bee dance",
+    "can animals talk"
+   ],
+   "kind": "idea",
+   "sentence": "Animals signal in rich ways, from alarm calls to bee dances, though no other species is known to use anything like human grammar.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can any animal truly talk?",
+   "today": "Researchers decode whale, bird and primate calls, and AI tools are now used to search recordings for patterns.",
+   "ahead": "Whether some species have simple grammar or word-like meanings is still disputed, as are the claims about apes taught signs."
+  },
+  {
+   "id": "nature-nurture",
+   "type": "idea",
+   "title": "Nature and nurture",
+   "aka": [
+    "genes and environment",
+    "heredity and environment",
+    "gene-environment interplay"
+   ],
+   "kind": "idea",
+   "sentence": "Both genes and environment shape development, and they work together rather than in separate shares.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is a person made by their genes or by how they grow up?",
+   "today": "Debates about schooling, parenting and health often ask which causes matter most, and studies of twins and families try to separate the two.",
+   "ahead": "Researchers are still learning how genes and surroundings interact, for example when a gene only matters in certain environments."
+  },
+  {
+   "id": "prenatal-infancy",
+   "type": "idea",
+   "title": "Prenatal and infant development",
+   "aka": [
+    "development before birth",
+    "newborn abilities",
+    "early development"
+   ],
+   "kind": "idea",
+   "sentence": "Development starts before birth, and babies are born with working senses and a readiness to learn, such as recognising the voice they heard in the womb.",
+   "turn": null,
+   "base": "mind",
+   "question": "What can a baby already do on the day it is born?",
+   "today": "Newborn checks, advice on pregnancy and early years policy all draw on this research, though headline claims such as the Mozart effect did not hold up.",
+   "ahead": "Researchers keep working out how much of the unborn baby's experience affects later life, and which early effects can be reversed."
+  },
+  {
+   "id": "infant-perception",
+   "type": "idea",
+   "title": "How infants perceive",
+   "aka": [
+    "newborn vision",
+    "preferential looking",
+    "baby senses"
+   ],
+   "kind": "idea",
+   "sentence": "Babies see, hear and prefer faces and voices from very early on, and sharpen these abilities fast in the first months.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you find out what a baby sees when it cannot tell you?",
+   "today": "Researchers measure how long babies look at things, and eye tests for infants rely on the same method.",
+   "ahead": "Researchers still disagree about how much newborns know in advance and how much they learn from looking and listening."
+  },
+  {
+   "id": "piaget-stages",
+   "type": "idea",
+   "title": "Piaget and stages of thinking",
+   "aka": [
+    "Piaget's stages",
+    "cognitive development stages",
+    "object permanence"
+   ],
+   "kind": "idea",
+   "sentence": "Piaget described children as passing through stages of thinking, a useful sketch that later work has revised, since babies show more early knowledge than he thought.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do children think in a different way from adults, or just know less?",
+   "today": "Teachers still talk about readiness and hands-on learning, and the stages are a starting point in most child development courses.",
+   "ahead": "Researchers continue to ask whether development is a series of stages or a smoother change, and how much it varies between cultures."
+  },
+  {
+   "id": "vygotsky-scaffolding",
+   "type": "idea",
+   "title": "Vygotsky and scaffolding",
+   "aka": [
+    "zone of proximal development",
+    "scaffolding",
+    "learning with a guide"
+   ],
+   "kind": "idea",
+   "sentence": "Children learn through support from others that is gradually withdrawn as they become able, so they can do tasks just beyond what they could manage alone.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do children learn more with a helper than on their own?",
+   "today": "Teachers use hints, modelling and group work, and tutoring software tries to fade its help as a learner improves.",
+   "ahead": "Researchers still test how much help and what kind produces the most learning, and the idea is hard to measure in a precise way."
+  },
+  {
+   "id": "attachment",
+   "type": "idea",
+   "title": "Attachment",
+   "aka": [
+    "attachment theory",
+    "Bowlby and Ainsworth",
+    "strange situation"
+   ],
+   "kind": "idea",
+   "sentence": "Babies form a close bond with caregivers, and the quality of that bond shapes later feelings of security, though temperament, culture and later life also matter.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do babies cling to the people who care for them?",
+   "today": "Childcare, fostering and adoption practice and some therapies are informed by attachment ideas, which are widely used and also criticised as too simple across cultures.",
+   "ahead": "Researchers still debate how much early attachment predicts adult life and how the standard tests work across cultures."
+  },
+  {
+   "id": "executive-function-dev",
+   "type": "idea",
+   "title": "Growth of self-control",
+   "aka": [
+    "executive function in children",
+    "delay of gratification",
+    "marshmallow test"
+   ],
+   "kind": "idea",
+   "sentence": "Skills for planning, waiting and ignoring distractions develop through childhood and into adolescence, and the well-known marshmallow results were weaker when later retested with more varied families.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why is waiting so hard for a small child?",
+   "today": "Schools and parents try to build these skills, and measures of them in young children predict later outcomes only moderately.",
+   "ahead": "Researchers are still testing which programmes for building self-control last, and how much family circumstances matter."
+  },
+  {
+   "id": "play",
+   "type": "idea",
+   "title": "Play and learning",
+   "aka": [
+    "children's play",
+    "pretend play",
+    "learning through play"
+   ],
+   "kind": "idea",
+   "sentence": "Play lets children try out roles, rules and ideas safely, and supports learning.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is play just fun, or is it how children learn?",
+   "today": "Early years teaching, therapy and game design make use of play, and robots and AI agents are also trained by free exploration.",
+   "ahead": "Researchers still ask which kinds of play help which skills, since proving that play causes later gains is hard."
+  },
+  {
+   "id": "moral-development",
+   "type": "idea",
+   "title": "Moral development",
+   "aka": [
+    "Kohlberg's stages",
+    "moral growth in children",
+    "fairness in children"
+   ],
+   "kind": "idea",
+   "sentence": "Children move from following rules to weighing intentions and fairness, though Kohlberg's stage model has been criticised as too narrow and too tied to one culture.",
+   "turn": null,
+   "base": "mind",
+   "question": "At what age do children begin to see right and wrong the way adults do?",
+   "today": "Schools teach fairness and empathy, and studies show very young children already react to helping and harming.",
+   "ahead": "Researchers still disagree about how much of morality is inborn, how much is learned from reasoning, and how it varies across cultures."
+  },
+  {
+   "id": "adolescence",
+   "type": "idea",
+   "title": "Adolescence",
+   "aka": [
+    "teenage brain",
+    "teenage years",
+    "risk taking in teenagers"
+   ],
+   "kind": "idea",
+   "sentence": "The teenage years bring changes in the brain, in relationships and in taking risks, with reward feeling stronger while self-control is still developing.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do teenagers take more risks, even when they know the dangers?",
+   "today": "Laws about driving, schooling and sentencing, and the design of social media for young people, take account of this stage.",
+   "ahead": "Researchers are still sorting out how much of teenage behaviour comes from brain change and how much from society, and the brain stories in the media are often overstated."
+  },
+  {
+   "id": "ageing-cognition",
+   "type": "idea",
+   "title": "Ageing and thinking",
+   "aka": [
+    "cognitive ageing",
+    "older adults and memory",
+    "fluid and crystallised in later life"
+   ],
+   "kind": "idea",
+   "sentence": "Some abilities such as speed and memory for new facts decline with age, while knowledge, vocabulary and many skills hold up.",
+   "turn": null,
+   "base": "mind",
+   "question": "Which parts of thinking get worse with age, and which get better?",
+   "today": "Health services check for memory change, and workplaces and designers consider how to support older users.",
+   "ahead": "Researchers are still working out what separates ordinary ageing from disease, and which activities, if any, protect thinking."
+  },
+  {
+   "id": "education-learning",
+   "type": "idea",
+   "title": "How people learn in school",
+   "aka": [
+    "learning science",
+    "science of learning",
+    "evidence-based teaching"
+   ],
+   "kind": "idea",
+   "sentence": "Findings about practice, feedback and prior knowledge help explain what makes teaching work, while popular ideas such as fixed learning styles have little support.",
+   "turn": null,
+   "base": "mind",
+   "question": "What does research say about how to learn something for good?",
+   "today": "Teachers and apps use spaced practice, quizzing and clear feedback, and learning platforms use these results to plan what comes next.",
+   "ahead": "Researchers are still testing how well lab findings work in busy classrooms and how to adapt them to each learner."
+  },
+  {
+   "id": "emotion-theories",
+   "type": "idea",
+   "title": "Theories of emotion",
+   "aka": [
+    "James-Lange theory",
+    "appraisal and constructed emotion",
+    "what is an emotion"
+   ],
+   "kind": "idea",
+   "sentence": "Theories differ on whether feelings come first, bodily changes come first, or our reading of the situation does, and no single account has won.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do we run because we are afraid, or are we afraid because we run?",
+   "today": "Mental health care, interface design and emotion-reading software all depend on a view of what emotions are, and the claim that faces show universal emotions is contested.",
+   "ahead": "Researchers still disagree about whether there are a few basic emotions or whether each is built by the brain from many parts."
+  },
+  {
+   "id": "appraisal",
+   "type": "idea",
+   "title": "Appraisal",
+   "aka": [
+    "cognitive appraisal",
+    "appraisal theory",
+    "how we judge a situation"
+   ],
+   "kind": "idea",
+   "sentence": "How we judge a situation, such as whether it is a threat we can handle, shapes the emotion we feel.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do two people feel differently about the same event?",
+   "today": "Therapy that teaches people to rethink events and the writing of games and films that stir emotion both use appraisal.",
+   "ahead": "Researchers still ask whether appraisal always comes first or can follow the feeling, and how quick or automatic it is."
+  },
+  {
+   "id": "emotion-regulation",
+   "type": "idea",
+   "title": "Regulating emotions",
+   "aka": [
+    "reappraisal",
+    "managing feelings",
+    "coping with emotions"
+   ],
+   "kind": "idea",
+   "sentence": "People manage feelings by reframing, distracting themselves or changing the situation, and some methods work better than others.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you calm down when you are upset?",
+   "today": "Therapy, schools and apps teach ways to calm and reframe, though suppressing feelings tends to work less well than rethinking them.",
+   "ahead": "Researchers are still testing which strategies suit which people and settings, and how much training carries over to real life."
+  },
+  {
+   "id": "stress-coping",
+   "type": "idea",
+   "title": "Stress and coping",
+   "aka": [
+    "stress response",
+    "fight or flight",
+    "coping strategies"
+   ],
+   "kind": "idea",
+   "sentence": "Stress is the body and mind responding to demands, and how we judge and cope with those demands affects health.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can the same workload crush one person and energise another?",
+   "today": "Workplaces, schools and health services run stress programmes, and wearable devices now claim to track stress.",
+   "ahead": "Researchers are still working out how stress at different times of life affects health, and which coping and training programmes help."
+  },
+  {
+   "id": "fear-anxiety",
+   "type": "idea",
+   "title": "Fear and anxiety",
+   "aka": [
+    "anxiety disorders",
+    "phobias",
+    "fear learning"
+   ],
+   "kind": "idea",
+   "sentence": "Fear is a response to present danger and anxiety to a possible one, and both can become disorders when they are out of proportion.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do some fears stay long after the danger has gone?",
+   "today": "Exposure therapy, based on how fear is learned and unlearned, is a standard treatment, and animal work on fear learning guides new research.",
+   "ahead": "Researchers are still working out why some people develop anxiety disorders and others do not, and why fear returns after treatment."
+  },
+  {
+   "id": "drives-needs",
+   "type": "idea",
+   "title": "Drives and needs",
+   "aka": [
+    "motivation and needs",
+    "drive reduction",
+    "Maslow's hierarchy"
+   ],
+   "kind": "idea",
+   "sentence": "Hunger, thirst and other needs push us to act until they are met, and psychologists have asked how these combine with learned goals.",
+   "turn": null,
+   "base": "mind",
+   "question": "What makes you want to do something at all?",
+   "today": "Advertising, workplace design and game design try to engage needs, and Maslow's ladder of needs is popular though the order has little firm support.",
+   "ahead": "Researchers are still debating how many basic needs there are and how much they differ between cultures."
+  }
+ ],
+ "edges": [
+  {
+   "from": "shaping-chaining",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "Shaping works by rewarding behaviour that is followed by a reward, so it is a direct use of learning from consequences.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "shaping-chaining",
+   "type": "needs",
+   "to": "punishment-avoidance",
+   "why": "Trainers need to know what weaker or unwanted consequences do to behaviour so they can steer it without harm.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-maps",
+   "type": "needs",
+   "to": "mental-models",
+   "why": "A cognitive map is a mental model of a place that can be used to plan routes never taken before.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-maps",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "The map has to be stored and recalled later, so it rests on lasting memory of what the animal has explored.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "learned-helplessness",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "The effect concerns what happens when behaviour has no link to its consequences, which is the heart of learning from consequences.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "learned-helplessness",
+   "type": "needs",
+   "to": "punishment-avoidance",
+   "why": "The first experiments used unavoidable shocks, so they build on how animals learn to avoid harm.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "skill-acquisition",
+   "type": "needs",
+   "to": "procedural-memory",
+   "why": "Practised skills are stored as procedures that run without thinking, which is where skill ends up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "skill-acquisition",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Beginners lean heavily on limited working memory, and practice frees it up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "transfer-of-learning",
+   "type": "needs",
+   "to": "skill-acquisition",
+   "why": "Transfer asks what a practised skill is good for beyond the practice task.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "transfer-of-learning",
+   "type": "needs",
+   "to": "analogy",
+   "why": "Transfer happens when a learner spots the shared structure between an old problem and a new one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "behaviour-change",
+   "type": "needs",
+   "to": "habit-goal-control",
+   "why": "Habit change means shifting behaviour from deliberate goals to cue-driven routines.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "behaviour-change",
+   "type": "needs",
+   "to": "reward-schedules",
+   "why": "How and when rewards arrive affects whether a new routine persists once the rewards slow down.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "problem-solving",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Holding goals and partial results in mind while searching is limited by working memory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "problem-solving",
+   "type": "needs",
+   "to": "mental-models",
+   "why": "People solve problems by building a picture of the situation and trying changes on it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "analogy",
+   "type": "needs",
+   "to": "concepts-categories",
+   "why": "Seeing two things as alike needs a store of concepts and a sense of which features matter.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "analogy",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "The old situation has to be recalled from memory before it can be compared with the new one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deductive-reasoning",
+   "type": "needs",
+   "to": "validity-soundness",
+   "why": "Studies of deduction compare what people conclude with what a valid argument allows.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deductive-reasoning",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Longer logical chains overload working memory, which is one reason errors grow.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inductive-causal-reasoning",
+   "type": "needs",
+   "to": "correlation",
+   "why": "People often see a link between things and must decide whether it shows cause.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inductive-causal-reasoning",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "Judging cause rests on what we mean by one thing making another happen.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "anchoring-framing",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Anchoring and framing are among the classic shortcuts and biases found in human judgement.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "anchoring-framing",
+   "type": "needs",
+   "to": "prospect-theory",
+   "why": "Framing effects are often explained by people judging outcomes as gains or losses from a reference point.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "overconfidence-hindsight",
+   "type": "needs",
+   "to": "metacognition",
+   "why": "Overconfidence is a gap between what we know and what we think we know.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "overconfidence-hindsight",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "It is one of the best known biases in judgement.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "overconfidence-hindsight",
+   "type": "needs",
+   "to": "reconstructive-memory",
+   "why": "Hindsight is helped by memory rebuilding what we thought before using what we now know.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-time-choice",
+   "type": "needs",
+   "to": "prospect-theory",
+   "why": "Choices with risk follow a pattern of valuing gains and losses unevenly.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "risk-time-choice",
+   "type": "needs",
+   "to": "probability",
+   "why": "Weighing chances needs a sense of how likely things are, which people judge imperfectly.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expertise",
+   "type": "needs",
+   "to": "chunking-capacity",
+   "why": "Experts hold far more in mind because they see large familiar chunks rather than single items.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expertise",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Expert patterns are stored in lasting memory built up through years of experience.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expertise",
+   "type": "needs",
+   "to": "skill-acquisition",
+   "why": "Expertise is where long practice leads.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "creativity",
+   "type": "needs",
+   "to": "analogy",
+   "why": "Many new ideas come from carrying a structure over from one area to another.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "creativity",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Creative work draws on a deep store of knowledge to combine in fresh ways.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "judgement-forecasting",
+   "type": "needs",
+   "to": "probability",
+   "why": "Good forecasts are stated as probabilities and scored against what happened.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "judgement-forecasting",
+   "type": "needs",
+   "to": "overconfidence-hindsight",
+   "why": "Forecasters improve by recording their predictions and facing how often they are overconfident.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "judgement-forecasting",
+   "type": "needs",
+   "to": "wisdom-crowds",
+   "why": "Averaging many forecasts often beats picking a single one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intuition-expert",
+   "type": "needs",
+   "to": "dual-process",
+   "why": "Intuition is the fast mode of thinking that sits beside slower deliberate reasoning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "intuition-expert",
+   "type": "needs",
+   "to": "expertise",
+   "why": "Reliable intuition is built from the pattern knowledge of experts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-structure",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "The lowest layer is a small set of sounds that can be combined.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-structure",
+   "type": "needs",
+   "to": "morphology",
+   "why": "Sounds form meaningful word parts, which are built into words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-structure",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Words are arranged into sentences by grammar rules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "critical-period-language",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "The question is about the way children learn their first language and when that works best.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "critical-period-language",
+   "type": "needs",
+   "to": "nature-nurture",
+   "why": "It asks how much a biological timetable and how much experience shape learning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "critical-period-language",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "One explanation is that the brain is more changeable earlier in life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bilingualism",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "Bilingualism begins with how children and adults learn languages.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bilingualism",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Switching between languages needs the mind to select one and hold back the other.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-recognition",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Reading maps written symbols onto speech sounds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-recognition",
+   "type": "needs",
+   "to": "writing-systems",
+   "why": "How a script marks sounds or meanings affects how reading works.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "word-recognition",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Fast reading relies on a large store of known words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-comprehension",
+   "type": "needs",
+   "to": "syntax",
+   "why": "Listeners use grammar to group words into phrases as they arrive.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-comprehension",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Long or twisted sentences are hard because they hold material in working memory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-comprehension",
+   "type": "needs",
+   "to": "predictive-processing",
+   "why": "Guessing ahead is an example of the mind predicting input and correcting errors.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-thought",
+   "type": "needs",
+   "to": "concepts-categories",
+   "why": "The question is whether words change how we sort the world into categories.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-thought",
+   "type": "needs",
+   "to": "semantics",
+   "why": "Languages differ in how they divide meanings among words.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-brain",
+   "type": "needs",
+   "to": "language-structure",
+   "why": "Different kinds of damage hit different layers of language such as sounds, words or grammar.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "language-brain",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "The findings tie language functions to regions of the brain.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "conversation",
+   "type": "needs",
+   "to": "pragmatics",
+   "why": "Conversation is meaning in context, including what is implied rather than said.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "conversation",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "Speakers keep track of what the other person knows and wants.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "conversation",
+   "type": "needs",
+   "to": "language-comprehension",
+   "why": "Turn-taking depends on understanding and predicting speech as it arrives.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "animal-communication",
+   "type": "needs",
+   "to": "syntax",
+   "why": "The question is whether animals combine signals by rules the way human grammar does.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "animal-communication",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Signals such as alarm calls and songs are shaped by their effect on survival and mating.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nature-nurture",
+   "type": "needs",
+   "to": "inheritance",
+   "why": "Genes are passed on from parents, which is the starting point of the nature side.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "nature-nurture",
+   "type": "needs",
+   "to": "genetic-variation",
+   "why": "People differ in their genes, and the question is how much that matters for behaviour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "prenatal-infancy",
+   "type": "needs",
+   "to": "nature-nurture",
+   "why": "Early development shows how an inborn start is shaped by the world from the first moments.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "infant-perception",
+   "type": "needs",
+   "to": "prenatal-infancy",
+   "why": "Newborn perception starts from what the baby brings at birth.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "infant-perception",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "Babies perceive through senses that turn light and sound into signals for the brain.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "infant-perception",
+   "type": "needs",
+   "to": "statistical-learning",
+   "why": "Babies sharpen perception by picking up patterns in what they see and hear.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "piaget-stages",
+   "type": "needs",
+   "to": "mental-models",
+   "why": "Piaget described children as building and changing their internal models of the world.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "piaget-stages",
+   "type": "needs",
+   "to": "intuitive-physics",
+   "why": "Later studies of infant knowledge about objects led to revision of his stages.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vygotsky-scaffolding",
+   "type": "needs",
+   "to": "social-learning",
+   "why": "Scaffolding is a form of learning from other people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vygotsky-scaffolding",
+   "type": "needs",
+   "to": "language-acquisition",
+   "why": "Language is the main tool through which adults guide children.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "attachment",
+   "type": "needs",
+   "to": "prenatal-infancy",
+   "why": "Attachment forms during the first year of life.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "attachment",
+   "type": "needs",
+   "to": "emotion-expression",
+   "why": "Babies and caregivers signal comfort and distress through emotional expressions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "executive-function-dev",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Holding a plan in mind is one of the core skills that grow.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "executive-function-dev",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Stopping an urge and switching tasks are the core control skills that develop.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "play",
+   "type": "needs",
+   "to": "curiosity-intrinsic",
+   "why": "Free play is driven by curiosity and enjoyment rather than outside rewards.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "play",
+   "type": "needs",
+   "to": "social-learning",
+   "why": "Pretend and group play let children copy and try out how others behave.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-development",
+   "type": "needs",
+   "to": "moral-judgement",
+   "why": "Development describes how the adult capacity for judging right and wrong grows.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-development",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "Weighing intentions needs the ability to understand what others think and mean.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "moral-development",
+   "type": "needs",
+   "to": "piaget-stages",
+   "why": "Early models of moral growth were built on Piaget's stages of thinking.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "adolescence",
+   "type": "needs",
+   "to": "executive-function-dev",
+   "why": "Teenage behaviour reflects control skills that are still developing.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "adolescence",
+   "type": "needs",
+   "to": "dopamine-reward",
+   "why": "Reward systems in the brain are thought to be especially active in this period.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ageing-cognition",
+   "type": "needs",
+   "to": "fluid-crystallised",
+   "why": "Ageing hits fluid reasoning sooner than crystallised knowledge.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ageing-cognition",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Working memory capacity is one of the clearest things to change with age.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "education-learning",
+   "type": "needs",
+   "to": "spacing-testing",
+   "why": "Spaced practice and self-testing are among the best supported study methods.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "education-learning",
+   "type": "needs",
+   "to": "transfer-of-learning",
+   "why": "Teachers hope that what is learned will carry to new problems.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "education-learning",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Teaching must respect the small amount a learner can hold in mind at once.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "emotion-theories",
+   "type": "needs",
+   "to": "emotion-expression",
+   "why": "The theories try to explain the feelings, bodily changes and expressions that make up emotion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "emotion-theories",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Some theories tie emotions to the body keeping itself in balance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "appraisal",
+   "type": "needs",
+   "to": "emotion-theories",
+   "why": "Appraisal is one of the main answers to what causes emotion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "appraisal",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "Events matter when they help or block what we are aiming for.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "emotion-regulation",
+   "type": "needs",
+   "to": "appraisal",
+   "why": "Reframing changes the judgement of a situation, and so the feeling.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "emotion-regulation",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Holding back a response and shifting attention needs control over thoughts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stress-coping",
+   "type": "needs",
+   "to": "appraisal",
+   "why": "Whether a demand is stressful depends on whether we judge we can meet it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stress-coping",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "The stress response is the body working to restore balance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fear-anxiety",
+   "type": "needs",
+   "to": "classical-conditioning",
+   "why": "Many fears are learned by linking a signal with something harmful.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fear-anxiety",
+   "type": "needs",
+   "to": "extinction-generalisation",
+   "why": "Fears spread to similar cues and can be reduced by repeated safe exposure.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fear-anxiety",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "Anxiety grows when the demands of life seem too hard to meet.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "drives-needs",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Many drives are the body pushing back towards balance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "drives-needs",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Drives such as hunger and mating exist because they helped ancestors survive and reproduce.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reinforcement",
+   "type": "uses",
+   "to": "shaping-chaining",
+   "why": "Reward shaping in reinforcement learning borrows the animal trainer's way of rewarding small steps towards a goal.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "transfer",
+   "type": "confused-with",
+   "to": "transfer-of-learning",
+   "why": "Transfer learning reuses a trained model on a new task, while transfer of learning asks whether a person's skill carries over, and the two are easily mixed up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "heuristics",
+   "type": "confused-with",
+   "to": "problem-solving",
+   "why": "AI heuristics are scoring rules that guide a search, whereas human rules of thumb in problem solving are shortcuts people use, sometimes with errors.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expert-systems",
+   "type": "uses",
+   "to": "expertise",
+   "why": "Expert systems tried to capture the pattern knowledge that human experts build up and write it down as rules.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-language",
+   "type": "same-idea",
+   "to": "language-thought",
+   "why": "Both ask how the language we speak is linked to the way we think.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "same-idea",
+   "to": "anchoring-framing",
+   "why": "Anchoring and framing are classic examples of the thinking shortcuts and biases this topic covers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

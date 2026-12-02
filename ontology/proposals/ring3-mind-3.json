@@ -1,0 +1,1520 @@
+{
+ "nodes": [
+  {
+   "id": "extrinsic-intrinsic",
+   "type": "idea",
+   "title": "Intrinsic and extrinsic motivation",
+   "aka": [
+    "doing it for its own sake",
+    "overjustification effect",
+    "motivation crowding out"
+   ],
+   "kind": "idea",
+   "sentence": "We act either for the activity itself or for outside rewards, and in some studies paying people to do what they already enjoyed made them enjoy it less.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why might a prize make you like a game less?",
+   "today": "Schools, workplaces and apps use points, bonuses and badges, and designers argue over when these help and when they crowd out real interest.",
+   "ahead": "The size of the effect is debated, and researchers are still working out which kinds of reward and feedback leave interest intact."
+  },
+  {
+   "id": "self-efficacy",
+   "type": "idea",
+   "title": "Self-efficacy",
+   "aka": [
+    "belief in your own ability",
+    "sense of capability",
+    "can-do belief"
+   ],
+   "kind": "idea",
+   "sentence": "Self-efficacy is your belief that you can carry out a particular task, and people who hold it tend to try harder and keep going after setbacks.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does believing you can do something change whether you actually manage it?",
+   "today": "Teachers, coaches and fitness programmes try to build it with small successes, good examples to copy and honest encouragement.",
+   "ahead": "It is hard to separate belief from real skill, so researchers still ask how much confidence causes success and how much follows from it."
+  },
+  {
+   "id": "self-concept",
+   "type": "idea",
+   "title": "Self-concept and identity",
+   "aka": [
+    "sense of self",
+    "who I am",
+    "self-image",
+    "social identity"
+   ],
+   "kind": "idea",
+   "sentence": "We form a picture of who we are, and that picture shifts with experience, with feedback from others and with the groups we feel we belong to.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you know who you are, and can the answer change?",
+   "today": "Teenagers, migrants and people changing careers often feel their sense of self being rebuilt, and group badges such as team, faith or country shape how we act.",
+   "ahead": "Researchers are still studying how stable the self really is and how online life changes the way young people build it."
+  },
+  {
+   "id": "personality-traits",
+   "type": "idea",
+   "title": "Personality traits",
+   "aka": [
+    "Big Five",
+    "five-factor model",
+    "trait theory",
+    "temperament"
+   ],
+   "kind": "idea",
+   "sentence": "Personality is often described along a few broad dimensions, such as openness, conscientiousness, extraversion, agreeableness and emotional stability, which are fairly steady over adult life.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can a whole character be described with just five scales?",
+   "today": "Employers, researchers and dating sites use trait scores, and studies find they link modestly to things like job performance and health.",
+   "ahead": "Critics say five traits miss a lot, and psychologists still debate how far traits are fixed, how they differ across cultures and how they relate to situations."
+  },
+  {
+   "id": "self-control",
+   "type": "idea",
+   "title": "Self-control and delay of gratification",
+   "aka": [
+    "waiting for a reward",
+    "willpower",
+    "marshmallow test"
+   ],
+   "kind": "idea",
+   "sentence": "The ability to hold back now for a bigger reward later is linked to better outcomes in life, though the famous marshmallow test shows a smaller link than first reported once family background is counted.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can some people wait for the bigger prize while others cannot?",
+   "today": "Diet, saving, study and screen-time habits all depend on it, and children who can wait often have more trust that the promised reward will arrive.",
+   "ahead": "Researchers disagree about whether willpower is a limited resource that runs down, since early results for that idea have been hard to repeat."
+  },
+  {
+   "id": "wellbeing",
+   "type": "idea",
+   "title": "Wellbeing and how it is measured",
+   "aka": [
+    "happiness research",
+    "life satisfaction",
+    "subjective wellbeing",
+    "quality of life"
+   ],
+   "kind": "idea",
+   "sentence": "Researchers study how well people feel their lives are going, usually by asking them, and find it depends on relationships, health, meaningful activity and income as well as how they judge their own life.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you measure something as private as happiness?",
+   "today": "Governments and companies now publish wellbeing surveys alongside money figures, and the results guide choices on health, work and housing.",
+   "ahead": "People disagree about how much money raises happiness and about whether answers on a scale mean the same thing across cultures."
+  },
+  {
+   "id": "positive-psychology",
+   "type": "idea",
+   "title": "Positive psychology",
+   "aka": [
+    "psychology of flourishing",
+    "character strengths",
+    "science of strengths"
+   ],
+   "kind": "idea",
+   "sentence": "This branch of psychology studies strengths, meaning and what helps people flourish, rather than only what goes wrong.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can a science of what goes right teach us as much as a science of what goes wrong?",
+   "today": "Its ideas appear in schools, coaching and workplace programmes, such as practising gratitude or using personal strengths.",
+   "ahead": "Some early claims have been hard to repeat or have shown small effects, so the field is now testing which exercises help, for whom and for how long."
+  },
+  {
+   "id": "mental-health-basics",
+   "type": "idea",
+   "title": "Mental health and disorders",
+   "aka": [
+    "psychological disorders",
+    "depression and anxiety",
+    "psychiatric diagnosis"
+   ],
+   "kind": "idea",
+   "sentence": "Conditions such as depression and anxiety are common, are described by patterns of symptoms that cause distress or get in the way of daily life, and have a mix of biological, personal and social causes.",
+   "turn": null,
+   "base": "mind",
+   "question": "Where is the line between a hard time and a disorder?",
+   "today": "Health services, schools and workplaces use shared descriptions of conditions to plan care and support, and public talk about mental health has grown.",
+   "ahead": "Researchers still debate where to draw the lines between conditions and ordinary distress, and how best to describe the causes of each."
+  },
+  {
+   "id": "therapy-basics",
+   "type": "idea",
+   "title": "Therapy and treatment",
+   "aka": [
+    "psychotherapy",
+    "talking therapies",
+    "cognitive behavioural therapy",
+    "psychiatric medicine"
+   ],
+   "kind": "idea",
+   "sentence": "Talking therapies and medicines are two main kinds of treatment for mental health conditions, and trials compare how well each works for different groups of people.",
+   "turn": null,
+   "base": "mind",
+   "question": "How would you test whether a talking therapy really works?",
+   "today": "Health services offer several kinds of therapy and medicine, and trial results shape which ones are recommended for which conditions.",
+   "ahead": "Researchers are working on matching treatments to people more precisely and on testing new digital and brief forms of support."
+  },
+  {
+   "id": "measuring-intelligence",
+   "type": "idea",
+   "title": "Measuring intelligence",
+   "aka": [
+    "intelligence tests",
+    "IQ testing",
+    "mental ability tests",
+    "standardised testing"
+   ],
+   "kind": "idea",
+   "sentence": "Tests of mental ability are built by giving many tasks to many people and scoring each person against the typical results for their age group.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can one number summarise how well someone thinks?",
+   "today": "Schools, clinics and employers use ability tests, and a score is usually read alongside other information rather than alone.",
+   "ahead": "Debate continues about what the tests miss, how far scores can be compared across places and times, and how to test fairly with new digital tools."
+  },
+  {
+   "id": "multiple-intelligences",
+   "type": "idea",
+   "title": "Many kinds of intelligence",
+   "aka": [
+    "Gardner's theory",
+    "separate abilities",
+    "emotional intelligence"
+   ],
+   "kind": "idea",
+   "sentence": "Some theories say people have several separate abilities, such as musical, spatial or social skill, though tests find that abilities overlap more than the theories predict, and the popular idea of fixed learning styles has little support.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is being good at music a different kind of smart from being good at maths?",
+   "today": "The idea is popular in teaching and in talk about emotional intelligence, even though researchers mostly favour a general factor with several narrower skills beneath it.",
+   "ahead": "Researchers still argue over how many distinct abilities there are and whether broad skills like social understanding can be measured well."
+  },
+  {
+   "id": "iq-heritability",
+   "type": "idea",
+   "title": "Heritability and environment",
+   "aka": [
+    "nature and nurture in intelligence",
+    "twin studies",
+    "heritability estimate"
+   ],
+   "kind": "idea",
+   "sentence": "Heritability says how much of the difference between people in a group is linked to genetic differences, and it is not a fixed amount that applies to each person or to every group and setting.",
+   "turn": null,
+   "base": "mind",
+   "question": "If a trait is partly inherited, does that mean it cannot change?",
+   "today": "Twin and adoption studies, and more recently DNA studies, estimate heritability for traits such as height, reading and test scores, and the figures change with age and setting.",
+   "ahead": "DNA studies explain only part of what twin studies suggest, and researchers are still working out why and how genes and environments interact."
+  },
+  {
+   "id": "flynn-effect",
+   "type": "idea",
+   "title": "The Flynn effect",
+   "aka": [
+    "rising test scores",
+    "IQ gains over time",
+    "generational score changes"
+   ],
+   "kind": "idea",
+   "sentence": "Average scores on intelligence tests rose across much of the twentieth century, which is too fast to be caused by genes and so points to changes in surroundings such as schooling and health.",
+   "turn": null,
+   "base": "mind",
+   "question": "If each generation scores higher, are people really getting smarter?",
+   "today": "The gains are used to argue that environment matters for test scores, and in some richer countries recent scores have stopped rising or even dipped.",
+   "ahead": "Researchers still disagree about which causes drove the rise and the later flattening, and about whether the tests tracked real thinking skill."
+  },
+  {
+   "id": "test-bias-fairness",
+   "type": "idea",
+   "title": "Test bias and fairness",
+   "aka": [
+    "unfair tests",
+    "cultural bias in tests",
+    "test accommodations"
+   ],
+   "kind": "idea",
+   "sentence": "Tests can disadvantage groups through language, culture or access to practice, so designers check whether items work the same way for different groups.",
+   "turn": null,
+   "base": "mind",
+   "question": "What would make a test fair to everyone who takes it?",
+   "today": "Exam boards and employers review questions for bias and offer adjustments such as extra time, and automated scoring and hiring tools face the same questions.",
+   "ahead": "Fairness has several competing definitions, so choosing between them is still a matter of debate as much as of technique."
+  },
+  {
+   "id": "aptitude-achievement",
+   "type": "idea",
+   "title": "Aptitude and achievement",
+   "aka": [
+    "potential versus attainment",
+    "ability and attainment tests",
+    "aptitude testing"
+   ],
+   "kind": "idea",
+   "sentence": "Tests of potential try to predict what someone could learn, while tests of achievement check what they have already learned, and the two overlap a good deal.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is a test measuring what you can do or what you have been taught?",
+   "today": "Entrance exams, school grades and job selection tests all mix the two, and which one is used affects who is chosen.",
+   "ahead": "Because earlier learning shapes later scores, researchers still question whether any test shows potential apart from opportunity."
+  },
+  {
+   "id": "giftedness-disability",
+   "type": "idea",
+   "title": "Giftedness and learning difficulties",
+   "aka": [
+    "high ability and special needs",
+    "dyslexia and dyscalculia",
+    "twice exceptional"
+   ],
+   "kind": "idea",
+   "sentence": "Some people have unusually high or low ability in particular areas, and good support fits the person and the setting rather than a single label.",
+   "turn": null,
+   "base": "mind",
+   "question": "How should a school help a child who is far ahead in one subject and far behind in another?",
+   "today": "Schools run assessments and support plans, and some children are both highly able and have a learning difficulty, which can hide each from teachers.",
+   "ahead": "Experts still debate where to set cut-offs and how to spot needs early, especially in children from less advantaged homes."
+  },
+  {
+   "id": "neurodiversity",
+   "type": "idea",
+   "title": "Neurodiversity",
+   "aka": [
+    "autism and ADHD",
+    "brain differences",
+    "neurodivergent"
+   ],
+   "kind": "idea",
+   "sentence": "Neurodiversity is the view that conditions such as autism, ADHD and dyslexia are natural differences in how brains work, bringing both challenges and strengths.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is a different way of thinking a problem to fix or a variation to accommodate?",
+   "today": "Schools and employers are adjusting spaces, tasks and testing so that people who think differently can take part fully.",
+   "ahead": "Views differ on where the line falls between difference and disability, and researchers are still learning how to describe the wide range within each group."
+  },
+  {
+   "id": "personality-measurement",
+   "type": "idea",
+   "title": "Measuring personality",
+   "aka": [
+    "personality questionnaires",
+    "self-report tests",
+    "psychometric tests"
+   ],
+   "kind": "idea",
+   "sentence": "Questionnaires score traits by asking many related questions, and their usefulness depends on whether results are repeatable, measure what they claim and are answered honestly.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can you trust a questionnaire when people may flatter themselves?",
+   "today": "Companies use personality tests in hiring, and researchers warn that some popular ones, such as the Myers-Briggs types, score people less steadily than the Big Five.",
+   "ahead": "Researchers are testing ways around faking and self-flattery, such as asking friends or using behaviour on tasks and in digital records."
+  },
+  {
+   "id": "normal-distribution-psych",
+   "type": "idea",
+   "title": "Scores and the bell curve",
+   "aka": [
+    "bell curve in test scores",
+    "standard scores",
+    "percentiles"
+   ],
+   "kind": "maths",
+   "sentence": "Many mental test scores are spread in a bell shape around an average, so a result can be described by how far it sits from the middle.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do so many human measures bunch up around the middle?",
+   "today": "Reading ages, growth charts and ability tests report standard scores and percentiles, which rest on the idea that most people sit near the average.",
+   "ahead": "Not every psychological measure is bell-shaped, and researchers warn that forcing scores into a bell curve can hide skewed or heavy-tailed patterns."
+  },
+  {
+   "id": "neurotransmitters",
+   "type": "idea",
+   "title": "Neurotransmitters",
+   "aka": [
+    "chemical messengers",
+    "dopamine and serotonin",
+    "brain chemistry"
+   ],
+   "kind": "idea",
+   "sentence": "Neurons pass signals to one another with chemical messengers such as dopamine and serotonin, and the mix of messengers in a circuit helps shape mood, movement and learning.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can a chemical change the way you feel?",
+   "today": "Many medicines act on these messengers, and caffeine and alcohol do too, although simple slogans such as dopamine is the pleasure chemical are misleading.",
+   "ahead": "The idea that low serotonin causes depression is now seriously questioned, and researchers are looking for fuller accounts of how brain chemistry relates to mood."
+  },
+  {
+   "id": "plasticity",
+   "type": "idea",
+   "title": "Brain plasticity",
+   "aka": [
+    "neuroplasticity",
+    "brain rewiring",
+    "experience-dependent change"
+   ],
+   "kind": "idea",
+   "sentence": "The brain changes its connections and maps with experience, which is how we learn and how some abilities recover after injury, though change is easier in some periods of life than others.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can the adult brain really rewire itself?",
+   "today": "Stroke rehabilitation, learning to play an instrument and recovering from hearing loss all draw on it, while claims that brain training apps transfer widely have mostly not held up.",
+   "ahead": "Researchers are still working out how much recovery is possible at different ages and which kinds of practice drive lasting change."
+  },
+  {
+   "id": "brain-imaging",
+   "type": "idea",
+   "title": "Brain imaging",
+   "aka": [
+    "fMRI",
+    "EEG",
+    "brain scans",
+    "neuroimaging"
+   ],
+   "kind": "idea",
+   "sentence": "Scans such as fMRI follow blood flow and recordings such as EEG follow electrical activity, showing where and when the brain is busy, though they give only an indirect picture of thought.",
+   "turn": null,
+   "base": "mind",
+   "question": "What can a brain scan really tell us about what you are thinking?",
+   "today": "Hospitals use scans to find damage, and researchers use them to compare tasks, although a glowing patch does not by itself show which mental process is at work.",
+   "ahead": "Studies using small groups and flexible analysis have given results that did not repeat, so the field is moving to larger samples and shared methods."
+  },
+  {
+   "id": "lesion-studies",
+   "type": "idea",
+   "title": "Lesion studies",
+   "aka": [
+    "brain damage studies",
+    "neuropsychology cases",
+    "Phineas Gage"
+   ],
+   "kind": "idea",
+   "sentence": "Studying what people lose after damage to a particular part of the brain shows which regions are needed for which abilities.",
+   "turn": null,
+   "base": "mind",
+   "question": "What can we learn about the mind from the people who lost part of it?",
+   "today": "Doctors use the pattern of lost skills to find where damage lies, and the old case of Phineas Gage is still discussed, though later work shows early accounts were exaggerated.",
+   "ahead": "Because damage often spreads across regions and the brain adapts, researchers combine lesion data with scans and temporary brain stimulation."
+  },
+  {
+   "id": "hormones-behaviour",
+   "type": "idea",
+   "title": "Hormones and behaviour",
+   "aka": [
+    "cortisol and oxytocin",
+    "stress hormones",
+    "chemical signals in the blood"
+   ],
+   "kind": "idea",
+   "sentence": "Hormones are chemical signals carried in the blood, and ones such as cortisol and oxytocin affect stress, bonding and mood alongside many other influences.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can a chemical in your blood change how you treat other people?",
+   "today": "Cortisol is tracked in studies of stress, and oxytocin is given in some trials, though its reputation as a love hormone has been challenged by mixed results.",
+   "ahead": "Several early findings about hormones and trust or competition have been hard to repeat, so researchers are testing them again with larger samples."
+  },
+  {
+   "id": "evolution-psychology",
+   "type": "idea",
+   "title": "Evolution and the mind",
+   "aka": [
+    "evolutionary psychology",
+    "adaptive explanations",
+    "mind and natural selection"
+   ],
+   "kind": "idea",
+   "sentence": "Some features of the mind, such as fear of snakes or the way babies bond with carers, can be understood as products of natural selection, though stories about the past are hard to test.",
+   "turn": null,
+   "base": "mind",
+   "question": "Did natural selection shape the way we think and feel?",
+   "today": "Researchers use it to generate ideas about fear, mate choice and cooperation, and critics say that some accounts are just so stories with no way to check them.",
+   "ahead": "The field is moving towards testing predictions across many cultures and species, and arguing over how far culture rather than biology explains behaviour."
+  },
+  {
+   "id": "genes-behaviour",
+   "type": "idea",
+   "title": "Genes and behaviour",
+   "aka": [
+    "behavioural genetics",
+    "polygenic scores",
+    "twin and adoption studies"
+   ],
+   "kind": "idea",
+   "sentence": "Genes shape behaviour through very many small effects that act together with the environment, rather than one gene for one trait.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is there a gene for being shy or musical?",
+   "today": "Twin studies and large DNA studies link thousands of small genetic differences to traits, and early claims of single genes for complex behaviour mostly failed to repeat.",
+   "ahead": "Scores built from DNA predict only part of the differences between people, and researchers are still working out why and how to use them fairly."
+  },
+  {
+   "id": "reward-circuit",
+   "type": "idea",
+   "title": "The reward circuit",
+   "aka": [
+    "wanting and liking",
+    "pleasure centres",
+    "motivation system"
+   ],
+   "kind": "idea",
+   "sentence": "A set of brain regions links wanting something, enjoying it and learning to repeat it, and wanting and liking turn out to rest on partly different systems.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can you want something badly and then not enjoy it?",
+   "today": "The circuit is studied in eating, gambling, drug use and screen habits, where strong wanting can continue even when the liking has faded.",
+   "ahead": "Researchers are still mapping how wanting, liking and learning separate in humans, and how far findings in animals carry over."
+  },
+  {
+   "id": "sleep-brain",
+   "type": "idea",
+   "title": "Sleep and the brain",
+   "aka": [
+    "sleep stages",
+    "REM and deep sleep",
+    "sleep and memory"
+   ],
+   "kind": "idea",
+   "sentence": "Brain activity moves through light, deep and dreaming sleep in cycles through the night, and sleep seems to help memory and clear away waste.",
+   "turn": null,
+   "base": "mind",
+   "question": "What is your brain doing while you are asleep?",
+   "today": "Sleep studies record brain waves to find sleep stages, and poor sleep is linked to lower attention and mood, though cause and effect are hard to separate.",
+   "ahead": "Why we sleep at all and exactly how sleep strengthens memory are still open questions, and some popular claims about sleep need more evidence."
+  },
+  {
+   "id": "cognitive-neuroscience",
+   "type": "idea",
+   "title": "Cognitive neuroscience",
+   "aka": [
+    "brain and cognition",
+    "mind and brain research",
+    "neuropsychology and imaging"
+   ],
+   "kind": "idea",
+   "sentence": "This field links mental processes such as memory and attention to brain activity, using experiments, scans, damage studies and models.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can we study thinking by looking at the brain?",
+   "today": "It underlies research on reading, memory loss and attention, and hospitals use its tests for conditions such as dementia.",
+   "ahead": "Researchers still have to bridge the gap between patterns seen in scans and clear accounts of how the brain does a task."
+  },
+  {
+   "id": "computational-models-mind",
+   "type": "idea",
+   "title": "Computational models of mind",
+   "aka": [
+    "cognitive modelling",
+    "simulating thinking",
+    "connectionism"
+   ],
+   "kind": "idea",
+   "sentence": "Researchers write programs and networks that carry out a mental task, such as reading or choosing, to test whether a theory of how the mind works really produces the behaviour seen.",
+   "turn": null,
+   "base": "mind",
+   "question": "If a program behaves like a mind, does that tell us how a mind works?",
+   "today": "Models of memory, attention and learning are used to make exact predictions, and some use neural networks while others use rules or probability.",
+   "ahead": "A model that fits the data may work differently from the brain, so researchers still debate how to tell a good explanation from a good imitation."
+  },
+  {
+   "id": "social-cognition",
+   "type": "idea",
+   "title": "Social cognition",
+   "aka": [
+    "first impressions",
+    "thin slices",
+    "reading people"
+   ],
+   "kind": "idea",
+   "sentence": "We make quick judgements about other people from faces, voices and behaviour, and these first impressions are fast, shape later choices and are sometimes wrong.",
+   "turn": null,
+   "base": "mind",
+   "question": "How much can you tell about a stranger in a few seconds?",
+   "today": "First impressions influence hiring, voting and online dating, although studies find that judgements of traits from faces are often not accurate.",
+   "ahead": "Researchers are still testing how far snap judgements track real traits and how people correct them with more information."
+  },
+  {
+   "id": "attribution",
+   "type": "idea",
+   "title": "Attribution",
+   "aka": [
+    "explaining behaviour",
+    "correspondence bias",
+    "actor-observer difference"
+   ],
+   "kind": "idea",
+   "sentence": "We explain what other people do by their character, and what we do ourselves by the situation, and this slant can lead us to judge others too harshly.",
+   "turn": null,
+   "base": "mind",
+   "question": "When someone is late, why do we blame them but excuse ourselves?",
+   "today": "The slant shows in blaming drivers, colleagues and people in poverty, and it is stronger in some cultures than others.",
+   "ahead": "Researchers still argue about how general the slant is, since it shrinks in some cultures and when we know more about the situation."
+  },
+  {
+   "id": "stereotypes-prejudice",
+   "type": "idea",
+   "title": "Stereotypes and prejudice",
+   "aka": [
+    "unfair attitudes to groups",
+    "implicit bias",
+    "in-group and out-group"
+   ],
+   "kind": "idea",
+   "sentence": "Mental shortcuts about groups, called stereotypes, can turn into unfair feelings and actions towards people in those groups.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do ordinary mental shortcuts end up treating people unfairly?",
+   "today": "Employers and schools run training and redesign hiring, and tests of hidden bias such as the Implicit Association Test are widely used, though how well they predict behaviour is contested.",
+   "ahead": "Researchers are testing which methods, such as contact between groups or changed procedures, reduce unfair treatment for lasting periods."
+  },
+  {
+   "id": "attitudes",
+   "type": "idea",
+   "title": "Attitudes and their change",
+   "aka": [
+    "opinions and beliefs",
+    "what we think of things",
+    "attitude and behaviour"
+   ],
+   "kind": "idea",
+   "sentence": "Attitudes are our lasting good or bad feelings about people, things and ideas, shaped by experience and others, and they predict what we do only some of the time.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do we act on what we believe?",
+   "today": "Advertisers, health campaigns and politicians try to shift attitudes, and what people say in a survey often differs from what they do.",
+   "ahead": "Researchers are still working out when attitudes guide behaviour and how hidden or automatic attitudes differ from stated ones."
+  },
+  {
+   "id": "persuasion",
+   "type": "idea",
+   "title": "Persuasion",
+   "aka": [
+    "changing minds",
+    "elaboration likelihood model",
+    "influence and propaganda"
+   ],
+   "kind": "idea",
+   "sentence": "People are moved by who says something, what is said and who hears it, and by whether they think hard about the argument or follow a quick cue.",
+   "turn": null,
+   "base": "mind",
+   "question": "What makes some messages change our minds and others bounce off?",
+   "today": "Adverts, public health messages and propaganda use these routes, and online platforms can tailor messages to a person.",
+   "ahead": "Researchers are asking how far tailored or machine-written messages change minds, and many classic effects have turned out smaller than first reported."
+  },
+  {
+   "id": "cognitive-dissonance",
+   "type": "idea",
+   "title": "Cognitive dissonance",
+   "aka": [
+    "conflicting beliefs",
+    "justifying our choices",
+    "mental discomfort over inconsistency"
+   ],
+   "kind": "idea",
+   "sentence": "Holding two ideas that clash, or acting against a belief, feels uncomfortable, and people often ease the feeling by changing a belief or explaining the action away.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do people defend a choice even when it turns out badly?",
+   "today": "It is used to explain why people stick with a costly decision or a group, and why people who struggle to join something may value it more.",
+   "ahead": "Researchers still debate what causes the discomfort and which classic experiments hold up when repeated."
+  },
+  {
+   "id": "obedience",
+   "type": "idea",
+   "title": "Obedience to authority",
+   "aka": [
+    "Milgram experiments",
+    "following orders",
+    "authority and harm"
+   ],
+   "kind": "idea",
+   "sentence": "Studies in the 1960s showed that many people would keep giving what they believed were painful shocks when told to, and later work has questioned how the results were run and read.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why would ordinary people follow an order to hurt someone?",
+   "today": "The studies are cited in discussions of wartime crimes and workplace wrongdoing, and ethics rules now stop such experiments from being run in the same way.",
+   "ahead": "Newer research of the archives suggests many took part because they trusted the experimenter, and historians still argue over what the results explain."
+  },
+  {
+   "id": "group-dynamics",
+   "type": "idea",
+   "title": "Groups and teamwork",
+   "aka": [
+    "social loafing",
+    "groupthink",
+    "team decisions"
+   ],
+   "kind": "idea",
+   "sentence": "Groups can pool knowledge, but they can also fall into social loafing, where people try less, or poor shared decisions, where members hold back doubts.",
+   "turn": null,
+   "base": "mind",
+   "question": "When are many heads better than one?",
+   "today": "Workplaces, juries and sports teams all depend on how well a group shares what its members know and shares the work.",
+   "ahead": "Researchers still debate how general groupthink is, and are studying how remote and online teams change how groups decide."
+  },
+  {
+   "id": "group-polarisation",
+   "type": "idea",
+   "title": "Group polarisation",
+   "aka": [
+    "extremity after discussion",
+    "echo chambers",
+    "risky shift"
+   ],
+   "kind": "idea",
+   "sentence": "Groups that already lean one way often end up more extreme after talking among themselves, as members hear mostly arguments for the side they began on.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can a chat among like-minded people make them more extreme?",
+   "today": "It is used to discuss juries, committees and online communities, where similar people meet and reinforce one another.",
+   "ahead": "Researchers still debate how much online echo chambers cause polarisation in society, as some studies find that people also meet opposing views online."
+  },
+  {
+   "id": "bystander-effect",
+   "type": "idea",
+   "title": "Helping and the bystander effect",
+   "aka": [
+    "diffusion of responsibility",
+    "helping behaviour",
+    "Kitty Genovese case"
+   ],
+   "kind": "idea",
+   "sentence": "People may be less likely to help when others are present, but the effect depends on the setting, and in some real emergencies more onlookers means more help.",
+   "turn": null,
+   "base": "mind",
+   "question": "If you were in a crowd, would you step in?",
+   "today": "The idea is taught through a well-known 1964 murder case, whose first news reports turned out to be inaccurate, and it is used in training people to act in emergencies.",
+   "ahead": "Researchers are using camera footage of real events to see when people help, and are testing which messages encourage bystanders to act."
+  },
+  {
+   "id": "cooperation-trust",
+   "type": "idea",
+   "title": "Cooperation and trust",
+   "aka": [
+    "working together",
+    "reciprocity",
+    "trust games"
+   ],
+   "kind": "idea",
+   "sentence": "People cooperate more than purely selfish models predict, especially when they expect others to do the same and can punish those who do not.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do strangers often work together when cheating would pay?",
+   "today": "Trade, shared resources and online marketplaces all rely on trust, and experiments with money games show wide variation between societies.",
+   "ahead": "Researchers are still testing why cooperation differs between groups and how to build trust when people cannot see or know each other."
+  },
+  {
+   "id": "close-relationships",
+   "type": "idea",
+   "title": "Relationships and love",
+   "aka": [
+    "friendship and partnership",
+    "attachment in adults",
+    "relationship satisfaction"
+   ],
+   "kind": "idea",
+   "sentence": "Close relationships matter for health and happiness, and they are shaped by closeness, support, shared time and how couples handle conflict.",
+   "turn": null,
+   "base": "mind",
+   "question": "What helps a friendship or partnership last?",
+   "today": "Studies link strong ties to better health and longer life, and therapists and researchers observe how couples argue and repair.",
+   "ahead": "Researchers are asking how apps, long distance and changing family forms affect relationships, and which findings hold across cultures."
+  },
+  {
+   "id": "culture-psychology",
+   "type": "idea",
+   "title": "Culture and the mind",
+   "aka": [
+    "cross-cultural psychology",
+    "WEIRD samples",
+    "cultural differences in thinking"
+   ],
+   "kind": "idea",
+   "sentence": "Cultures differ in values and habits of thought, and many famous results come from Western, educated, rich and democratic samples, so they may not hold for everyone.",
+   "turn": null,
+   "base": "mind",
+   "question": "Which findings about people are true everywhere and which only in some places?",
+   "today": "Researchers now repeat studies in many countries, and designers of products and exams take care not to treat one culture as the norm.",
+   "ahead": "Debate continues over how large the differences are, and how to compare cultures fairly without treating each as uniform."
+  },
+  {
+   "id": "social-networks-media",
+   "type": "idea",
+   "title": "Social networks and media",
+   "aka": [
+    "social media and mind",
+    "online sharing",
+    "feeds and attention"
+   ],
+   "kind": "idea",
+   "sentence": "How people connect and share online shapes what they see, believe and feel, since feeds are tuned by software to hold attention.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do the shape of a network and the design of a feed change what people believe?",
+   "today": "Social media is used to share news, spread rumours and keep in touch, and the platforms are the subject of study and regulation.",
+   "ahead": "Evidence on how social media affects wellbeing and politics is mixed, and researchers are still working to separate cause from correlation."
+  }
+ ],
+ "edges": [
+  {
+   "from": "extrinsic-intrinsic",
+   "type": "needs",
+   "to": "curiosity-intrinsic",
+   "why": "Intrinsic motivation is the drive to explore for its own sake, which is what outside rewards are said to crowd out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "extrinsic-intrinsic",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Extrinsic motivation is about incentives, and the question is when rewards help and when they backfire.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "self-efficacy",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "Belief in your ability affects the goals you choose and how hard you pursue them.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "self-efficacy",
+   "type": "needs",
+   "to": "social-learning",
+   "why": "Watching others succeed is one main source of belief in your own ability.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "self-concept",
+   "type": "needs",
+   "to": "mental-models",
+   "why": "The self is a model we build and keep updating about who we are.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "personality-traits",
+   "type": "needs",
+   "to": "correlation",
+   "why": "Traits come from finding which descriptions and answers go together across many people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "self-control",
+   "type": "needs",
+   "to": "habit-goal-control",
+   "why": "Holding back depends on how goal-driven choices compete with automatic habits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "self-control",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "Waiting for a bigger reward means keeping a goal in view against a tempting nearer one.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "wellbeing",
+   "type": "needs",
+   "to": "emotion-expression",
+   "why": "Wellbeing includes how good and bad feelings are experienced and reported.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "wellbeing",
+   "type": "needs",
+   "to": "surveys-sampling",
+   "why": "Wellbeing is measured mostly by asking samples of people, so survey design matters.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "positive-psychology",
+   "type": "needs",
+   "to": "wellbeing",
+   "why": "The field aims to raise wellbeing, so it rests on how wellbeing is defined and measured.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "positive-psychology",
+   "type": "needs",
+   "to": "self-efficacy",
+   "why": "Many of its exercises, such as building strengths, work through belief in one's own capability.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mental-health-basics",
+   "type": "needs",
+   "to": "emotion-expression",
+   "why": "Many conditions are described in terms of persistent changes in feeling and mood.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mental-health-basics",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "Stress and how people cope with it are part of how conditions develop and are described.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "therapy-basics",
+   "type": "needs",
+   "to": "mental-health-basics",
+   "why": "Treatments are aimed at conditions, so you need to know how conditions are described first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "therapy-basics",
+   "type": "needs",
+   "to": "clinical-trial",
+   "why": "Comparing treatments fairly needs controlled trials with comparison groups.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "therapy-basics",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "Some talking therapies draw on how behaviour changes with its consequences.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measuring-intelligence",
+   "type": "needs",
+   "to": "intelligence-g",
+   "why": "Intelligence tests are built to capture the shared ability that scores on different tasks reflect.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measuring-intelligence",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "A test is only useful if it gives repeatable scores that measure what it claims.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "measuring-intelligence",
+   "type": "needs",
+   "to": "normal-distribution-psych",
+   "why": "Scores are set against a norm group with a bell-shaped spread.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "multiple-intelligences",
+   "type": "needs",
+   "to": "intelligence-g",
+   "why": "The theory is a challenge to the idea of one general ability, so that idea comes first.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "multiple-intelligences",
+   "type": "needs",
+   "to": "fluid-crystallised",
+   "why": "Fluid and crystallised ability is a different way to split intelligence into parts that has more support.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "iq-heritability",
+   "type": "needs",
+   "to": "genes-behaviour",
+   "why": "Heritability estimates are about how genetic differences link to differences in behaviour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "iq-heritability",
+   "type": "needs",
+   "to": "measuring-intelligence",
+   "why": "You need a measure of ability before asking how much of its variation is inherited.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "flynn-effect",
+   "type": "needs",
+   "to": "measuring-intelligence",
+   "why": "The effect was found by comparing test scores across generations on standardised tests.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "flynn-effect",
+   "type": "needs",
+   "to": "iq-heritability",
+   "why": "Fast gains over a few decades are used as evidence that environment shapes scores.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "test-bias-fairness",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "A fair test must measure the same thing equally well for each group, which is a question of validity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "test-bias-fairness",
+   "type": "needs",
+   "to": "bias-in-samples",
+   "why": "Norms built on unrepresentative groups can make a test less fair for others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "aptitude-achievement",
+   "type": "needs",
+   "to": "measuring-intelligence",
+   "why": "Aptitude tests grew from ability tests and try to predict later learning.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "aptitude-achievement",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "Whether a test predicts later results is a question of predictive validity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "giftedness-disability",
+   "type": "needs",
+   "to": "measuring-intelligence",
+   "why": "Giftedness and learning difficulties are usually identified using ability and attainment tests.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "giftedness-disability",
+   "type": "needs",
+   "to": "normal-distribution-psych",
+   "why": "Both are described as the tails of a spread of scores around an average.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neurodiversity",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Differences in how people think are linked to differences in how brain areas develop and connect.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neurodiversity",
+   "type": "needs",
+   "to": "genes-behaviour",
+   "why": "Conditions such as autism and dyslexia run in families, which points to many small genetic influences.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "personality-measurement",
+   "type": "needs",
+   "to": "personality-traits",
+   "why": "The questionnaires are built to place people on trait scales.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "personality-measurement",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "A personality score is only useful if it is steady and measures the trait it names.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "normal-distribution-psych",
+   "type": "needs",
+   "to": "gaussian",
+   "why": "The bell curve in psychology is the Gaussian shape applied to test scores.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "normal-distribution-psych",
+   "type": "needs",
+   "to": "average",
+   "why": "Scores are described by their distance from the average.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neurotransmitters",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Messengers are released by one neuron and picked up by the next, so you need to know how neurons signal.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "neurotransmitters",
+   "type": "needs",
+   "to": "drug-action",
+   "why": "Many medicines and drugs work by acting on the receptors that messengers bind to.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "plasticity",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "Brain-wide change is built from changes in the strength of many individual connections.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "plasticity",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Plasticity shows up as changes in which areas handle which tasks.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "brain-imaging",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Scans are read by asking which brain areas are active during a task.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "brain-imaging",
+   "type": "needs",
+   "to": "noise-signal",
+   "why": "Scan data are noisy, so finding real activity means separating signal from noise.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "lesion-studies",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Lesion studies link damage in one area to the loss of a particular skill.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hormones-behaviour",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Many hormones keep the body in balance and respond to stress through feedback.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hormones-behaviour",
+   "type": "needs",
+   "to": "neurotransmitters",
+   "why": "Hormones and neurotransmitters are both chemical signals, and some chemicals act as both.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "evolution-psychology",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "The argument is that traits of mind were shaped by selection, as bodily traits were.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genes-behaviour",
+   "type": "needs",
+   "to": "genetic-variation",
+   "why": "Genetic differences between people are what behavioural genetics tries to link to behaviour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "genes-behaviour",
+   "type": "needs",
+   "to": "gene-regulation",
+   "why": "Genes act through being switched on and off, often in response to the environment.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reward-circuit",
+   "type": "needs",
+   "to": "dopamine-reward",
+   "why": "Dopamine learning signals are one part of the wider circuit for wanting and liking.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "reward-circuit",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "The circuit is a set of linked areas, so you need to know how regions share jobs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sleep-brain",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Sleep stages involve changing activity in different brain areas.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sleep-brain",
+   "type": "needs",
+   "to": "memory-consolidation",
+   "why": "Replay during sleep is one way new memories are stored for the long term.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sleep-brain",
+   "type": "needs",
+   "to": "sleep-dreams",
+   "why": "The brain side of sleep builds on what we know about sleep and dreaming from experience and studies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-neuroscience",
+   "type": "needs",
+   "to": "brain-imaging",
+   "why": "Scans are one main method of linking tasks to brain activity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-neuroscience",
+   "type": "needs",
+   "to": "lesion-studies",
+   "why": "Damage studies show which regions are needed for a mental process.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-neuroscience",
+   "type": "needs",
+   "to": "mind-brain",
+   "why": "The field rests on the idea that mental processes depend on the brain.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "computational-models-mind",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "A model of mind is a step-by-step procedure that produces the behaviour to be explained.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "computational-models-mind",
+   "type": "needs",
+   "to": "mental-models",
+   "why": "Models test theories about the internal representations people use.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-cognition",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "Judging people includes guessing what they think and want.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-cognition",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Quick judgements of people use the same mental shortcuts, with the same slants.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "attribution",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "Explaining behaviour is one main task within making sense of people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stereotypes-prejudice",
+   "type": "needs",
+   "to": "concepts-categories",
+   "why": "A stereotype is a category of people with traits assigned to it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stereotypes-prejudice",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "Stereotypes act as quick shortcuts for judging people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stereotypes-prejudice",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Stereotyping is an example of a mental shortcut that is quick but sometimes unfair.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "attitudes",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "Attitudes are formed from how we perceive and judge people and things.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "attitudes",
+   "type": "needs",
+   "to": "social-learning",
+   "why": "We pick up many attitudes by watching and copying others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "persuasion",
+   "type": "needs",
+   "to": "attitudes",
+   "why": "Persuasion is an attempt to change attitudes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "persuasion",
+   "type": "needs",
+   "to": "dual-process",
+   "why": "Whether a message works depends on quick or careful processing, as in fast and slow thinking.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-dissonance",
+   "type": "needs",
+   "to": "attitudes",
+   "why": "Dissonance arises when an attitude clashes with another attitude or an action.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-dissonance",
+   "type": "needs",
+   "to": "confirmation-bias",
+   "why": "Both help us hold on to what we already believe, one by what we seek and the other by how we explain.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "obedience",
+   "type": "needs",
+   "to": "conformity",
+   "why": "Obedience is a form of social influence, here from an authority rather than a group.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "group-dynamics",
+   "type": "needs",
+   "to": "conformity",
+   "why": "Pressure to agree is a main reason groups hide doubts and decide badly.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "group-dynamics",
+   "type": "needs",
+   "to": "wisdom-crowds",
+   "why": "Groups can beat individuals when people judge independently, which is the contrast to groupthink.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "group-polarisation",
+   "type": "needs",
+   "to": "group-dynamics",
+   "why": "Polarisation is one way group discussion can shift decisions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "group-polarisation",
+   "type": "needs",
+   "to": "confirmation-bias",
+   "why": "People in a like-minded group mostly hear and recall arguments for the side they already hold.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bystander-effect",
+   "type": "needs",
+   "to": "group-dynamics",
+   "why": "The effect arises from how responsibility is shared when people are in a group.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cooperation-trust",
+   "type": "needs",
+   "to": "prisoners-dilemma",
+   "why": "The prisoner's dilemma shows why selfish choices can beat cooperation, which people often defy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cooperation-trust",
+   "type": "needs",
+   "to": "repeated-games",
+   "why": "Trust grows when people expect to meet again and build a reputation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cooperation-trust",
+   "type": "needs",
+   "to": "cooperation-evolution",
+   "why": "Evolutionary accounts give reasons why a tendency to cooperate could spread.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "close-relationships",
+   "type": "needs",
+   "to": "attachment",
+   "why": "Early bonds with carers shape how people form close ties later.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "close-relationships",
+   "type": "needs",
+   "to": "cooperation-trust",
+   "why": "Close relationships depend on trust and giving and taking over time.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "culture-psychology",
+   "type": "needs",
+   "to": "social-learning",
+   "why": "Cultural habits are passed on by watching and copying others.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "culture-psychology",
+   "type": "needs",
+   "to": "bias-in-samples",
+   "why": "Results from narrow samples may not apply to other cultures, which is the core worry here.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-networks-media",
+   "type": "needs",
+   "to": "small-world",
+   "why": "Online networks have short paths between people and clusters of close contacts.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-networks-media",
+   "type": "needs",
+   "to": "network-effects",
+   "why": "Platforms grow more valuable as more people join, which drives how they spread.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "social-networks-media",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "People judge what they see in feeds using the same quick social judgements as in person.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "perceptron",
+   "type": "kind-of",
+   "to": "computational-models-mind",
+   "why": "The perceptron began as a simple model of how a brain cell might learn to classify.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "interpretability",
+   "type": "uses",
+   "to": "lesion-studies",
+   "why": "Switching off parts of a network to see what breaks borrows the logic of studying brain damage.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-sleep",
+   "type": "same-idea",
+   "to": "sleep-brain",
+   "why": "The school topic on sleep covers sleep stages and why the brain needs sleep.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-brain",
+   "type": "same-idea",
+   "to": "lesion-studies",
+   "why": "Neuropsychology in school is mostly learned from cases of brain damage.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-brain",
+   "type": "same-idea",
+   "to": "brain-imaging",
+   "why": "School work on the brain includes how scans show active regions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-social",
+   "type": "same-idea",
+   "to": "obedience",
+   "why": "Social influence topics in school include obedience studies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hi-propaganda",
+   "type": "same-idea",
+   "to": "persuasion",
+   "why": "Propaganda is persuasion used on large groups through the media.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

@@ -1,0 +1,1668 @@
+{
+ "nodes": [
+  {
+   "id": "catalysts",
+   "type": "idea",
+   "title": "Catalysts",
+   "aka": [
+    "catalyst",
+    "speeding up reactions",
+    "catalytic converter chemistry"
+   ],
+   "kind": "idea",
+   "sentence": "A catalyst gives a reaction an easier route so it runs faster without being used up.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can something speed up a reaction without being used up?",
+   "today": "Car exhaust converters, factory chemistry and the enzymes in your body all rely on catalysts to make reactions fast enough to be useful.",
+   "ahead": "Chemists are still searching for cheaper catalysts that work at lower temperatures and need less precious metal."
+  },
+  {
+   "id": "equilibrium-chem",
+   "type": "idea",
+   "title": "Reversible reactions and equilibrium",
+   "aka": [
+    "dynamic equilibrium",
+    "reversible reaction balance",
+    "chemical balance point"
+   ],
+   "kind": "idea",
+   "sentence": "In a reversible reaction the forward and backward rates balance, so the mixture stops changing overall.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does a reaction sometimes stop part of the way through?",
+   "today": "Fertiliser making, the carbon dioxide in fizzy drinks and the way blood carries oxygen all depend on reactions that settle into a balance.",
+   "ahead": "Researchers still work on predicting the balance point of complex mixtures where many reactions run at once."
+  },
+  {
+   "id": "le-chatelier",
+   "type": "idea",
+   "title": "Le Chatelier's principle",
+   "aka": [
+    "shifting an equilibrium",
+    "Le Chatelier",
+    "response to disturbance"
+   ],
+   "kind": "idea",
+   "sentence": "If you disturb a mixture at equilibrium, it shifts to partly undo the change.",
+   "turn": null,
+   "base": "phys",
+   "question": "If you squeeze or heat a balanced mixture, which way does it move?",
+   "today": "Industrial chemists use it to choose the pressure and temperature that give the most product, as in making ammonia for fertiliser.",
+   "ahead": "It gives a good rule of thumb, but exact answers for complicated mixtures still need careful calculation."
+  },
+  {
+   "id": "acids-bases",
+   "type": "idea",
+   "title": "Acids, alkalis and pH",
+   "aka": [
+    "pH scale",
+    "acids and alkalis",
+    "hydrogen ion concentration"
+   ],
+   "kind": "idea",
+   "sentence": "The pH scale measures how many hydrogen ions are in water, from sour acids to soapy alkalis.",
+   "turn": null,
+   "base": "phys",
+   "question": "What makes lemon juice sour and soap slippery?",
+   "today": "pH matters in swimming pools, soil for crops, stomach acid, the acidity of oceans and the way medicines are absorbed.",
+   "ahead": "Scientists are tracking how falling ocean pH may affect shell-building sea life."
+  },
+  {
+   "id": "redox",
+   "type": "idea",
+   "title": "Oxidation and reduction",
+   "aka": [
+    "oxidation and reduction",
+    "electron transfer",
+    "rusting chemistry"
+   ],
+   "kind": "idea",
+   "sentence": "Many reactions pass electrons from one substance to another, as in rusting and batteries.",
+   "turn": null,
+   "base": "phys",
+   "question": "What do rusting, burning and a battery have in common?",
+   "today": "Redox reactions power batteries, make metals from ores, cause rust and run the way cells in your body release energy from food.",
+   "ahead": "Better redox chemistry is central to the search for batteries that store more energy and last longer."
+  },
+  {
+   "id": "electrolysis",
+   "type": "idea",
+   "title": "Electrolysis",
+   "aka": [
+    "splitting compounds with electricity",
+    "electrolytic cell",
+    "electrochemical extraction"
+   ],
+   "kind": "idea",
+   "sentence": "An electric current can force a compound to split apart into its elements.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can electricity pull a compound apart?",
+   "today": "Electrolysis is used to make aluminium, purify copper, plate objects with metal and split water into hydrogen and oxygen.",
+   "ahead": "Making hydrogen by electrolysis with renewable power is being tested as a clean fuel, and its cost is still a hurdle."
+  },
+  {
+   "id": "enthalpy",
+   "type": "idea",
+   "title": "Enthalpy and Hess's law",
+   "aka": [
+    "heat of reaction",
+    "Hess's law",
+    "enthalpy change"
+   ],
+   "kind": "idea",
+   "sentence": "The heat change of a reaction depends only on start and end, so it can be found from other reactions.",
+   "turn": null,
+   "base": "phys",
+   "question": "Can you work out the heat of a reaction you never ran?",
+   "today": "Food labels, fuel ratings and the design of chemical plants all use heat changes worked out from tables of known reactions.",
+   "ahead": "Computer chemistry is increasingly used to predict heat changes for new molecules before anyone makes them."
+  },
+  {
+   "id": "kinetics-maths",
+   "type": "idea",
+   "title": "Rate laws",
+   "aka": [
+    "rate law",
+    "order of reaction",
+    "rate constant"
+   ],
+   "kind": "maths",
+   "sentence": "A rate equation shows how the speed of a reaction depends on the amounts of what is reacting.",
+   "turn": null,
+   "base": "phys",
+   "question": "How does doubling the amount of a chemical change the speed of a reaction?",
+   "today": "Drug makers use rate equations to work out how long a medicine lasts, and engineers use them to size chemical reactors.",
+   "ahead": "Fitting rate equations to messy real data, especially for reactions with many steps, is still a hard problem."
+  },
+  {
+   "id": "fuels-combustion",
+   "type": "idea",
+   "title": "Fuels and burning",
+   "aka": [
+    "burning",
+    "combustion",
+    "fossil fuels"
+   ],
+   "kind": "idea",
+   "sentence": "Burning a fuel joins it to oxygen and releases energy plus gases such as carbon dioxide.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where does the energy go when something burns?",
+   "today": "Most of the world's electricity, transport and heating still come from burning fuels, which is why combustion links so closely to the climate.",
+   "ahead": "Cleaner fuels such as hydrogen and biofuels are being tried, and each has its own cost and storage problems."
+  },
+  {
+   "id": "computational-chem",
+   "type": "idea",
+   "title": "Simulating molecules",
+   "aka": [
+    "molecular simulation",
+    "molecular dynamics",
+    "computer chemistry"
+   ],
+   "kind": "method",
+   "sentence": "Computers can follow atoms and electrons to predict how molecules move and react.",
+   "turn": null,
+   "base": "phys",
+   "question": "Can a computer predict a reaction before anyone does the experiment?",
+   "today": "Drug and battery companies screen huge numbers of molecules on computers first, and learned models now speed up some of these calculations.",
+   "ahead": "Accurate simulation of large molecules is still costly, and researchers are testing both new algorithms and quantum computers."
+  },
+  {
+   "id": "materials-science",
+   "type": "idea",
+   "title": "Materials and their properties",
+   "aka": [
+    "properties of materials",
+    "engineering materials",
+    "structure and properties"
+   ],
+   "kind": "idea",
+   "sentence": "How hard, flexible, light or conductive a material is follows from how its atoms are arranged and bonded.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why is steel strong, glass brittle and rubber stretchy?",
+   "today": "Phones, bridges, aircraft and medical implants are all built from materials chosen for hardness, weight, flexibility or conduction.",
+   "ahead": "New materials for batteries, solar cells and cheap construction are a major research aim, and machine learning is being used to search for them."
+  },
+  {
+   "id": "earth-structure",
+   "type": "idea",
+   "title": "Structure of the Earth",
+   "aka": [
+    "layers of the Earth",
+    "crust mantle and core",
+    "inside the Earth"
+   ],
+   "kind": "idea",
+   "sentence": "The Earth has a crust, a mantle, and a liquid and solid core, known from how earthquake waves travel through it.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do we know what is inside the Earth when nobody can dig there?",
+   "today": "The layered structure explains why the planet has a magnetic field and why earthquakes and volcanoes cluster in certain places.",
+   "ahead": "Details of the deep mantle and the inner core, including how they move, are still being worked out from new seismic data."
+  },
+  {
+   "id": "plate-tectonics",
+   "type": "idea",
+   "title": "Plate tectonics",
+   "aka": [
+    "continental drift",
+    "moving plates",
+    "tectonic plates"
+   ],
+   "kind": "idea",
+   "sentence": "The crust is broken into plates that slowly move, causing earthquakes, volcanoes and mountains.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do the continents look as if they once fitted together?",
+   "today": "Plate movement explains where earthquakes, volcanoes and mountain ranges occur, which guides how cities are planned in risky places.",
+   "ahead": "Scientists still debate exactly what drives the plates and when plate tectonics began in Earth's history."
+  },
+  {
+   "id": "seismic-waves",
+   "type": "idea",
+   "title": "Earthquakes and seismic waves",
+   "aka": [
+    "earthquake waves",
+    "seismology",
+    "P and S waves"
+   ],
+   "kind": "idea",
+   "sentence": "Earthquakes send waves through the Earth that instruments record to find where and how strong they were.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can instruments far away tell where an earthquake began?",
+   "today": "Seismometers around the world locate earthquakes within minutes, and some places use early warning that gives seconds of notice before shaking.",
+   "ahead": "Forecasting when an earthquake will happen is still not possible, though learned models are being tried on seismic records."
+  },
+  {
+   "id": "rock-cycle",
+   "type": "idea",
+   "title": "The rock cycle",
+   "aka": [
+    "igneous sedimentary metamorphic",
+    "types of rock",
+    "how rocks form"
+   ],
+   "kind": "idea",
+   "sentence": "Rocks are slowly made, broken down and remade by heat, pressure, weathering and burial.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where did the stone in a mountain come from, and where will it go?",
+   "today": "The rock cycle explains where building stone, coal, oil and metal ores come from and why they are found where they are.",
+   "ahead": "How fast rocks are recycled deep underground is still being studied, along with how it ties to the climate."
+  },
+  {
+   "id": "deep-time",
+   "type": "idea",
+   "title": "Deep time and fossils",
+   "aka": [
+    "age of the Earth",
+    "fossils and strata",
+    "geological time"
+   ],
+   "kind": "idea",
+   "sentence": "Layers of rock and the fossils in them show an Earth billions of years old.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can scientists say a rock is millions of years old?",
+   "today": "Radioactive dating and fossil layers give the ages of rocks and the order of events in life's history, which guide the search for oil and minerals.",
+   "ahead": "Dates for some events, such as the earliest life, are still being refined and are debated."
+  },
+  {
+   "id": "atmosphere",
+   "type": "idea",
+   "title": "The atmosphere",
+   "aka": [
+    "layers of the air",
+    "air and its gases",
+    "Earth's atmosphere"
+   ],
+   "kind": "idea",
+   "sentence": "A thin layer of gases holds the air we breathe and shapes weather and temperature.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why does the air thin out as you climb a mountain?",
+   "today": "The atmosphere gives us breathable air, protects us from some harmful radiation and sets the stage for weather and climate.",
+   "ahead": "Scientists are still measuring how particles and gases high in the atmosphere affect clouds and the climate."
+  },
+  {
+   "id": "weather",
+   "type": "idea",
+   "title": "Weather, fronts and pressure",
+   "aka": [
+    "weather systems",
+    "fronts and pressure",
+    "high and low pressure"
+   ],
+   "kind": "idea",
+   "sentence": "Weather is the daily movement of air, water vapour and heat, driven by differences in pressure and temperature.",
+   "turn": null,
+   "base": "phys",
+   "question": "What makes it rain on one day and shine on the next?",
+   "today": "Daily forecasts guide farming, flights, shipping and emergency planning, and learned weather models now match older methods on many forecasts.",
+   "ahead": "Forecasts beyond about two weeks stay limited because small differences grow, and extreme storms remain hard to pin down."
+  },
+  {
+   "id": "water-cycle",
+   "type": "idea",
+   "title": "The water cycle",
+   "aka": [
+    "hydrological cycle",
+    "evaporation and rainfall",
+    "how rain forms"
+   ],
+   "kind": "idea",
+   "sentence": "Water evaporates, forms clouds, falls as rain or snow and runs back to the sea.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where does the water in a cloud come from, and where does it go?",
+   "today": "The water cycle fills reservoirs and rivers, shapes farming and drives floods and droughts that towns and cities plan for.",
+   "ahead": "A warming climate is changing where and how heavily rain falls, and the details are still being measured."
+  },
+  {
+   "id": "oceans-currents",
+   "type": "idea",
+   "title": "Oceans and currents",
+   "aka": [
+    "ocean circulation",
+    "Gulf Stream",
+    "thermohaline circulation"
+   ],
+   "kind": "idea",
+   "sentence": "Seas carry heat around the world in great currents driven by wind and by differences in warmth and saltiness.",
+   "turn": null,
+   "base": "phys",
+   "question": "How does warm water from the tropics end up warming northern Europe?",
+   "today": "Ocean currents carry heat and nutrients, affecting climate, fishing grounds and shipping routes.",
+   "ahead": "Scientists are watching whether the great Atlantic circulation may slow as the planet warms, and how likely that is is debated."
+  },
+  {
+   "id": "greenhouse",
+   "type": "idea",
+   "title": "The greenhouse effect",
+   "aka": [
+    "greenhouse gases",
+    "trapping heat",
+    "global warming mechanism"
+   ],
+   "kind": "idea",
+   "sentence": "Some gases in the air let sunlight in but slow the escape of heat, keeping the planet warm.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a thin layer of gas change the temperature of a whole planet?",
+   "today": "The effect is why Earth is warm enough for liquid water, and extra carbon dioxide and methane from human activity strengthen it.",
+   "ahead": "Details such as how clouds respond to extra warming are still being worked out and affect how much warming to expect."
+  },
+  {
+   "id": "carbon-cycle",
+   "type": "idea",
+   "title": "The carbon cycle",
+   "aka": [
+    "carbon movement",
+    "carbon sinks",
+    "carbon in the air and sea"
+   ],
+   "kind": "idea",
+   "sentence": "Carbon moves between air, living things, oceans and rocks, and burning fuels adds more to the air.",
+   "turn": null,
+   "base": "phys",
+   "question": "Where does the carbon dioxide we release actually end up?",
+   "today": "Tracking carbon through forests, oceans and soil is how countries measure emissions and judge schemes such as planting trees.",
+   "ahead": "Scientists are still unsure how well forests and oceans will keep absorbing carbon as the climate warms."
+  },
+  {
+   "id": "energy-balance",
+   "type": "idea",
+   "title": "Earth's energy balance",
+   "aka": [
+    "radiative balance",
+    "Earth's heat budget",
+    "incoming and outgoing radiation"
+   ],
+   "kind": "idea",
+   "sentence": "The planet's temperature is set by how much sunlight it absorbs compared with how much heat it sends back to space.",
+   "turn": null,
+   "base": "phys",
+   "question": "What decides how warm a planet ends up?",
+   "today": "Simple energy-balance sums explain why the Moon is colder than Earth and are the starting point for climate models.",
+   "ahead": "Small imbalances, such as how bright clouds and ice are, still add a lot of uncertainty to projections."
+  },
+  {
+   "id": "climate-change",
+   "type": "idea",
+   "title": "Climate change and evidence",
+   "aka": [
+    "global warming",
+    "climate evidence",
+    "anthropogenic climate change"
+   ],
+   "kind": "idea",
+   "sentence": "Records of temperature, ice and sea level show the Earth warming, mainly because of human emissions.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do we know the planet is warming and what is causing it?",
+   "today": "Thermometers, ice cores, satellites and sea level records agree that the planet has warmed, and this guides energy policy around the world.",
+   "ahead": "How fast it warms and how local effects play out depend on future emissions and on parts of the climate that are still uncertain."
+  },
+  {
+   "id": "earth-resources",
+   "type": "idea",
+   "title": "Resources and sustainability",
+   "aka": [
+    "natural resources",
+    "renewable and non-renewable",
+    "sustainable use"
+   ],
+   "kind": "idea",
+   "sentence": "Fuels, metals and water are used faster than some of them are replaced, so how we use them matters.",
+   "turn": null,
+   "base": "phys",
+   "question": "What happens when we use something faster than it is replaced?",
+   "today": "Choices about mining, fuels, water and recycling affect cost, jobs, pollution and what is left for the future.",
+   "ahead": "Rising demand for metals in batteries and electronics is raising new questions about supply, recycling and the damage mining can do."
+  },
+  {
+   "id": "solar-system",
+   "type": "idea",
+   "title": "The Solar System",
+   "aka": [
+    "planets and the Sun",
+    "the Sun's family",
+    "planetary system"
+   ],
+   "kind": "idea",
+   "sentence": "The Sun, eight planets and many smaller bodies move around a common centre held together by gravity.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do the planets keep circling the Sun instead of flying off?",
+   "today": "Spacecraft sent to other planets rely on our knowledge of orbits, and the Solar System is the one place we can study planets up close.",
+   "ahead": "Scientists are still working out how the planets formed and whether more distant bodies are yet to be found."
+  },
+  {
+   "id": "earth-moon-sun",
+   "type": "idea",
+   "title": "Earth, Moon and Sun",
+   "aka": [
+    "seasons and eclipses",
+    "phases of the Moon",
+    "day and night"
+   ],
+   "kind": "idea",
+   "sentence": "The tilt and spin of the Earth and the Moon's orbit explain days, seasons, phases and eclipses.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do we have seasons, and why does the Moon change shape?",
+   "today": "Calendars, tides, farming and navigation have always depended on the movements of the Earth, Moon and Sun.",
+   "ahead": "Precise measurements of the Moon's orbit are still used to test gravity and track how the Moon is slowly drifting away."
+  },
+  {
+   "id": "light-years",
+   "type": "idea",
+   "title": "Distances in space",
+   "aka": [
+    "astronomical distances",
+    "parsec",
+    "cosmic distance scale"
+   ],
+   "kind": "idea",
+   "sentence": "Space is so large that distances are given by how long light takes to cross them.",
+   "turn": null,
+   "base": "phys",
+   "question": "If we see a star as it was long ago, are we looking into the past?",
+   "today": "Distances in light-years let us compare the sizes of galaxies and make sense of why signals to far spacecraft take hours.",
+   "ahead": "Measuring distances to far galaxies is still tricky, and different methods give slightly different answers for how fast the universe grows."
+  },
+  {
+   "id": "stellar-life",
+   "type": "idea",
+   "title": "The life of a star",
+   "aka": [
+    "stellar evolution",
+    "supernova",
+    "how stars die"
+   ],
+   "kind": "idea",
+   "sentence": "A star shines by fusing atoms, and how it ends depends on how heavy it is.",
+   "turn": null,
+   "base": "phys",
+   "question": "What happens when a star runs out of fuel?",
+   "today": "Stars make the heavier elements, and when they explode the atoms in our bodies and planets are scattered into space.",
+   "ahead": "Details of how the biggest stars explode and what they leave behind are still studied with new telescopes and detectors."
+  },
+  {
+   "id": "stars-galaxies",
+   "type": "idea",
+   "title": "Stars and galaxies",
+   "aka": [
+    "stars",
+    "galaxies",
+    "the Milky Way"
+   ],
+   "kind": "idea",
+   "sentence": "Stars are huge balls of gas held together by gravity and powered by nuclear fusion, and galaxies are vast families of billions of them.",
+   "turn": null,
+   "base": "phys",
+   "question": "What is a star made of, and why does it shine?",
+   "today": "Studying stars tells us how elements are made and gives clues to the age of the universe, and star catalogues are used to guide spacecraft.",
+   "ahead": "Astronomers are still learning how the first stars formed and how galaxies grew and merged."
+  },
+  {
+   "id": "telescopes",
+   "type": "idea",
+   "title": "Telescopes across the spectrum",
+   "aka": [
+    "radio telescopes",
+    "space telescopes",
+    "astronomical instruments"
+   ],
+   "kind": "idea",
+   "sentence": "Telescopes collect light of every wavelength, from radio to gamma rays, to see different parts of the universe.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do astronomers look at the same sky in radio, infrared and X-rays?",
+   "today": "Telescopes on the ground and in space, such as radio dishes and infrared space observatories, reveal gas, dust and hot objects that visible light misses.",
+   "ahead": "Large new arrays and space telescopes are being built, and handling the huge data they produce is a challenge in itself."
+  },
+  {
+   "id": "exoplanets",
+   "type": "idea",
+   "title": "Planets around other stars",
+   "aka": [
+    "planets around other stars",
+    "transit method",
+    "extrasolar planets"
+   ],
+   "kind": "idea",
+   "sentence": "Thousands of planets have been found by watching stars dim or wobble.",
+   "turn": null,
+   "base": "phys",
+   "question": "How do you find a planet too faint to see?",
+   "today": "Space telescopes and ground surveys have found thousands of planets, and astronomers now study the air of some to ask if any could hold life.",
+   "ahead": "Finding a small, Earth-like planet and judging whether it could support life remains very hard and debated."
+  },
+  {
+   "id": "special-relativity",
+   "type": "idea",
+   "title": "Special relativity",
+   "aka": [
+    "time dilation",
+    "speed of light limit",
+    "Einstein's relativity"
+   ],
+   "kind": "idea",
+   "sentence": "Time and space measurements depend on how fast you move, and nothing can go faster than light.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why would a clock on a fast spacecraft tick slower than one on Earth?",
+   "today": "Satellite navigation has to allow for relativity to stay accurate, and particle accelerators are built using its rules.",
+   "ahead": "It is very well tested, though physicists still look for any tiny deviation that could point to deeper theories."
+  },
+  {
+   "id": "general-relativity",
+   "type": "idea",
+   "title": "Gravity as curved spacetime",
+   "aka": [
+    "curved spacetime",
+    "Einstein's gravity",
+    "gravity and geometry"
+   ],
+   "kind": "idea",
+   "sentence": "Mass bends space and time, and what we feel as gravity is things following the bends.",
+   "turn": null,
+   "base": "phys",
+   "question": "Is gravity a pull, or the shape of space and time?",
+   "today": "It is needed for accurate satellite navigation and explains how light bends around heavy objects, which astronomers use as a lens.",
+   "ahead": "It does not yet fit together with quantum physics, and finding a theory that does is a famous open problem."
+  },
+  {
+   "id": "black-holes",
+   "type": "idea",
+   "title": "Black holes",
+   "aka": [
+    "event horizon",
+    "collapsed stars",
+    "singularity"
+   ],
+   "kind": "idea",
+   "sentence": "A black hole is a region so dense that not even light can escape it.",
+   "turn": null,
+   "base": "phys",
+   "question": "What would happen if you fell into a place nothing could leave?",
+   "today": "Telescopes have imaged the glow around black holes, and they are thought to sit at the centre of most large galaxies.",
+   "ahead": "What happens inside a black hole and what happens to information that falls in are unsettled questions."
+  },
+  {
+   "id": "gravitational-waves",
+   "type": "idea",
+   "title": "Gravitational waves",
+   "aka": [
+    "ripples in spacetime",
+    "LIGO",
+    "spacetime waves"
+   ],
+   "kind": "idea",
+   "sentence": "Ripples in spacetime from colliding black holes and neutron stars can now be detected.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can we feel space itself wobble?",
+   "today": "Detectors in the United States and Europe now record signals from merging black holes and neutron stars, opening a new way to observe the universe.",
+   "ahead": "Future detectors, including ones planned in space, aim to hear fainter and older sources."
+  },
+  {
+   "id": "expanding-universe",
+   "type": "idea",
+   "title": "The expanding universe",
+   "aka": [
+    "Hubble's law",
+    "big bang",
+    "redshift of galaxies"
+   ],
+   "kind": "idea",
+   "sentence": "Distant galaxies are moving away from us, so space itself has been stretching since a hot, dense start about which we know a great deal.",
+   "turn": null,
+   "base": "phys",
+   "question": "If every galaxy moves away from us, are we at the centre?",
+   "today": "The expansion is measured from the redshift of distant galaxies and is the basis of the big bang picture of how the universe began.",
+   "ahead": "Different ways of measuring how fast the universe grows give slightly different answers, and this puzzle is still unresolved."
+  },
+  {
+   "id": "cosmic-background",
+   "type": "idea",
+   "title": "The cosmic microwave background",
+   "aka": [
+    "CMB",
+    "afterglow of the big bang",
+    "microwave background"
+   ],
+   "kind": "idea",
+   "sentence": "Faint radiation from the early universe fills the sky and carries a picture of how everything began.",
+   "turn": null,
+   "base": "phys",
+   "question": "What is the faint glow that comes from every direction in the sky?",
+   "today": "Satellites map its tiny temperature differences, which gives the age, shape and make-up of the universe.",
+   "ahead": "Scientists are still looking in its pattern for clues about what happened in the first moments after the start."
+  },
+  {
+   "id": "dark-matter-energy",
+   "type": "idea",
+   "title": "Dark matter and dark energy",
+   "aka": [
+    "dark matter",
+    "dark energy",
+    "missing mass"
+   ],
+   "kind": "idea",
+   "sentence": "Most of the universe seems to be made of things we cannot see, known only from their effects.",
+   "turn": null,
+   "base": "phys",
+   "question": "If most of the universe cannot be seen, how do we know it is there?",
+   "today": "Galaxies spin faster than their visible stars should allow, and the expansion is speeding up, which points to unseen matter and energy.",
+   "ahead": "What dark matter is made of and what dark energy is remain unknown, and some scientists suggest changes to gravity instead."
+  },
+  {
+   "id": "cosmic-structure",
+   "type": "idea",
+   "title": "How cosmic structure grew",
+   "aka": [
+    "cosmic web",
+    "galaxy formation",
+    "large-scale structure"
+   ],
+   "kind": "idea",
+   "sentence": "Tiny early differences in density grew under gravity into galaxies and the great web they form.",
+   "turn": null,
+   "base": "phys",
+   "question": "How did a smooth early universe end up with galaxies and empty voids?",
+   "today": "Large computer simulations grow galaxies from small early differences and are compared with sky surveys of millions of galaxies.",
+   "ahead": "How the first galaxies formed so quickly, and how faint satellite galaxies fit the picture, are still being worked out."
+  },
+  {
+   "id": "numerical-methods",
+   "type": "idea",
+   "title": "Solving equations on a computer",
+   "aka": [
+    "numerical simulation",
+    "step-by-step solving",
+    "Euler method"
+   ],
+   "kind": "method",
+   "sentence": "When no neat formula exists, computers step through time in small pieces to follow a system.",
+   "turn": null,
+   "base": "phys",
+   "question": "What do you do when an equation has no neat answer?",
+   "today": "Weather forecasts, aircraft design and film effects all depend on computers solving equations in small steps.",
+   "ahead": "Researchers are exploring faster and more reliable methods, including ones that mix learned models with the usual physics."
+  },
+  {
+   "id": "linear-systems",
+   "type": "idea",
+   "title": "Linear and nonlinear systems",
+   "aka": [
+    "nonlinearity",
+    "superposition principle",
+    "linear and nonlinear behaviour"
+   ],
+   "kind": "idea",
+   "sentence": "In a linear system effects add up simply, while in a nonlinear one small causes can have large and surprising results.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can some systems be added up piece by piece while others cannot?",
+   "today": "Linear sums are the basis of much of engineering, while the nonlinear world gives weather, traffic jams and heartbeat rhythms.",
+   "ahead": "Nonlinear systems are mostly handled by computer, and finding general rules for them is still an active area."
+  },
+  {
+   "id": "bifurcations",
+   "type": "idea",
+   "title": "Tipping points and bifurcations",
+   "aka": [
+    "tipping points",
+    "critical transitions",
+    "sudden change in behaviour"
+   ],
+   "kind": "idea",
+   "sentence": "As a setting changes slowly, a system can suddenly change its whole behaviour.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why can a very small nudge sometimes change everything?",
+   "today": "Ideas about tipping points are used for lake ecosystems, power grids, heart rhythms and parts of the climate.",
+   "ahead": "Finding early warning signs before a system tips is an active research area, and results so far are mixed."
+  },
+  {
+   "id": "networks-physics",
+   "type": "idea",
+   "title": "Networks and spreading",
+   "aka": [
+    "network science",
+    "spreading on networks",
+    "contagion"
+   ],
+   "kind": "idea",
+   "sentence": "The shape of connections decides how fast things such as disease or news spread.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do some ideas and diseases race through a population and others fade?",
+   "today": "Network ideas guide how epidemics are tracked, how power grids are protected and how news and rumours spread online.",
+   "ahead": "Real networks change over time, and models that capture that change are still being developed."
+  },
+  {
+   "id": "fractals",
+   "type": "idea",
+   "title": "Fractals",
+   "aka": [
+    "self-similarity",
+    "fractal dimension",
+    "Mandelbrot set"
+   ],
+   "kind": "idea",
+   "sentence": "Some shapes repeat their pattern at every scale, like coastlines and ferns.",
+   "turn": null,
+   "base": "phys",
+   "question": "How can a shape look just as rough when you zoom in as when you zoom out?",
+   "today": "Fractal ideas describe coastlines, clouds and lungs, and are used in computer graphics to make natural-looking landscapes.",
+   "ahead": "Scientists still debate how far fractal descriptions explain how real things grow, rather than just describing their look."
+  },
+  {
+   "id": "renormalisation",
+   "type": "idea",
+   "title": "Zooming out and universality",
+   "aka": [
+    "universality",
+    "coarse-graining",
+    "universality classes"
+   ],
+   "kind": "idea",
+   "sentence": "Very different systems can behave alike near a transition, because details wash out when you view them from far away.",
+   "turn": null,
+   "base": "phys",
+   "question": "Why do very different materials behave in the same way at a critical point?",
+   "today": "The idea explains why water, magnets and many other systems share the same critical behaviour, and it shaped particle physics.",
+   "ahead": "Its links to deep learning, where layers also zoom out step by step, are being explored but are not settled."
+  }
+ ],
+ "edges": [
+  {
+   "from": "catalysts",
+   "type": "needs",
+   "to": "activation-energy",
+   "why": "A catalyst works by offering a route with a lower activation energy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "catalysts",
+   "type": "needs",
+   "to": "reaction-rates",
+   "why": "Its whole job is to change how fast a reaction goes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "equilibrium-chem",
+   "type": "needs",
+   "to": "reaction-rates",
+   "why": "Equilibrium is reached when the forward and backward rates become equal.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "equilibrium-chem",
+   "type": "needs",
+   "to": "reaction-types",
+   "why": "You need to know that some reactions can run in both directions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "le-chatelier",
+   "type": "needs",
+   "to": "equilibrium-chem",
+   "why": "The principle describes how an existing equilibrium responds to a change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "acids-bases",
+   "type": "needs",
+   "to": "polarity-water",
+   "why": "Acids and bases act by passing hydrogen ions through water.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "acids-bases",
+   "type": "needs",
+   "to": "ionic-compounds",
+   "why": "Many acids and alkalis form ions when they dissolve.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "redox",
+   "type": "needs",
+   "to": "electron-shells",
+   "why": "Redox is about electrons leaving one atom and joining another.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "redox",
+   "type": "needs",
+   "to": "reaction-types",
+   "why": "It is one of the main kinds of chemical reaction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "electrolysis",
+   "type": "needs",
+   "to": "redox",
+   "why": "At each electrode, electrons are gained or lost in a redox reaction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "electrolysis",
+   "type": "needs",
+   "to": "ionic-compounds",
+   "why": "The compound must be melted or dissolved so its ions can move.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "electrolysis",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "The current is the flow of charge that drives the change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "enthalpy",
+   "type": "needs",
+   "to": "exo-endo",
+   "why": "Enthalpy is the measure of heat given out or taken in by a reaction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "enthalpy",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "Hess's law holds because energy is conserved whatever route is taken.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kinetics-maths",
+   "type": "needs",
+   "to": "reaction-rates",
+   "why": "A rate equation is a precise statement of how rate behaves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "kinetics-maths",
+   "type": "needs",
+   "to": "differential-equations",
+   "why": "The rate is a rate of change, so the equation is a simple differential equation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fuels-combustion",
+   "type": "needs",
+   "to": "exo-endo",
+   "why": "Burning is a strongly exothermic reaction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fuels-combustion",
+   "type": "needs",
+   "to": "chem-equations",
+   "why": "Burning is described by balancing the equation for fuel plus oxygen.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "computational-chem",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "The simulation must model how atoms hold together and break apart.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "computational-chem",
+   "type": "needs",
+   "to": "numerical-methods",
+   "why": "It steps the equations of motion forward on a computer in small pieces.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "materials-science",
+   "type": "needs",
+   "to": "chemical-bonds",
+   "why": "Properties depend on the kind of bonds between atoms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "materials-science",
+   "type": "needs",
+   "to": "crystals-lattices",
+   "why": "The arrangement of atoms in a lattice shapes strength and conduction.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "materials-science",
+   "type": "needs",
+   "to": "metals-alloys",
+   "why": "Metals and alloys are a main example of linking structure to properties.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "earth-structure",
+   "type": "needs",
+   "to": "seismic-waves",
+   "why": "The layers were discovered from how earthquake waves bend and speed up or stop.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "plate-tectonics",
+   "type": "needs",
+   "to": "earth-structure",
+   "why": "Plates are pieces of the crust and upper mantle that move over the layers below.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "plate-tectonics",
+   "type": "needs",
+   "to": "heat-transfer",
+   "why": "Slow heat movement in the mantle is thought to help drive the motion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "seismic-waves",
+   "type": "needs",
+   "to": "wave-types",
+   "why": "Earthquakes make both sideways and push-pull waves that travel differently.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "seismic-waves",
+   "type": "needs",
+   "to": "wave-speed",
+   "why": "Locating a quake uses the speed of waves and the time they take to arrive.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rock-cycle",
+   "type": "needs",
+   "to": "plate-tectonics",
+   "why": "Burial, uplift and melting are driven by moving plates.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "rock-cycle",
+   "type": "needs",
+   "to": "state-changes",
+   "why": "Rock melts and freezes again as magma and lava.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deep-time",
+   "type": "needs",
+   "to": "rock-cycle",
+   "why": "Layers of rock laid down over time are the record that is read.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "deep-time",
+   "type": "needs",
+   "to": "radioactivity",
+   "why": "Ages are measured from the steady decay of radioactive atoms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "atmosphere",
+   "type": "needs",
+   "to": "gas-laws",
+   "why": "Air pressure and temperature follow the gas laws.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "atmosphere",
+   "type": "needs",
+   "to": "gravity-weight",
+   "why": "Gravity holds the air to the planet and makes it thinner with height.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "weather",
+   "type": "needs",
+   "to": "atmosphere",
+   "why": "Weather happens in the lowest layer of the atmosphere.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "weather",
+   "type": "needs",
+   "to": "heat-transfer",
+   "why": "Uneven heating of air and ground drives winds and clouds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "water-cycle",
+   "type": "needs",
+   "to": "state-changes",
+   "why": "Water cycles between liquid, vapour and ice.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "water-cycle",
+   "type": "needs",
+   "to": "atmosphere",
+   "why": "Vapour rises, cools and condenses into clouds in the atmosphere.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oceans-currents",
+   "type": "needs",
+   "to": "heat-transfer",
+   "why": "Currents are a large-scale way of moving heat.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "oceans-currents",
+   "type": "needs",
+   "to": "fluid-flow",
+   "why": "They follow the laws of flowing fluids on a spinning planet.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "greenhouse",
+   "type": "needs",
+   "to": "atmosphere",
+   "why": "The gases that matter are small parts of the atmosphere.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "greenhouse",
+   "type": "needs",
+   "to": "blackbody",
+   "why": "Earth gives out heat as infrared radiation, as every warm body does.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "greenhouse",
+   "type": "needs",
+   "to": "em-spectrum-bands",
+   "why": "The gases absorb infrared but let visible sunlight through.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "carbon-cycle",
+   "type": "needs",
+   "to": "atmosphere",
+   "why": "Carbon dioxide in the air is one of the main stores.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "carbon-cycle",
+   "type": "needs",
+   "to": "fuels-combustion",
+   "why": "Burning fuels moves carbon from underground stores into the air.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "energy-balance",
+   "type": "needs",
+   "to": "blackbody",
+   "why": "A planet loses heat as radiation that depends on its temperature.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "energy-balance",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "The balance is a bookkeeping of energy in and energy out.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "energy-balance",
+   "type": "needs",
+   "to": "greenhouse",
+   "why": "Gases in the air change how much heat escapes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "climate-change",
+   "type": "needs",
+   "to": "carbon-cycle",
+   "why": "Added carbon dioxide from burning fuels is the main cause.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "climate-change",
+   "type": "needs",
+   "to": "energy-balance",
+   "why": "Warming is a shift in the planet's energy balance.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "earth-resources",
+   "type": "needs",
+   "to": "rock-cycle",
+   "why": "Metals, stone and fuels are made by slow rock processes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "earth-resources",
+   "type": "needs",
+   "to": "fuels-combustion",
+   "why": "Fuels are a main resource that is used up when burnt.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "solar-system",
+   "type": "needs",
+   "to": "gravity-orbits",
+   "why": "The Sun's gravity holds every planet in orbit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "earth-moon-sun",
+   "type": "needs",
+   "to": "solar-system",
+   "why": "These three bodies are the nearest part of the Solar System.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "light-years",
+   "type": "needs",
+   "to": "orders-of-magnitude",
+   "why": "Space distances need numbers of very different sizes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "light-years",
+   "type": "needs",
+   "to": "em-light",
+   "why": "Light travels at a fixed speed and sets the unit.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stellar-life",
+   "type": "needs",
+   "to": "stars-galaxies",
+   "why": "A star's life is the story of how it balances gravity and fusion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stellar-life",
+   "type": "needs",
+   "to": "fission-fusion",
+   "why": "Its fuel is the fusing of lighter atoms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stars-galaxies",
+   "type": "needs",
+   "to": "fission-fusion",
+   "why": "Stars shine by fusing light atoms into heavier ones.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stars-galaxies",
+   "type": "needs",
+   "to": "gravity-orbits",
+   "why": "Gravity holds stars together and holds galaxies together.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "stars-galaxies",
+   "type": "needs",
+   "to": "light-years",
+   "why": "Their scale is given in light-years.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "telescopes",
+   "type": "needs",
+   "to": "em-spectrum-bands",
+   "why": "Different wavelengths show different things.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "telescopes",
+   "type": "needs",
+   "to": "reflection-refraction",
+   "why": "Mirrors and lenses gather and focus the light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exoplanets",
+   "type": "needs",
+   "to": "solar-system",
+   "why": "Other planetary systems are compared with our own.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exoplanets",
+   "type": "needs",
+   "to": "telescopes",
+   "why": "Detections come from long, careful observations.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "exoplanets",
+   "type": "needs",
+   "to": "doppler",
+   "why": "One method detects the tiny wobble in a star's light as a planet tugs on it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "special-relativity",
+   "type": "needs",
+   "to": "em-light",
+   "why": "The theory starts from the fact that light has the same speed for everyone.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "special-relativity",
+   "type": "needs",
+   "to": "speed-velocity",
+   "why": "It changes how speeds and times are compared between moving observers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "general-relativity",
+   "type": "needs",
+   "to": "special-relativity",
+   "why": "It extends relativity to include gravity and acceleration.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "general-relativity",
+   "type": "needs",
+   "to": "gravity-weight",
+   "why": "It gives a new picture of what gravity is.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "black-holes",
+   "type": "needs",
+   "to": "general-relativity",
+   "why": "They are solutions of the equations of general relativity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "black-holes",
+   "type": "needs",
+   "to": "stellar-life",
+   "why": "Many form when a massive star collapses.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gravitational-waves",
+   "type": "needs",
+   "to": "general-relativity",
+   "why": "Their existence follows from the theory of curved spacetime.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gravitational-waves",
+   "type": "needs",
+   "to": "wave-speed",
+   "why": "They travel as waves at the speed of light.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gravitational-waves",
+   "type": "needs",
+   "to": "black-holes",
+   "why": "The strongest ones we can detect come from merging black holes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expanding-universe",
+   "type": "needs",
+   "to": "doppler",
+   "why": "The stretching of light from galaxies is read like a Doppler shift.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expanding-universe",
+   "type": "needs",
+   "to": "stars-galaxies",
+   "why": "The galaxies are the markers whose motion is tracked.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "expanding-universe",
+   "type": "needs",
+   "to": "light-years",
+   "why": "Their distances must be known to see the pattern.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cosmic-background",
+   "type": "needs",
+   "to": "expanding-universe",
+   "why": "The glow cooled as the universe stretched.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cosmic-background",
+   "type": "needs",
+   "to": "blackbody",
+   "why": "Its spectrum is almost exactly that of a warm body at a very low temperature.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dark-matter-energy",
+   "type": "needs",
+   "to": "expanding-universe",
+   "why": "Dark energy is the name for what seems to speed up the expansion.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dark-matter-energy",
+   "type": "needs",
+   "to": "gravity-orbits",
+   "why": "Dark matter is inferred from orbits that are too fast for visible mass.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "dark-matter-energy",
+   "type": "needs",
+   "to": "stars-galaxies",
+   "why": "The evidence comes from the motion of stars and galaxies.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cosmic-structure",
+   "type": "needs",
+   "to": "cosmic-background",
+   "why": "The early differences in density are seen in the background glow.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cosmic-structure",
+   "type": "needs",
+   "to": "dark-matter-energy",
+   "why": "Dark matter is thought to provide most of the pull that grows the structure.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "numerical-methods",
+   "type": "needs",
+   "to": "differential-equations",
+   "why": "The equations being solved describe how things change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "numerical-methods",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "The method is a step-by-step recipe a computer can follow.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "linear-systems",
+   "type": "needs",
+   "to": "function",
+   "why": "The ideas depend on how an output changes with an input.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "linear-systems",
+   "type": "needs",
+   "to": "oscillations",
+   "why": "A spring is the standard simple linear system.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bifurcations",
+   "type": "needs",
+   "to": "dynamical-attractors",
+   "why": "A bifurcation is when the stable states of a system change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bifurcations",
+   "type": "needs",
+   "to": "linear-systems",
+   "why": "It is a sign of nonlinear behaviour.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "networks-physics",
+   "type": "needs",
+   "to": "graphs",
+   "why": "A network is a graph of nodes and links.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "networks-physics",
+   "type": "needs",
+   "to": "small-world",
+   "why": "A few long links can make spreading much faster.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fractals",
+   "type": "needs",
+   "to": "power-laws",
+   "why": "Fractal size and detail follow scaling laws.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "fractals",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "Fractal dimension is found with logarithms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "renormalisation",
+   "type": "needs",
+   "to": "phase-transitions",
+   "why": "It explains the behaviour of systems near a transition.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "renormalisation",
+   "type": "needs",
+   "to": "power-laws",
+   "why": "Near a transition, quantities follow power laws.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "renormalisation",
+   "type": "needs",
+   "to": "ising-model",
+   "why": "The Ising model is the standard test case.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "weather-ai",
+   "type": "uses",
+   "to": "weather",
+   "why": "Learned forecast models are trained on past weather and predict the same air movements that forecasters study.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "materials-discovery",
+   "type": "uses",
+   "to": "materials-science",
+   "why": "Searching for new materials depends on knowing how structure sets properties.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "materials-discovery",
+   "type": "uses",
+   "to": "computational-chem",
+   "why": "Learned and simulated chemistry is used to screen candidate materials before they are made.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-rates",
+   "type": "same-idea",
+   "to": "catalysts",
+   "why": "Rates of reaction and catalysts covers how catalysts speed up reactions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-equilibrium",
+   "type": "same-idea",
+   "to": "equilibrium-chem",
+   "why": "The school topic teaches reversible reactions and equilibrium.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-ph",
+   "type": "same-idea",
+   "to": "acids-bases",
+   "why": "The school topic is acids, alkalis and the pH scale.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-fuels",
+   "type": "same-idea",
+   "to": "fuels-combustion",
+   "why": "Fuels and the atmosphere covers burning fuels and the gases released.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ch-materials",
+   "type": "same-idea",
+   "to": "materials-science",
+   "why": "The school topic links the properties of materials to their structure.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "gg-weather",
+   "type": "same-idea",
+   "to": "weather",
+   "why": "The geography topic on weather covers pressure, fronts and rainfall.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "es-sustainability",
+   "type": "same-idea",
+   "to": "earth-resources",
+   "why": "Sustainability and resources teaches how resources are used up or replaced.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-space",
+   "type": "same-idea",
+   "to": "solar-system",
+   "why": "Earth and space covers the Sun, planets and their orbits.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-space",
+   "type": "same-idea",
+   "to": "earth-moon-sun",
+   "why": "Earth and space covers seasons, phases and eclipses.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}

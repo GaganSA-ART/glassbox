@@ -1,0 +1,1547 @@
+{
+ "nodes": [
+  {
+   "id": "what-is-psychology",
+   "type": "idea",
+   "title": "What psychology studies",
+   "aka": [
+    "science of mind and behaviour",
+    "the psychological sciences",
+    "study of the mind"
+   ],
+   "kind": "idea",
+   "sentence": "Psychology is the scientific study of mind and behaviour, from how we see to how we get on with each other.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you study something you cannot open up and look at?",
+   "today": "Psychology shapes how schools teach, how apps are built to hold attention, how workplaces plan teams and how clinics treat worry and low mood.",
+   "ahead": "The field still argues over how much of the mind can be explained by brain activity and how far lab findings carry over to everyday life."
+  },
+  {
+   "id": "mind-brain",
+   "type": "idea",
+   "title": "Mind and brain",
+   "aka": [
+    "brain and mind",
+    "the mind-body question",
+    "neural basis of thought"
+   ],
+   "kind": "idea",
+   "sentence": "The brain is the organ that makes mind possible, and psychologists ask how its activity relates to thoughts, feelings and actions.",
+   "turn": null,
+   "base": "mind",
+   "question": "If every thought is brain activity, what is left for psychology to explain?",
+   "today": "Brain scans show which areas are busier during reading, fear or decisions, and doctors use the same maps to plan surgery and track recovery.",
+   "ahead": "Scans show where activity changes but not yet how activity becomes experience, and many scan findings are still being checked for how well they hold up."
+  },
+  {
+   "id": "history-schools",
+   "type": "idea",
+   "title": "Schools of psychology",
+   "aka": [
+    "history of psychology",
+    "behaviourism and the cognitive revolution",
+    "from introspection to cognition"
+   ],
+   "kind": "idea",
+   "sentence": "Over its history the field has moved from looking inward, to studying only behaviour, to studying the mind as an information processor.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why did psychologists once refuse to talk about the mind at all?",
+   "today": "Each school left tools in use today: behaviour therapy from behaviourism, cognitive therapy and memory models from the information-processing view.",
+   "ahead": "Many researchers now blend brain data, behaviour and computer models instead of following one school."
+  },
+  {
+   "id": "variables-operationalising",
+   "type": "idea",
+   "title": "Variables and operational definitions",
+   "aka": [
+    "operationalisation",
+    "how to measure a concept",
+    "independent and dependent variables"
+   ],
+   "kind": "idea",
+   "sentence": "To measure something like stress, a researcher must say exactly what will be counted, such as a heart rate or a score on a set of questions.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you measure something as vague as happiness?",
+   "today": "Every psychology paper says what its key terms meant in practice, which lets other teams repeat the work or argue the measure was poor.",
+   "ahead": "Different studies often measure the same idea in different ways, which makes results hard to compare, and researchers are working on shared measures."
+  },
+  {
+   "id": "experiments-design",
+   "type": "idea",
+   "title": "Experiments and control groups",
+   "aka": [
+    "controlled experiment",
+    "random assignment",
+    "comparison groups"
+   ],
+   "kind": "idea",
+   "sentence": "An experiment changes one thing on purpose and compares it with a group where nothing changed, to see what causes what.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can you tell that a change caused an effect and did not just come alongside it?",
+   "today": "Trials of teaching methods, therapies and website designs all use groups chosen by chance so that only the change being tested differs.",
+   "ahead": "Real life is messy, so researchers keep searching for ways to test causes outside the lab without losing control."
+  },
+  {
+   "id": "observation-case-studies",
+   "type": "idea",
+   "title": "Observation and case studies",
+   "aka": [
+    "naturalistic observation",
+    "single-case study",
+    "field study of behaviour"
+   ],
+   "kind": "idea",
+   "sentence": "Watching people in real settings, or studying one case closely, gives rich detail but cannot show cause on its own.",
+   "turn": null,
+   "base": "mind",
+   "question": "What can one person's story teach us that a big study cannot?",
+   "today": "Famous patients with brain damage taught doctors how memory and speech work, and researchers still watch children at play to see how they learn.",
+   "ahead": "Phones and wearables record behaviour at a scale never seen before, which brings new detail and new worries about privacy."
+  },
+  {
+   "id": "surveys-sampling",
+   "type": "idea",
+   "title": "Surveys and sampling",
+   "aka": [
+    "questionnaires",
+    "survey research",
+    "representative samples"
+   ],
+   "kind": "idea",
+   "sentence": "A survey asks many people questions, and its results are only as good as how fairly the people were chosen and how clear the questions were.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can asking a thousand people tell you about millions?",
+   "today": "Polls, school wellbeing surveys and market research all depend on picking people fairly and on wording that does not push the answer.",
+   "ahead": "Fewer people answer calls and letters now, and online panels can miss some groups, so researchers keep adjusting how they correct for who replies."
+  },
+  {
+   "id": "descriptive-stats-psych",
+   "type": "idea",
+   "title": "Describing results",
+   "aka": [
+    "summarising a study",
+    "means and spread in studies",
+    "reading a psychology graph"
+   ],
+   "kind": "idea",
+   "sentence": "Averages, spread and graphs summarise what was found in a group of people, so that a reader can see the pattern without every score.",
+   "turn": null,
+   "base": "mind",
+   "question": "What does an average hide about the people it describes?",
+   "today": "Every study report opens with averages and graphs, and good ones show the spread so that you can see how much people differed.",
+   "ahead": "Journals increasingly ask authors to show every data point, since an average on its own can mislead."
+  },
+  {
+   "id": "inference-significance",
+   "type": "idea",
+   "title": "Significance and effect size",
+   "aka": [
+    "p-values and effect sizes",
+    "statistical significance",
+    "how big is the effect"
+   ],
+   "kind": "idea",
+   "sentence": "A significant result says a finding is unlikely to be chance, and effect size says how big it is, which can be small even when the result is significant.",
+   "turn": null,
+   "base": "mind",
+   "question": "If a result is real, is it also large enough to matter?",
+   "today": "News about a new finding often says only that it is significant, while readers need to know the size of the effect and how many people were studied.",
+   "ahead": "Using one cut-off for significance is contested, and some statisticians want estimates with ranges or Bayesian methods instead."
+  },
+  {
+   "id": "replication-crisis",
+   "type": "idea",
+   "title": "Replication and the credibility of findings",
+   "aka": [
+    "credibility revolution in psychology",
+    "failure to replicate",
+    "open science in psychology"
+   ],
+   "kind": "idea",
+   "sentence": "Many well-known findings have not held up when repeated, though how big the problem is and why is still argued, so the field now values larger samples, preregistration and sharing of data.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can a result in a famous paper turn out not to be true?",
+   "today": "Journals now publish registered reports and many labs share data, and several famous results, such as some social priming findings, failed repeat tests.",
+   "ahead": "Researchers disagree on how to judge whether a repeat has really failed, and on how much of the field was affected."
+  },
+  {
+   "id": "ethics-research",
+   "type": "idea",
+   "title": "Ethics in research",
+   "aka": [
+    "research ethics",
+    "informed consent",
+    "debriefing and harm"
+   ],
+   "kind": "idea",
+   "sentence": "Studies on people need consent, protection from harm and honest explanation afterwards.",
+   "turn": null,
+   "base": "mind",
+   "question": "When is it right to study people who do not know what you are testing?",
+   "today": "Ethics committees review studies before they start, and rules grew partly in response to cases such as Milgram's obedience studies and medical abuses.",
+   "ahead": "Studies using phone data or public posts raise new questions about what counts as consent and who owns the data."
+  },
+  {
+   "id": "bias-in-samples",
+   "type": "idea",
+   "title": "Who gets studied",
+   "aka": [
+    "WEIRD samples",
+    "student samples",
+    "sampling bias in psychology"
+   ],
+   "kind": "idea",
+   "sentence": "Many studies use university students from rich countries, which limits how far their findings can be applied to everyone.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do findings from a few thousand students tell us about all people?",
+   "today": "Researchers have shown that some results, such as certain illusions and fairness choices, differ across cultures, so findings from one group cannot be assumed for all.",
+   "ahead": "Large international teams are now collecting data from many countries, but most research still comes from a small part of the world."
+  },
+  {
+   "id": "senses-transduction",
+   "type": "idea",
+   "title": "The senses and transduction",
+   "aka": [
+    "sensory receptors",
+    "sensation",
+    "turning energy into nerve signals"
+   ],
+   "kind": "idea",
+   "sentence": "Each sense turns a kind of physical energy, such as light or pressure, into signals the nervous system can use.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does light or sound become a thought?",
+   "today": "Cochlear implants and retinal implants work by copying this step, turning sound or light into electrical signals the nerves can carry.",
+   "ahead": "Engineers and scientists are still working to make artificial senses carry as much detail as natural ones."
+  },
+  {
+   "id": "thresholds-signal-detection",
+   "type": "idea",
+   "title": "Thresholds and signal detection",
+   "aka": [
+    "signal detection theory",
+    "detection threshold",
+    "hits and false alarms"
+   ],
+   "kind": "idea",
+   "sentence": "Detecting a faint signal depends on both the signal and how willing the person is to say yes, which signal detection theory separates.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do two people with equally good ears give different answers about a faint sound?",
+   "today": "Hearing tests, airport scanners and radiologists reading images all trade missed signals against false alarms, and the same trade-off appears in any alarm.",
+   "ahead": "Researchers still ask how people set their own cut-off and how it shifts with rewards, fatigue and training."
+  },
+  {
+   "id": "vision-basics",
+   "type": "idea",
+   "title": "How vision works",
+   "aka": [
+    "the visual system",
+    "from retina to brain",
+    "how we see"
+   ],
+   "kind": "idea",
+   "sentence": "Light is focused on the retina, turned into signals, and processed in stages in the brain to give a seen world.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does it feel like we simply see the world as it is?",
+   "today": "Glasses, eye surgery and cameras all rest on this chain, and medical tests of the eye check each stage along the way.",
+   "ahead": "Researchers are still learning how much of the picture is made in the brain rather than read straight off the eye."
+  },
+  {
+   "id": "colour-vision",
+   "type": "idea",
+   "title": "Colour vision",
+   "aka": [
+    "trichromacy",
+    "cone cells",
+    "seeing colour"
+   ],
+   "kind": "idea",
+   "sentence": "We see colour through three kinds of cone cell and the comparison of their signals.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does mixing red and green light make yellow?",
+   "today": "Screens make every colour from three kinds of light because our eyes have three kinds of cone, and colour blindness comes from changes in these cones.",
+   "ahead": "Scientists still argue how much language shapes the way people sort and notice colours."
+  },
+  {
+   "id": "depth-motion",
+   "type": "idea",
+   "title": "Depth and motion perception",
+   "aka": [
+    "depth cues",
+    "binocular disparity",
+    "seeing movement"
+   ],
+   "kind": "idea",
+   "sentence": "The brain uses cues such as overlap, size and the difference between the two eyes to judge distance and movement.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does a flat image on the eye give a three-dimensional world?",
+   "today": "3D films, virtual reality headsets and painters all use these cues, and drivers rely on them to judge speed and distance.",
+   "ahead": "Virtual reality still struggles with cues that conflict, which can cause discomfort, so designers are looking for better ways to match them."
+  },
+  {
+   "id": "object-recognition",
+   "type": "idea",
+   "title": "Recognising objects",
+   "aka": [
+    "object perception",
+    "seeing a chair from any angle",
+    "visual recognition"
+   ],
+   "kind": "idea",
+   "sentence": "We identify things across changes in angle, light and size, which is a hard problem the brain solves quickly.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you know a cup is a cup from any angle?",
+   "today": "Face recognition on phones, medical image checks and self-driving cars all try to solve the same problem that people solve effortlessly.",
+   "ahead": "Scientists still disagree on whether the brain stores a few views of each object or builds a more general model."
+  },
+  {
+   "id": "perceptual-constancy",
+   "type": "idea",
+   "title": "Perceptual constancy",
+   "aka": [
+    "size constancy",
+    "colour constancy",
+    "stable perception"
+   ],
+   "kind": "idea",
+   "sentence": "A door looks the same shape as it swings and a white shirt looks white in dim light, because the brain corrects for the viewing conditions.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does the world look steady when the image on your eye keeps changing?",
+   "today": "Photographers and screen designers meet this when a camera shows a different colour from what the eye saw, and the viral dress photo split viewers.",
+   "ahead": "Why people disagreed over the colours in that photo is still studied, with ideas about assumed lighting in the brain."
+  },
+  {
+   "id": "hearing-speech-perception",
+   "type": "idea",
+   "title": "Hearing and speech perception",
+   "aka": [
+    "how we hear",
+    "speech recognition in people",
+    "sound and the ear"
+   ],
+   "kind": "idea",
+   "sentence": "The ear turns sound waves into signals, and the brain picks out words from a stream with few clear gaps.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do we hear separate words when speech is nearly a continuous sound?",
+   "today": "Hearing aids, captions and voice assistants all deal with the problem of picking words from a stream of sound, especially in noise.",
+   "ahead": "Researchers are still working out how listeners cope so well with accents and noise, and how to help people who struggle."
+  },
+  {
+   "id": "touch-pain-body",
+   "type": "idea",
+   "title": "Touch, pain and body sense",
+   "aka": [
+    "somatosensation",
+    "proprioception",
+    "pain perception"
+   ],
+   "kind": "idea",
+   "sentence": "Skin and body sensors tell us about contact, temperature, pain and where our limbs are.",
+   "turn": null,
+   "base": "mind",
+   "question": "How do you know where your hand is with your eyes closed?",
+   "today": "Touch screens, prosthetic limbs and pain treatments all depend on how skin and body sensors work, and on the fact that pain is shaped by the brain as well as the injury.",
+   "ahead": "Why pain sometimes continues after an injury has healed is still being studied, and treatments are improving only slowly."
+  },
+  {
+   "id": "multisensory",
+   "type": "idea",
+   "title": "Combining the senses",
+   "aka": [
+    "multisensory integration",
+    "McGurk effect",
+    "ventriloquist effect"
+   ],
+   "kind": "idea",
+   "sentence": "The brain merges sight, sound and touch, which can improve judgement and sometimes create illusions.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does a film seem to speak from the actor's mouth and not the speakers?",
+   "today": "Ventriloquists, cinema sound and the McGurk effect, in which lip movements change the sound you hear, show the senses working together.",
+   "ahead": "Researchers are still testing how the brain decides which signals belong together, and how much this differs between people."
+  },
+  {
+   "id": "top-down-bottom-up",
+   "type": "idea",
+   "title": "Top-down and bottom-up processing",
+   "aka": [
+    "expectation and perception",
+    "data-driven and concept-driven processing",
+    "perceptual set"
+   ],
+   "kind": "idea",
+   "sentence": "Perception combines what arrives from the senses with what we expect from experience.",
+   "turn": null,
+   "base": "mind",
+   "question": "How much of what you see comes from the world and how much from your own head?",
+   "today": "Reading messy handwriting or hearing speech in a noisy room works because we fill gaps with what we expect, and expectations can also mislead us.",
+   "ahead": "Scientists debate how early in the brain expectations can change what we see, and many experiments on this are still disputed."
+  },
+  {
+   "id": "divided-attention",
+   "type": "idea",
+   "title": "Divided attention and multitasking",
+   "aka": [
+    "multitasking",
+    "dual-task interference",
+    "attention capacity"
+   ],
+   "kind": "idea",
+   "sentence": "Doing two demanding things at once usually hurts both, because they compete for limited capacity.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can you really do two things at once?",
+   "today": "Studies of phone use while driving show slower reactions and more missed hazards, and the same costs show up when people switch between messages and work.",
+   "ahead": "A few people were reported to multitask unusually well, but this claim is disputed, and researchers still argue how many separate pools of attention exist."
+  },
+  {
+   "id": "change-inattentional-blindness",
+   "type": "idea",
+   "title": "Inattentional and change blindness",
+   "aka": [
+    "invisible gorilla",
+    "change blindness",
+    "missing what is in plain sight"
+   ],
+   "kind": "idea",
+   "sentence": "People can miss large things they are not attending to, which shows how selective seeing is.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can you look straight at something and not see it?",
+   "today": "The invisible gorilla video and cases of drivers who looked but did not see show how often attention, not the eye, decides what we notice.",
+   "ahead": "Researchers still argue about how much unattended information the brain handles without awareness."
+  },
+  {
+   "id": "visual-search",
+   "type": "idea",
+   "title": "Visual search",
+   "aka": [
+    "finding a target",
+    "pop-out effect",
+    "searching among distractors"
+   ],
+   "kind": "idea",
+   "sentence": "Finding a target among distractors is quick when it differs in one clear feature and slow when it does not.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does one red dot jump out but a particular letter in a page of text does not?",
+   "today": "Airport baggage screening, radiology and the design of warning signs and menus all depend on how quickly people can find what they need.",
+   "ahead": "Classic theories of search split it into stages, which some researchers dispute, and rare targets are still missed far too often in real screening."
+  },
+  {
+   "id": "cognitive-control",
+   "type": "idea",
+   "title": "Cognitive control",
+   "aka": [
+    "executive function",
+    "task switching",
+    "inhibition"
+   ],
+   "kind": "idea",
+   "sentence": "Executive control lets us hold goals, ignore distractions and switch between tasks, with a cost each time.",
+   "turn": null,
+   "base": "mind",
+   "question": "What is happening in your head when you stop yourself doing the obvious thing?",
+   "today": "The Stroop task, where you name the ink colour of a colour word, shows this control, and it is tested in schools and in clinics for conditions affecting focus.",
+   "ahead": "Brain training games promise to improve control, but evidence that the gains carry over to daily life is weak and contested."
+  },
+  {
+   "id": "automaticity",
+   "type": "idea",
+   "title": "Automatic and controlled processes",
+   "aka": [
+    "automatic processing",
+    "controlled processing",
+    "skill automation"
+   ],
+   "kind": "idea",
+   "sentence": "Skills practised many times become automatic and need little attention.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can you drive home and remember nothing of the journey?",
+   "today": "Reading, typing and driving become automatic with practice, which frees attention for other things but can also cause slips when habits fire in the wrong place.",
+   "ahead": "Whether any process is fully automatic is debated, since attention may still switch many of them on or off."
+  },
+  {
+   "id": "sleep-dreams",
+   "type": "idea",
+   "title": "Sleep stages and dreams",
+   "aka": [
+    "REM and non-REM sleep",
+    "why we dream",
+    "sleep and memory"
+   ],
+   "kind": "idea",
+   "sentence": "Sleep has stages that matter for health, mood and memory, and the purpose of dreams is still debated.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we spend a third of life unconscious, and what are dreams for?",
+   "today": "Sleep clinics, school start times and shift-work rules all draw on sleep research, and poor sleep is linked with worse mood and attention.",
+   "ahead": "There is no agreed answer to why we dream, and the exact ways sleep helps memory are still being tested."
+  },
+  {
+   "id": "flow-fatigue",
+   "type": "idea",
+   "title": "Fatigue and flow",
+   "aka": [
+    "mental fatigue",
+    "flow state",
+    "effort and absorption"
+   ],
+   "kind": "idea",
+   "sentence": "Sustained effort tires us, while deep absorption in a well-matched task can feel effortless, though how best to explain either is still argued.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does one hour of study drag while an hour of a game flies by?",
+   "today": "Game designers, teachers and sports coaches try to match task difficulty to skill so that people stay absorbed and know when to rest.",
+   "ahead": "The idea that willpower is a fuel that runs out has failed several large repeat tests, so the causes of mental fatigue remain disputed."
+  },
+  {
+   "id": "memory-stages",
+   "type": "idea",
+   "title": "Encoding, storage and retrieval",
+   "aka": [
+    "how memory works",
+    "memory processes",
+    "stages of memory"
+   ],
+   "kind": "idea",
+   "sentence": "Remembering involves taking information in, keeping it, and getting it back when needed, and failure can happen at any step.",
+   "turn": null,
+   "base": "mind",
+   "question": "When you forget something, did it go in at all?",
+   "today": "Study tips, police interviews and memory tests in clinics all ask which of the three steps went wrong.",
+   "ahead": "Researchers still debate whether these steps are really separate or are parts of one process that changes with use."
+  },
+  {
+   "id": "sensory-memory",
+   "type": "idea",
+   "title": "Sensory memory",
+   "aka": [
+    "iconic memory",
+    "echoic memory",
+    "brief sensory trace"
+   ],
+   "kind": "idea",
+   "sentence": "The senses keep a very brief trace of what just happened, for a second or so.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does a sparkler leave a trail of light?",
+   "today": "Film and animation work because the eye holds each image for a moment, and you can replay a sentence you only half heard in the second afterwards.",
+   "ahead": "Debate continues over whether this trace is a true memory store or part of perception itself."
+  },
+  {
+   "id": "chunking-capacity",
+   "type": "idea",
+   "title": "Chunking and capacity",
+   "aka": [
+    "Miller's magic number",
+    "memory span",
+    "grouping to remember"
+   ],
+   "kind": "idea",
+   "sentence": "Grouping items into meaningful units, such as a phone number in blocks, lets us hold more in working memory than a raw count would allow.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why are long numbers easier to remember when they are split into pieces?",
+   "today": "Phone numbers, card numbers and chess masters recalling positions all use chunks, and teachers use the same idea to break up new material.",
+   "ahead": "The old figure of seven items has been revised, with many researchers now estimating about four chunks, and the exact limit is still debated."
+  },
+  {
+   "id": "procedural-memory",
+   "type": "idea",
+   "title": "Procedural memory",
+   "aka": [
+    "skill memory",
+    "muscle memory",
+    "how-to memory"
+   ],
+   "kind": "idea",
+   "sentence": "Skills such as riding a bike are remembered without needing to recall particular events.",
+   "turn": null,
+   "base": "mind",
+   "question": "How can you ride a bike after years, yet not recall learning it?",
+   "today": "Musicians, sportspeople and typists rely on it, and patients with severe amnesia can still learn new skills.",
+   "ahead": "Researchers still ask how skills are stored and how they stay stable for decades while remaining open to change."
+  },
+  {
+   "id": "levels-processing",
+   "type": "idea",
+   "title": "Levels of processing",
+   "aka": [
+    "depth of processing",
+    "elaborative encoding",
+    "meaning helps memory"
+   ],
+   "kind": "idea",
+   "sentence": "Thinking about the meaning of something helps it stick better than just repeating it.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do you remember a story better than a list of words?",
+   "today": "Good revision methods, such as explaining ideas in your own words, rest on this, and the effect is well supported in experiments.",
+   "ahead": "The original theory is criticised for being circular, since depth was hard to define apart from remembering well, so newer accounts try to fix that."
+  },
+  {
+   "id": "forgetting-interference",
+   "type": "idea",
+   "title": "Forgetting and interference",
+   "aka": [
+    "forgetting curve",
+    "decay and interference",
+    "retrieval failure"
+   ],
+   "kind": "idea",
+   "sentence": "We lose memories through decay of traces, interference from other material and failure to find the cue.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we forget so much, and is it always a failure?",
+   "today": "The forgetting curve, first measured by Ebbinghaus, still guides how apps schedule reviews, and new passwords can push out old ones.",
+   "ahead": "Researchers argue about whether traces ever fade by themselves, and some suggest forgetting is useful because it keeps memory focused."
+  },
+  {
+   "id": "retrieval-cues",
+   "type": "idea",
+   "title": "Retrieval cues and context",
+   "aka": [
+    "context-dependent memory",
+    "encoding specificity",
+    "state-dependent memory"
+   ],
+   "kind": "idea",
+   "sentence": "Memory is better when the setting or state at recall matches that at learning.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do you sometimes forget why you walked into a room?",
+   "today": "Police use context reinstatement in interviews, and students are told to practise in conditions like the exam room.",
+   "ahead": "Classic claims about learning underwater or in different moods are contested, since later studies found the effects smaller and less steady than first reported."
+  },
+  {
+   "id": "spacing-testing",
+   "type": "idea",
+   "title": "Spacing and the testing effect",
+   "aka": [
+    "spaced practice",
+    "retrieval practice",
+    "distributed learning"
+   ],
+   "kind": "idea",
+   "sentence": "Spreading practice over time and testing yourself usually beat cramming and rereading.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does cramming feel so good and work so badly?",
+   "today": "Flashcard apps and language courses space reviews on purpose, and many teachers use short quizzes because retrieving a fact strengthens it.",
+   "ahead": "Scientists are still working out the best gaps for different subjects, and how much of the benefit holds in real classrooms."
+  },
+  {
+   "id": "amnesia-hippocampus",
+   "type": "idea",
+   "title": "Amnesia and the hippocampus",
+   "aka": [
+    "patient HM",
+    "anterograde amnesia",
+    "hippocampal damage"
+   ],
+   "kind": "idea",
+   "sentence": "Cases of brain damage showed that one region is needed to form new lasting memories of events.",
+   "turn": null,
+   "base": "mind",
+   "question": "What can a person who cannot make new memories still do?",
+   "today": "The case of patient HM, who could learn skills but not remember new events, still shapes how doctors test memory after injury and in dementia.",
+   "ahead": "Scientists argue over how long the hippocampus is needed for an old memory, with rival theories giving different answers."
+  },
+  {
+   "id": "eyewitness-memory",
+   "type": "idea",
+   "title": "Eyewitness memory",
+   "aka": [
+    "witness testimony",
+    "misidentification",
+    "suggestive questioning"
+   ],
+   "kind": "idea",
+   "sentence": "Memory for crimes and accidents can be changed by questions asked afterwards and is less reliable than it feels.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can a sure witness still be wrong?",
+   "today": "Courts and police now use careful line-ups and interview rules, because mistaken identifications have been behind wrongful convictions.",
+   "ahead": "Researchers disagree about how far a witness's confidence can be trusted, with recent work suggesting that first, uncontaminated confidence is more useful than once thought."
+  },
+  {
+   "id": "autobiographical",
+   "type": "idea",
+   "title": "Autobiographical memory",
+   "aka": [
+    "life story memory",
+    "memories of your own life",
+    "reminiscence bump"
+   ],
+   "kind": "idea",
+   "sentence": "We build a story of our own lives from remembered events, which shapes who we feel we are.",
+   "turn": null,
+   "base": "mind",
+   "question": "How much of your life story is exactly what happened?",
+   "today": "People tell and retell their life story in job interviews and in therapy, and loss of this memory in illness can feel like losing oneself.",
+   "ahead": "Researchers are still working out how much of a life story is rebuilt each time it is told, and how culture shapes it."
+  },
+  {
+   "id": "mnemonics-expertise",
+   "type": "idea",
+   "title": "Mnemonics and expert memory",
+   "aka": [
+    "method of loci",
+    "memory palace",
+    "memory athletes"
+   ],
+   "kind": "idea",
+   "sentence": "Memory tricks and long practice let people store far more in useful ways, within a given field.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can anyone train a memory like a memory champion?",
+   "today": "Memory contests, chess masters and doctors who learn thousands of terms use organised tricks and rich knowledge, not raw capacity.",
+   "ahead": "Studies suggest the tricks can be learned, but how far such skills help in other tasks is limited and debated."
+  },
+  {
+   "id": "habituation",
+   "type": "idea",
+   "title": "Habituation and sensitisation",
+   "aka": [
+    "getting used to a signal",
+    "dishabituation",
+    "simple learning"
+   ],
+   "kind": "idea",
+   "sentence": "Animals stop reacting to a harmless repeated signal and may react more strongly to a threatening one.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do you stop hearing a ticking clock?",
+   "today": "Researchers test babies by showing the same picture until they lose interest, and so find what they can tell apart.",
+   "ahead": "Scientists still work on how such simple forms of learning change connections between nerve cells."
+  },
+  {
+   "id": "extinction-generalisation",
+   "type": "idea",
+   "title": "Extinction and generalisation",
+   "aka": [
+    "spontaneous recovery",
+    "stimulus generalisation",
+    "unlearning a response"
+   ],
+   "kind": "idea",
+   "sentence": "A learned link fades when the pairing stops, and it spreads to similar signals.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why can a fear fade and then return?",
+   "today": "Exposure therapy for phobias uses extinction, and the return of a fear after time shows that the old link was suppressed more than erased.",
+   "ahead": "Researchers are still looking for ways to make extinction last, since relapse after treatment is common."
+  },
+  {
+   "id": "punishment-avoidance",
+   "type": "idea",
+   "title": "Punishment and avoidance",
+   "aka": [
+    "avoidance learning",
+    "negative reinforcement",
+    "effects of punishment"
+   ],
+   "kind": "idea",
+   "sentence": "Consequences that people want to avoid shape behaviour, but often less cleanly than rewards do.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does punishing a behaviour make it stop, or just hide it?",
+   "today": "Fines, speed cameras and grades shape what people do, and anxious people can keep avoiding something harmless so that they never learn it is safe.",
+   "ahead": "Classic two-stage theories of avoidance have been questioned, and how best to change behaviour without harm is still studied."
+  }
+ ],
+ "edges": [
+  {
+   "from": "mind-brain",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Linking mind to brain starts with knowing that different brain regions handle different jobs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mind-brain",
+   "type": "needs",
+   "to": "what-is-psychology",
+   "why": "You need to know what psychology sets out to explain before asking how the brain relates to it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "history-schools",
+   "type": "needs",
+   "to": "what-is-psychology",
+   "why": "The schools are rival answers to what psychology should study, so you first need the field itself.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "variables-operationalising",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Turning a question into a testable claim is what forces a researcher to say exactly what will be counted.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "experiments-design",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "An experiment is the scientific method's way of testing a cause against a rival explanation.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "experiments-design",
+   "type": "needs",
+   "to": "variables-operationalising",
+   "why": "You cannot change one thing and measure another until both are defined in countable terms.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "observation-case-studies",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "Careful observation is a way of gathering evidence, and it needs the logic of testing claims to be useful.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "surveys-sampling",
+   "type": "needs",
+   "to": "sampling-stats",
+   "why": "A survey only speaks for a population if the sample drawn from it is chosen fairly.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "surveys-sampling",
+   "type": "needs",
+   "to": "variables-operationalising",
+   "why": "Each survey question must turn an idea such as satisfaction into something people can answer and you can count.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "descriptive-stats-psych",
+   "type": "needs",
+   "to": "average",
+   "why": "Summarising a group of scores starts with the average and how far scores spread around it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inference-significance",
+   "type": "needs",
+   "to": "hypothesis-tests",
+   "why": "Significance comes from a hypothesis test that asks how surprising the result would be if there were no real effect.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "inference-significance",
+   "type": "needs",
+   "to": "descriptive-stats-psych",
+   "why": "Effect size compares the difference between groups with how much people vary, so you must first describe both.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "replication-crisis",
+   "type": "needs",
+   "to": "experiments-design",
+   "why": "Replication means running a well-designed experiment again with new people to see if the result returns.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "replication-crisis",
+   "type": "needs",
+   "to": "inference-significance",
+   "why": "Many failed repeats came from small samples and loose use of significance, which made false positives common.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "replication-crisis",
+   "type": "needs",
+   "to": "power",
+   "why": "Small studies with low power find real effects rarely and exaggerate the ones they do find, a main cause of non-replication.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ethics-research",
+   "type": "needs",
+   "to": "what-is-psychology",
+   "why": "Ethics rules exist because psychology studies living people, which sets it apart from studying rocks.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ethics-research",
+   "type": "needs",
+   "to": "experiments-design",
+   "why": "Ethics decides which experiments may be run, such as when people can be misled or placed in a control group.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bias-in-samples",
+   "type": "needs",
+   "to": "surveys-sampling",
+   "why": "Who gets studied is a sampling question: a convenient sample of students is not a fair sample of humanity.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "senses-transduction",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Receptors pass on their signals as nerve impulses, so you need to know how a neuron fires.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "thresholds-signal-detection",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "Detection is about whether the nervous system's signal rises above the noise it also carries.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "thresholds-signal-detection",
+   "type": "needs",
+   "to": "noise-signal",
+   "why": "The theory treats a faint stimulus as a signal that has to be told apart from random background noise.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vision-basics",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "Vision is one sense, and it starts when photoreceptors turn light into nerve signals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "vision-basics",
+   "type": "needs",
+   "to": "optics-lenses",
+   "why": "The eye focuses light on the retina with a lens, just as a camera does.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "colour-vision",
+   "type": "needs",
+   "to": "vision-basics",
+   "why": "The three cone types are cells in the retina, so colour builds on the basic path of sight.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "colour-vision",
+   "type": "needs",
+   "to": "em-light",
+   "why": "Colour depends on the wavelength of light, which the three cone types sample differently.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "depth-motion",
+   "type": "needs",
+   "to": "vision-basics",
+   "why": "Depth cues are worked out from the flat images on the two retinas and how they change.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "object-recognition",
+   "type": "needs",
+   "to": "vision-basics",
+   "why": "Recognition starts from the edges and shapes that early stages of vision pull out of the image.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "object-recognition",
+   "type": "needs",
+   "to": "visual-hierarchy",
+   "why": "The brain recognises objects by passing signals up a series of visual areas that detect ever richer features.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "perceptual-constancy",
+   "type": "needs",
+   "to": "vision-basics",
+   "why": "Constancy corrects the raw retinal image, so you need to know what the eye first delivers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "perceptual-constancy",
+   "type": "needs",
+   "to": "depth-motion",
+   "why": "Size constancy works because the brain uses distance cues to correct apparent size.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hearing-speech-perception",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "Hearing begins when hair cells in the ear turn vibration into nerve signals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hearing-speech-perception",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "Sound is a wave, and pitch and loudness come from its frequency and size.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "hearing-speech-perception",
+   "type": "needs",
+   "to": "phonemes",
+   "why": "Listeners pick out words by hearing the small sound units, phonemes, that a language uses.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "touch-pain-body",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "Skin and body receptors are sensors that turn pressure, heat and damage into nerve signals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "multisensory",
+   "type": "needs",
+   "to": "vision-basics",
+   "why": "Sight is one of the inputs the brain merges, and its detail often wins when senses disagree.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "multisensory",
+   "type": "needs",
+   "to": "hearing-speech-perception",
+   "why": "Famous cases such as the McGurk effect show sight changing what we hear in speech.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "top-down-bottom-up",
+   "type": "needs",
+   "to": "vision-basics",
+   "why": "The idea is easiest to see in vision, where the same image can be read differently with different expectations.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "top-down-bottom-up",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "Bottom-up processing is the signal coming from the senses, which expectation then shapes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "divided-attention",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "Multitasking costs follow from attention being a limited, selective resource.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "divided-attention",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Two tasks compete partly because both need the small workspace of working memory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "change-inattentional-blindness",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "We miss things we do not attend to because attention selects what reaches awareness.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "visual-search",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "Search speed shows how attention picks out a target among rivals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "visual-search",
+   "type": "needs",
+   "to": "vision-basics",
+   "why": "Pop-out depends on features such as colour and orientation that early vision picks up.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-control",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Holding a goal while ignoring distractions uses the working memory workspace.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "cognitive-control",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "Control directs attention to what matters and away from what tempts us.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "automaticity",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Automatic processes are defined by how little of this controlled effort they need.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sleep-dreams",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Sleep pressure builds the longer we are awake, a feedback process like other body balances.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sleep-dreams",
+   "type": "needs",
+   "to": "mind-brain",
+   "why": "Sleep stages are defined by brain activity, which connects them to experience and dreams.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "flow-fatigue",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Mental fatigue is about the cost of keeping up controlled effort, and flow is a state where control feels easy.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "flow-fatigue",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "Flow happens when a clear goal matches skill, so goals and feedback shape it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "memory-stages",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Information enters through the short-term workspace before it can be stored for later.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "memory-stages",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Storage and retrieval refer to long-term memory, where information is kept and found again.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sensory-memory",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "The brief trace is a lingering sensory signal from the receptors.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "sensory-memory",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "It is the first stage in the chain from sensing something to storing it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "chunking-capacity",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Chunking is the way we stretch the small capacity of working memory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "procedural-memory",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Skills are one kind of long-term memory, kept apart from memory for events.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "procedural-memory",
+   "type": "needs",
+   "to": "automaticity",
+   "why": "Practised skills become automatic, which is what stored procedures let us do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "levels-processing",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "The theory is about how well information is encoded, the first step in remembering.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "forgetting-interference",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "Forgetting is a failure at storage or retrieval, so you need the stages to say where it went wrong.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "forgetting-interference",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Interference happens when similar items in long-term memory compete during recall.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "retrieval-cues",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "Cues matter at the retrieval step, where a stored memory must be found.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "spacing-testing",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "Both spacing and self-testing improve how well retrieval strengthens a memory.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "spacing-testing",
+   "type": "needs",
+   "to": "forgetting-interference",
+   "why": "Spacing works partly because each review comes just as forgetting would otherwise set in.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "amnesia-hippocampus",
+   "type": "needs",
+   "to": "memory-consolidation",
+   "why": "The cases showed that without the hippocampus new memories fail to settle into lasting form.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "amnesia-hippocampus",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "The case studies were key evidence that particular brain regions have particular memory jobs.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "amnesia-hippocampus",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "Patients with this damage can hold information briefly but cannot store it for later retrieval.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "eyewitness-memory",
+   "type": "needs",
+   "to": "reconstructive-memory",
+   "why": "Witness errors come from memory being rebuilt each time, with later information mixed in.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "eyewitness-memory",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "Errors can enter at encoding under stress, in storage, or at retrieval when questions suggest answers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "autobiographical",
+   "type": "needs",
+   "to": "episodic-semantic",
+   "why": "A life story is built from memories of events, with general knowledge about oneself filling gaps.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "autobiographical",
+   "type": "needs",
+   "to": "reconstructive-memory",
+   "why": "Life memories are rebuilt when recalled, so the story shifts with time and telling.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mnemonics-expertise",
+   "type": "needs",
+   "to": "chunking-capacity",
+   "why": "Experts and memory athletes stretch capacity by packing material into large meaningful chunks.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "mnemonics-expertise",
+   "type": "needs",
+   "to": "levels-processing",
+   "why": "Mnemonics work by linking new items to meaning and places, a deeper way of encoding.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "habituation",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "Habituation is among the simplest learning, caused by a change in how strongly a synapse responds.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "habituation",
+   "type": "needs",
+   "to": "senses-transduction",
+   "why": "What fades is the response to a steady signal from the sensory receptors.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "extinction-generalisation",
+   "type": "needs",
+   "to": "classical-conditioning",
+   "why": "Extinction and generalisation describe what happens to a conditioned link after the pairing stops or when signals look similar.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "punishment-avoidance",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "Punishment and avoidance are the consequence side of learning from the results of actions.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "punishment-avoidance",
+   "type": "needs",
+   "to": "extinction-generalisation",
+   "why": "Avoidance keeps fear alive because the person never meets the safe outcome that would extinguish it.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "replicating-results",
+   "type": "confused-with",
+   "to": "replication-crisis",
+   "why": "Both are called replication, but one is about rerunning code to get the same numbers and the other about whether a psychology finding holds in new people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "roc-auc",
+   "type": "uses",
+   "to": "thresholds-signal-detection",
+   "why": "ROC curves were borrowed from signal detection theory, which first plotted hits against false alarms as the response cut-off moves.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "thresholds",
+   "type": "uses",
+   "to": "thresholds-signal-detection",
+   "why": "Choosing a threshold for a classifier is the same trade-off between misses and false alarms that signal detection theory describes in people.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "chunking",
+   "type": "confused-with",
+   "to": "chunking-capacity",
+   "why": "Splitting documents into chunks for retrieval shares a name with grouping items into chunks in human memory, but the two ideas are different.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "generalisation",
+   "type": "confused-with",
+   "to": "extinction-generalisation",
+   "why": "In conditioning, generalisation means responding to similar signals, while in machine learning it means working on new data.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "bi-eye",
+   "type": "same-idea",
+   "to": "vision-basics",
+   "why": "The school topic on the eye and vision teaches the same chain from light through the retina to the brain.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-methods",
+   "type": "same-idea",
+   "to": "experiments-design",
+   "why": "The research methods topic teaches control groups and variables as the way to test causes.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-methods",
+   "type": "same-idea",
+   "to": "surveys-sampling",
+   "why": "Research methods lessons cover how surveys pick people and how wording affects answers.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-methods",
+   "type": "same-idea",
+   "to": "observation-case-studies",
+   "why": "Research methods lessons compare observation and case studies with experiments.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "memory-stages",
+   "why": "The memory topic starts from taking in, storing and retrieving information.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-attention",
+   "type": "same-idea",
+   "to": "divided-attention",
+   "why": "The attention topic covers the limits on doing two things at once.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-attention",
+   "type": "same-idea",
+   "to": "change-inattentional-blindness",
+   "why": "The attention topic covers missing things you are not attending to, such as the invisible gorilla.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-perception",
+   "type": "same-idea",
+   "to": "top-down-bottom-up",
+   "why": "The perception and illusions topic shows how expectation and input combine to give what we see.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-sleep",
+   "type": "same-idea",
+   "to": "sleep-dreams",
+   "why": "The sleep and dreaming topic teaches the same sleep stages and the debate about what dreams do.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ps-conditioning",
+   "type": "same-idea",
+   "to": "extinction-generalisation",
+   "why": "The conditioning topic includes extinction of a learned response and its spread to similar signals.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ma-averages",
+   "type": "same-maths",
+   "to": "descriptive-stats-psych",
+   "why": "Averages and range are the first tools used to summarise a group of scores in a study.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ma-spread",
+   "type": "same-maths",
+   "to": "descriptive-stats-psych",
+   "why": "Standard deviation shows how far people differed from the average in a study.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ar-colour",
+   "type": "works-like",
+   "to": "colour-vision",
+   "why": "Mixing colours on screen or paper works the way it does because the eye compares three kinds of cone.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ar-perspective",
+   "type": "works-like",
+   "to": "depth-motion",
+   "why": "Perspective drawing recreates the size and overlap cues the brain uses to see depth.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  },
+  {
+   "from": "ph-light",
+   "type": "works-like",
+   "to": "vision-basics",
+   "why": "The lens and retina in the eye work much like a camera lens and sensor, the first stage of vision.",
+   "status": "draft",
+   "by": "ring3-2026-12"
+  }
+ ]
+}
