@@ -6,7 +6,7 @@ import {OrbitControls} from '../vendor/OrbitControls.js';
 import {CSS2DRenderer, CSS2DObject} from '../vendor/CSS2DRenderer.js';
 
 const O = window.GBO, G = window.GBG;
-const BG = 0x041119, TURN_H = 78, R = 46;
+const BG = 0xFAFAF7, TURN_H = 78, R = 46;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hash = s => { let x = 2166136261; for (const c of s){ x ^= c.charCodeAt(0); x = Math.imul(x, 16777619); } return (x >>> 0) / 4294967295; };
 const PAIR_IX = {D:0, R:1, O:2, L:3, P:0, M:1, E:2, C:3};
@@ -77,7 +77,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
     const r = (G.backbone(id) ? 1.2 : 1.7) + 2.2 * Math.sqrt(G.importance[id] / maxImp) + (c.gate ? 0.9 : 0);
     const mat = new THREE.MeshStandardMaterial({color: col, emissive: col, emissiveIntensity: 0.55, roughness: 0.35, transparent: true});
     const mesh = new THREE.Mesh(sphere, mat); mesh.scale.setScalar(r); mesh.position.copy(pos[id]); mesh.userData.id = id;
-    const g = new THREE.Sprite(new THREE.SpriteMaterial({map: tex, color: col, transparent: true, opacity: 0.5, blending: THREE.AdditiveBlending, depthWrite: false}));
+    const g = new THREE.Sprite(new THREE.SpriteMaterial({map: tex, color: col, transparent: true, opacity: 0.5, blending: THREE.NormalBlending, depthWrite: false}));
     g.scale.setScalar(7); mesh.add(g);
     const el = document.createElement('div'); el.className = 'n3l' + (c.written ? '' : ' soon'); el.textContent = c.t;
     const label = new CSS2DObject(el); label.position.set(0, 1.9, 0); mesh.add(label);
@@ -88,7 +88,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
     const pts = []; for (let u = -0.08; u <= O.TURNS.length + 0.04; u += 0.01) pts.push(strandPoint(u, side));
     const curve = new THREE.CatmullRomCurve3(pts);
     const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 900, 0.55, 8, false),
-      new THREE.MeshBasicMaterial({color: side ? 0x5ec8e6 : 0xe9e2d0, transparent: true, opacity: 0.32, depthWrite: false}));
+      new THREE.MeshBasicMaterial({color: side ? 0x3E8EC2 : 0x9aa1a8, transparent: true, opacity: 0.28, depthWrite: false}));
     scene.add(tube);
   });
   // A label at the start of each turn
@@ -103,13 +103,13 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
     const g = new THREE.BufferGeometry(), p = new Float32Array(list.length * 6), c = new Float32Array(list.length * 6);
     list.forEach((e, i) => { const a = pos[e.t], b = pos[e.s]; p.set([a.x, a.y, a.z, b.x, b.y, b.z], i * 6); });
     g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('color', new THREE.BufferAttribute(c, 3));
-    const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({vertexColors: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false}));
+    const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({vertexColors: true, transparent: true, blending: THREE.NormalBlending, depthWrite: false}));
     scene.add(l); return {l, c, list};
   };
   const reqL = lineSet(reqE), othL = lineSet(otherE), pairL = lineSet(pairE);
   const bg = new THREE.BufferGeometry(), bp = new Float32Array(reqE.length * 3), bc = new Float32Array(reqE.length * 3);
   bg.setAttribute('position', new THREE.BufferAttribute(bp, 3)); bg.setAttribute('color', new THREE.BufferAttribute(bc, 3));
-  scene.add(new THREE.Points(bg, new THREE.PointsMaterial({size: 2.6, map: tex, vertexColors: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false})));
+  scene.add(new THREE.Points(bg, new THREE.PointsMaterial({size: 2.6, map: tex, vertexColors: true, transparent: true, blending: THREE.NormalBlending, depthWrite: false})));
   const phase = reqE.map(e => hash(e.s + e.t)), speed = reqE.map(e => 0.12 + 0.18 * hash(e.t + e.s));
 
   /* Everything hangs in two groups: "spin" turns the molecule about its own axis, "pivot" lays
@@ -123,7 +123,9 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
   const worldOf = id => nodes[id].mesh.getWorldPosition(new THREE.Vector3());
 
   const st = {selected: null, nb: new Set(), hovered: null, done: null, path: null, light: null, focus: null, tags: null, ripple: null};
-  const DIM = new THREE.Color(0x203a45), DARK = new THREE.Color(0x0b1a20);
+  const DIM = new THREE.Color(0xd3d7d1), DARK = new THREE.Color(0xeceee9), PAPER = new THREE.Color(BG);
+  /* On paper, a line's strength is how far its colour travels from the page towards its own hue. */
+  const toward = (c, k) => PAPER.clone().lerp(c, Math.min(1, k * 1.15));
   const neighbours = id => new Set(G.edges.filter(e => e.s === id || e.t === id).map(e => e.s === id ? e.t : e.s));
   function look(id){
     const n = nodes[id], c = O.byId[id];
@@ -152,7 +154,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
         if (st.done) k *= st.done.has(e.s) && st.done.has(e.t) ? 2 : 0.4;
         if (st.light) k *= known(e.s) && known(e.t) ? 1.6 : known(e.t) ? 0.9 : 0.08;
         if (st.selected) k = (e.s === st.selected || e.t === st.selected) ? 1 : k * 0.03;
-        set.c.set([c.r * k, c.g * k, c.b * k, c.r * k, c.g * k, c.b * k], i * 6);
+        const q = toward(c, k); set.c.set([q.r, q.g, q.b, q.r, q.g, q.b], i * 6);
       });
       set.l.geometry.attributes.color.needsUpdate = true;
     };
@@ -238,7 +240,7 @@ export function createMap({onSelect = () => {}, ambient = false} = {}){
       else if (st.path) k = st.path.has(e.s) && st.path.has(e.t) ? 1.3 : 0;
       else if (st.done) k = st.done.has(e.t) ? 1 : 0.06;
       else if (st.light) k = known(e.t) ? (known(e.s) ? 0.55 : 1.5) : 0.02;
-      const c = nodes[e.t].base; bc.set([c.r * k, c.g * k, c.b * k], i * 3);
+      const q = toward(nodes[e.t].base, k); bc.set([q.r, q.g, q.b], i * 3);
     });
     bg.attributes.position.needsUpdate = true; bg.attributes.color.needsUpdate = true;
     if (moving && st.selected) nodes[st.selected].g.material.opacity = 1.1 * (0.75 + 0.25 * Math.sin(now / 420));

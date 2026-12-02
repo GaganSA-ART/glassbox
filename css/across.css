@@ -65,3 +65,21 @@
   .rchip,.linkish,.prevlink,.ystep,.mlens a,.ctop .st{min-height:44px;display:inline-flex;align-items:center}
 }
 .lroots{display:flex;align-items:center;min-height:44px;padding:0 4px;color:#ffb86b;font:500 .88rem var(--sans);text-decoration:none}
+
+/* Map on paper: a quiet header, and the picker sits on solid paper rather than over the strands */
+.dvtop{pointer-events:none;background:linear-gradient(var(--ink) 55%,transparent)}
+.dive.picking .dvstage{opacity:.35}
+.dvpick{background:radial-gradient(70% 60% at 50% 45%,rgba(250,250,247,.94),rgba(250,250,247,.7))}
+.dvpc{background:#fff!important;border-color:var(--line2)!important;box-shadow:0 1px 2px rgba(20,24,31,.04),0 6px 20px -12px rgba(20,24,31,.18)}
+.dive .dvcap .dvcapin{background:rgba(255,255,255,.9);border-color:var(--line2);box-shadow:0 10px 40px -18px rgba(20,24,31,.25)}
+.lchip,.lme{background:rgba(255,255,255,.88)!important}
+.dive.picking .dvtrail{visibility:hidden}
+.dive .dvbtn,.dive .dvx{background:rgba(255,255,255,.92)!important;border:1px solid var(--line2)!important;color:var(--tx)!important;box-shadow:0 2px 10px -4px rgba(20,24,31,.2)}
+.dive .dvbtn svg,.dive .dvx svg{stroke:var(--tx)}
+.dive .dvsearch{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 8px 30px -14px rgba(20,24,31,.25)}
+.dive .dvsearch input{color:var(--tx)!important}
+.dive .dvsearch input::placeholder{color:var(--tx3)}
+.dive .mlens{background:rgba(255,255,255,.9)!important;border:1px solid var(--line2)}
+.dive .mlens a{color:var(--tx2)}
+.dive .mlens a.on{background:var(--tx);color:#fff}
+.dive .dvtrail button{background:rgba(255,255,255,.9);border:1px solid var(--line)}

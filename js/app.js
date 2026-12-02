@@ -387,7 +387,7 @@ function renderTurn(tid){
   v.innerHTML = `<div class="wrap turnpage">
     <header class="thead"><div class="eyebrow" style="color:${t.color}">Turn ${t.n} of ${O.TURNS.length}</div>
       <h1>${esc(t.title)}</h1><p class="tq">${esc(t.q)}</p><p class="ti">${esc(t.intro)}</p>
-      <div class="tstats"><div><b>${ids.length}</b><span>ideas</span></div><div><b>${wr.length}</b><span>written at five depths</span></div>${mins ? `<div><b>${mins}</b><span>minutes, every depth</span></div>` : ''}<div><b>${done}</b><span>understood</span></div></div>
+      <div class="tstats"><a href="#journey/${tid}"><b>${ids.length}</b><span>ideas · see them all →</span></a><a href="#journey/${tid}"><b>${wr.length}</b><span>written at five depths →</span></a>${mins ? `<a href="#idea/${startAt}"><b>${mins}</b><span>minutes · start reading →</span></a>` : ''}<a href="#dna"><b>${done}</b><span>understood · your progress →</span></a></div>
       <div class="meter tmeter"><i style="width:${ids.length ? 100 * done / ids.length : 0}%"></i></div>
       <div class="cta"><a class="btn p" href="#idea/${startAt}">${started ? 'Continue' : 'Start the turn'} <span class="ar">→</span></a><a class="btn s" href="#journey/${tid}">See it as a list</a></div>
     </header>
