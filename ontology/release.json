@@ -1,4 +1,4 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-02",
   "note": "The published date of this graph. Change it when you cut a release; builds read it instead of the clock, so the same store always builds the same files."
 }
