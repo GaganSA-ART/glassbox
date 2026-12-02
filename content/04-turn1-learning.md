@@ -29,7 +29,7 @@ A baseline does three jobs. It tells you whether the problem is hard. It catches
 
 Always report results next to the baseline, measured on the same data in the same way.
 
-?? A complex fraud model is 99.2% accurate. Fraud is 0.5% of transactions. Why is the baseline essential here?
+?? A complex fraud model is 99.2% accurate. Fraud is 0.5% of transactions. Why does the baseline matter so much here?
 - Fraud models are always 99% accurate.
 - *Always predicting "not fraud" already scores 99.5%, so accuracy alone hides that the model may be catching nothing.
 - The baseline is the fraud rate.

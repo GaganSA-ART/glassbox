@@ -460,7 +460,7 @@ for epoch in range(epochs):
 >> Restoring only the weights would reset Adam's memory, and training would jolt on restart.
 
 ## 5
-**The loop at the largest scale.** Frontier models are trained for weeks or months on tens of thousands of accelerators. One training step is then a coordinated computation: the model is split across chips by layer and within layers, the batch across groups of chips, and gradients are combined over fast networks ([[clusters]]). A single failed chip can stop the whole job, so frequent, fast checkpoints and automatic restarts are essential, as Meta's account of training Llama 3 shows.
+**The loop at the largest scale.** Frontier models are trained for weeks or months on tens of thousands of accelerators. One training step is then a coordinated computation: the model is split across chips by layer and within layers, the batch across groups of chips, and gradients are combined over fast networks ([[clusters]]). A single failed chip can stop the whole job, so frequent, fast checkpoints and automatic restarts are a must, as Meta's account of training Llama 3 shows.
 
 **Choosing the budget before you start.** Scaling laws (Kaplan and colleagues, 2020; Hoffmann and colleagues, 2022) predict the final loss from model size, data size and compute, so teams can choose the size of model and dataset in advance ([[scaling]]).
 

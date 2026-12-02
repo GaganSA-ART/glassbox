@@ -97,7 +97,7 @@ def predict(h: House) -> float:
 
 **Python as a front end for compilers.** Modern frameworks capture Python code into graphs and compile them for accelerators: JAX traces functions to XLA; `torch.compile` (PyTorch 2.0, 2023) captures and fuses operations. Triton (Tillet and colleagues, 2019) lets researchers write GPU kernels in a Python-like language ([[kernels]]).
 
-**Challengers.** Mojo aims at Python syntax with systems-level speed; Julia offers fast scientific computing natively; Rust increasingly underpins Python tools (for example the Polars data frame library and the uv package manager).
+**Challengers.** Mojo aims at Python syntax with systems-level speed; Julia offers fast scientific computing natively; Rust increasingly powers Python tools (for example the Polars data frame library and the uv package manager).
 
 **Free-threaded Python** (PEP 703) is gradually removing the global interpreter lock, which may change how Python handles parallel data loading and serving.
 
@@ -1130,7 +1130,7 @@ Open: a theory that says when over-parameterised models overfit harmfully and wh
 @@ git
 say: Git records every change to a project's files, so you can see who changed what, undo mistakes and work together safely.
 mixup: Git is not a backup of your data or models. It is built for text such as code and configuration; large data and model files need their own versioning tools.
-real: Linus Torvalds wrote the first version of Git in about ten days in April 2005, after the Linux kernel project lost free use of its previous version-control tool. Today Git underpins GitHub, which reported over 100 million developers in 2023, and almost every AI codebase.
+real: Linus Torvalds wrote the first version of Git in about ten days in April 2005, after the Linux kernel project lost free use of its previous version-control tool. Today Git sits underneath GitHub, which reported over 100 million developers in 2023, and almost every AI codebase.
 
 ## 1
 Imagine writing a story and saving a new copy every time you change something: "story-v1", "story-v2", "story-final", "story-final-really". Soon you have no idea which is which.
@@ -1228,7 +1228,7 @@ git bisect start; git bisect bad; git bisect good v1.2   # find the commit that 
 >> Testing the midpoint repeatedly narrows thousands of commits to one in a handful of steps.
 
 ## 5
-**Design.** Git is distributed: every clone has the full history, so work continues offline and no single server is essential. Its data model, a Merkle-style directed acyclic graph of hashed objects, is shared with other systems that need tamper-evident history.
+**Design.** Git is distributed: every clone has the full history, so work continues offline and nothing depends on a single server. Its data model, a Merkle-style directed acyclic graph of hashed objects, is shared with other systems that need tamper-evident history.
 
 **Monorepos and scale.** Large organisations host very large repositories; Google's monorepo, described by Potvin and Levenberg (2016), held billions of lines across one tree in a custom system. Git has gained features such as partial clones and sparse checkouts to cope with scale.
 

@@ -1,7 +1,7 @@
 {
  "name": "glassbox open graph",
- "version": "2026.11.28",
- "generated": "2026-11-28",
+ "version": "2026.12.02",
+ "generated": "2026-12-02",
  "license": {
   "content": "CC BY-SA 4.0",
   "code": "MIT"
@@ -11,11 +11,11 @@
   "ideas": 945,
   "topics": 169,
   "subjects": 15,
-  "links": 2639,
-  "derivedMentions": 7775,
+  "links": 2678,
+  "derivedMentions": 7746,
   "sources": 23,
   "byStatus": {
-   "draft": 2639
+   "draft": 2678
   }
  },
  "endpoints": {

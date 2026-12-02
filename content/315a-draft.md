@@ -1022,7 +1022,7 @@ An AI assistant that answers from documents has a librarian inside it: the searc
 - **Reciprocal rank** (RR): one divided by the position of the first relevant result. **Mean reciprocal rank** (MRR) averages this over many questions.
 - **nDCG**: a score that gives more credit for relevant results placed higher and handles degrees of relevance.
 
-Why it matters: in a [[rag|retrieval-based assistant]], retrieval quality often limits answer quality more than the model does. If recall@5 is 60%, then for four questions in ten the model never sees the evidence. Measuring retrieval separately tells you whether to fix search or the prompt.
+Why it matters: in a [[rag|retrieval-based assistant]], retrieval quality often limits answer quality more than the model does. If recall@5 is 60%, then 40% of the relevant passages never reach the model; when each question has one relevant passage, that means four questions in ten where it never sees the evidence. Measuring retrieval separately tells you whether to fix search or the prompt.
 
 What it is not: it does not measure whether the answer is correct or well written; that is a different test ([[faithfulness]], [[evals]]).
 
