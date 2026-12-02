@@ -33,3 +33,8 @@ for (const [id, fig] of Object.entries(F)){
 const n = Object.keys(F).length, of = O.concepts.length;
 if (bad.length){ console.log(`figures · ${bad.length} problem${bad.length === 1 ? '' : 's'}:\n  ` + bad.join('\n  ')); process.exit(1); }
 console.log(`figures · ${n} of ${of} ideas illustrated, all pass`);
+
+// Bundle every figure into one file the site loads only when a page needs a figure.
+const out = files.map(f => fs.readFileSync(path.join(root, 'js', f), 'utf8')).join('\n;\n') + '\n;window.GBT.FIGS_READY = true;\n';
+fs.writeFileSync(path.join(root, 'data', 'figs.js'), '/* glassbox · every explanatory figure, built by tools/check-figs.mjs from js/figs-ideas*.js. Do not edit by hand. */\n' + out);
+console.log(`figures · bundled into data/figs.js (${(out.length / 1048576).toFixed(1)} MB before compression)`);
