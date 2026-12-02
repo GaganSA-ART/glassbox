@@ -2,7 +2,7 @@
   {
     "n": 1,
     "id": "t1",
-    "color": "#9fd9ec",
+    "color": "#3E8EC2",
     "title": "The whole game, small",
     "q": "Can a machine learn something real, on your own laptop, today?",
     "project": "Predict house prices from a spreadsheet, end to end.",
@@ -21,7 +21,7 @@
   {
     "n": 2,
     "id": "t2",
-    "color": "#a5b4fc",
+    "color": "#6C6FD8",
     "title": "Machines that reason",
     "q": "How can a machine solve a problem by thinking it through, before any learning?",
     "project": "A route planner and a timetable solver.",
@@ -30,7 +30,7 @@
   {
     "n": 3,
     "id": "t3",
-    "color": "#6ee7b7",
+    "color": "#3A9E78",
     "title": "Learning in the real world",
     "q": "What does it take for a model to work for real customers, every day?",
     "project": "Ship a fraud detector: from data pipeline to a monitored API.",
@@ -39,7 +39,7 @@
   {
     "n": 4,
     "id": "t4",
-    "color": "#fcd34d",
+    "color": "#C99A2E",
     "title": "Networks that learn",
     "q": "How do stacked layers of arithmetic learn to see?",
     "project": "Train a photo tagger on a GPU.",
@@ -48,7 +48,7 @@
   {
     "n": 5,
     "id": "t5",
-    "color": "#fb923c",
+    "color": "#D97A3F",
     "title": "Machines that write and create",
     "q": "How does predicting the next word become a model that writes, and noise become a picture?",
     "project": "Train a tiny language model, then serve it.",
@@ -57,7 +57,7 @@
   {
     "n": 6,
     "id": "t6",
-    "color": "#f472b6",
+    "color": "#D35F8E",
     "title": "Putting models to work",
     "q": "How do you get dependable answers from a model, on your own data?",
     "project": "An assistant that answers from your company’s documents.",
@@ -66,7 +66,7 @@
   {
     "n": 7,
     "id": "t7",
-    "color": "#ff2e7e",
+    "color": "#D2504A",
     "title": "Machines that act",
     "q": "How does a model go from answering to doing?",
     "project": "An agent that completes a real task end to end, safely.",
@@ -75,7 +75,7 @@
   {
     "n": 8,
     "id": "t8",
-    "color": "#c4b5fd",
+    "color": "#8E6BD6",
     "title": "Trust",
     "q": "How do you make AI safe enough to give to everyone?",
     "project": "Prepare a system for public release.",
@@ -84,7 +84,7 @@
   {
     "n": 9,
     "id": "t9",
-    "color": "#bef264",
+    "color": "#6E9E2F",
     "title": "Machines that use quantum physics",
     "q": "What changes when the computer itself follows the rules of quantum physics?",
     "project": "Run a small quantum circuit on real hardware in the cloud, then train it to find a molecule's lowest energy.",

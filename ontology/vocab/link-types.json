@@ -5,7 +5,7 @@
     "legacy": "req",
     "label": "Builds on",
     "inverse": "Opens the way to",
-    "color": "#ffffff",
+    "color": "#2B313B",
     "from": [
       "idea"
     ],
@@ -23,7 +23,7 @@
     "legacy": "pair",
     "label": "Made real by",
     "inverse": "Makes real",
-    "color": "#7dd3fc",
+    "color": "#2E8FB8",
     "from": [
       "idea"
     ],
@@ -40,7 +40,7 @@
     "legacy": "part",
     "label": "Part of",
     "inverse": "Made of",
-    "color": "#9fd9ec",
+    "color": "#3E8EC2",
     "from": [
       "idea"
     ],
@@ -57,7 +57,7 @@
     "legacy": "isa",
     "label": "A kind of",
     "inverse": "Kinds include",
-    "color": "#c4b5fd",
+    "color": "#8E6BD6",
     "from": [
       "idea"
     ],
@@ -74,7 +74,7 @@
     "legacy": "uses",
     "label": "Uses",
     "inverse": "Used by",
-    "color": "#a5b4fc",
+    "color": "#6C6FD8",
     "from": [
       "idea"
     ],
@@ -91,7 +91,7 @@
     "legacy": "vs",
     "label": "Often confused with",
     "inverse": "Often confused with",
-    "color": "#a78bfa",
+    "color": "#7262E0",
     "from": [
       "idea"
     ],
@@ -109,7 +109,7 @@
     "legacy": "guards",
     "label": "Protects against",
     "inverse": "Protected by",
-    "color": "#34d399",
+    "color": "#2F9E6E",
     "from": [
       "idea"
     ],
@@ -145,7 +145,7 @@
     "label": "Same idea",
     "inverse": "Same idea as",
     "short": "Same idea",
-    "color": "#f4f7f8",
+    "color": "#1F2937",
     "dash": [],
     "blurb": "It is literally the same concept, under another name.",
     "from": [
@@ -167,7 +167,7 @@
     "label": "Same maths",
     "inverse": "Same maths as",
     "short": "Same maths",
-    "color": "#67e8f9",
+    "color": "#2E8FB8",
     "dash": [],
     "blurb": "A different world, but the same equations.",
     "from": [
@@ -189,7 +189,7 @@
     "label": "Works like",
     "inverse": "Works like",
     "short": "Works like",
-    "color": "#94a3b8",
+    "color": "#5F6B7A",
     "dash": [
       6,
       5
@@ -214,7 +214,7 @@
     "label": "Where it came from",
     "inverse": "Gave AI the idea for",
     "short": "Origin",
-    "color": "#fbbf24",
+    "color": "#D9952B",
     "dash": [
       2,
       4
@@ -238,7 +238,7 @@
     "label": "Built from",
     "inverse": "Is built from",
     "short": "Built from",
-    "color": "#fb923c",
+    "color": "#D97A3F",
     "dash": [],
     "blurb": "AI physically depends on this.",
     "from": [
@@ -259,7 +259,7 @@
     "label": "AI at work here",
     "inverse": "Where AI is used in",
     "short": "AI at work",
-    "color": "#4ade80",
+    "color": "#2F9E6E",
     "dash": [],
     "blurb": "AI is used in this subject today.",
     "from": [
@@ -280,7 +280,7 @@
     "label": "False friend",
     "inverse": "A false friend of",
     "short": "False friend",
-    "color": "#f87171",
+    "color": "#D2504A",
     "dash": [
       3,
       3

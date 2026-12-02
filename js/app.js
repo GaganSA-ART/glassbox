@@ -437,7 +437,7 @@ function renderTrail(tid, stop){
           <p class="tab">${esc(s.abstract)}</p>
           <p class="tw">${MD.inline(s.what, ref)}</p>
           ${s.formula ? `<div class="tformula"><div class="math-d">${md('$$' + t.formula + '$$').replace(/^<div class="math-d">|<\/div>$/g, '')}</div><p>${esc(t.formulaNote)}</p></div>` : ''}
-          ${s.toy && T.TOYS[s.toy] ? `<div class="toybox"><header><b>${esc(T.TOYS[s.toy].title)}</b><span>Hands on</span></header><div class="toy" data-toy="${s.toy}"></div></div>` : ''}
+          ${s.toy && T.TOYS[s.toy] ? `<div class="toybox lightfig"><header><b>${esc(T.TOYS[s.toy].title)}</b><span>Hands on</span></header><div class="toy" data-toy="${s.toy}"></div></div>` : ''}
           ${s.paper ? `<p class="tp"><span>Landmark</span>${esc(s.paper)}</p>` : ''}
           <div class="tlinks">${[s.id, ...(s.also || [])].filter(x => C[x]).map(pill).join('')}</div>
           <p class="tl"><span>${i < t.steps.length - 1 ? 'What it left open' : 'Still open'}</span>${esc(s.left)}</p></div></li>`;
@@ -1177,7 +1177,7 @@ function renderJourney(arg){
 
 
 /* ---------- Down to the roots: everything an idea rests on, layer by layer, then a walk back up ---------- */
-const rootsWords = (t, d = 0) => esc(t).split(/(\s+)/).map((w, i) => /\s/.test(w) ? w : `<span class="rw" style="--i:${d + i / 2}">${w}</span>`).join('');
+const rootsWords = (t, d = 0) => esc(t).split(/(\s+)/).map((w, i) => /\s/.test(w) ? w : `<span class="rwd" style="--i:${d + i / 2}">${w}</span>`).join('');
 function rootsOf(id){
   const anc = [...G.ancestors(id)], all = [id, ...anc], by = {};
   all.forEach(x => (by[G.level[x]] = by[G.level[x]] || []).push(x));
@@ -1197,7 +1197,7 @@ function renderRoots(id, mode){
   const subs = [...new Set(R.school.map(s => WL.subjectById[WL.byId[s.w].s].name))];
   const node = x => `<button class="rn${x === id ? ' top' : ''}" data-rn="${x}" style="--c:${colorOf(x)}"><i></i><b>${esc(C[x].t)}</b><span>${esc(C[x].s)}</span></button>`;
   const doors = R.school.slice(0, 14).map(s => { const t = WL.byId[s.w], sj = WL.subjectById[t.s];
-    return `<a class="rs" href="#atlas/${s.w}" data-rto="${s.to}" style="--c:${WL.FIELDS[sj.field].color}"><small>${esc(sj.name)}</small>${esc(t.t)}</a>`; }).join('');
+    return `<a class="rsch" href="#atlas/${s.w}" data-rto="${s.to}" style="--c:${WL.FIELDS[sj.field].color}"><small>${esc(sj.name)}</small>${esc(t.t)}</a>`; }).join('');
   v.innerHTML = `<div class="roots">
     <header class="rhead">
       <a class="rback" href="#idea/${id}">← ${esc(c.t)}</a>
@@ -1208,8 +1208,8 @@ function renderRoots(id, mode){
     </header>
     <div class="rtrench" id="rTrench">
       <svg class="rlines" id="rLines" aria-hidden="true"></svg>
-      ${R.levels.map((l, k) => `<section class="rlayer" style="--k:${k}"><div class="rlabel">${k === 0 ? 'The idea' : `Layer ${k}`}<small>${k === 0 ? '' : k === R.levels.length - 1 ? 'the bottom' : ''}</small></div><div class="rrow">${R.by[l].map(node).join('')}</div></section>`).join('')}
-      ${doors ? `<section class="rlayer school"><div class="rlabel">At school<small>where you first met it</small></div><div class="rrow">${doors}</div></section>` : ''}
+      ${R.levels.map((l, k) => `<section class="rlayer" style="--k:${k}"><div class="rlabel">${k === 0 ? 'The idea' : `Layer ${k}`}<small>${k === 0 ? '' : k === R.levels.length - 1 ? 'the bottom' : ''}</small></div><div class="rrw">${R.by[l].map(node).join('')}</div></section>`).join('')}
+      ${doors ? `<section class="rlayer school"><div class="rlabel">At school<small>where you first met it</small></div><div class="rrw">${doors}</div></section>` : ''}
     </div>
     <aside class="rsheet" id="rSheet" hidden></aside>
   </div>`;
@@ -1224,7 +1224,7 @@ function renderRoots(id, mode){
       const x1 = p.left + p.width / 2 - box.left, y1 = p.bottom - box.top, x2 = q.left + q.width / 2 - box.left, y2 = q.top - box.top, m = (y1 + y2) / 2;
       out += `<path data-a="${x}" data-b="${r}" style="--c:${colorOf(r)}" d="M${x1.toFixed(1)} ${y1.toFixed(1)} C ${x1.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}" pathLength="1"/>`;
     }));
-    $$('.rs', trench).forEach(s => { const a = $(`[data-rn="${s.dataset.rto}"]`, trench); if (!a) return;
+    $$('.rsch', trench).forEach(s => { const a = $(`[data-rn="${s.dataset.rto}"]`, trench); if (!a) return;
       const p = a.getBoundingClientRect(), q = s.getBoundingClientRect();
       const x1 = p.left + p.width / 2 - box.left, y1 = p.bottom - box.top, x2 = q.left + q.width / 2 - box.left, y2 = q.top - box.top, m = (y1 + y2) / 2;
       out += `<path class="sch" data-a="${s.dataset.rto}" style="--c:${getComputedStyle(s).getPropertyValue('--c')}" d="M${x1.toFixed(1)} ${y1.toFixed(1)} C ${x1.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}" pathLength="1"/>`; });
@@ -1240,7 +1240,7 @@ function renderRoots(id, mode){
     trench.classList.toggle('focusing', !!x);
     $$('.rn', trench).forEach(n => n.classList.toggle('lit', !!x && up.has(n.dataset.rn)));
     $$('path', svg).forEach(p => p.classList.toggle('lit', !!x && up.has(p.dataset.a) && (!p.dataset.b || up.has(p.dataset.b))));
-    $$('.rs', trench).forEach(s => s.classList.toggle('lit', !!x && up.has(s.dataset.rto)));
+    $$('.rsch', trench).forEach(s => s.classList.toggle('lit', !!x && up.has(s.dataset.rto)));
   };
   const sheet = $('#rSheet', v);
   const open = x => {
@@ -1248,7 +1248,7 @@ function renderRoots(id, mode){
     const needers = G.leadsTo(x).filter(y => R.all.includes(y)), why = needers.map(y => [y, whyOf(y, x)]).filter(p => p[1]);
     sheet.hidden = false; sheet.style.setProperty('--c', colorOf(x));
     sheet.innerHTML = `<button class="rclose" aria-label="Close">×</button>
-      <div class="rk">${x === id ? 'The idea' : `Layer ${R.levels.indexOf(G.level[x])}`} · ${esc(baseOf(x).name)}</div>
+      <div class="rkk">${x === id ? 'The idea' : `Layer ${R.levels.indexOf(G.level[x])}`} · ${esc(baseOf(x).name)}</div>
       <h2>${rootsWords(C[x].t)}</h2><p>${rootsWords(C[x].s, 2)}</p>
       ${why.length ? `<div class="rwhy">${why.slice(0, 2).map(([y, w]) => `<p><b>Why ${esc(C[y].t)} needs it.</b> ${esc(w)}</p>`).join('')}</div>` : ''}
       <div class="ract"><a class="btn p" href="#idea/${x}">Read it <span class="ar">→</span></a>${x !== id && G.req(x).length ? `<a class="btn s" href="#roots/${x}">Dig from here</a>` : ''}</div>`;
@@ -1283,14 +1283,14 @@ function rootsWalk(id, R, i){
   const doors = ((WL && WL.toGenome[x]) || []).slice(0, 2).map(d => { const t = WL.byId[d.w]; return `${t.t} (${WL.subjectById[t.s].name})`; });
   v.innerHTML = `<div class="rwalkv" style="--c:${colorOf(x)}">
     <header><a class="rback" href="#roots/${id}">× Leave the walk</a><span>${i + 1} of ${n}</span></header>
-    <div class="rstrip" aria-hidden="true">${R.order.map((y, k) => `<i class="${k < i ? 'past' : k === i ? 'now' : ''}" style="--c:${colorOf(y)}"></i>`).join('')}</div>
+    <div class="rstrp" aria-hidden="true">${R.order.map((y, k) => `<i class="${k < i ? 'past' : k === i ? 'now' : ''}" style="--c:${colorOf(y)}"></i>`).join('')}</div>
     <main class="rstep" key="${i}"><div class="rtext">
-      <div class="rk">${x === id ? `The top · ${esc(baseOf(x).name)}` : `${lay === 0 ? 'The bottom' : `Climbing · layer ${lay} of ${R.levels.length - 1}`} · ${esc(baseOf(x).name)}`}</div>
+      <div class="rkk">${x === id ? `The top · ${esc(baseOf(x).name)}` : `${lay === 0 ? 'The bottom' : `Climbing · layer ${lay} of ${R.levels.length - 1}`} · ${esc(baseOf(x).name)}`}</div>
       <h1>${rootsWords(c.t)}</h1>
       <p class="rsay">${rootsWords(c.s, 3)}</p>
       ${doors.length ? `<p class="rmet"><b>You met this at school:</b> ${esc(doors.join('; '))}.</p>` : ''}
       ${why && next ? `<p class="rnext"><b>Why ${esc(C[next].t)} needs it.</b> ${rootsWords(why, 6)}</p>` : x === id ? `<p class="rnext">${rootsWords(`That is the whole trench: ${n - 1} ideas, and now ${c.t} stands on all of them.`, 6)}</p>` : ''}
-      </div><div class="rvis">${fig ? `<figure class="rfig">${fig.svg}</figure>` : ''}${rootsMini(id, R, i)}</div>
+      </div><div class="rvis">${fig ? `<figure class="rfig lightfig">${fig.svg}</figure>` : ''}${rootsMini(id, R, i)}</div>
     </main>
     <footer><button class="btn s" data-w="${i - 1}" ${i ? '' : 'disabled'}>← Back</button><a class="rread" href="#idea/${x}">Read it in full</a><button class="btn p" data-w="${i + 1}" ${i < n - 1 ? '' : 'disabled'}>${i < n - 1 ? 'Next' : 'Done'} →</button></footer>
   </div>`;
@@ -1420,8 +1420,8 @@ function renderIdea(id, depthArg){
     const d = c.d[n], D = O.DEPTHS[n - 1];
     const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), fig = fig0 && n <= 3 ? fig0 : null;
     box.innerHTML = `<div class="prose d${n}">${md(d.body)}</div>
-      ${fig ? `<figure class="figbox" style="margin:6px 0 26px"><header><b>${esc(fig.title)}</b></header>${fig.svg}</figure>` : ''}
-      ${toy ? `<div class="toybox"><header><b>${esc(toy.title)}</b><span>Hands on</span></header><div class="toy" id="toy"></div></div>` : ''}
+      ${fig ? `<figure class="figbox lightfig" style="margin:6px 0 26px"><header><b>${esc(fig.title)}</b></header>${fig.svg}</figure>` : ''}
+      ${toy ? `<div class="toybox lightfig"><header><b>${esc(toy.title)}</b><span>Hands on</span></header><div class="toy" id="toy"></div></div>` : ''}
       ${d.check ? checkHTML(d.check, id + ':' + n) : ''}
       ${n < 5 ? `<button class="deeper" data-go="${n + 1}"><span><small>Go one level deeper · ${O.DEPTHS[n].who}</small><b>${O.DEPTHS[n].name}</b></span><span class="ar">↓</span></button>`
               : `<div class="deeper" style="border-style:solid;cursor:default"><span><small>Depth 5 of 5</small><b>This is the frontier. The open questions here are still being worked on.</b></span></div>`}`;

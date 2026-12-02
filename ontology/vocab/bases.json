@@ -5,7 +5,7 @@
     "short": "Data",
     "q": "What does it learn from?",
     "pair": "P",
-    "color": "#38bdf8"
+    "color": "#3E7BD6"
   },
   "R": {
     "strand": "science",
@@ -13,7 +13,7 @@
     "short": "Shape",
     "q": "What shape does knowledge take inside?",
     "pair": "M",
-    "color": "#a78bfa"
+    "color": "#7262E0"
   },
   "O": {
     "strand": "science",
@@ -21,7 +21,7 @@
     "short": "Goal",
     "q": "What counts as good?",
     "pair": "E",
-    "color": "#fbbf24"
+    "color": "#D9952B"
   },
   "L": {
     "strand": "science",
@@ -29,7 +29,7 @@
     "short": "Learning",
     "q": "How does it get better?",
     "pair": "C",
-    "color": "#34d399"
+    "color": "#2F9E6E"
   },
   "P": {
     "strand": "systems",
@@ -37,7 +37,7 @@
     "short": "Pipelines",
     "q": "How is data gathered, moved and kept?",
     "pair": "D",
-    "color": "#0ea5e9"
+    "color": "#2E8FB8"
   },
   "M": {
     "strand": "systems",
@@ -45,7 +45,7 @@
     "short": "Serving",
     "q": "Where does the model live and answer?",
     "pair": "R",
-    "color": "#8b5cf6"
+    "color": "#9A5FD0"
   },
   "E": {
     "strand": "systems",
@@ -53,7 +53,7 @@
     "short": "Ops",
     "q": "How do you know it still works?",
     "pair": "O",
-    "color": "#f59e0b"
+    "color": "#D0703B"
   },
   "C": {
     "strand": "systems",
@@ -61,20 +61,20 @@
     "short": "Compute",
     "q": "What machines run it?",
     "pair": "L",
-    "color": "#10b981"
+    "color": "#3B9C8E"
   },
   "math": {
     "strand": "science",
     "name": "Maths backbone",
     "short": "Maths",
     "q": "The language of patterns.",
-    "color": "#cbd5e1"
+    "color": "#7C8694"
   },
   "comp": {
     "strand": "systems",
     "name": "Computing backbone",
     "short": "Computing",
     "q": "How machines hold and move information.",
-    "color": "#94a3b8"
+    "color": "#5F6B7A"
   }
 }
