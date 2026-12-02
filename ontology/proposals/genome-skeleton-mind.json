@@ -1,0 +1,980 @@
+{
+ "field": "Mind and behaviour",
+ "areas": [
+  {
+   "area": "Science of mind and its methods",
+   "ideas": [
+    {
+     "id": "what-is-psychology",
+     "title": "What psychology studies",
+     "sentence": "Psychology is the scientific study of mind and behaviour, from how we see to how we get on with each other."
+    },
+    {
+     "id": "mind-brain",
+     "title": "Mind and brain",
+     "sentence": "The brain is the organ that makes mind possible, and psychologists ask how its activity relates to thoughts, feelings and actions."
+    },
+    {
+     "id": "history-schools",
+     "title": "Schools of psychology",
+     "sentence": "Over its history the field has moved from looking inward, to studying only behaviour, to studying the mind as an information processor."
+    },
+    {
+     "id": "scientific-method-mind",
+     "title": "The scientific method applied to the mind",
+     "sentence": "Psychologists turn a question into a testable claim, collect evidence and let the results change their minds."
+    },
+    {
+     "id": "experiments-design",
+     "title": "Experiments and control groups",
+     "sentence": "An experiment changes one thing on purpose and compares it with a group where nothing changed, to see what causes what."
+    },
+    {
+     "id": "observation-case-studies",
+     "title": "Observation and case studies",
+     "sentence": "Watching people in real settings, or studying one case closely, gives rich detail but cannot show cause on its own."
+    },
+    {
+     "id": "surveys-sampling",
+     "title": "Surveys and sampling",
+     "sentence": "A survey asks many people questions, and its results are only as good as how fairly the people were chosen."
+    },
+    {
+     "id": "variables-operationalising",
+     "title": "Variables and operational definitions",
+     "sentence": "To measure something like stress, a researcher must say exactly what will be counted."
+    },
+    {
+     "id": "reliability-validity",
+     "title": "Reliability and validity",
+     "sentence": "A good test gives the same result when repeated, which is reliability, and measures what it claims to measure, which is validity."
+    },
+    {
+     "id": "descriptive-stats-psych",
+     "title": "Describing results",
+     "sentence": "Averages, spread and graphs summarise what was found in a group of people."
+    },
+    {
+     "id": "inference-significance",
+     "title": "Significance and effect size",
+     "sentence": "A significant result says a finding is unlikely to be chance, and effect size says how big it is."
+    },
+    {
+     "id": "replication-crisis",
+     "title": "Replication and the credibility of findings",
+     "sentence": "Several well-known findings have not held up when repeated, so the field now values larger samples, preregistration and sharing of data."
+    },
+    {
+     "id": "ethics-research",
+     "title": "Ethics in research",
+     "sentence": "Studies on people need consent, protection from harm and honest explanation afterwards."
+    },
+    {
+     "id": "bias-in-samples",
+     "title": "Who gets studied",
+     "sentence": "Many studies use students from rich countries, which limits how far their findings can be applied to everyone."
+    }
+   ]
+  },
+  {
+   "area": "Perception",
+   "ideas": [
+    {
+     "id": "senses-transduction",
+     "title": "The senses and transduction",
+     "sentence": "Each sense turns a kind of physical energy, such as light or pressure, into signals the nervous system can use."
+    },
+    {
+     "id": "thresholds-signal-detection",
+     "title": "Thresholds and signal detection",
+     "sentence": "Detecting a faint signal depends on both the signal and how willing the person is to say yes, which signal detection theory separates."
+    },
+    {
+     "id": "vision-basics",
+     "title": "How vision works",
+     "sentence": "Light is focused on the retina, turned into signals, and processed in stages in the brain to give a seen world."
+    },
+    {
+     "id": "receptive-fields",
+     "title": "Receptive fields",
+     "sentence": "Each cell early in the visual system reacts only to a small patch of what you see, and cells further along combine those patches into edges, shapes and objects."
+    },
+    {
+     "id": "colour-vision",
+     "title": "Colour vision",
+     "sentence": "We see colour through three kinds of cone cell and the comparison of their signals."
+    },
+    {
+     "id": "depth-motion",
+     "title": "Depth and motion perception",
+     "sentence": "The brain uses cues such as overlap, size and the difference between the two eyes to judge distance and movement."
+    },
+    {
+     "id": "object-recognition",
+     "title": "Recognising objects",
+     "sentence": "We identify things across changes in angle, light and size, which is a hard problem the brain solves quickly."
+    },
+    {
+     "id": "gestalt-grouping",
+     "title": "Grouping and figure and ground",
+     "sentence": "We see dots that sit close together or look alike as one group, and we split a scene into a thing in front and a background, before we think about it at all."
+    },
+    {
+     "id": "perceptual-constancy",
+     "title": "Perceptual constancy",
+     "sentence": "A door looks the same shape as it swings and a white shirt looks white in dim light, because the brain corrects for the viewing conditions."
+    },
+    {
+     "id": "perceptual-illusions",
+     "title": "Perceptual illusions",
+     "sentence": "An illusion is a picture or sound that makes the mind see or hear something that is not there, which shows how much perceiving is the brain making its best guess."
+    },
+    {
+     "id": "hearing-speech-perception",
+     "title": "Hearing and speech perception",
+     "sentence": "The ear turns sound waves into signals, and the brain picks out words from a stream with few clear gaps."
+    },
+    {
+     "id": "touch-pain-body",
+     "title": "Touch, pain and body sense",
+     "sentence": "Skin and body sensors tell us about contact, temperature, pain and where our limbs are."
+    },
+    {
+     "id": "multisensory",
+     "title": "Combining the senses",
+     "sentence": "The brain merges sight, sound and touch, which can improve judgement and sometimes create illusions."
+    },
+    {
+     "id": "predictive-processing",
+     "title": "Predictive processing",
+     "sentence": "One influential theory says the brain keeps guessing what its senses will report next, and mostly passes on only the surprises, the gaps between guess and reality."
+    },
+    {
+     "id": "top-down-bottom-up",
+     "title": "Top-down and bottom-up processing",
+     "sentence": "Perception combines what arrives from the senses with what we expect from experience."
+    }
+   ]
+  },
+  {
+   "area": "Attention and consciousness",
+   "ideas": [
+    {
+     "id": "attention-mind",
+     "title": "Attention in the mind",
+     "sentence": "People cannot take in everything at once, so attention picks a few things to process well and lets the rest fade, as when you follow one voice in a noisy room."
+    },
+    {
+     "id": "divided-attention",
+     "title": "Divided attention and multitasking",
+     "sentence": "Doing two demanding things at once usually hurts both, because they compete for limited capacity."
+    },
+    {
+     "id": "change-inattentional-blindness",
+     "title": "Inattentional and change blindness",
+     "sentence": "People can miss large things they are not attending to, which shows how selective seeing is."
+    },
+    {
+     "id": "visual-search",
+     "title": "Visual search",
+     "sentence": "Finding a target among distractors is quick when it differs in one clear feature and slow when it does not."
+    },
+    {
+     "id": "cognitive-control",
+     "title": "Cognitive control",
+     "sentence": "Executive control lets us hold goals, ignore distractions and switch between tasks, with a cost each time."
+    },
+    {
+     "id": "automaticity",
+     "title": "Automatic and controlled processes",
+     "sentence": "Skills practised many times become automatic and need little attention."
+    },
+    {
+     "id": "consciousness-states",
+     "title": "Consciousness",
+     "sentence": "Scientists study what it means to be aware, and how awareness relates to brain activity, without agreed answers."
+    },
+    {
+     "id": "sleep-dreams",
+     "title": "Sleep and dreaming",
+     "sentence": "Sleep has stages that matter for health, mood and memory, and the purpose of dreams is still debated."
+    },
+    {
+     "id": "flow-fatigue",
+     "title": "Fatigue and flow",
+     "sentence": "Sustained effort tires us, while deep absorption in a well-matched task can feel effortless."
+    }
+   ]
+  },
+  {
+   "area": "Memory",
+   "ideas": [
+    {
+     "id": "memory-stages",
+     "title": "Encoding, storage and retrieval",
+     "sentence": "Remembering involves taking information in, keeping it, and getting it back when needed."
+    },
+    {
+     "id": "sensory-memory",
+     "title": "Sensory memory",
+     "sentence": "The senses keep a very brief trace of what just happened, for a second or so."
+    },
+    {
+     "id": "working-memory",
+     "title": "Working memory",
+     "sentence": "Working memory is the small space where you hold a few things at once, such as a phone number you are about to dial, and it fills up quickly."
+    },
+    {
+     "id": "chunking-capacity",
+     "title": "Chunking and capacity",
+     "sentence": "Grouping items into meaningful units lets us hold more in working memory than a raw count would allow."
+    },
+    {
+     "id": "long-term-memory",
+     "title": "Long-term memory",
+     "sentence": "Long-term memory is the store of what you know and what has happened to you, which lasts from minutes to a lifetime and is not limited in the way working memory is."
+    },
+    {
+     "id": "episodic-semantic",
+     "title": "Episodic and semantic memory",
+     "sentence": "Episodic memory holds particular events from your life, such as your last birthday, while semantic memory holds general facts, such as what a birthday is."
+    },
+    {
+     "id": "procedural-memory",
+     "title": "Procedural memory",
+     "sentence": "Skills such as riding a bike are remembered without needing to recall particular events."
+    },
+    {
+     "id": "levels-processing",
+     "title": "Levels of processing",
+     "sentence": "Thinking about the meaning of something helps it stick better than just repeating it."
+    },
+    {
+     "id": "forgetting-interference",
+     "title": "Forgetting and interference",
+     "sentence": "We lose memories through decay of traces, interference from other material and failure to find the cue."
+    },
+    {
+     "id": "retrieval-cues",
+     "title": "Retrieval cues and context",
+     "sentence": "Memory is better when the setting or state at recall matches that at learning."
+    },
+    {
+     "id": "spacing-testing",
+     "title": "Spacing and the testing effect",
+     "sentence": "Spreading practice over time and testing yourself usually beat cramming and rereading."
+    },
+    {
+     "id": "reconstructive-memory",
+     "title": "Reconstructive memory",
+     "sentence": "A memory is not played back like a recording but rebuilt each time from pieces, so it can feel vivid and still contain details that were added or changed."
+    },
+    {
+     "id": "consolidation-replay",
+     "title": "Consolidation and replay",
+     "sentence": "New memories are fragile at first and are strengthened over time, and in animals the brain seems to replay recent experience, especially during sleep, to help that happen."
+    },
+    {
+     "id": "amnesia-hippocampus",
+     "title": "Amnesia and the hippocampus",
+     "sentence": "Cases of brain damage showed that one region is needed to form new lasting memories of events."
+    },
+    {
+     "id": "eyewitness-memory",
+     "title": "Eyewitness memory",
+     "sentence": "Memory for crimes and accidents can be changed by questions asked afterwards and is less reliable than it feels."
+    },
+    {
+     "id": "autobiographical",
+     "title": "Autobiographical memory",
+     "sentence": "We build a story of our own lives from remembered events, which shapes who we feel we are."
+    },
+    {
+     "id": "mnemonics-expertise",
+     "title": "Mnemonics and expert memory",
+     "sentence": "Memory tricks and long practice let people store far more in useful ways, within a given field."
+    }
+   ]
+  },
+  {
+   "area": "Learning and behaviour",
+   "ideas": [
+    {
+     "id": "habituation",
+     "title": "Habituation and sensitisation",
+     "sentence": "Animals stop reacting to a harmless repeated signal and may react more strongly to a threatening one."
+    },
+    {
+     "id": "classical-conditioning",
+     "title": "Classical conditioning",
+     "sentence": "An animal learns that one signal, such as a bell, predicts another event, such as food, and starts to react to the signal alone."
+    },
+    {
+     "id": "extinction-generalisation",
+     "title": "Extinction and generalisation",
+     "sentence": "A learned link fades when the pairing stops, and it spreads to similar signals."
+    },
+    {
+     "id": "operant-conditioning",
+     "title": "Reinforcement in animals and people",
+     "sentence": "Actions that are followed by good results become more likely and actions followed by bad results become less likely, which is how animals and people shape behaviour by trial."
+    },
+    {
+     "id": "reward-schedules",
+     "title": "Reward schedules",
+     "sentence": "How often and how predictably a reward arrives changes behaviour, and rewards that come at unpredictable moments tend to keep animals trying for a long time."
+    },
+    {
+     "id": "punishment-avoidance",
+     "title": "Punishment and avoidance",
+     "sentence": "Consequences that people want to avoid shape behaviour, but often less cleanly than rewards do."
+    },
+    {
+     "id": "shaping-chaining",
+     "title": "Shaping and chaining",
+     "sentence": "Complex behaviour can be built step by step by rewarding small moves towards the goal."
+    },
+    {
+     "id": "prediction-error-dopamine",
+     "title": "Prediction error and dopamine",
+     "sentence": "Recordings from animals show that some dopamine cells fire when a reward is better than expected and dip when it is worse, which looks like a signal that teaches."
+    },
+    {
+     "id": "habit-goal-control",
+     "title": "Habits and goal-directed choice",
+     "sentence": "People act in two ways, by habit, repeating what has worked, and by goal, thinking through what each action will lead to, and the two can compete."
+    },
+    {
+     "id": "social-learning",
+     "title": "Social learning and imitation",
+     "sentence": "People and many animals learn by watching what others do and what happens to them, without having to try everything themselves."
+    },
+    {
+     "id": "cognitive-maps",
+     "title": "Cognitive maps and insight",
+     "sentence": "Animals seem to build inner maps and sometimes solve problems suddenly, which simple rewards alone struggle to explain."
+    },
+    {
+     "id": "learned-helplessness",
+     "title": "Learned helplessness",
+     "sentence": "Animals and people who learn that nothing they do matters may stop trying, though the idea has been refined since its first form."
+    },
+    {
+     "id": "skill-acquisition",
+     "title": "Skill acquisition and practice",
+     "sentence": "Skill grows with practice, quickly at first and then more slowly, and feedback shapes how well it grows."
+    },
+    {
+     "id": "transfer-of-learning",
+     "title": "Transfer of learning",
+     "sentence": "What is learned in one setting helps in another only when the settings share enough, which is often less than hoped."
+    },
+    {
+     "id": "behaviour-change",
+     "title": "Habits and behaviour change",
+     "sentence": "Making a new habit works best with a clear cue, an easy action and a reward."
+    }
+   ]
+  },
+  {
+   "area": "Thinking, reasoning and decisions",
+   "ideas": [
+    {
+     "id": "concepts-categories",
+     "title": "Concepts and categories",
+     "sentence": "A concept is an idea of a kind of thing, and people seem to judge membership by resemblance to good examples, with fuzzy edges, rather than by strict rules."
+    },
+    {
+     "id": "mental-models",
+     "title": "Mental models",
+     "sentence": "A mental model is a simplified picture in your head of how something works, which lets you imagine what would happen without trying it."
+    },
+    {
+     "id": "problem-solving",
+     "title": "Problem solving",
+     "sentence": "People solve problems by breaking them into steps, using rules of thumb, and sometimes by sudden restructuring."
+    },
+    {
+     "id": "analogy",
+     "title": "Reasoning by analogy",
+     "sentence": "We solve new problems by noticing that they share a structure with something we already understand."
+    },
+    {
+     "id": "deductive-reasoning",
+     "title": "Deductive reasoning",
+     "sentence": "People follow logic well in familiar settings and badly in abstract ones, which tells us how reasoning actually works."
+    },
+    {
+     "id": "inductive-causal-reasoning",
+     "title": "Causal and inductive reasoning",
+     "sentence": "We draw general conclusions from cases and judge what caused what, often relying on timing and mechanism."
+    },
+    {
+     "id": "heuristics-biases",
+     "title": "Heuristics and biases",
+     "sentence": "People often judge using quick rules of thumb that work well most of the time but give predictable mistakes in some situations."
+    },
+    {
+     "id": "dual-process",
+     "title": "Fast and slow thinking",
+     "sentence": "A popular picture says we have a quick, automatic way of thinking and a slower, effortful one, though researchers debate how cleanly the two can be separated."
+    },
+    {
+     "id": "representativeness-availability",
+     "title": "Representativeness and availability",
+     "sentence": "We often judge how likely something is by how much it resembles a typical case or by how easily examples come to mind, which can lead us far from the true odds."
+    },
+    {
+     "id": "anchoring-framing",
+     "title": "Anchoring and framing",
+     "sentence": "A starting number or the way a choice is worded can shift judgements, though the strength of such effects varies between studies."
+    },
+    {
+     "id": "confirmation-bias",
+     "title": "Confirmation bias",
+     "sentence": "People tend to look for, notice and remember evidence that fits what they already believe, and to give less weight to evidence that does not."
+    },
+    {
+     "id": "overconfidence-hindsight",
+     "title": "Overconfidence and hindsight",
+     "sentence": "People tend to be surer than their accuracy warrants and to feel after the fact that they knew it all along."
+    },
+    {
+     "id": "prospect-theory",
+     "title": "Prospect theory",
+     "sentence": "People tend to judge outcomes as gains or losses against a starting point and often feel a loss more strongly than an equal gain, though the size of this effect varies."
+    },
+    {
+     "id": "bounded-rationality",
+     "title": "Bounded rationality",
+     "sentence": "Real decision makers have limited time, memory and knowledge, so they often settle on a good enough option rather than the best one."
+    },
+    {
+     "id": "risk-time-choice",
+     "title": "Risk and time in choice",
+     "sentence": "People weigh chances and delays unevenly, often preferring a smaller reward now to a larger one later."
+    },
+    {
+     "id": "expertise",
+     "title": "Expertise",
+     "sentence": "Experts see patterns in their field that novices do not, built up from many hours of practice."
+    },
+    {
+     "id": "creativity",
+     "title": "Creativity",
+     "sentence": "Creative thinking combines ideas in new and useful ways and draws on both knowledge and flexible search."
+    },
+    {
+     "id": "metacognition",
+     "title": "Metacognition",
+     "sentence": "Metacognition is knowing how well you know or understand something, such as feeling sure of an answer, and people are often too sure or not sure enough."
+    },
+    {
+     "id": "judgement-forecasting",
+     "title": "Judgement and forecasting",
+     "sentence": "Some people predict events better than others, and training and averaging can improve forecasts."
+    },
+    {
+     "id": "intuition-expert",
+     "title": "When to trust intuition",
+     "sentence": "Gut feeling can be reliable where feedback is quick and the world is regular, and unreliable where it is not."
+    },
+    {
+     "id": "explore-exploit-minds",
+     "title": "Explore or exploit in animals and people",
+     "sentence": "Animals and people must keep choosing between using what they know works and trying something new that might be better, and young children tend to explore more."
+    }
+   ]
+  },
+  {
+   "area": "Language and communication",
+   "ideas": [
+    {
+     "id": "language-structure",
+     "title": "Sounds, words and sentences",
+     "sentence": "Language works in layers, from sounds to meaningful words to sentences with grammar."
+    },
+    {
+     "id": "phonology-morphology",
+     "title": "Phonemes and morphemes",
+     "sentence": "Phonemes are the sound units that change meaning and morphemes are the smallest pieces of meaning."
+    },
+    {
+     "id": "syntax-semantics",
+     "title": "Grammar and meaning",
+     "sentence": "Grammar says which sentences are well formed and semantics says what they mean."
+    },
+    {
+     "id": "pragmatics",
+     "title": "Meaning in context",
+     "sentence": "What a speaker means often goes beyond the words, and listeners fill the gap using the situation."
+    },
+    {
+     "id": "language-acquisition",
+     "title": "Learning a first language",
+     "sentence": "Children go from babbling to full sentences in a few years, mostly by listening and interacting, without being taught the rules."
+    },
+    {
+     "id": "statistical-learning",
+     "title": "Statistical learning in infants",
+     "sentence": "Experiments suggest even very young babies notice which sounds tend to follow each other, which helps them find where one word ends and the next begins."
+    },
+    {
+     "id": "critical-period-language",
+     "title": "Sensitive periods for language",
+     "sentence": "Children seem to learn languages more easily than adults, though how sharply this depends on age is debated."
+    },
+    {
+     "id": "bilingualism",
+     "title": "Bilingualism",
+     "sentence": "Knowing two languages is common worldwide, and bilinguals manage the two in the same mind."
+    },
+    {
+     "id": "word-recognition",
+     "title": "Reading and word recognition",
+     "sentence": "Skilled readers recognise words almost at once, using sound, spelling and meaning together."
+    },
+    {
+     "id": "language-comprehension",
+     "title": "Understanding sentences",
+     "sentence": "Listeners build meaning as words arrive, guessing ahead and revising when they are wrong."
+    },
+    {
+     "id": "language-thought",
+     "title": "Language and thought",
+     "sentence": "Whether the language we speak shapes how we think is debated, with modest effects found in some areas."
+    },
+    {
+     "id": "language-brain",
+     "title": "Language in the brain",
+     "sentence": "Damage to certain left-hemisphere regions disrupts speaking or understanding in different ways."
+    },
+    {
+     "id": "conversation",
+     "title": "Conversation and turn-taking",
+     "sentence": "People swap turns in conversation with tiny gaps, which requires predicting what the other will say."
+    },
+    {
+     "id": "animal-communication",
+     "title": "Animal communication",
+     "sentence": "Animals signal in rich ways, though no other species is known to use anything like human grammar."
+    }
+   ]
+  },
+  {
+   "area": "Development across childhood",
+   "ideas": [
+    {
+     "id": "nature-nurture",
+     "title": "Nature and nurture",
+     "sentence": "Both genes and environment shape development, and they work together rather than in separate shares."
+    },
+    {
+     "id": "prenatal-infancy",
+     "title": "Prenatal and infant development",
+     "sentence": "Development starts before birth, and babies are born with senses and a readiness to learn."
+    },
+    {
+     "id": "intuitive-physics",
+     "title": "Intuitive physics in infants",
+     "sentence": "Experiments suggest that babies stare longer at events that break physical rules, such as a ball passing through a wall, which hints that they expect objects to be solid and to keep existing."
+    },
+    {
+     "id": "infant-perception",
+     "title": "How infants perceive",
+     "sentence": "Babies see, hear and prefer faces and voices from very early on and sharpen these abilities fast."
+    },
+    {
+     "id": "piaget-stages",
+     "title": "Piaget and stages of thinking",
+     "sentence": "Piaget described children as passing through stages of thinking, a useful sketch that later work has revised."
+    },
+    {
+     "id": "vygotsky-scaffolding",
+     "title": "Vygotsky and scaffolding",
+     "sentence": "Children learn through support from others that is gradually withdrawn as they become able."
+    },
+    {
+     "id": "few-example-learning",
+     "title": "Learning from few examples",
+     "sentence": "Children can often learn a new word or kind of thing from one or a few examples, far fewer than most machine learning methods need."
+    },
+    {
+     "id": "theory-of-mind",
+     "title": "Theory of mind",
+     "sentence": "Theory of mind is the ability to understand that other people have their own beliefs, wants and knowledge, which may differ from yours and from the facts."
+    },
+    {
+     "id": "false-belief-test",
+     "title": "False-belief tasks",
+     "sentence": "In a false-belief task a child must say where someone will look for an object that was moved without them seeing, which tests whether they know beliefs can be wrong."
+    },
+    {
+     "id": "attachment",
+     "title": "Attachment",
+     "sentence": "Babies form a close bond with caregivers, and the quality of that bond shapes later feelings of security."
+    },
+    {
+     "id": "executive-function-dev",
+     "title": "Growth of self-control",
+     "sentence": "Skills for planning, waiting and ignoring distractions develop through childhood and into adolescence."
+    },
+    {
+     "id": "play",
+     "title": "Play and learning",
+     "sentence": "Play lets children try out roles, rules and ideas safely, and supports learning."
+    },
+    {
+     "id": "moral-development",
+     "title": "Moral development",
+     "sentence": "Children move from following rules to weighing intentions and fairness."
+    },
+    {
+     "id": "adolescence",
+     "title": "Adolescence",
+     "sentence": "The teenage years bring changes in the brain, in relationships and in taking risks."
+    },
+    {
+     "id": "ageing-cognition",
+     "title": "Ageing and thinking",
+     "sentence": "Some abilities such as speed decline with age while knowledge and vocabulary hold up."
+    },
+    {
+     "id": "education-learning",
+     "title": "How people learn in school",
+     "sentence": "Findings about practice, feedback and prior knowledge help explain what makes teaching work."
+    },
+    {
+     "id": "curiosity-intrinsic",
+     "title": "Curiosity and intrinsic motivation",
+     "sentence": "People and animals explore and play without any outside reward, and one view is that they are drawn to situations where they can learn the most."
+    }
+   ]
+  },
+  {
+   "area": "Emotion, motivation and the self",
+   "ideas": [
+    {
+     "id": "emotion-expression",
+     "title": "Emotions and their expression",
+     "sentence": "Emotions are states that shape how we feel, think and act, and psychologists disagree about whether faces show a few universal emotions or whether the link depends on context and culture."
+    },
+    {
+     "id": "emotion-theories",
+     "title": "Theories of emotion",
+     "sentence": "Theories differ on whether feelings come first, bodily changes come first, or appraisal of the situation does."
+    },
+    {
+     "id": "appraisal",
+     "title": "Appraisal",
+     "sentence": "How we judge a situation, such as whether it is a threat we can handle, shapes the emotion we feel."
+    },
+    {
+     "id": "emotion-regulation",
+     "title": "Regulating emotions",
+     "sentence": "People manage feelings by reframing, distracting themselves or changing the situation."
+    },
+    {
+     "id": "stress-coping",
+     "title": "Stress and coping",
+     "sentence": "Stress is the body and mind responding to demands, and how we cope affects health."
+    },
+    {
+     "id": "fear-anxiety",
+     "title": "Fear and anxiety",
+     "sentence": "Fear is a response to present danger and anxiety to a possible one, and both can become disorders."
+    },
+    {
+     "id": "drives-needs",
+     "title": "Drives and needs",
+     "sentence": "Hunger, thirst and other needs push us to act until they are met."
+    },
+    {
+     "id": "extrinsic-intrinsic",
+     "title": "Intrinsic and extrinsic motivation",
+     "sentence": "We act for the activity itself or for outside rewards, and rewards can sometimes reduce interest in what we already enjoyed."
+    },
+    {
+     "id": "goal-setting",
+     "title": "Goals and self-regulation",
+     "sentence": "Research on work and study finds that specific, hard but reachable goals tend to lift effort and performance more than vague ones, and people steer themselves by comparing progress with a goal."
+    },
+    {
+     "id": "self-efficacy",
+     "title": "Self-efficacy",
+     "sentence": "Belief in your own ability to succeed at a task affects whether you try and keep going."
+    },
+    {
+     "id": "self-concept",
+     "title": "Self-concept and identity",
+     "sentence": "We form a picture of who we are, which changes with experience and with the groups we belong to."
+    },
+    {
+     "id": "personality-traits",
+     "title": "Personality traits",
+     "sentence": "Personality is often described along a few broad traits, such as being outgoing or being careful."
+    },
+    {
+     "id": "self-control",
+     "title": "Self-control and delay of gratification",
+     "sentence": "The ability to wait for a bigger reward is linked to later outcomes, though home and setting matter greatly."
+    },
+    {
+     "id": "wellbeing",
+     "title": "Wellbeing and how it is measured",
+     "sentence": "Researchers study how well people feel their lives are going, usually by asking them, and find that it depends on relationships, health and meaningful activity as well as money."
+    },
+    {
+     "id": "positive-psychology",
+     "title": "Positive psychology",
+     "sentence": "This branch studies strengths, meaning and what helps people flourish."
+    },
+    {
+     "id": "mental-health-basics",
+     "title": "Mental health and disorders",
+     "sentence": "Disorders such as depression and anxiety are common, are diagnosed by patterns of symptoms, and can be treated."
+    },
+    {
+     "id": "therapy-basics",
+     "title": "Therapy and treatment",
+     "sentence": "Talking therapies and medicines help many people, and research compares which works best for whom."
+    }
+   ]
+  },
+  {
+   "area": "Intelligence and individual differences",
+   "ideas": [
+    {
+     "id": "measuring-intelligence",
+     "title": "Measuring intelligence",
+     "sentence": "Tests of mental ability are made by giving many tasks to many people and scoring results against a norm."
+    },
+    {
+     "id": "intelligence-g",
+     "title": "General intelligence and the g factor",
+     "sentence": "People who do well on one kind of mental test tend to do well on others, and psychologists summarise this shared pattern as general intelligence, often called g."
+    },
+    {
+     "id": "fluid-crystallised",
+     "title": "Fluid and crystallised intelligence",
+     "sentence": "Fluid ability is solving new problems on the spot, while crystallised ability is using knowledge and skills you have built up, and the two can change differently across a life."
+    },
+    {
+     "id": "multiple-intelligences",
+     "title": "Many kinds of intelligence",
+     "sentence": "Some theories propose several separate abilities, though evidence for fully independent ones is limited."
+    },
+    {
+     "id": "iq-heritability",
+     "title": "Heritability and environment",
+     "sentence": "How much of the variation in a trait between people is linked to genes depends on the group and setting."
+    },
+    {
+     "id": "flynn-effect",
+     "title": "The Flynn effect",
+     "sentence": "Average scores on intelligence tests rose over much of the twentieth century, which shows the role of environment."
+    },
+    {
+     "id": "test-bias-fairness",
+     "title": "Test bias and fairness",
+     "sentence": "Tests can disadvantage groups through language, culture or access, which makes careful design necessary."
+    },
+    {
+     "id": "aptitude-achievement",
+     "title": "Aptitude and achievement",
+     "sentence": "Tests of potential and tests of what was learned overlap and are used for different decisions."
+    },
+    {
+     "id": "giftedness-disability",
+     "title": "Giftedness and learning difficulties",
+     "sentence": "Some people have unusually high or low ability in particular areas, and support should fit the person."
+    },
+    {
+     "id": "neurodiversity",
+     "title": "Neurodiversity",
+     "sentence": "Conditions such as autism and dyslexia are differences in how brains work, which bring both challenges and strengths."
+    },
+    {
+     "id": "personality-measurement",
+     "title": "Measuring personality",
+     "sentence": "Questionnaires measure traits, and their usefulness depends on reliability and honest answers."
+    },
+    {
+     "id": "normal-distribution-psych",
+     "title": "Scores and the bell curve",
+     "sentence": "Many mental test scores are spread in a bell shape around an average."
+    }
+   ]
+  },
+  {
+   "area": "Brain and behaviour",
+   "ideas": [
+    {
+     "id": "neurons-synapses",
+     "title": "Neurons and synapses",
+     "sentence": "Neurons pass signals across gaps called synapses using chemical messengers."
+    },
+    {
+     "id": "neurotransmitters",
+     "title": "Neurotransmitters",
+     "sentence": "Chemical messengers such as dopamine and serotonin affect mood, movement and learning."
+    },
+    {
+     "id": "brain-regions",
+     "title": "Brain regions and their roles",
+     "sentence": "Different parts of the brain take leading roles in vision, movement, memory and planning, working as networks."
+    },
+    {
+     "id": "cortex-lobes",
+     "title": "The cortex and its lobes",
+     "sentence": "The wrinkled outer layer of the brain is split into regions linked to the senses, movement and thought."
+    },
+    {
+     "id": "plasticity",
+     "title": "Brain plasticity",
+     "sentence": "Connections in the brain change with experience, which is the basis of learning and recovery."
+    },
+    {
+     "id": "brain-imaging",
+     "title": "Brain imaging",
+     "sentence": "Scans such as fMRI and recordings such as EEG show where and when the brain is active, with limits on what they can tell us."
+    },
+    {
+     "id": "lesion-studies",
+     "title": "Lesion studies",
+     "sentence": "Studying what is lost after brain damage shows which regions are needed for which abilities."
+    },
+    {
+     "id": "hormones-behaviour",
+     "title": "Hormones and behaviour",
+     "sentence": "Hormones such as cortisol and oxytocin shape stress, bonding and mood."
+    },
+    {
+     "id": "evolution-psychology",
+     "title": "Evolution and the mind",
+     "sentence": "Some features of mind can be understood as products of natural selection, though such explanations are hard to test."
+    },
+    {
+     "id": "genes-behaviour",
+     "title": "Genes and behaviour",
+     "sentence": "Genes shape behaviour through many small effects that act together with the environment."
+    },
+    {
+     "id": "neural-codes",
+     "title": "Neural coding",
+     "sentence": "Information is carried in the rate and timing of neuron firing across large groups of cells."
+    },
+    {
+     "id": "reward-circuit",
+     "title": "The reward circuit",
+     "sentence": "A set of brain regions links wanting, liking and learning from reward."
+    },
+    {
+     "id": "sleep-brain",
+     "title": "Sleep and the brain",
+     "sentence": "Brain activity changes across sleep stages and supports memory and repair."
+    },
+    {
+     "id": "cognitive-neuroscience",
+     "title": "Cognitive neuroscience",
+     "sentence": "This field links mental processes to brain activity using experiments and models."
+    },
+    {
+     "id": "computational-models-mind",
+     "title": "Computational models of mind",
+     "sentence": "Researchers write programs and networks that mimic mental tasks to test theories of how the mind works."
+    }
+   ]
+  },
+  {
+   "area": "Social life and group behaviour",
+   "ideas": [
+    {
+     "id": "social-cognition",
+     "title": "Social cognition",
+     "sentence": "We make quick judgements about people from faces, voices and behaviour."
+    },
+    {
+     "id": "attribution",
+     "title": "Attribution",
+     "sentence": "We explain others' behaviour by their character and our own by the situation, a common slant."
+    },
+    {
+     "id": "stereotypes-prejudice",
+     "title": "Stereotypes and prejudice",
+     "sentence": "Mental shortcuts about groups can turn into unfair attitudes and actions."
+    },
+    {
+     "id": "attitudes",
+     "title": "Attitudes and their change",
+     "sentence": "What we believe and feel about things is shaped by experience and can shift when we are persuaded."
+    },
+    {
+     "id": "persuasion",
+     "title": "Persuasion",
+     "sentence": "People are moved by the source, the message and the audience, and by how much they think about the argument."
+    },
+    {
+     "id": "cognitive-dissonance",
+     "title": "Cognitive dissonance",
+     "sentence": "Holding two conflicting beliefs or acting against a belief is uncomfortable, and people often change a belief to ease it."
+    },
+    {
+     "id": "conformity",
+     "title": "Conformity and social influence",
+     "sentence": "People often change what they say or do to match a group, and the pull is stronger when the group is unanimous, though the size of the effect depends on the setting."
+    },
+    {
+     "id": "obedience",
+     "title": "Obedience to authority",
+     "sentence": "Studies of obedience showed people can follow harmful orders, and later work has questioned how the results are read."
+    },
+    {
+     "id": "group-dynamics",
+     "title": "Groups and teamwork",
+     "sentence": "Groups can pool knowledge, but they can also fall into social loafing or poor decisions."
+    },
+    {
+     "id": "wisdom-crowds",
+     "title": "Wisdom of crowds",
+     "sentence": "The average of many independent guesses is often closer to the truth than most individual guesses, provided the guessers do not simply copy each other."
+    },
+    {
+     "id": "group-polarisation",
+     "title": "Group polarisation",
+     "sentence": "Groups that already lean one way often end up more extreme after discussing."
+    },
+    {
+     "id": "bystander-effect",
+     "title": "Helping and the bystander effect",
+     "sentence": "People may be less likely to help when others are present, though the effect depends on the situation."
+    },
+    {
+     "id": "cooperation-trust",
+     "title": "Cooperation and trust",
+     "sentence": "People cooperate more than selfish models predict, especially when others are likely to do the same."
+    },
+    {
+     "id": "moral-judgement",
+     "title": "Moral judgement",
+     "sentence": "People often feel that something is right or wrong before they can say why, and psychologists study how those feelings and later reasoning shape moral choices."
+    },
+    {
+     "id": "close-relationships",
+     "title": "Relationships and love",
+     "sentence": "Close relationships are important for health and happiness and are shaped by closeness, support and conflict."
+    },
+    {
+     "id": "culture-psychology",
+     "title": "Culture and the mind",
+     "sentence": "Cultures differ in values and habits of thought, and research must take care to avoid treating one culture as the norm."
+    },
+    {
+     "id": "social-networks-media",
+     "title": "Social networks and media",
+     "sentence": "How people connect and share online shapes what they see, believe and feel."
+    }
+   ]
+  }
+ ]
+}

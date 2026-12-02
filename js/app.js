@@ -51,7 +51,7 @@ const doneCount = () => Object.keys(S().done).filter(id => C[id]).length;
 
 /* Which turn an idea is read in. Backbone ideas are read inside the turn that first needs them. */
 const homeStage = id => C[id].st;
-const stretch = st => G.journey.filter(id => homeStage(id) === st);
+const stretch = st => G.journey.filter(id => homeStage(id) === st && !O.BASES[C[id].b].field);
 
 /* ---------- Shell ---------- */
 const views = {home: $('#v-home'), journey: $('#v-journey'), turn: $('#v-turn'), trail: $('#v-trail'), dna: $('#v-dna'), fit: $('#v-fit'), atlas: $('#v-atlas'), ask: $('#v-ask'), open: $('#v-open'), idea: $('#v-idea'), genome: $('#v-genome'), across: $('#v-across'), roots: $('#v-roots'), map: $('#v-map'), check: $('#v-check'), dive: $('#v-dive')};
@@ -119,7 +119,7 @@ const md = src => MD.render(src, ref);
 /* Figures are loaded once, only when a page first needs one. */
 let figsP = null;
 const loadFigs = () => figsP || (figsP = new Promise(res => { const sc = document.createElement('script'); sc.src = 'data/figs.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); }));
-const badge = id => { const b = C[id].b, B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}" title="${esc(B.name)}">${b === 'math' ? '∑' : b === 'comp' ? '⌘' : b}</span>`; };
+const badge = id => { const b = C[id].b, B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}" title="${esc(B.name)}">${B.glyph || b}</span>`; };
 const pairsOf = id => [...(G.out[id].pair || []), ...(G.inc[id].pair || [])];
 
 /* The genome, drawn flat: two strands, four kinds of rung, one turn per stage of the journey. */
@@ -574,7 +574,7 @@ function renderDNA(arg){
     $('#dRungs', v).innerHTML = `<div class="eyebrow">Your frames of thought</div><h2>Eight questions you learn to ask of any AI system.</h2>
       <p class="sub">Each rung pairs a question about the science with one about the engineering. As both halves fill, you start asking both of anything new you meet.</p>
       <div class="rungs">${[['D', 'P'], ['R', 'M'], ['O', 'E'], ['L', 'C']].map(([a, b]) => `<div class="rrow">${half(a, 'l')}<span class="rj" style="--a:${O.BASES[a].color};--b:${O.BASES[b].color}"></span>${half(b, 'r')}</div>`).join('')}</div>
-      <div class="rbbs">${bbRow('math')}${bbRow('comp')}</div>`;
+      <div class="rbbs">${Object.keys(O.BASES).filter(b => O.BASES[b].backbone && G.ids.some(id => C[id].b === b)).map(bbRow).join('')}</div>`;
   };
   const renderRipple = (id, k, L, doRipple, fly) => {
     const box = $('#dRipple', v);
@@ -882,7 +882,7 @@ function drawLadder(box, x, term, K, from){
     requestAnimationFrame(() => { const ol = $('.rungs2', box); if (ol) ol.style.setProperty('--h', Math.max(0, ol.offsetHeight - 90) + 'px'); });
   }
 }
-const badgeB2 = b => { const B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}">${b === 'math' ? '∑' : b === 'comp' ? '⌘' : b}</span>`; };
+const badgeB2 = b => { const B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}">${B.glyph || b}</span>`; };
 
 
 /* ---------- The Atlas: every school subject around the AI genome ---------- */
@@ -1387,6 +1387,7 @@ function renderGenome(){
       ${cols.map((b, i) => `<div class="gcell${i === 4 ? ' axis' : ''}">${cell(t.id, b)}</div>`).join('')}`).join('')}
     <div class="grow bbrow"><span>BACKBONE</span><b>Maths</b></div><div class="gcell bbcell" style="grid-column:span 4">${G.journey.filter(id => C[id].b === 'math').map(chip).join('')}</div><div class="gcell bbcell axis" style="grid-column:span 4;opacity:.25"></div>
     <div class="grow bbrow"><span>BACKBONE</span><b>Computing</b></div><div class="gcell bbcell" style="grid-column:span 4;opacity:.25"></div><div class="gcell bbcell axis" style="grid-column:span 4">${G.journey.filter(id => C[id].b === 'comp').map(chip).join('')}</div>
+    ${Object.keys(O.BASES).filter(b => O.BASES[b].field && G.ids.some(id => C[id].b === b)).map(b => `<div class="grow bbrow"><span>OTHER FIELDS</span><b>${esc(O.BASES[b].short)}</b></div><div class="gcell bbcell" style="grid-column:span 8">${G.journey.filter(id => C[id].b === b).map(chip).join('')}</div>`).join('')}
   </div></div>
   <div class="wrap"><p class="goalnote" style="margin:18px 0 90px">◆ marks a gateway idea: one that changes how the rest looks once it clicks. Brighter ideas are written at all five depths; <a href="#across">see ideas that appear in many school subjects</a>; the rest are placed and linked, and being written turn by turn.</p></div>`;
 }
@@ -1417,7 +1418,7 @@ function renderIdea(id, depthArg){
       <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#turn/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
     </nav>
     <article class="cmain">
-      <div class="ctop"><a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a><span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${G.backbone(id) ? ', just in time' : ''}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
+      <div class="ctop">${baseOf(id).field ? `<span class="st" style="color:${baseOf(id).color}">From another field</span>` : `<a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a>`}<span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${baseOf(id).field ? '' : G.backbone(id) ? ', just in time' : ''}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
       <h1 class="ctitle">${esc(c.t)}</h1>
       ${c.q ? `<p class="chook">${esc(c.q)}</p>` : `<p class="chook">${esc(baseOf(id).q)}</p>`}
       ${c.written ? lensHTML(depth) : ''}

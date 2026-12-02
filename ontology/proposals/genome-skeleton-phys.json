@@ -1,0 +1,990 @@
+{
+ "field": "Physical world",
+ "areas": [
+  {
+   "area": "Measurement and units",
+   "ideas": [
+    {
+     "id": "units-si",
+     "title": "Units and the SI system",
+     "sentence": "Physics uses an agreed set of units, such as metres, kilograms and seconds, so that everyone's numbers can be compared."
+    },
+    {
+     "id": "scalars-vectors",
+     "title": "Scalars and vectors in physics",
+     "sentence": "Some quantities, like mass, have only a size, while others, like velocity, also have a direction."
+    },
+    {
+     "id": "dimensional-analysis",
+     "title": "Dimensional analysis",
+     "sentence": "Checking the units on both sides of an equation catches mistakes and can even hint at the form of a law."
+    },
+    {
+     "id": "orders-of-magnitude",
+     "title": "Orders of magnitude",
+     "sentence": "Estimating a quantity to the nearest power of ten is often enough to tell whether an answer is sensible."
+    },
+    {
+     "id": "measurement-error",
+     "title": "Measurement error and uncertainty",
+     "sentence": "Every measurement has some error, and honest results say not only the best guess but also how far off it might be."
+    },
+    {
+     "id": "graphs-in-science",
+     "title": "Graphs and fitting in experiments",
+     "sentence": "Plotting results and fitting a line or curve shows the pattern in measurements and how well a theory matches them."
+    },
+    {
+     "id": "scientific-method",
+     "title": "The scientific method",
+     "sentence": "Science proceeds by proposing explanations and testing them with experiments that could prove them wrong."
+    },
+    {
+     "id": "models-in-physics",
+     "title": "Models and approximations",
+     "sentence": "Physicists replace messy reality with simple models, and the skill is knowing when the simplification is good enough."
+    }
+   ]
+  },
+  {
+   "area": "Motion, forces and energy",
+   "ideas": [
+    {
+     "id": "speed-velocity",
+     "title": "Speed and velocity",
+     "sentence": "Speed says how fast something moves, and velocity adds the direction."
+    },
+    {
+     "id": "acceleration",
+     "title": "Acceleration",
+     "sentence": "Acceleration is how quickly velocity changes, whether by speeding up, slowing down or turning."
+    },
+    {
+     "id": "motion-graphs",
+     "title": "Motion graphs",
+     "sentence": "Distance-time and velocity-time graphs show a journey, with slope and area giving speed and distance."
+    },
+    {
+     "id": "newton-laws",
+     "title": "Forces and Newton's laws",
+     "sentence": "A force changes how something moves: the bigger the push and the lighter the object, the faster it speeds up."
+    },
+    {
+     "id": "friction-drag",
+     "title": "Friction and drag",
+     "sentence": "Friction and drag are forces that resist motion and turn movement into heat."
+    },
+    {
+     "id": "gravity-weight",
+     "title": "Gravity and weight",
+     "sentence": "Gravity pulls masses together, and weight is the pull of a planet on an object."
+    },
+    {
+     "id": "projectiles",
+     "title": "Projectile motion",
+     "sentence": "A thrown object moves steadily sideways while gravity pulls it down, tracing a curved path."
+    },
+    {
+     "id": "momentum",
+     "title": "Momentum",
+     "sentence": "Momentum is mass times velocity, and it keeps something moving in the same direction until a force acts on it."
+    },
+    {
+     "id": "collisions",
+     "title": "Collisions",
+     "sentence": "In a collision momentum is always conserved, and kinetic energy is conserved only in perfectly bouncy ones."
+    },
+    {
+     "id": "work-energy",
+     "title": "Work and kinetic energy",
+     "sentence": "Doing work on an object by pushing it over a distance changes its energy of motion."
+    },
+    {
+     "id": "potential-energy",
+     "title": "Potential energy",
+     "sentence": "Energy can be stored by lifting something or stretching a spring, ready to turn back into motion."
+    },
+    {
+     "id": "conservation-of-energy",
+     "title": "Energy and its conservation",
+     "sentence": "Energy is never made or destroyed, it only moves between stores such as heat, motion and stored chemical energy."
+    },
+    {
+     "id": "power-efficiency",
+     "title": "Power and efficiency",
+     "sentence": "Power is energy used per second, and efficiency tells you how much of it does the job you wanted."
+    },
+    {
+     "id": "circular-motion",
+     "title": "Circular motion",
+     "sentence": "Moving in a circle needs a force pointing towards the centre, even at constant speed."
+    },
+    {
+     "id": "oscillations",
+     "title": "Springs, pendulums and oscillations",
+     "sentence": "Systems with a restoring force swing back and forth at a steady rhythm."
+    },
+    {
+     "id": "resonance",
+     "title": "Resonance",
+     "sentence": "Pushing something in time with its natural rhythm makes the swings grow bigger and bigger."
+    },
+    {
+     "id": "rotation-torque",
+     "title": "Torque and spinning",
+     "sentence": "A twisting force called torque changes how fast something rotates, and heavy parts far from the centre resist it more."
+    },
+    {
+     "id": "hamiltonian-mechanics",
+     "title": "Hamiltonian mechanics",
+     "sentence": "Hamiltonian mechanics describes motion through the total energy of a system and shows how position and momentum change together."
+    },
+    {
+     "id": "symmetry-conservation",
+     "title": "Symmetry and conservation laws",
+     "sentence": "Each smooth symmetry of nature, such as the laws being the same tomorrow as today, comes with a quantity that is always conserved, such as energy."
+    },
+    {
+     "id": "gravity-orbits",
+     "title": "Gravity and orbits",
+     "sentence": "A satellite or planet stays in orbit because it keeps falling around the thing it circles instead of into it."
+    }
+   ]
+  },
+  {
+   "area": "Heat, entropy and statistical physics",
+   "ideas": [
+    {
+     "id": "particle-model",
+     "title": "The particle model",
+     "sentence": "Solids, liquids and gases are explained by how closely and how freely their tiny particles move."
+    },
+    {
+     "id": "heat-and-temperature",
+     "title": "Heat and temperature",
+     "sentence": "Temperature tells you how fast the tiny particles in something jiggle on average, and heat is the energy that flows from hotter things to colder ones."
+    },
+    {
+     "id": "specific-heat",
+     "title": "Specific heat capacity",
+     "sentence": "Different materials need different amounts of energy to warm up by one degree."
+    },
+    {
+     "id": "state-changes",
+     "title": "Changes of state and latent heat",
+     "sentence": "Melting and boiling take in energy without raising the temperature, because the energy goes into loosening the particles."
+    },
+    {
+     "id": "heat-transfer",
+     "title": "Conduction, convection and radiation",
+     "sentence": "Heat moves in three ways: through touching material, through moving fluid such as air or water, and as glowing light that needs nothing in between."
+    },
+    {
+     "id": "gas-laws",
+     "title": "The gas laws",
+     "sentence": "The pressure, volume and temperature of a gas are linked by simple rules that follow from particles bouncing off walls."
+    },
+    {
+     "id": "kinetic-theory",
+     "title": "Kinetic theory of gases",
+     "sentence": "The behaviour of a gas can be worked out by averaging over the motions of enormous numbers of molecules."
+    },
+    {
+     "id": "first-law",
+     "title": "The first law of thermodynamics",
+     "sentence": "The change in a system's energy equals the heat added to it plus the work done on it."
+    },
+    {
+     "id": "heat-engines",
+     "title": "Heat engines",
+     "sentence": "An engine turns some heat into work, but it must always release the rest to something colder."
+    },
+    {
+     "id": "entropy-physics",
+     "title": "Entropy in physics",
+     "sentence": "Entropy counts how many tiny arrangements of particles look the same from the outside, and things drift towards the arrangements that are most numerous."
+    },
+    {
+     "id": "second-law",
+     "title": "The second law of thermodynamics",
+     "sentence": "Overall disorder never decreases, which is why heat flows from hot to cold and time seems to have a direction."
+    },
+    {
+     "id": "microstates",
+     "title": "Microstates and macrostates",
+     "sentence": "A macrostate is what you can measure, and a microstate is one exact arrangement of every particle that gives that measurement."
+    },
+    {
+     "id": "equilibrium-thermal",
+     "title": "Thermal equilibrium",
+     "sentence": "Things in contact for long enough reach the same temperature and stop exchanging net heat."
+    },
+    {
+     "id": "boltzmann-distribution",
+     "title": "The Boltzmann distribution",
+     "sentence": "At a given temperature, a system is more likely to be found in low-energy states, and the odds fall off smoothly as the energy rises."
+    },
+    {
+     "id": "partition-function",
+     "title": "The partition function",
+     "sentence": "One sum over all states, weighted by the Boltzmann factor, holds nearly everything you want to know about a system."
+    },
+    {
+     "id": "free-energy",
+     "title": "Free energy",
+     "sentence": "Free energy balances a system's energy against its entropy, and systems settle where this balance is lowest."
+    },
+    {
+     "id": "brownian-motion",
+     "title": "Brownian motion and random walks",
+     "sentence": "Tiny specks in water jiggle along random paths because unseen molecules keep knocking them, and over time they spread out."
+    },
+    {
+     "id": "phase-transitions",
+     "title": "Phase transitions",
+     "sentence": "A phase transition is a sudden change in how a whole system behaves, like ice melting, caused by a small change in something such as temperature."
+    },
+    {
+     "id": "ising-model",
+     "title": "Magnets and the Ising model",
+     "sentence": "The Ising model pictures a magnet as a grid of tiny arrows that each prefer to line up with their neighbours, and heat makes them flip at random."
+    },
+    {
+     "id": "landauer",
+     "title": "The cost of erasing a bit",
+     "sentence": "Wiping a bit of information has a smallest possible heat cost, set by the temperature, which ties computing to the second law of thermodynamics."
+    },
+    {
+     "id": "nonequilibrium",
+     "title": "Systems away from equilibrium",
+     "sentence": "Most interesting things, from storms to living cells, keep going only because energy keeps flowing through them."
+    },
+    {
+     "id": "third-law",
+     "title": "Absolute zero and the third law",
+     "sentence": "There is a lowest possible temperature, which can be approached but never reached."
+    }
+   ]
+  },
+  {
+   "area": "Waves, sound and light",
+   "ideas": [
+    {
+     "id": "waves-frequency",
+     "title": "Waves and frequency",
+     "sentence": "A wave carries energy from place to place without moving the stuff it travels through, and its frequency is how many peaks pass each second."
+    },
+    {
+     "id": "wave-types",
+     "title": "Transverse and longitudinal waves",
+     "sentence": "Waves can wiggle across their direction of travel, like light, or along it, like sound."
+    },
+    {
+     "id": "wave-speed",
+     "title": "Wave speed, wavelength and frequency",
+     "sentence": "The speed of a wave equals its frequency times its wavelength."
+    },
+    {
+     "id": "reflection-refraction",
+     "title": "Reflection and refraction",
+     "sentence": "Waves bounce off surfaces and change direction when they pass into a different material."
+    },
+    {
+     "id": "sound",
+     "title": "Sound and hearing",
+     "sentence": "Sound is a pressure wave through air or another material, and ears turn it into signals for the brain."
+    },
+    {
+     "id": "doppler",
+     "title": "The Doppler effect",
+     "sentence": "A moving source makes waves bunch up in front and stretch out behind, changing the pitch or colour."
+    },
+    {
+     "id": "standing-waves",
+     "title": "Standing waves and harmonics",
+     "sentence": "Waves trapped between two ends build fixed patterns, which is how musical instruments choose their notes."
+    },
+    {
+     "id": "wave-interference",
+     "title": "Interference and diffraction",
+     "sentence": "When two waves meet they add up, making bigger waves where peaks line up and cancelling where a peak meets a trough."
+    },
+    {
+     "id": "fourier-physics",
+     "title": "Waves as sums of simple waves",
+     "sentence": "Any wave shape can be built by adding plain sine waves of different frequencies."
+    },
+    {
+     "id": "sampling-theorem",
+     "title": "Sampling a signal",
+     "sentence": "To store a wave as numbers you must measure it more than twice as often as its fastest wobble, or fast wobbles will pose as slow ones."
+    },
+    {
+     "id": "noise-signal",
+     "title": "Signal and noise",
+     "sentence": "Every measurement is the real signal plus random noise, and averaging many readings helps the signal show through."
+    },
+    {
+     "id": "em-light",
+     "title": "Light as an electromagnetic wave",
+     "sentence": "Light, radio waves, X-rays and microwaves are all the same kind of wave in electric and magnetic fields, differing only in wavelength."
+    },
+    {
+     "id": "em-spectrum-bands",
+     "title": "Bands of the spectrum",
+     "sentence": "Radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays differ only in wavelength and energy."
+    },
+    {
+     "id": "optics-lenses",
+     "title": "Lenses, cameras and the eye",
+     "sentence": "A lens bends light so that a sharp picture forms on a sensor or on the back of your eye."
+    },
+    {
+     "id": "colour-vision",
+     "title": "Colour and how we see it",
+     "sentence": "Colour comes from the mix of wavelengths reaching the eye, and three kinds of cell in the retina turn it into signals."
+    },
+    {
+     "id": "polarisation",
+     "title": "Polarisation",
+     "sentence": "Light waves can wiggle in one chosen direction, which sunglasses and screens use."
+    },
+    {
+     "id": "diffraction-gratings",
+     "title": "Diffraction gratings and spectra",
+     "sentence": "A finely ruled surface splits light into colours, letting scientists read what a light source is made of."
+    },
+    {
+     "id": "lasers-fibre",
+     "title": "Lasers and optical fibre",
+     "sentence": "A laser makes one pure colour of light by getting many atoms to release it in step, and a glass fibre can guide that light over long distances."
+    },
+    {
+     "id": "photoelectric",
+     "title": "The photoelectric effect",
+     "sentence": "Light knocks electrons out of metal only if each packet of light has enough energy, which showed that light comes in particles."
+    },
+    {
+     "id": "blackbody",
+     "title": "Black-body radiation",
+     "sentence": "Every hot object glows with a colour set by its temperature, from red embers to blue-white stars."
+    }
+   ]
+  },
+  {
+   "area": "Electricity and magnetism",
+   "ideas": [
+    {
+     "id": "static-charge",
+     "title": "Static electricity",
+     "sentence": "Rubbing can move electrons between objects, leaving opposite charges that attract and like charges that repel."
+    },
+    {
+     "id": "charge-current",
+     "title": "Charge, current and voltage",
+     "sentence": "Current is a flow of electric charge, voltage is the push that drives it, and resistance is how much a material holds it back."
+    },
+    {
+     "id": "resistance-ohm",
+     "title": "Resistance and Ohm's law",
+     "sentence": "For many materials the current is proportional to the voltage, and the ratio is called resistance."
+    },
+    {
+     "id": "series-parallel",
+     "title": "Series and parallel circuits",
+     "sentence": "Components in a line share one current, while components on branches share the same voltage."
+    },
+    {
+     "id": "electrical-power",
+     "title": "Electrical power and heating",
+     "sentence": "Electrical power is how quickly energy is used, found by multiplying voltage by current, and a watt is one joule each second."
+    },
+    {
+     "id": "electric-fields",
+     "title": "Electric fields",
+     "sentence": "A charge fills the space around it with a field that pushes on other charges."
+    },
+    {
+     "id": "capacitors",
+     "title": "Capacitors",
+     "sentence": "A capacitor stores energy by keeping opposite charges apart on two plates."
+    },
+    {
+     "id": "magnetism-spin",
+     "title": "Magnetism and spin",
+     "sentence": "Moving charges make magnetic fields, and electrons carry a tiny built-in magnetism called spin that can point up or down."
+    },
+    {
+     "id": "induction",
+     "title": "Electromagnetic induction",
+     "sentence": "A changing magnetic field makes a voltage, which is how generators and transformers work."
+    },
+    {
+     "id": "motors-generators",
+     "title": "Motors and generators",
+     "sentence": "A motor turns electricity into motion and a generator does the reverse, both using magnets and coils."
+    },
+    {
+     "id": "maxwell",
+     "title": "Maxwell's equations",
+     "sentence": "Four short equations describe all of electricity, magnetism and light together."
+    },
+    {
+     "id": "ac-power",
+     "title": "Alternating current and the grid",
+     "sentence": "Mains electricity swings back and forth many times a second, which makes it easy to step up and down with transformers."
+    },
+    {
+     "id": "circuits-analysis",
+     "title": "Analysing circuits",
+     "sentence": "Kirchhoff's rules, that current and voltage must add up around junctions and loops, let you solve any circuit."
+    },
+    {
+     "id": "semiconductor-bands",
+     "title": "Band gaps and doping",
+     "sentence": "A semiconductor is a material whose electrons need a small, fixed amount of energy to flow, and adding a few foreign atoms lets engineers control that flow."
+    },
+    {
+     "id": "diodes-transistors",
+     "title": "Diodes and transistors",
+     "sentence": "A diode lets current pass one way, and a transistor lets a small signal switch a bigger one."
+    },
+    {
+     "id": "logic-gates-phys",
+     "title": "Switches that compute",
+     "sentence": "Wiring transistors into gates turns electrical switching into logic and arithmetic."
+    },
+    {
+     "id": "superconductors",
+     "title": "Superconductors",
+     "sentence": "Some materials carry current with no resistance at all when cooled enough."
+    },
+    {
+     "id": "batteries",
+     "title": "Batteries and chemical cells",
+     "sentence": "A battery stores energy in chemicals and releases it as electric current."
+    }
+   ]
+  },
+  {
+   "area": "Atoms and the nucleus",
+   "ideas": [
+    {
+     "id": "atoms-structure",
+     "title": "Atoms: nuclei and electrons",
+     "sentence": "An atom is a tiny heavy nucleus of protons and neutrons with much lighter electrons around it, and the number of protons decides the element."
+    },
+    {
+     "id": "isotopes",
+     "title": "Isotopes",
+     "sentence": "Atoms of one element can have different numbers of neutrons, giving different masses."
+    },
+    {
+     "id": "atomic-models",
+     "title": "How the atom model changed",
+     "sentence": "Ideas about the atom moved from plum puddings to nuclear models to quantum ones as experiments gave new evidence."
+    },
+    {
+     "id": "radioactivity",
+     "title": "Radioactivity and half-life",
+     "sentence": "Unstable nuclei break apart at random, and the time for half of them to go is a fixed number for each kind."
+    },
+    {
+     "id": "nuclear-forces",
+     "title": "Strong and weak nuclear forces",
+     "sentence": "Two short-range forces hold nuclei together and let some of them change type."
+    },
+    {
+     "id": "fission-fusion",
+     "title": "Fission and fusion",
+     "sentence": "Splitting heavy nuclei or joining light ones releases energy because the products are more tightly bound."
+    },
+    {
+     "id": "particles-standard",
+     "title": "Particles and the Standard Model",
+     "sentence": "Everything we know is built from a small set of particles and forces, summed up in one successful theory."
+    },
+    {
+     "id": "antimatter",
+     "title": "Antimatter",
+     "sentence": "Every particle has a partner of opposite charge, and the two destroy each other on meeting."
+    },
+    {
+     "id": "accelerators",
+     "title": "Particle accelerators and detectors",
+     "sentence": "Machines smash particles together and huge detectors record the debris to test theories."
+    }
+   ]
+  },
+  {
+   "area": "Quantum physics as physics",
+   "ideas": [
+    {
+     "id": "quantum-wavefunction",
+     "title": "Wave functions and probability",
+     "sentence": "In quantum physics a particle is described by a wave whose size at each point tells you how likely you are to find it there."
+    },
+    {
+     "id": "quantisation",
+     "title": "Why things come in packets",
+     "sentence": "Energy, charge and light come in smallest chunks, so many properties jump rather than change smoothly."
+    },
+    {
+     "id": "atomic-energy-levels",
+     "title": "Energy levels and quantisation",
+     "sentence": "Electrons in an atom can only have certain fixed amounts of energy, which is why each element gives off its own set of colours."
+    },
+    {
+     "id": "uncertainty-principle",
+     "title": "The uncertainty principle",
+     "sentence": "You cannot know both the exact position and the exact momentum of a particle, because a wave narrow in space is spread out in frequency."
+    },
+    {
+     "id": "quantum-measurement",
+     "title": "Measurement in quantum physics",
+     "sentence": "Measuring a quantum system gives one definite result at random, with odds set by the wave function."
+    },
+    {
+     "id": "tunnelling",
+     "title": "Quantum tunnelling",
+     "sentence": "A particle can slip through a barrier it does not have enough energy to climb, with a small chance."
+    },
+    {
+     "id": "exclusion",
+     "title": "The Pauli exclusion principle",
+     "sentence": "No two electrons can share the same state, which gives atoms their shells and matter its size."
+    },
+    {
+     "id": "spin-quantum",
+     "title": "Spin as a quantum property",
+     "sentence": "Particles carry a built-in spin that comes in fixed amounts and affects how they combine."
+    },
+    {
+     "id": "quantum-superposition-phys",
+     "title": "States that add",
+     "sentence": "A quantum state can be a sum of other states, and that sum has real effects such as interference."
+    },
+    {
+     "id": "quantum-entanglement-phys",
+     "title": "Linked quantum particles",
+     "sentence": "Two particles can share one state so that measuring one tells you about the other however far apart they are."
+    },
+    {
+     "id": "quantum-chemistry",
+     "title": "Quantum chemistry",
+     "sentence": "The shapes and bonds of molecules come from solving quantum equations for their electrons."
+    },
+    {
+     "id": "quantum-materials",
+     "title": "Quantum properties of solids",
+     "sentence": "Why metals conduct, magnets stick and superconductors work all comes from many electrons behaving quantum mechanically together."
+    }
+   ]
+  },
+  {
+   "area": "Atoms, bonds and chemistry",
+   "ideas": [
+    {
+     "id": "elements-compounds",
+     "title": "Elements, compounds and mixtures",
+     "sentence": "Elements have one kind of atom, compounds have different atoms joined together, and mixtures are not joined."
+    },
+    {
+     "id": "periodic-table",
+     "title": "The periodic table",
+     "sentence": "The periodic table lays out the elements so that those in the same column behave in similar ways because of how their outer electrons are arranged."
+    },
+    {
+     "id": "electron-shells",
+     "title": "Electron shells and configuration",
+     "sentence": "Electrons fill shells around the nucleus in order, and the outer shell decides how an atom behaves."
+    },
+    {
+     "id": "ionic-compounds",
+     "title": "Ions and ionic compounds",
+     "sentence": "Atoms that lose or gain electrons become charged ions that stack into salts."
+    },
+    {
+     "id": "chemical-bonds",
+     "title": "Chemical bonds",
+     "sentence": "Atoms stick together by sharing electrons, handing them over, or pooling them in a metal, and the kind of bond decides how the material behaves."
+    },
+    {
+     "id": "molecular-shape",
+     "title": "Molecular shapes",
+     "sentence": "Electron pairs push each other apart, giving molecules shapes that decide how they behave."
+    },
+    {
+     "id": "intermolecular",
+     "title": "Forces between molecules",
+     "sentence": "Weaker attractions between whole molecules decide boiling points, stickiness and how things dissolve."
+    },
+    {
+     "id": "polarity-water",
+     "title": "Polarity and water",
+     "sentence": "Uneven sharing of electrons makes some molecules slightly charged at the ends, which gives water its special properties."
+    },
+    {
+     "id": "crystals-lattices",
+     "title": "Crystals and lattices",
+     "sentence": "In a crystal the atoms sit in a neat repeating pattern, and that pattern largely decides how hard, shiny or electrically useful the solid is."
+    },
+    {
+     "id": "metals-alloys",
+     "title": "Metals and alloys",
+     "sentence": "Metal atoms share a sea of electrons, and mixing metals can make them stronger."
+    },
+    {
+     "id": "carbon-chemistry",
+     "title": "Carbon and organic molecules",
+     "sentence": "Carbon forms long chains and rings, which makes it the base of the molecules of life."
+    },
+    {
+     "id": "polymers",
+     "title": "Polymers and plastics",
+     "sentence": "Long chains built from repeating units give plastics, rubbers and fibres their properties."
+    },
+    {
+     "id": "moles",
+     "title": "Moles and amounts",
+     "sentence": "A mole is a fixed, huge number of particles, which lets chemists count atoms by weighing."
+    },
+    {
+     "id": "chem-equations",
+     "title": "Balancing equations",
+     "sentence": "Atoms are never lost in a reaction, so every equation must have the same atoms on both sides."
+    },
+    {
+     "id": "stoichiometry",
+     "title": "Reacting amounts",
+     "sentence": "From a balanced equation you can work out how much of each substance reacts or forms."
+    },
+    {
+     "id": "analysis-chem",
+     "title": "Chemical analysis",
+     "sentence": "Tests, chromatography and spectra reveal what a sample contains and in what amounts."
+    },
+    {
+     "id": "separation",
+     "title": "Separating mixtures",
+     "sentence": "Filtering, distilling and evaporating split mixtures using differences in properties."
+    }
+   ]
+  },
+  {
+   "area": "Reactions, energy and rates",
+   "ideas": [
+    {
+     "id": "reaction-types",
+     "title": "Types of reaction",
+     "sentence": "Many reactions fall into patterns such as combustion, neutralisation, displacement and redox."
+    },
+    {
+     "id": "exo-endo",
+     "title": "Energy in reactions",
+     "sentence": "Reactions that release heat are exothermic and those that absorb it are endothermic, because bonds break and form."
+    },
+    {
+     "id": "activation-energy",
+     "title": "Activation energy",
+     "sentence": "Reactions need a push over an energy hump before they run, which is why a match must be struck."
+    },
+    {
+     "id": "reaction-rates",
+     "title": "How fast reactions go",
+     "sentence": "Heat, concentration, surface area and catalysts all change how quickly a reaction happens."
+    },
+    {
+     "id": "catalysts",
+     "title": "Catalysts",
+     "sentence": "A catalyst gives a reaction an easier route so it runs faster without being used up."
+    },
+    {
+     "id": "equilibrium-chem",
+     "title": "Reversible reactions and equilibrium",
+     "sentence": "In a reversible reaction the forward and backward rates balance, so the mixture stops changing overall."
+    },
+    {
+     "id": "le-chatelier",
+     "title": "Le Chatelier's principle",
+     "sentence": "If you disturb a mixture at equilibrium, it shifts to partly undo the change."
+    },
+    {
+     "id": "acids-bases",
+     "title": "Acids, alkalis and pH",
+     "sentence": "The pH scale measures how many hydrogen ions are in water, from sour acids to soapy alkalis."
+    },
+    {
+     "id": "redox",
+     "title": "Oxidation and reduction",
+     "sentence": "Many reactions pass electrons from one substance to another, as in rusting and batteries."
+    },
+    {
+     "id": "electrolysis",
+     "title": "Electrolysis",
+     "sentence": "An electric current can force a compound to split apart into its elements."
+    },
+    {
+     "id": "enthalpy",
+     "title": "Enthalpy and Hess's law",
+     "sentence": "The heat change of a reaction depends only on start and end, so it can be found from other reactions."
+    },
+    {
+     "id": "kinetics-maths",
+     "title": "Rate equations",
+     "sentence": "A rate equation shows how the speed of a reaction depends on the amounts of what is reacting."
+    },
+    {
+     "id": "fuels-combustion",
+     "title": "Fuels and burning",
+     "sentence": "Burning a fuel joins it to oxygen and releases energy plus gases such as carbon dioxide."
+    },
+    {
+     "id": "energy-landscapes",
+     "title": "Energy landscapes of molecules",
+     "sentence": "A molecule's energy changes with the positions of its atoms, and it settles into shapes that sit in the valleys of this landscape."
+    },
+    {
+     "id": "computational-chem",
+     "title": "Simulating molecules",
+     "sentence": "Computers can follow atoms and electrons to predict how molecules move and react."
+    },
+    {
+     "id": "materials-science",
+     "title": "Materials and their properties",
+     "sentence": "How hard, flexible, light or conductive a material is follows from how its atoms are arranged and bonded."
+    }
+   ]
+  },
+  {
+   "area": "Earth, atmosphere and climate",
+   "ideas": [
+    {
+     "id": "earth-structure",
+     "title": "Structure of the Earth",
+     "sentence": "The Earth has a crust, a mantle, and a liquid and solid core, known from how earthquake waves travel through it."
+    },
+    {
+     "id": "plate-tectonics",
+     "title": "Plate tectonics",
+     "sentence": "The crust is broken into plates that slowly move, causing earthquakes, volcanoes and mountains."
+    },
+    {
+     "id": "seismic-waves",
+     "title": "Earthquakes and seismic waves",
+     "sentence": "Earthquakes send waves through the Earth that instruments record to find where and how strong they were."
+    },
+    {
+     "id": "rock-cycle",
+     "title": "The rock cycle",
+     "sentence": "Rocks are slowly made, broken down and remade by heat, pressure, weathering and burial."
+    },
+    {
+     "id": "deep-time",
+     "title": "Deep time and fossils",
+     "sentence": "Layers of rock and the fossils in them show an Earth billions of years old."
+    },
+    {
+     "id": "atmosphere",
+     "title": "The atmosphere",
+     "sentence": "A thin layer of gases holds the air we breathe and shapes weather and temperature."
+    },
+    {
+     "id": "weather",
+     "title": "Weather, fronts and pressure",
+     "sentence": "Weather is the daily movement of air, water vapour and heat, driven by differences in pressure and temperature."
+    },
+    {
+     "id": "water-cycle",
+     "title": "The water cycle",
+     "sentence": "Water evaporates, forms clouds, falls as rain or snow and runs back to the sea."
+    },
+    {
+     "id": "oceans-currents",
+     "title": "Oceans and currents",
+     "sentence": "Seas carry heat around the world in great currents driven by wind and by differences in warmth and saltiness."
+    },
+    {
+     "id": "greenhouse",
+     "title": "The greenhouse effect",
+     "sentence": "Some gases in the air let sunlight in but slow the escape of heat, keeping the planet warm."
+    },
+    {
+     "id": "carbon-cycle",
+     "title": "The carbon cycle",
+     "sentence": "Carbon moves between air, living things, oceans and rocks, and burning fuels adds more to the air."
+    },
+    {
+     "id": "energy-balance",
+     "title": "Earth's energy balance",
+     "sentence": "The planet's temperature is set by how much sunlight it absorbs compared with how much heat it sends back to space."
+    },
+    {
+     "id": "fluid-flow",
+     "title": "Fluids and turbulence",
+     "sentence": "Fluids such as air and water flow according to Newton's laws, and fast flow breaks into swirling eddies that are very hard to predict."
+    },
+    {
+     "id": "weather-climate-models",
+     "title": "Weather and climate models",
+     "sentence": "Forecasters cut the atmosphere into a grid and use physics equations to step it forward in time, one small step at a time."
+    },
+    {
+     "id": "climate-change",
+     "title": "Climate change and evidence",
+     "sentence": "Records of temperature, ice and sea level show the Earth warming, mainly because of human emissions."
+    },
+    {
+     "id": "earth-resources",
+     "title": "Resources and sustainability",
+     "sentence": "Fuels, metals and water are used faster than some of them are replaced, so how we use them matters."
+    }
+   ]
+  },
+  {
+   "area": "The universe",
+   "ideas": [
+    {
+     "id": "solar-system",
+     "title": "The Solar System",
+     "sentence": "The Sun, eight planets and many smaller bodies move around a common centre held together by gravity."
+    },
+    {
+     "id": "earth-moon-sun",
+     "title": "Earth, Moon and Sun",
+     "sentence": "The tilt and spin of the Earth and the Moon's orbit explain days, seasons, phases and eclipses."
+    },
+    {
+     "id": "light-years",
+     "title": "Distances in space",
+     "sentence": "Space is so large that distances are given by how long light takes to cross them."
+    },
+    {
+     "id": "stellar-life",
+     "title": "The life of a star",
+     "sentence": "A star shines by fusing atoms, and how it ends depends on how heavy it is."
+    },
+    {
+     "id": "stars-galaxies",
+     "title": "Stars and galaxies",
+     "sentence": "Stars are huge balls of gas held together by gravity and powered by nuclear fusion, and galaxies are vast families of billions of them."
+    },
+    {
+     "id": "telescopes",
+     "title": "Telescopes across the spectrum",
+     "sentence": "Telescopes collect light of every wavelength, from radio to gamma rays, to see different parts of the universe."
+    },
+    {
+     "id": "exoplanets",
+     "title": "Planets around other stars",
+     "sentence": "Thousands of planets have been found by watching stars dim or wobble."
+    },
+    {
+     "id": "special-relativity",
+     "title": "Special relativity",
+     "sentence": "Time and space measurements depend on how fast you move, and nothing can go faster than light."
+    },
+    {
+     "id": "general-relativity",
+     "title": "Gravity as curved spacetime",
+     "sentence": "Mass bends space and time, and what we feel as gravity is things following the bends."
+    },
+    {
+     "id": "black-holes",
+     "title": "Black holes",
+     "sentence": "A black hole is a region so dense that not even light can escape it."
+    },
+    {
+     "id": "gravitational-waves",
+     "title": "Gravitational waves",
+     "sentence": "Ripples in spacetime from colliding black holes and neutron stars can now be detected."
+    },
+    {
+     "id": "expanding-universe",
+     "title": "The expanding universe",
+     "sentence": "Distant galaxies are moving away from us, so space itself has been stretching since a hot, dense start about which we know a great deal."
+    },
+    {
+     "id": "cosmic-background",
+     "title": "The cosmic microwave background",
+     "sentence": "Faint radiation from the early universe fills the sky and carries a picture of how everything began."
+    },
+    {
+     "id": "dark-matter-energy",
+     "title": "Dark matter and dark energy",
+     "sentence": "Most of the universe seems to be made of things we cannot see, known only from their effects."
+    },
+    {
+     "id": "cosmic-structure",
+     "title": "How cosmic structure grew",
+     "sentence": "Tiny early differences in density grew under gravity into galaxies and the great web they form."
+    }
+   ]
+  },
+  {
+   "area": "Complexity, chaos and dynamics",
+   "ideas": [
+    {
+     "id": "differential-equations",
+     "title": "Differential equations",
+     "sentence": "A differential equation says how fast something is changing in terms of what it is right now, which lets you predict its whole future."
+    },
+    {
+     "id": "pde-fields",
+     "title": "Fields and partial differential equations",
+     "sentence": "A field gives a value at every point of space, like temperature in a room, and a partial differential equation says how it changes in space and time."
+    },
+    {
+     "id": "numerical-methods",
+     "title": "Solving equations on a computer",
+     "sentence": "When no neat formula exists, computers step through time in small pieces to follow a system."
+    },
+    {
+     "id": "linear-systems",
+     "title": "Linear and nonlinear systems",
+     "sentence": "In a linear system effects add up simply, while in a nonlinear one small causes can have large and surprising results."
+    },
+    {
+     "id": "dynamical-attractors",
+     "title": "Attractors and stable states",
+     "sentence": "Many systems settle into a stable state or a repeating cycle called an attractor, and nearby starting points all drift towards it."
+    },
+    {
+     "id": "chaos-sensitivity",
+     "title": "Chaos and sensitive dependence",
+     "sentence": "In a chaotic system tiny differences at the start grow so fast that long-term prediction becomes impossible even though the rules are exact."
+    },
+    {
+     "id": "bifurcations",
+     "title": "Tipping points and bifurcations",
+     "sentence": "As a setting changes slowly, a system can suddenly change its whole behaviour."
+    },
+    {
+     "id": "self-organisation",
+     "title": "Self-organisation",
+     "sentence": "Patterns such as flocks, ripples in sand and stripes on animals can arise with no one in charge."
+    },
+    {
+     "id": "networks-physics",
+     "title": "Networks and spreading",
+     "sentence": "The shape of connections decides how fast things such as disease or news spread."
+    },
+    {
+     "id": "power-laws",
+     "title": "Power laws and scale",
+     "sentence": "A power law means doubling the size of something multiplies another quantity by a fixed factor, so the pattern looks the same at every scale."
+    },
+    {
+     "id": "fractals",
+     "title": "Fractals",
+     "sentence": "Some shapes repeat their pattern at every scale, like coastlines and ferns."
+    },
+    {
+     "id": "renormalisation",
+     "title": "Zooming out and universality",
+     "sentence": "Very different systems can behave alike near a transition, because details wash out when you view them from far away."
+    }
+   ]
+  }
+ ]
+}

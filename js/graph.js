@@ -49,14 +49,19 @@ const req = id => out[id].req || [];
 const leadsTo = id => inc[id].req || [];
 
 /* Backbone ideas (maths, computing) belong to the turn where something first needs them. */
-const backbone = id => C[id].b === 'math' || C[id].b === 'comp';
+const BB = Object.keys(O.BASES).filter(b => O.BASES[b].backbone);
+const backbone = id => !!(O.BASES[C[id].b] && O.BASES[C[id].b].backbone);
 const turnIx = Object.fromEntries(O.TURNS.map((t, i) => [t.id, i]));
 const placed = {};
 function placeTurn(id, seen = new Set()){
   if (C[id].st) return turnIx[C[id].st];
   if (placed[id] !== undefined) return placed[id];
   if (seen.has(id)) return O.TURNS.length - 1; seen.add(id);
-  const users = leadsTo(id);
+  const isField = x => !!(O.BASES[C[x].b] && O.BASES[C[x].b].field);
+  let users = leadsTo(id).filter(x => !isField(x));   // the AI journey decides where shared maths sits
+  if (!users.length) users = leadsTo(id);
+  /* An idea from another field that nothing strictly needs sits beside the AI ideas it is linked to. */
+  if (!users.length) users = edges.filter(e => e.type !== 'ref' && e.type !== 'req' && (e.s === id || e.t === id)).map(e => e.s === id ? e.t : e.s).filter(x => C[x].st);
   const t = users.length ? Math.min(...users.map(u => placeTurn(u, seen))) : O.TURNS.length - 1;
   return (placed[id] = t);
 }
@@ -107,7 +112,11 @@ const readRank = id => turnIx[C[id].st] * 1000 + (baseIx[C[id].b] ?? 9) * 100 + 
 const journey = (() => {
   const main = ids.filter(id => !backbone(id)).sort((a, b) => readRank(a) - readRank(b));
   const j = journeyOver(main);
-  ids.forEach(id => { if (!j.includes(id)) j.push(id); });   // maths nobody needs yet
+  /* What the AI journey never needs comes after it, still in an order where nothing precedes what it needs:
+     spare maths first, then the other fields one strand at a time. */
+  const inJ = new Set(j), rest = ids.filter(id => !inJ.has(id)).sort((a, b) => (BB.indexOf(C[a].b) - BB.indexOf(C[b].b)) || spineIndex[a] - spineIndex[b]);
+  const seen = new Set(j), visit = id => { if (seen.has(id)) return; seen.add(id); [...req(id)].sort((a, b) => spineIndex[a] - spineIndex[b]).forEach(visit); j.push(id); };
+  rest.forEach(visit);
   return j;
 })();
 const step = Object.fromEntries(journey.map((id, i) => [id, i + 1]));
@@ -133,7 +142,7 @@ function path(targets, knownFn = () => false){
 const SLIP = 0.1, GUESS = 0.15, IDK = 0.03, TAU = 0.09;
 /* Abilities are estimated per stage: people often know the maths but not the AI, or the reverse. */
 const strand = id => backbone(id) ? C[id].b : C[id].st;
-const STRANDS = [...O.TURNS.map(t => t.id), 'math', 'comp'];
+const STRANDS = [...O.TURNS.map(t => t.id), ...BB];
 const span = {};
 STRANDS.forEach(s => { const lv = ids.filter(id => strand(id) === s).map(id => level[id]); span[s] = [Math.min(...lv), Math.max(...lv)]; });
 const difficulty = {};

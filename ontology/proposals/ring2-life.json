@@ -1,0 +1,1776 @@
+{
+ "nodes": [
+  {
+   "id": "dna-structure",
+   "type": "idea",
+   "title": "DNA as a code",
+   "aka": [
+    "double helix",
+    "genetic text",
+    "DNA molecule"
+   ],
+   "kind": "idea",
+   "sentence": "DNA is a long chain of four chemical letters, and the order of those letters is the instructions a living thing is built from.",
+   "turn": null,
+   "base": "life",
+   "question": "How can four letters hold the plan for a whole body?",
+   "today": "Language models are now trained on DNA as if it were text, learning which stretches of letters tend to follow which.",
+   "ahead": "Models that read whole genomes may help explain which changes in the letters matter and which are harmless."
+  },
+  {
+   "id": "genetic-code",
+   "type": "idea",
+   "title": "The genetic code",
+   "aka": [
+    "codons",
+    "triplet code",
+    "DNA to protein code"
+   ],
+   "kind": "idea",
+   "sentence": "Cells read DNA three letters at a time, and each group of three stands for one building block of a protein.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a cell read in threes and not twos or fours?",
+   "today": "Predicting a protein starts from the string of building blocks this code produces, so every structure predictor begins here.",
+   "ahead": "Better links between code, protein and function could let designers write new sequences on purpose."
+  },
+  {
+   "id": "gene-regulation",
+   "type": "idea",
+   "title": "Switching genes on and off",
+   "aka": [
+    "gene expression",
+    "gene regulation",
+    "transcription control"
+   ],
+   "kind": "idea",
+   "sentence": "Every cell carries the same DNA, but each kind of cell uses only some genes, switched on and off by other molecules.",
+   "turn": null,
+   "base": "life",
+   "question": "How does one set of instructions make a muscle cell and a nerve cell?",
+   "today": "Bayesian networks and graph models are used to map which genes switch which others, from measurements of thousands of genes at once.",
+   "ahead": "Models of whole cells may one day predict what happens to a cell before anyone tests a change in the lab."
+  },
+  {
+   "id": "mutation",
+   "type": "idea",
+   "title": "Copying errors and mutation",
+   "aka": [
+    "DNA replication",
+    "mutations",
+    "copy errors"
+   ],
+   "kind": "idea",
+   "sentence": "When a cell copies its DNA, rare mistakes creep in, and these changes are the raw material that evolution works on.",
+   "turn": null,
+   "base": "life",
+   "question": "If copying is so careful, why are mistakes useful?",
+   "today": "Evolutionary search in AI copies this step, randomly changing candidate solutions and keeping the ones that score well.",
+   "ahead": "Tools that predict the effect of a single change in a gene are becoming a routine part of studying disease."
+  },
+  {
+   "id": "genetic-variation",
+   "type": "idea",
+   "title": "Differences between people",
+   "aka": [
+    "genetic variants",
+    "genetic diversity",
+    "variants and traits"
+   ],
+   "kind": "idea",
+   "sentence": "People differ in small ways in their DNA, and statistics can link some of those differences to traits and to the risk of disease.",
+   "turn": null,
+   "base": "life",
+   "question": "How do you find which small difference in a gene matters among millions?",
+   "today": "Regression and other statistical models are used on large collections of genomes to find the variants linked to a trait.",
+   "ahead": "Learning models may get better at combining many tiny effects into a fair and honest estimate of risk."
+  },
+  {
+   "id": "inheritance",
+   "type": "idea",
+   "title": "Inheritance and alleles",
+   "aka": [
+    "Mendelian genetics",
+    "alleles",
+    "heredity"
+   ],
+   "kind": "idea",
+   "sentence": "Traits pass from parents to children as pairs of gene versions, and each parent hands on one version of each pair by chance.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do children look like their parents but never exactly?",
+   "today": "Evolutionary search borrows this idea, mixing the parts of two good solutions to try to make a better one.",
+   "ahead": "Better ways of mixing solutions may help search methods that work with many parts at once."
+  },
+  {
+   "id": "protein-structure",
+   "type": "idea",
+   "title": "How proteins fold",
+   "aka": [
+    "protein folding",
+    "protein shape",
+    "amino acid chains"
+   ],
+   "kind": "idea",
+   "sentence": "A protein is a chain of building blocks that folds into a particular three-dimensional shape, and the shape decides what the protein does.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a loose chain find its one working shape so quickly?",
+   "today": "AI systems can now predict the shape of many proteins from their building blocks alone, a task that once took years of lab work.",
+   "ahead": "The next step is predicting how proteins move, bind and work together, not only how they sit still."
+  },
+  {
+   "id": "enzymes",
+   "type": "idea",
+   "title": "Enzymes and catalysis",
+   "aka": [
+    "biological catalysts",
+    "enzyme action",
+    "lock and key"
+   ],
+   "kind": "idea",
+   "sentence": "Enzymes are proteins that speed up chemical reactions in cells by holding the right molecules in just the right position.",
+   "turn": null,
+   "base": "life",
+   "question": "How can one protein make a reaction run many times faster?",
+   "today": "Generative models are being used to propose new enzyme shapes that no living thing has made before.",
+   "ahead": "Designed enzymes might break down waste or build medicines more cleanly than present factories."
+  },
+  {
+   "id": "natural-selection",
+   "type": "idea",
+   "title": "Natural selection",
+   "aka": [
+    "survival of the fittest",
+    "selection pressure",
+    "Darwinian evolution"
+   ],
+   "kind": "idea",
+   "sentence": "Living things vary, and those whose traits help them survive and have young leave more offspring, so useful traits spread over generations.",
+   "turn": null,
+   "base": "life",
+   "question": "How can blind variation and filtering produce something that looks designed?",
+   "today": "Evolutionary search algorithms copy the loop of vary, test and keep the best to solve design problems.",
+   "ahead": "Open-ended systems that keep inventing new things, as life does, remain a goal for AI research."
+  },
+  {
+   "id": "fitness-landscape",
+   "type": "idea",
+   "title": "Fitness landscapes",
+   "aka": [
+    "adaptive landscape",
+    "fitness peaks",
+    "evolutionary landscape"
+   ],
+   "kind": "idea",
+   "sentence": "A fitness landscape pictures every possible genetic make-up as a place, with higher ground for those that survive and breed better.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do populations get stuck on small hills when taller ones exist?",
+   "today": "The loss landscape of a neural network is pictured the same way, and the same worries about getting stuck on a hill apply.",
+   "ahead": "Ideas from biology about escaping local peaks may inspire new ways of training and searching."
+  },
+  {
+   "id": "phylogeny",
+   "type": "idea",
+   "title": "Common descent and family trees of life",
+   "aka": [
+    "phylogenetic tree",
+    "tree of life",
+    "common ancestry"
+   ],
+   "kind": "idea",
+   "sentence": "All living things share ancestors, so their relationships can be drawn as a branching tree built from shared and differing traits.",
+   "turn": null,
+   "base": "life",
+   "question": "How can you rebuild a family tree from living species alone?",
+   "today": "Methods that group things by similarity, such as hierarchical clustering, are used to draw these trees from DNA.",
+   "ahead": "Large models may help place newly found species and track how fast viruses are changing."
+  },
+  {
+   "id": "genetic-drift",
+   "type": "idea",
+   "title": "Genetic drift",
+   "aka": [
+    "random drift",
+    "chance in evolution",
+    "founder effect"
+   ],
+   "kind": "idea",
+   "sentence": "In a small population, the mix of gene versions can change just by luck, with no help from selection at all.",
+   "turn": null,
+   "base": "life",
+   "question": "When does chance matter more than being fitter?",
+   "today": "The word drift also names a change in data over time in machine learning, which is a different thing with a similar sound.",
+   "ahead": "Keeping the two meanings apart matters as AI is used to model small, changing populations."
+  },
+  {
+   "id": "coevolution",
+   "type": "idea",
+   "title": "Coevolution and arms races",
+   "aka": [
+    "arms race",
+    "predator and prey evolution",
+    "host and parasite"
+   ],
+   "kind": "idea",
+   "sentence": "Two species can shape each other over time, as a predator gets faster and its prey gets better at escaping.",
+   "turn": null,
+   "base": "life",
+   "question": "What happens when the target you are chasing keeps changing?",
+   "today": "Generative adversarial networks pit two models against each other, and each improves because the other does.",
+   "ahead": "Training systems against ever better opponents is a growing way to make them tougher and more general."
+  },
+  {
+   "id": "cooperation-evolution",
+   "type": "idea",
+   "title": "How cooperation evolves",
+   "aka": [
+    "altruism",
+    "evolutionary game theory",
+    "kin selection"
+   ],
+   "kind": "idea",
+   "sentence": "Helping others can pay off in evolution when the help is returned, shared among relatives, or repeated often enough to build trust.",
+   "turn": null,
+   "base": "life",
+   "question": "Why would a selfish process produce kindness?",
+   "today": "Game theory, first used on animals, now guides how teams of AI agents are set up to work together or compete.",
+   "ahead": "Understanding how cooperation arises may help keep groups of AI agents helpful to each other and to people."
+  },
+  {
+   "id": "predator-prey",
+   "type": "idea",
+   "title": "Predators, prey and feedback",
+   "aka": [
+    "Lotka-Volterra",
+    "population cycles",
+    "ecosystem dynamics"
+   ],
+   "kind": "idea",
+   "sentence": "When prey are plentiful predators thrive, then eat too many, so both numbers rise and fall in linked cycles.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do populations rise and fall in waves instead of settling?",
+   "today": "The same kind of feedback loop appears when an AI system changes the world it learns from, so its data shifts in step.",
+   "ahead": "Models of ecosystems may help predict how changes to one species spread through the rest."
+  },
+  {
+   "id": "homeostasis",
+   "type": "idea",
+   "title": "Homeostasis and body control",
+   "aka": [
+    "negative feedback",
+    "body regulation",
+    "keeping balance"
+   ],
+   "kind": "idea",
+   "sentence": "The body keeps things like temperature and blood sugar steady by sensing a change and pushing back against it.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a body hold itself steady in a changing world?",
+   "today": "Negative feedback in the body is the model that control systems and many AI feedback loops are built around.",
+   "ahead": "Devices that sense and adjust to a person all day, such as automatic insulin systems, use learning to tune that control."
+  },
+  {
+   "id": "innate-adaptive",
+   "type": "idea",
+   "title": "Innate and adaptive immunity",
+   "aka": [
+    "immune system",
+    "white blood cells",
+    "body defences"
+   ],
+   "kind": "idea",
+   "sentence": "The immune system has fast, general defences that act at once, and slower, targeted ones that learn the exact shape of an invader.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a body tell its own cells from a stranger?",
+   "today": "Finding the unusual in data, as anomaly detection does, was partly inspired by how the immune system spots what does not belong.",
+   "ahead": "Security tools that learn what normal looks like and react to the odd are still borrowing from this idea."
+  },
+  {
+   "id": "antibodies",
+   "type": "idea",
+   "title": "Antibodies and recognition",
+   "aka": [
+    "antigens",
+    "immune recognition",
+    "B cells"
+   ],
+   "kind": "idea",
+   "sentence": "Antibodies are proteins shaped to stick to one particular marker on a germ, which flags it for the rest of the immune system to destroy.",
+   "turn": null,
+   "base": "life",
+   "question": "How can the body make a key for a lock it has never seen?",
+   "today": "Protein-shape prediction is now used to help design antibodies that fit a chosen target.",
+   "ahead": "AI-designed antibodies may shorten the time between spotting a new threat and having a treatment."
+  },
+  {
+   "id": "immune-memory",
+   "type": "idea",
+   "title": "Immune memory and vaccines",
+   "aka": [
+    "vaccination",
+    "memory cells",
+    "immunisation"
+   ],
+   "kind": "idea",
+   "sentence": "After meeting a germ once, the body keeps cells that remember it, and a vaccine gives that first meeting safely.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a body remember a germ it met years ago?",
+   "today": "The word memory also names how AI agents store past events, which is a store of data and not living cells.",
+   "ahead": "Models that predict how a virus will change may help choose what to put in the next vaccine."
+  },
+  {
+   "id": "synaptic-plasticity",
+   "type": "idea",
+   "title": "Synaptic plasticity",
+   "aka": [
+    "Hebbian learning",
+    "neurons that fire together",
+    "synapse strengthening"
+   ],
+   "kind": "idea",
+   "sentence": "Connections between neurons grow stronger when the cells are active together, which is one way the brain learns.",
+   "turn": null,
+   "base": "life",
+   "question": "How does experience change the wiring of a brain?",
+   "today": "Early network designs such as Hopfield networks use a Hebbian rule, while modern training uses backpropagation, which the brain is not known to use.",
+   "ahead": "Researchers keep looking for learning rules that are both brain-like and as strong as backpropagation."
+  },
+  {
+   "id": "dopamine-reward",
+   "type": "idea",
+   "title": "Dopamine and reward",
+   "aka": [
+    "reward prediction error",
+    "reward system",
+    "dopamine"
+   ],
+   "kind": "idea",
+   "sentence": "Dopamine cells fire most when something is better than expected, so they act like a signal that teaches the brain what to repeat.",
+   "turn": null,
+   "base": "life",
+   "question": "How does the brain know that a surprise was a good one?",
+   "today": "Reinforcement learning uses a prediction error that closely matches the dopamine signal seen in animal studies.",
+   "ahead": "This link guides research into how people and machines learn from rewards that arrive late."
+  },
+  {
+   "id": "cortex-layers",
+   "type": "idea",
+   "title": "The layered cortex",
+   "aka": [
+    "cerebral cortex",
+    "cortical layers",
+    "neocortex"
+   ],
+   "kind": "idea",
+   "sentence": "The cortex is a thin sheet of brain tissue arranged in layers, and signals pass through them in a regular pattern.",
+   "turn": null,
+   "base": "life",
+   "question": "Why is the thinking part of the brain built as layers?",
+   "today": "A layer in a neural network shares only a name and a loose idea with these tissue layers, and the details differ a great deal.",
+   "ahead": "Detailed models of cortical circuits may suggest new designs for artificial networks."
+  },
+  {
+   "id": "visual-hierarchy",
+   "type": "idea",
+   "title": "Seeing in the visual cortex",
+   "aka": [
+    "visual cortex",
+    "V1",
+    "ventral stream"
+   ],
+   "kind": "idea",
+   "sentence": "Vision in the brain builds up in steps, from simple edges in the first area to shapes, objects and faces in later ones.",
+   "turn": null,
+   "base": "life",
+   "question": "How do spots of light become the sight of a friend?",
+   "today": "Image networks learn a similar ladder, with early layers finding edges and later ones finding parts and objects.",
+   "ahead": "Comparing the inside of a network with recordings from the brain is now a common way to test both."
+  },
+  {
+   "id": "receptive-field",
+   "type": "idea",
+   "title": "Receptive fields",
+   "aka": [
+    "visual receptive field",
+    "edge detectors",
+    "Hubel and Wiesel"
+   ],
+   "kind": "idea",
+   "sentence": "Each neuron in the visual system responds only to a small patch of what the eye sees, and often to one kind of pattern such as an edge.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does each brain cell watch only a tiny window?",
+   "today": "Convolution in image networks copies this idea, sliding small pattern detectors across the whole picture.",
+   "ahead": "Newer vision models revisit how much of this local design is needed and how much can be learned."
+  },
+  {
+   "id": "hearing-brain",
+   "type": "idea",
+   "title": "Hearing in the brain",
+   "aka": [
+    "auditory cortex",
+    "sound processing",
+    "cochlea"
+   ],
+   "kind": "idea",
+   "sentence": "The ear splits sound into its pitches, and the brain then picks out voices, words and music from the mix of frequencies.",
+   "turn": null,
+   "base": "life",
+   "question": "How do you follow one voice in a noisy room?",
+   "today": "Speech recognition systems start by turning sound into a map of frequencies over time, much as the ear does.",
+   "ahead": "Hearing aids that learn to pick out the voice you want are an active use of this."
+  },
+  {
+   "id": "attention-mind",
+   "type": "idea",
+   "title": "Attention in the mind",
+   "aka": [
+    "selective attention",
+    "spotlight of attention",
+    "cocktail party effect"
+   ],
+   "kind": "idea",
+   "sentence": "Attention is the way the mind picks a few things to focus on and lets the rest fade, because it cannot process everything at once.",
+   "turn": null,
+   "base": "life",
+   "question": "How does the mind decide what to notice?",
+   "today": "Attention in a transformer is a calculation that weights words by relevance, and it only loosely resembles human attention.",
+   "ahead": "Studies of where people look and what they notice are used to test and shape how models focus."
+  },
+  {
+   "id": "working-memory",
+   "type": "idea",
+   "title": "Working memory",
+   "aka": [
+    "short-term memory",
+    "mental scratchpad",
+    "holding things in mind"
+   ],
+   "kind": "idea",
+   "sentence": "Working memory is the small mental workspace where you hold a few things at once, such as a phone number you are about to dial.",
+   "turn": null,
+   "base": "life",
+   "question": "Why can we hold only a few things in mind at once?",
+   "today": "The context window of a language model plays a similar part as its short-term workspace, though it is far larger and works very differently.",
+   "ahead": "Giving models a working space that is both large and well organised is a live design question."
+  },
+  {
+   "id": "memory-consolidation",
+   "type": "idea",
+   "title": "Memory consolidation",
+   "aka": [
+    "hippocampus",
+    "replay",
+    "long-term memory"
+   ],
+   "kind": "idea",
+   "sentence": "New memories are first held in the hippocampus and are gradually fixed into long-term storage, partly by being replayed.",
+   "turn": null,
+   "base": "life",
+   "question": "How does a fresh experience become a lasting memory?",
+   "today": "Experience replay in deep reinforcement learning stores past events and plays them back during training, an idea drawn from this.",
+   "ahead": "Methods that let a model learn new things without forgetting the old often look to this two-stage design."
+  },
+  {
+   "id": "sleep-stages",
+   "type": "idea",
+   "title": "Sleep and its stages",
+   "aka": [
+    "REM sleep",
+    "deep sleep",
+    "sleep cycle"
+   ],
+   "kind": "idea",
+   "sentence": "Sleep runs through cycles of light, deep and dreaming stages, and during it the brain restores itself and sorts the day's memories.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a brain that is doing nothing need so much rest?",
+   "today": "Replay of stored experiences during sleep helped inspire the way some learning systems train on remembered events.",
+   "ahead": "Some researchers ask whether machines might also need quiet phases to consolidate what they have learned."
+  },
+  {
+   "id": "predictive-brain",
+   "type": "idea",
+   "title": "The predicting brain",
+   "aka": [
+    "predictive processing",
+    "predictive coding",
+    "brain as predictor"
+   ],
+   "kind": "idea",
+   "sentence": "One leading view is that the brain constantly guesses what comes next and learns mostly from the gap between the guess and what happens.",
+   "turn": null,
+   "base": "life",
+   "question": "Is perception a guess checked against the world?",
+   "today": "Language models learn by predicting the next word, and some scientists compare their guesses with signals recorded from the brain.",
+   "ahead": "Whether the brain really learns by prediction, as these models do, is a question both fields are now testing."
+  },
+  {
+   "id": "population-coding",
+   "type": "idea",
+   "title": "Population coding",
+   "aka": [
+    "neural code",
+    "sparse coding",
+    "distributed representation"
+   ],
+   "kind": "idea",
+   "sentence": "The brain does not store a thing in one cell, but as a pattern of activity across many neurons at once.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a crowd of cells hold a single idea?",
+   "today": "Embeddings in AI work the same way, with each meaning spread over many numbers instead of sitting in one place.",
+   "ahead": "Reading these patterns from living brains is the basis of brain-computer interfaces."
+  },
+  {
+   "id": "brain-regions",
+   "type": "idea",
+   "title": "Brain regions and specialisation",
+   "aka": [
+    "lobes",
+    "localisation of function",
+    "brain areas"
+   ],
+   "kind": "idea",
+   "sentence": "Different parts of the brain take the lead in different jobs, such as sight, movement, speech and memory, though they work together.",
+   "turn": null,
+   "base": "life",
+   "question": "How much of the brain is specialised and how much is shared?",
+   "today": "Mixture-of-experts models send each input to a few specialised parts, which looks a little like this division of labour, though it is built differently.",
+   "ahead": "Studying brain damage and scans may suggest how to split work well inside large models."
+  },
+  {
+   "id": "language-areas",
+   "type": "idea",
+   "title": "Language in the brain",
+   "aka": [
+    "Broca's area",
+    "Wernicke's area",
+    "speech centres"
+   ],
+   "kind": "idea",
+   "sentence": "Language relies on a network of brain areas, with some involved in understanding speech and others in producing it.",
+   "turn": null,
+   "base": "life",
+   "question": "Does the brain handle language like a language model does?",
+   "today": "Scientists compare the inner workings of language models with brain scans of people reading, though a likeness does not mean the two work the same way.",
+   "ahead": "These comparisons may sharpen both theories of language and ways to test what models understand."
+  },
+  {
+   "id": "connectome",
+   "type": "idea",
+   "title": "Wiring diagrams of the brain",
+   "aka": [
+    "connectome",
+    "neural circuits",
+    "brain map"
+   ],
+   "kind": "idea",
+   "sentence": "A connectome is a map of every neuron and every connection in a nervous system, a wiring diagram of a brain.",
+   "turn": null,
+   "base": "life",
+   "question": "Can knowing the wiring explain the behaviour?",
+   "today": "Mapping and analysing these diagrams relies on machine learning to trace cells in huge image sets and to treat the result as a graph.",
+   "ahead": "Bigger maps will test how much of the way a brain works can be read from its wiring alone."
+  },
+  {
+   "id": "brain-energy",
+   "type": "idea",
+   "title": "The brain's energy budget",
+   "aka": [
+    "brain metabolism",
+    "energy efficiency of the brain",
+    "neural energy use"
+   ],
+   "kind": "idea",
+   "sentence": "The brain uses a large share of the body's energy yet runs on about as much power as a dim light bulb.",
+   "turn": null,
+   "base": "life",
+   "question": "How does the brain think so cheaply?",
+   "today": "Large AI models need far more energy than a brain for many tasks, which drives interest in more frugal designs.",
+   "ahead": "Chips and models that copy the sparse, spiking style of the brain aim to close some of that gap."
+  },
+  {
+   "id": "perception-illusions",
+   "type": "idea",
+   "title": "Illusions and perception",
+   "aka": [
+    "optical illusions",
+    "perceptual illusions",
+    "visual illusions"
+   ],
+   "kind": "idea",
+   "sentence": "Illusions show that seeing is an active guess by the brain, which can be fooled by patterns that break its usual assumptions.",
+   "turn": null,
+   "base": "life",
+   "question": "What do our mistakes tell us about how we see?",
+   "today": "Adversarial examples fool image models with changes people cannot see, which is a different kind of failure from a human illusion.",
+   "ahead": "Comparing the mistakes of people and models is a way to learn what each really relies on."
+  },
+  {
+   "id": "self-organisation",
+   "type": "idea",
+   "title": "Self-organisation in living systems",
+   "aka": [
+    "swarm behaviour",
+    "collective behaviour",
+    "ant colonies"
+   ],
+   "kind": "idea",
+   "sentence": "Flocks, ant colonies and growing embryos form ordered patterns from simple local rules, with no one in charge.",
+   "turn": null,
+   "base": "life",
+   "question": "How does order appear without a leader?",
+   "today": "Emergent abilities and swarms of cooperating agents echo this idea, with complex behaviour rising from many simple parts.",
+   "ahead": "Designs for large groups of AI agents may borrow rules that keep a crowd useful without central control."
+  },
+  {
+   "id": "clinical-trial",
+   "type": "idea",
+   "title": "Clinical trials",
+   "aka": [
+    "randomised controlled trial",
+    "placebo",
+    "testing a treatment"
+   ],
+   "kind": "idea",
+   "sentence": "A clinical trial compares a treatment with a fair alternative, with people assigned by chance, to see whether it truly helps.",
+   "turn": null,
+   "base": "life",
+   "question": "How do you prove a medicine works and not just seems to?",
+   "today": "A/B tests in software use the same design, splitting people at random to compare two versions.",
+   "ahead": "Models may help choose trial patients more wisely, but a trial still needs fair comparison to be believed."
+  },
+  {
+   "id": "drug-action",
+   "type": "idea",
+   "title": "How drugs work",
+   "aka": [
+    "receptors",
+    "drug targets",
+    "binding"
+   ],
+   "kind": "idea",
+   "sentence": "Most drugs work by fitting into a particular protein in the body, such as a receptor, and switching its action up or down.",
+   "turn": null,
+   "base": "life",
+   "question": "How can a small molecule change how a whole body behaves?",
+   "today": "Generative models are used to propose new molecules that should fit a chosen protein.",
+   "ahead": "Better predictions of side effects before testing could cut the number of dead ends in medicine."
+  },
+  {
+   "id": "drug-discovery",
+   "type": "idea",
+   "title": "Finding a new medicine",
+   "aka": [
+    "drug development",
+    "drug pipeline",
+    "lead compounds"
+   ],
+   "kind": "idea",
+   "sentence": "Finding a medicine means choosing a target in the body, searching for molecules that act on it, and testing them step by step for safety.",
+   "turn": null,
+   "base": "life",
+   "question": "Why do most candidate medicines fail?",
+   "today": "Predicted protein shapes and optimisation methods help narrow vast sets of molecules to a few worth making.",
+   "ahead": "AI may shorten early stages, but trials in people will still decide what works."
+  },
+  {
+   "id": "screening",
+   "type": "idea",
+   "title": "Screening and diagnosis",
+   "aka": [
+    "medical screening",
+    "false positives",
+    "diagnostic tests"
+   ],
+   "kind": "idea",
+   "sentence": "A test for a rare illness can raise many false alarms, so how likely a positive result is to be right depends on how common the illness is.",
+   "turn": null,
+   "base": "life",
+   "question": "Why can a very accurate test still be wrong most of the time?",
+   "today": "Precision and recall, and the choice of a threshold, are used to judge AI tools that read scans and flag disease.",
+   "ahead": "Safe use of such tools depends on judging them in the groups of patients where they are actually used."
+  },
+  {
+   "id": "epidemic-models",
+   "type": "idea",
+   "title": "How epidemics spread",
+   "aka": [
+    "epidemiology",
+    "infection spread",
+    "outbreak models"
+   ],
+   "kind": "idea",
+   "sentence": "An epidemic spreads when each sick person infects more than one other, and its course depends on contacts, time and immunity.",
+   "turn": null,
+   "base": "life",
+   "question": "Why does a small outbreak sometimes explode and sometimes fizzle?",
+   "today": "Forecasting methods and graph networks are used on case counts and contact patterns to predict where an outbreak goes next.",
+   "ahead": "Models that mix many data sources may give earlier warnings, though they are only as good as the data."
+  }
+ ],
+ "edges": [
+  {
+   "from": "genetic-code",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "Reading the code means first knowing that DNA is a string of four letters.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic-code",
+   "type": "needs",
+   "to": "encoding",
+   "why": "A code that maps groups of letters to meanings is a case of turning the world into symbols.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "gene-regulation",
+   "type": "needs",
+   "to": "genetic-code",
+   "why": "Switching genes on and off only makes sense once you know what a gene produces.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "mutation",
+   "type": "needs",
+   "to": "dna-structure",
+   "why": "A copying mistake is a change in the DNA letters.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic-variation",
+   "type": "needs",
+   "to": "mutation",
+   "why": "Differences between people begin as mutations that were passed on.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic-variation",
+   "type": "needs",
+   "to": "inheritance",
+   "why": "Variants spread through families by the rules of inheritance.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-structure",
+   "type": "needs",
+   "to": "genetic-code",
+   "why": "A protein chain is the product of reading the genetic code.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "enzymes",
+   "type": "needs",
+   "to": "protein-structure",
+   "why": "An enzyme works because of the exact shape its chain folds into.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "natural-selection",
+   "type": "needs",
+   "to": "mutation",
+   "why": "Selection needs a supply of new variation, and mutation provides it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "natural-selection",
+   "type": "needs",
+   "to": "inheritance",
+   "why": "Traits only spread if they can be passed to offspring.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fitness-landscape",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "The landscape is a picture of what selection favours.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "phylogeny",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Branching from shared ancestors is the long result of selection and descent.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "phylogeny",
+   "type": "needs",
+   "to": "similarity",
+   "why": "Trees are built by measuring how alike two species or sequences are.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic-drift",
+   "type": "needs",
+   "to": "genetic-variation",
+   "why": "Drift changes how common each variant is in a population.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic-drift",
+   "type": "needs",
+   "to": "probability",
+   "why": "Drift is a matter of chance, so it needs the idea of random sampling.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "coevolution",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "Each side of an arms race is shaped by selection.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cooperation-evolution",
+   "type": "needs",
+   "to": "natural-selection",
+   "why": "The question is how selection can favour helping others.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "predator-prey",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "Populations grow and shrink by rates that compound, as in exponential growth.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "antibodies",
+   "type": "needs",
+   "to": "protein-structure",
+   "why": "An antibody recognises a target through its folded shape.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "antibodies",
+   "type": "needs",
+   "to": "innate-adaptive",
+   "why": "Antibodies are a main tool of the adaptive part of immunity.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "immune-memory",
+   "type": "needs",
+   "to": "antibodies",
+   "why": "Remembering a germ means keeping the cells that make its antibody.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "synaptic-plasticity",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Synapses are the contacts between neurons, so you need to know what a neuron does.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "dopamine-reward",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "The reward signal teaches by changing the strength of connections.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "cortex-layers",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "The cortex is made of layers of neurons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "receptive-field",
+   "type": "needs",
+   "to": "cortex-layers",
+   "why": "Receptive fields are found in the neurons of the sensory cortex.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "visual-hierarchy",
+   "type": "needs",
+   "to": "receptive-field",
+   "why": "Each step up the visual ladder combines the small patterns found below it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hearing-brain",
+   "type": "needs",
+   "to": "cortex-layers",
+   "why": "Sound signals are processed in layers of auditory cortex.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hearing-brain",
+   "type": "needs",
+   "to": "fourier",
+   "why": "The ear splits sound into frequencies, which is the idea behind the Fourier transform.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "working-memory",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "What stays in working memory is chosen by attention.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory-consolidation",
+   "type": "needs",
+   "to": "synaptic-plasticity",
+   "why": "Lasting memories are stored by changes in connection strength.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory-consolidation",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Consolidation moves what is held briefly into long-term storage.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sleep-stages",
+   "type": "needs",
+   "to": "memory-consolidation",
+   "why": "A main job of sleep is to fix the day's memories.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sleep-stages",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Sleep is part of how the body keeps its balance and repairs itself.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "predictive-brain",
+   "type": "needs",
+   "to": "probability",
+   "why": "A guess that is updated by evidence is a matter of probabilities.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "predictive-brain",
+   "type": "needs",
+   "to": "bayes",
+   "why": "Updating a belief from a surprise follows Bayes rule.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "population-coding",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "The code is made of the firing of many individual neurons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "population-coding",
+   "type": "needs",
+   "to": "vector",
+   "why": "A pattern across many cells can be written as a list of numbers, a vector.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "brain-regions",
+   "type": "needs",
+   "to": "cortex-layers",
+   "why": "The regions are mostly areas of the cortex with different jobs.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-areas",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Language areas are specific regions with specific roles.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "connectome",
+   "type": "needs",
+   "to": "graphs",
+   "why": "A wiring diagram is a graph of nodes and links.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "connectome",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Wiring is studied at the scale of regions as well as single cells.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "brain-energy",
+   "type": "needs",
+   "to": "living-neuron",
+   "why": "Most of the energy goes to keeping neurons ready to fire.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "perception-illusions",
+   "type": "needs",
+   "to": "predictive-brain",
+   "why": "Many illusions arise because the brain fills in what it expects.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "self-organisation",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "Simple local rules that every part follows are a kind of algorithm.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "clinical-trial",
+   "type": "needs",
+   "to": "hypothesis-tests",
+   "why": "Deciding whether a treatment helped uses a significance test.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "clinical-trial",
+   "type": "needs",
+   "to": "sampling-stats",
+   "why": "A trial studies a sample to draw conclusions about everyone.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "drug-action",
+   "type": "needs",
+   "to": "enzymes",
+   "why": "Many drug targets are enzymes or similar proteins whose action a drug can change.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "drug-discovery",
+   "type": "needs",
+   "to": "drug-action",
+   "why": "A search for a medicine starts from how a drug acts on a target.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "drug-discovery",
+   "type": "needs",
+   "to": "protein-structure",
+   "why": "Knowing the shape of the target helps in finding molecules that fit.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "screening",
+   "type": "needs",
+   "to": "conditional",
+   "why": "How often a positive test is right is a conditional probability.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "screening",
+   "type": "needs",
+   "to": "bayes",
+   "why": "Combining test accuracy with how common an illness is uses Bayes theorem.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "epidemic-models",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "Early spread grows exponentially.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "epidemic-models",
+   "type": "needs",
+   "to": "graphs",
+   "why": "Who meets whom forms a contact network.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "dna-structure",
+   "why": "Language models are trained on DNA sequences as if the four letters were text.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-folding",
+   "type": "uses",
+   "to": "genetic-code",
+   "why": "Predicting a shape starts from the chain of building blocks that the genetic code gives.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bayes-nets",
+   "type": "uses",
+   "to": "gene-regulation",
+   "why": "Bayesian networks are used to map which genes influence which others.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic",
+   "type": "uses",
+   "to": "mutation",
+   "why": "Evolutionary search copies random change as a way to explore new solutions.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "regression",
+   "type": "uses",
+   "to": "genetic-variation",
+   "why": "Regression is a main tool for linking variants to traits.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic",
+   "type": "uses",
+   "to": "inheritance",
+   "why": "Evolutionary search mixes the parts of two solutions as parents pass on genes.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-folding",
+   "type": "uses",
+   "to": "protein-structure",
+   "why": "Shape prediction is the task of working out how a chain folds.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "generative",
+   "type": "uses",
+   "to": "enzymes",
+   "why": "Generative models are used to propose new enzyme designs.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "genetic",
+   "type": "uses",
+   "to": "natural-selection",
+   "why": "Evolutionary search repeats vary, test and keep the best, as selection does.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "loss-landscape",
+   "type": "uses",
+   "to": "fitness-landscape",
+   "why": "Both ideas picture search as moving over high and low ground.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hierarchical-clustering",
+   "type": "uses",
+   "to": "phylogeny",
+   "why": "Trees of life are built with clustering methods that group by similarity.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "drift",
+   "type": "confused-with",
+   "to": "genetic-drift",
+   "why": "Same word, different thing: change in data over time versus chance change in gene versions.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "gan",
+   "type": "uses",
+   "to": "coevolution",
+   "why": "Two networks improve against each other, like species in an arms race.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "game-theory",
+   "type": "uses",
+   "to": "cooperation-evolution",
+   "why": "Game theory was applied to animal behaviour and now guides groups of AI agents.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multi-agent",
+   "type": "uses",
+   "to": "cooperation-evolution",
+   "why": "Teams of agents face the same question of when cooperating pays.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "feedback-loops",
+   "type": "uses",
+   "to": "predator-prey",
+   "why": "Both are loops where change in one part feeds back on itself.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "feedback-loops",
+   "type": "uses",
+   "to": "homeostasis",
+   "why": "Body control is the classic example of a feedback loop.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "anomaly",
+   "type": "uses",
+   "to": "innate-adaptive",
+   "why": "Artificial immune systems copy how the body spots what does not belong.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-folding",
+   "type": "uses",
+   "to": "antibodies",
+   "why": "Shape prediction helps design antibodies that fit a target.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory",
+   "type": "confused-with",
+   "to": "immune-memory",
+   "why": "Immune memory is living cells that recall a germ, not stored data.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "backprop",
+   "type": "confused-with",
+   "to": "synaptic-plasticity",
+   "why": "Both change connection strengths, but the brain is not known to use backpropagation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy-models",
+   "type": "uses",
+   "to": "synaptic-plasticity",
+   "why": "Hopfield networks store patterns with a Hebbian rule.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reinforcement",
+   "type": "uses",
+   "to": "dopamine-reward",
+   "why": "The learning signal in reinforcement learning matches dopamine firing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "q-learning",
+   "type": "uses",
+   "to": "dopamine-reward",
+   "why": "Temporal difference error in Q-learning resembles the dopamine signal.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "layer",
+   "type": "confused-with",
+   "to": "cortex-layers",
+   "why": "Same word, but a cortical layer is living tissue and a network layer is a calculation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "vision",
+   "type": "uses",
+   "to": "visual-hierarchy",
+   "why": "Image networks learn a ladder from edges to objects like the visual cortex.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "convolution",
+   "type": "uses",
+   "to": "visual-hierarchy",
+   "why": "Convolution was inspired by how the visual cortex builds up patterns.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "convolution",
+   "type": "uses",
+   "to": "receptive-field",
+   "why": "A convolution filter is a small detector slid over the picture, like a receptive field.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "pooling",
+   "type": "uses",
+   "to": "receptive-field",
+   "why": "Pooling widens what each unit sees, as receptive fields widen up the visual system.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "speech",
+   "type": "uses",
+   "to": "hearing-brain",
+   "why": "Speech systems begin with a map of frequencies over time, as the ear does.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "attention",
+   "type": "confused-with",
+   "to": "attention-mind",
+   "why": "Same word, different thing: a weighting calculation versus the mind focusing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "context",
+   "type": "confused-with",
+   "to": "working-memory",
+   "why": "The context window is often likened to working memory but is far larger and different.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory-kinds",
+   "type": "uses",
+   "to": "working-memory",
+   "why": "Short-term and long-term stores in agents are modelled on human memory.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "deep-rl",
+   "type": "uses",
+   "to": "memory-consolidation",
+   "why": "Experience replay stores past events and replays them, as the hippocampus does.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "deep-rl",
+   "type": "uses",
+   "to": "sleep-stages",
+   "why": "Replay during sleep helped inspire replaying stored experience in training.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "next-token",
+   "type": "uses",
+   "to": "predictive-brain",
+   "why": "Predicting what comes next is the learning goal in both pictures.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "self-supervised",
+   "type": "uses",
+   "to": "predictive-brain",
+   "why": "Learning from gaps between a guess and the data matches the predictive view of the brain.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "embedding",
+   "type": "uses",
+   "to": "population-coding",
+   "why": "Meaning spread over many numbers resembles a pattern across many neurons.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "moe",
+   "type": "confused-with",
+   "to": "brain-regions",
+   "why": "Experts in a model are loosely like brain regions, but are built and trained differently.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "confused-with",
+   "to": "language-areas",
+   "why": "Brain language areas and language models both handle language, but a likeness is not a match.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "graph-data",
+   "type": "uses",
+   "to": "connectome",
+   "why": "A brain wiring map is a graph and is analysed with graph methods.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "energy",
+   "type": "uses",
+   "to": "brain-energy",
+   "why": "The brain is often used as a benchmark for how little energy thinking can need.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ab-test",
+   "type": "uses",
+   "to": "clinical-trial",
+   "why": "Random assignment to compare two versions is the design of a trial.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "generative",
+   "type": "uses",
+   "to": "drug-action",
+   "why": "Generative models propose molecules that should fit a chosen protein.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "protein-folding",
+   "type": "uses",
+   "to": "drug-discovery",
+   "why": "Predicted shapes of targets help narrow the search for medicines.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bayes-opt",
+   "type": "uses",
+   "to": "drug-discovery",
+   "why": "Choosing which molecule to test next is a search problem for Bayesian optimisation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "precision-recall",
+   "type": "uses",
+   "to": "screening",
+   "why": "False alarms and missed cases are judged with precision and recall.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "thresholds",
+   "type": "uses",
+   "to": "screening",
+   "why": "Choosing where to call a test positive trades false alarms against misses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "time-series",
+   "type": "uses",
+   "to": "epidemic-models",
+   "why": "Forecasting methods are applied to case counts over time.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "gnn",
+   "type": "uses",
+   "to": "epidemic-models",
+   "why": "Graph networks model spread across contact networks.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "emergence",
+   "type": "uses",
+   "to": "self-organisation",
+   "why": "Complex behaviour from many simple parts is the shared idea.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multi-agent",
+   "type": "uses",
+   "to": "self-organisation",
+   "why": "Groups of agents following local rules can organise without a leader.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "adversarial-examples",
+   "type": "confused-with",
+   "to": "perception-illusions",
+   "why": "Both are fooled by odd inputs, but model failures and human illusions have different causes.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory",
+   "type": "confused-with",
+   "to": "working-memory",
+   "why": "Agent memory is stored data; working memory is a mental workspace.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-dna",
+   "type": "same-idea",
+   "to": "dna-structure",
+   "why": "The topic teaches DNA and genes.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-dna",
+   "type": "same-idea",
+   "to": "genetic-code",
+   "why": "The topic covers how DNA codes for proteins.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-dna",
+   "type": "same-idea",
+   "to": "mutation",
+   "why": "The topic covers mutation and its effects.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-dna",
+   "type": "same-idea",
+   "to": "inheritance",
+   "why": "The topic covers how genes pass from parents to children.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-proteins",
+   "type": "same-idea",
+   "to": "protein-structure",
+   "why": "The topic covers protein shape and what it does.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-proteins",
+   "type": "same-idea",
+   "to": "enzymes",
+   "why": "The topic covers enzymes and how they work.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-evolution",
+   "type": "same-idea",
+   "to": "natural-selection",
+   "why": "The topic teaches evolution by natural selection.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-immune",
+   "type": "same-idea",
+   "to": "innate-adaptive",
+   "why": "The topic teaches how the immune system defends the body.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-immune",
+   "type": "same-idea",
+   "to": "immune-memory",
+   "why": "The topic covers vaccination and immunity.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-homeostasis",
+   "type": "same-idea",
+   "to": "homeostasis",
+   "why": "The topic teaches homeostasis and feedback.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-neurons",
+   "type": "works-like",
+   "to": "synaptic-plasticity",
+   "why": "The topic covers synapses, which plasticity changes.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-nervous",
+   "type": "works-like",
+   "to": "brain-regions",
+   "why": "The topic covers parts of the nervous system and their jobs.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-eye",
+   "type": "works-like",
+   "to": "visual-hierarchy",
+   "why": "The eye is where the sight the cortex builds on begins.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-brain",
+   "type": "same-idea",
+   "to": "brain-regions",
+   "why": "The topic teaches brain areas and what they do.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-attention",
+   "type": "same-idea",
+   "to": "attention-mind",
+   "why": "The topic teaches attention in the mind.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "working-memory",
+   "why": "The topic covers short-term and working memory.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "same-idea",
+   "to": "memory-consolidation",
+   "why": "The topic covers how memories are stored over time.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-sleep",
+   "type": "same-idea",
+   "to": "sleep-stages",
+   "why": "The topic teaches sleep and its stages.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-perception",
+   "type": "same-idea",
+   "to": "perception-illusions",
+   "why": "The topic covers perception and illusions.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-language",
+   "type": "works-like",
+   "to": "language-areas",
+   "why": "The topic covers language and the brain areas behind it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-conditioning",
+   "type": "works-like",
+   "to": "dopamine-reward",
+   "why": "Learning from reward is what dopamine signals.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-methods",
+   "type": "works-like",
+   "to": "clinical-trial",
+   "why": "Fair comparison and chance assignment are research methods.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-health",
+   "type": "works-like",
+   "to": "epidemic-models",
+   "why": "The topic covers how disease spreads.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bi-food-webs",
+   "type": "works-like",
+   "to": "predator-prey",
+   "why": "Predator and prey numbers link through the food web.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ph-waves",
+   "type": "works-like",
+   "to": "hearing-brain",
+   "why": "The topic covers sound waves and frequency, which the ear analyses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  }
+ ]
+}

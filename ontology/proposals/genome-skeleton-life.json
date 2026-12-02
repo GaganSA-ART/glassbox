@@ -1,0 +1,815 @@
+{
+ "field": "Life and the brain",
+ "areas": [
+  {
+   "area": "What is life and the cell",
+   "ideas": [
+    {
+     "id": "life-features",
+     "title": "What makes something alive",
+     "sentence": "Living things grow, use energy, respond to their surroundings, reproduce and change over generations."
+    },
+    {
+     "id": "cells",
+     "title": "Cells and cell theory",
+     "sentence": "All living things are made of cells, and every cell comes from an earlier cell."
+    },
+    {
+     "id": "microscopes",
+     "title": "Seeing the very small",
+     "sentence": "Microscopes use lenses or beams to show cells and their parts that the eye cannot see."
+    },
+    {
+     "id": "prokaryote-eukaryote",
+     "title": "Simple and complex cells",
+     "sentence": "Bacteria have no nucleus, while the cells of animals, plants and fungi keep their DNA inside one."
+    },
+    {
+     "id": "organelles",
+     "title": "Parts of a cell",
+     "sentence": "Inside a cell, small structures such as the nucleus and mitochondria each do a particular job."
+    },
+    {
+     "id": "cell-membrane",
+     "title": "The cell membrane",
+     "sentence": "A thin, oily skin around the cell controls what goes in and out."
+    },
+    {
+     "id": "transport",
+     "title": "Moving things in and out of cells",
+     "sentence": "Substances cross membranes by diffusion, osmosis, and active transport that uses energy."
+    },
+    {
+     "id": "cell-division",
+     "title": "How cells divide",
+     "sentence": "Cells copy their DNA and split in two, which is how bodies grow and mend themselves."
+    },
+    {
+     "id": "stem-cells",
+     "title": "Stem cells and specialisation",
+     "sentence": "Stem cells can turn into many kinds of cell, and specialised cells carry out one job well."
+    },
+    {
+     "id": "tissues-organs",
+     "title": "Tissues, organs and systems",
+     "sentence": "Cells of one type form tissues, tissues form organs, and organs work together in systems."
+    },
+    {
+     "id": "viruses",
+     "title": "Viruses",
+     "sentence": "A virus is a packet of genes that can copy itself only by taking over a living cell."
+    }
+   ]
+  },
+  {
+   "area": "Energy and chemistry of life",
+   "ideas": [
+    {
+     "id": "biomolecules",
+     "title": "Molecules of life",
+     "sentence": "Living things are built mainly from carbohydrates, fats, proteins and nucleic acids."
+    },
+    {
+     "id": "water-life",
+     "title": "Water and life",
+     "sentence": "Water's special properties make it the setting for almost all the chemistry of life."
+    },
+    {
+     "id": "atp",
+     "title": "ATP, the energy currency",
+     "sentence": "Cells store and pass on energy in a small molecule called ATP."
+    },
+    {
+     "id": "photosynthesis",
+     "title": "Photosynthesis",
+     "sentence": "Plants and some microbes capture light to turn water and carbon dioxide into sugar and oxygen."
+    },
+    {
+     "id": "respiration",
+     "title": "Cell respiration",
+     "sentence": "Cells break down sugar with oxygen to release the energy they need."
+    },
+    {
+     "id": "fermentation",
+     "title": "Fermentation",
+     "sentence": "Without oxygen, cells can release a little energy from sugar and make by-products such as alcohol or lactic acid."
+    },
+    {
+     "id": "metabolism",
+     "title": "Metabolism",
+     "sentence": "Metabolism is the whole web of chemical reactions that keeps a cell alive."
+    },
+    {
+     "id": "digestion",
+     "title": "Digestion and nutrition",
+     "sentence": "The gut breaks food into small molecules the body can absorb and use."
+    },
+    {
+     "id": "breathing-circulation",
+     "title": "Breathing and blood",
+     "sentence": "Lungs bring in oxygen and blood carries it, with food and waste, around the body."
+    }
+   ]
+  },
+  {
+   "area": "DNA, genes and proteins",
+   "ideas": [
+    {
+     "id": "dna-structure",
+     "title": "DNA as a code",
+     "sentence": "DNA is a long chain of four chemical letters, and the order of those letters is the instructions a living thing is built from."
+    },
+    {
+     "id": "genetic-code",
+     "title": "The genetic code",
+     "sentence": "Cells read DNA three letters at a time, and each group of three stands for one building block of a protein."
+    },
+    {
+     "id": "chromosomes",
+     "title": "Chromosomes and the genome",
+     "sentence": "DNA is packed into chromosomes, and the full set of DNA in an organism is its genome."
+    },
+    {
+     "id": "dna-replication",
+     "title": "How DNA is copied",
+     "sentence": "The two strands separate and each acts as a template for a new partner strand."
+    },
+    {
+     "id": "mutation",
+     "title": "Copying errors and mutation",
+     "sentence": "When a cell copies its DNA, rare mistakes creep in, and these changes are the raw material that evolution works on."
+    },
+    {
+     "id": "transcription",
+     "title": "Making RNA from DNA",
+     "sentence": "A gene is first copied into a messenger molecule called RNA."
+    },
+    {
+     "id": "translation",
+     "title": "Making protein from RNA",
+     "sentence": "Ribosomes read the RNA message and join amino acids in order to build a protein."
+    },
+    {
+     "id": "rna-roles",
+     "title": "The roles of RNA",
+     "sentence": "RNA carries messages, builds proteins and, in some cases, works as a tool inside the cell."
+    },
+    {
+     "id": "gene-regulation",
+     "title": "Switching genes on and off",
+     "sentence": "Every cell carries the same DNA, but each kind of cell uses only some genes, switched on and off by other molecules."
+    },
+    {
+     "id": "protein-structure",
+     "title": "How proteins fold",
+     "sentence": "A protein is a chain of building blocks that folds into a particular three-dimensional shape, and the shape decides what the protein does."
+    },
+    {
+     "id": "enzymes",
+     "title": "Enzymes and catalysis",
+     "sentence": "Enzymes are proteins that speed up chemical reactions in cells by holding the right molecules in just the right position."
+    },
+    {
+     "id": "protein-roles",
+     "title": "What proteins do",
+     "sentence": "Proteins build structures, carry messages, move things and defend the body."
+    },
+    {
+     "id": "epigenetics",
+     "title": "Marks on genes",
+     "sentence": "Chemical tags on DNA can change how active a gene is without changing its letters."
+    },
+    {
+     "id": "sequencing",
+     "title": "Reading DNA",
+     "sentence": "Sequencing machines read the order of letters in a piece of DNA."
+    },
+    {
+     "id": "genomics",
+     "title": "Genomes compared",
+     "sentence": "Comparing whole genomes shows which genes are shared between species and which are unique."
+    }
+   ]
+  },
+  {
+   "area": "Heredity and genetics",
+   "ideas": [
+    {
+     "id": "inheritance",
+     "title": "Inheritance and alleles",
+     "sentence": "Traits pass from parents to children as pairs of gene versions, and each parent hands on one version of each pair by chance."
+    },
+    {
+     "id": "dominance",
+     "title": "Dominant and recessive",
+     "sentence": "A dominant version of a gene shows in a trait even with one copy, while a recessive one needs two."
+    },
+    {
+     "id": "punnett",
+     "title": "Predicting crosses",
+     "sentence": "A Punnett square lists the chances of each combination of gene versions in offspring."
+    },
+    {
+     "id": "meiosis",
+     "title": "Making sex cells",
+     "sentence": "Meiosis halves the number of chromosomes and shuffles genes to make eggs and sperm."
+    },
+    {
+     "id": "sex-linkage",
+     "title": "Sex chromosomes and linked traits",
+     "sentence": "Genes on the X and Y chromosomes pass on in patterns that differ between sexes."
+    },
+    {
+     "id": "polygenic",
+     "title": "Traits with many genes",
+     "sentence": "Height and many other traits are shaped by many genes together, plus the environment."
+    },
+    {
+     "id": "genetic-variation",
+     "title": "Differences between people",
+     "sentence": "People differ in small ways in their DNA, and statistics can link some of those differences to traits and to the risk of disease."
+    },
+    {
+     "id": "heritability",
+     "title": "Heritability",
+     "sentence": "Heritability measures how much of the difference between people in a trait is linked to genes in a given group."
+    },
+    {
+     "id": "genetic-disease",
+     "title": "Inherited disorders",
+     "sentence": "Some illnesses come from a change in one gene, others from many small effects."
+    },
+    {
+     "id": "gene-editing",
+     "title": "Gene editing",
+     "sentence": "Tools such as CRISPR can cut DNA at a chosen place so that a gene can be changed."
+    },
+    {
+     "id": "genetic-modification",
+     "title": "Genetic modification",
+     "sentence": "Moving or changing genes in crops and animals can give them new traits."
+    },
+    {
+     "id": "cloning",
+     "title": "Cloning",
+     "sentence": "A clone is an organism or cell with the same DNA as another."
+    }
+   ]
+  },
+  {
+   "area": "Evolution",
+   "ideas": [
+    {
+     "id": "natural-selection",
+     "title": "Natural selection",
+     "sentence": "Living things vary, and those whose traits help them survive and have young leave more offspring, so useful traits spread over generations."
+    },
+    {
+     "id": "fitness-landscape",
+     "title": "Fitness landscapes",
+     "sentence": "A fitness landscape pictures every possible genetic make-up as a place, with higher ground for those that survive and breed better."
+    },
+    {
+     "id": "phylogeny",
+     "title": "Common descent and family trees of life",
+     "sentence": "All living things share ancestors, so their relationships can be drawn as a branching tree built from shared and differing traits."
+    },
+    {
+     "id": "genetic-drift",
+     "title": "Genetic drift",
+     "sentence": "In a small population, the mix of gene versions can change just by luck, with no help from selection at all."
+    },
+    {
+     "id": "coevolution",
+     "title": "Coevolution and arms races",
+     "sentence": "Two species can shape each other over time, as a predator gets faster and its prey gets better at escaping."
+    },
+    {
+     "id": "cooperation-evolution",
+     "title": "How cooperation evolves",
+     "sentence": "Helping others can pay off in evolution when the help is returned, shared among relatives, or repeated often enough to build trust."
+    },
+    {
+     "id": "fossils",
+     "title": "Fossils and deep time",
+     "sentence": "Fossils in layered rock record how life has changed over a very long time."
+    },
+    {
+     "id": "speciation",
+     "title": "How new species form",
+     "sentence": "When groups of one species stay apart and diverge, they may become unable to interbreed."
+    },
+    {
+     "id": "adaptation",
+     "title": "Adaptation",
+     "sentence": "An adaptation is a trait that helps a living thing survive in its surroundings."
+    },
+    {
+     "id": "sexual-selection",
+     "title": "Sexual selection",
+     "sentence": "Traits can spread because they help win a mate, even if they cost survival."
+    },
+    {
+     "id": "convergent-evolution",
+     "title": "Convergent evolution",
+     "sentence": "Unrelated species can evolve alike features when they face similar problems."
+    },
+    {
+     "id": "antibiotic-resistance",
+     "title": "Antibiotic resistance",
+     "sentence": "Germs that survive a drug pass on their resistance, so overuse of antibiotics breeds resistant strains."
+    },
+    {
+     "id": "extinction",
+     "title": "Extinction",
+     "sentence": "A species dies out when its last members die, and mass extinctions have reshaped life."
+    },
+    {
+     "id": "human-evolution",
+     "title": "Human evolution",
+     "sentence": "Humans share ancestors with the other apes and evolved over millions of years."
+    },
+    {
+     "id": "molecular-clock",
+     "title": "Molecular clocks",
+     "sentence": "Counting DNA differences between species can estimate how long ago they split."
+    },
+    {
+     "id": "origin-of-life",
+     "title": "The origin of life",
+     "sentence": "Life began from non-living chemistry on the early Earth, and how is still studied."
+    }
+   ]
+  },
+  {
+   "area": "Ecosystems and the living planet",
+   "ideas": [
+    {
+     "id": "classification",
+     "title": "Classifying life",
+     "sentence": "Living things are sorted into groups by shared features and ancestry."
+    },
+    {
+     "id": "habitats",
+     "title": "Habitats and populations",
+     "sentence": "A population is one species in one place, and a habitat is where it lives."
+    },
+    {
+     "id": "food-webs",
+     "title": "Food chains and webs",
+     "sentence": "Energy and matter pass from producers to consumers and decomposers along food chains."
+    },
+    {
+     "id": "energy-flow",
+     "title": "Energy flow in ecosystems",
+     "sentence": "Only a small part of the energy at each step is passed on to the next."
+    },
+    {
+     "id": "predator-prey",
+     "title": "Predators, prey and feedback",
+     "sentence": "When prey are plentiful predators thrive, then eat too many, so both numbers rise and fall in linked cycles."
+    },
+    {
+     "id": "nutrient-cycles",
+     "title": "Carbon and nitrogen cycles",
+     "sentence": "The same atoms are used again and again as they pass between living things, air, water and soil."
+    },
+    {
+     "id": "population-growth",
+     "title": "Population growth and limits",
+     "sentence": "Populations grow fast at first and then level off as food and space run short."
+    },
+    {
+     "id": "competition-symbiosis",
+     "title": "Competition and partnership",
+     "sentence": "Species compete for resources, and some also live together in ways that help one or both."
+    },
+    {
+     "id": "biodiversity",
+     "title": "Biodiversity",
+     "sentence": "Biodiversity is the variety of living things, and it helps ecosystems stay stable."
+    },
+    {
+     "id": "succession",
+     "title": "Ecological succession",
+     "sentence": "A bare area is gradually colonised by a series of communities over time."
+    },
+    {
+     "id": "climate-life",
+     "title": "Climate change and living things",
+     "sentence": "A warming world shifts where species can live and how ecosystems behave."
+    },
+    {
+     "id": "sampling-habitats",
+     "title": "Sampling a habitat",
+     "sentence": "Quadrats and transects let scientists estimate how many of each species live in an area."
+    },
+    {
+     "id": "self-organisation",
+     "title": "Self-organisation in living systems",
+     "sentence": "Flocks, ant colonies and growing embryos form ordered patterns from simple local rules, with no one in charge."
+    }
+   ]
+  },
+  {
+   "area": "Body control and the immune system",
+   "ideas": [
+    {
+     "id": "homeostasis",
+     "title": "Homeostasis and body control",
+     "sentence": "The body keeps things like temperature and blood sugar steady by sensing a change and pushing back against it."
+    },
+    {
+     "id": "hormones",
+     "title": "Hormones",
+     "sentence": "Hormones are chemical messengers carried in the blood that tell distant organs what to do."
+    },
+    {
+     "id": "blood-sugar",
+     "title": "Blood sugar control",
+     "sentence": "Insulin and glucagon keep the sugar in blood within narrow limits."
+    },
+    {
+     "id": "temperature-control",
+     "title": "Body temperature",
+     "sentence": "The body senses its temperature and sweats, shivers or moves blood flow to hold it steady."
+    },
+    {
+     "id": "kidneys",
+     "title": "Kidneys and water balance",
+     "sentence": "Kidneys filter blood and adjust water and salt to keep the body in balance."
+    },
+    {
+     "id": "innate-adaptive",
+     "title": "Innate and adaptive immunity",
+     "sentence": "The immune system has fast, general defences that act at once, and slower, targeted ones that learn the exact shape of an invader."
+    },
+    {
+     "id": "antibodies",
+     "title": "Antibodies and recognition",
+     "sentence": "Antibodies are proteins shaped to stick to one particular marker on a germ, which flags it for the rest of the immune system to destroy."
+    },
+    {
+     "id": "immune-memory",
+     "title": "Immune memory and vaccines",
+     "sentence": "After meeting a germ once, the body keeps cells that remember it, and a vaccine gives that first meeting safely."
+    },
+    {
+     "id": "allergy-autoimmunity",
+     "title": "Allergy and autoimmunity",
+     "sentence": "Sometimes the immune system reacts to harmless things or to the body's own cells."
+    },
+    {
+     "id": "inflammation",
+     "title": "Inflammation",
+     "sentence": "Inflammation is the body's alarm response to injury and infection."
+    },
+    {
+     "id": "microbiome",
+     "title": "The microbiome",
+     "sentence": "Trillions of microbes live in and on us, and many help with digestion and health."
+    },
+    {
+     "id": "reproduction-development",
+     "title": "Reproduction and growth",
+     "sentence": "A fertilised egg divides and specialises to form a new body."
+    },
+    {
+     "id": "ageing",
+     "title": "Ageing",
+     "sentence": "Over time cells wear down and repair less well, which raises the risk of disease."
+    }
+   ]
+  },
+  {
+   "area": "Neurons and signals",
+   "ideas": [
+    {
+     "id": "living-neuron",
+     "title": "The living neuron",
+     "sentence": "A neuron is a living cell that collects small electrical signals from other cells and fires a pulse of its own when they add up to enough."
+    },
+    {
+     "id": "action-potential",
+     "title": "The nerve impulse",
+     "sentence": "A neuron fires a brief electrical pulse that travels along its fibre."
+    },
+    {
+     "id": "ion-channels",
+     "title": "Ion channels",
+     "sentence": "Tiny gates in the cell membrane let charged particles in and out, creating electrical signals."
+    },
+    {
+     "id": "synapse",
+     "title": "The synapse",
+     "sentence": "Neurons pass messages across a small gap using chemical messengers."
+    },
+    {
+     "id": "neurotransmitters",
+     "title": "Neurotransmitters",
+     "sentence": "Different chemical messengers excite or calm the next cell, and each works through its own receptors."
+    },
+    {
+     "id": "synaptic-plasticity",
+     "title": "Synaptic plasticity",
+     "sentence": "Connections between neurons grow stronger when the cells are active together, which is one way the brain learns."
+    },
+    {
+     "id": "dopamine-reward",
+     "title": "Dopamine and reward",
+     "sentence": "Dopamine cells fire most when something is better than expected, so they act like a signal that teaches the brain what to repeat."
+    },
+    {
+     "id": "glia",
+     "title": "Glial cells",
+     "sentence": "Cells other than neurons support, feed and insulate nerve cells and also shape signals."
+    },
+    {
+     "id": "neural-circuits",
+     "title": "Neural circuits",
+     "sentence": "Small groups of connected neurons carry out simple jobs such as a reflex."
+    },
+    {
+     "id": "neural-development",
+     "title": "How the brain wires itself",
+     "sentence": "Neurons are made, travel and connect in a pattern that experience then refines."
+    },
+    {
+     "id": "spinal-reflex",
+     "title": "Reflexes and the spinal cord",
+     "sentence": "The spinal cord can produce quick reactions without waiting for the brain."
+    },
+    {
+     "id": "neuro-methods",
+     "title": "Recording the brain",
+     "sentence": "Electrodes, EEG and scans let scientists measure activity in the brain."
+    },
+    {
+     "id": "neural-coding-rates",
+     "title": "Rate and timing codes",
+     "sentence": "Information may be carried in how often a neuron fires and in the exact timing of its pulses."
+    }
+   ]
+  },
+  {
+   "area": "The brain and the senses",
+   "ideas": [
+    {
+     "id": "cortex-layers",
+     "title": "The layered cortex",
+     "sentence": "The cortex is a thin sheet of brain tissue arranged in layers, and signals pass through them in a regular pattern."
+    },
+    {
+     "id": "brain-regions",
+     "title": "Brain regions and specialisation",
+     "sentence": "Different parts of the brain take the lead in different jobs, such as sight, movement, speech and memory, though they work together."
+    },
+    {
+     "id": "brainstem-cerebellum",
+     "title": "Brainstem and cerebellum",
+     "sentence": "These older parts of the brain control breathing, balance and smooth movement."
+    },
+    {
+     "id": "thalamus-hubs",
+     "title": "Relay and hub areas",
+     "sentence": "The thalamus passes sensory signals to the cortex and shapes what gets through."
+    },
+    {
+     "id": "eye",
+     "title": "The eye",
+     "sentence": "The lens focuses light onto the retina, where cells turn it into nerve signals."
+    },
+    {
+     "id": "retina",
+     "title": "The retina",
+     "sentence": "The retina begins sorting what we see before any signal reaches the brain."
+    },
+    {
+     "id": "visual-hierarchy",
+     "title": "Seeing in the visual cortex",
+     "sentence": "Vision in the brain builds up in steps, from simple edges in the first area to shapes, objects and faces in later ones."
+    },
+    {
+     "id": "receptive-field",
+     "title": "Receptive fields",
+     "sentence": "Each neuron in the visual system responds only to a small patch of what the eye sees, and often to one kind of pattern such as an edge."
+    },
+    {
+     "id": "colour-depth",
+     "title": "Colour and depth",
+     "sentence": "The brain compares signals from different cell types and from two eyes to see colour and depth."
+    },
+    {
+     "id": "hearing-brain",
+     "title": "Hearing in the brain",
+     "sentence": "The ear splits sound into its pitches, and the brain then picks out voices, words and music from the mix of frequencies."
+    },
+    {
+     "id": "touch-pain",
+     "title": "Touch and pain",
+     "sentence": "Sensors in the skin and body feed a map of the body in the brain."
+    },
+    {
+     "id": "smell-taste",
+     "title": "Smell and taste",
+     "sentence": "Chemical sensors send signals that the brain combines into flavour."
+    },
+    {
+     "id": "movement-control",
+     "title": "Controlling movement",
+     "sentence": "Motor areas of the brain plan movements and send commands, with constant feedback from the body."
+    },
+    {
+     "id": "perception-illusions",
+     "title": "Illusions and perception",
+     "sentence": "Illusions show that seeing is an active guess by the brain, which can be fooled by patterns that break its usual assumptions."
+    },
+    {
+     "id": "population-coding",
+     "title": "Population coding",
+     "sentence": "The brain does not store a thing in one cell, but as a pattern of activity across many neurons at once."
+    },
+    {
+     "id": "connectome",
+     "title": "Wiring diagrams of the brain",
+     "sentence": "A connectome is a map of every neuron and every connection in a nervous system, a wiring diagram of a brain."
+    }
+   ]
+  },
+  {
+   "area": "Mind, memory and sleep",
+   "ideas": [
+    {
+     "id": "attention-mind",
+     "title": "Attention in the mind",
+     "sentence": "Attention is the way the mind picks a few things to focus on and lets the rest fade, because it cannot process everything at once."
+    },
+    {
+     "id": "working-memory",
+     "title": "Working memory",
+     "sentence": "Working memory is the small mental workspace where you hold a few things at once, such as a phone number you are about to dial."
+    },
+    {
+     "id": "memory-consolidation",
+     "title": "Memory consolidation",
+     "sentence": "New memories are first held in the hippocampus and are gradually fixed into long-term storage, partly by being replayed."
+    },
+    {
+     "id": "memory-types",
+     "title": "Kinds of memory",
+     "sentence": "Memory for facts, for events and for skills depend on different brain systems."
+    },
+    {
+     "id": "forgetting",
+     "title": "Forgetting",
+     "sentence": "Memories fade or become hard to reach, and some forgetting helps the mind work well."
+    },
+    {
+     "id": "sleep-stages",
+     "title": "Sleep and its stages",
+     "sentence": "Sleep runs through cycles of light, deep and dreaming stages, and during it the brain restores itself and sorts the day's memories."
+    },
+    {
+     "id": "circadian",
+     "title": "The body clock",
+     "sentence": "A daily rhythm in the brain and body sets when we feel awake or sleepy."
+    },
+    {
+     "id": "dreaming",
+     "title": "Dreaming",
+     "sentence": "Vivid dreams are most common in REM sleep, and what they are for is still debated."
+    },
+    {
+     "id": "learning-brain",
+     "title": "Learning and practice",
+     "sentence": "Skills improve with spaced practice and feedback, as connections in the brain change."
+    },
+    {
+     "id": "emotion",
+     "title": "Emotion and the amygdala",
+     "sentence": "Brain circuits that judge threat and reward shape how we feel and what we remember."
+    },
+    {
+     "id": "predictive-brain",
+     "title": "The predicting brain",
+     "sentence": "One leading view is that the brain constantly guesses what comes next and learns mostly from the gap between the guess and what happens."
+    },
+    {
+     "id": "language-areas",
+     "title": "Language in the brain",
+     "sentence": "Language relies on a network of brain areas, with some involved in understanding speech and others in producing it."
+    },
+    {
+     "id": "consciousness",
+     "title": "Consciousness",
+     "sentence": "How brain activity gives rise to experience is an open question."
+    },
+    {
+     "id": "brain-energy",
+     "title": "The brain's energy budget",
+     "sentence": "The brain uses a large share of the body's energy yet runs on about as much power as a dim light bulb."
+    },
+    {
+     "id": "plasticity-recovery",
+     "title": "Plasticity and recovery",
+     "sentence": "The brain can partly rewire after injury, and young brains change most."
+    },
+    {
+     "id": "critical-periods",
+     "title": "Critical periods",
+     "sentence": "Some abilities, such as seeing and speech sounds, are learned most easily at certain ages."
+    }
+   ]
+  },
+  {
+   "area": "Medicine and drug discovery",
+   "ideas": [
+    {
+     "id": "health-disease",
+     "title": "Health and disease",
+     "sentence": "Disease can come from germs, genes, lifestyle, injury or a mix of causes."
+    },
+    {
+     "id": "pathogens",
+     "title": "Germs that cause disease",
+     "sentence": "Bacteria, viruses, fungi and parasites can infect the body and cause illness."
+    },
+    {
+     "id": "antibiotics-antivirals",
+     "title": "Antibiotics and antivirals",
+     "sentence": "Antibiotics act on bacteria, and antivirals on viruses, and neither works on the wrong kind of germ."
+    },
+    {
+     "id": "vaccines-programmes",
+     "title": "Vaccination programmes",
+     "sentence": "When enough people are immune, an infection finds it hard to spread."
+    },
+    {
+     "id": "epidemic-models",
+     "title": "How epidemics spread",
+     "sentence": "An epidemic spreads when each sick person infects more than one other, and its course depends on contacts, time and immunity."
+    },
+    {
+     "id": "public-health",
+     "title": "Public health",
+     "sentence": "Clean water, sanitation and prevention save more lives than most treatments."
+    },
+    {
+     "id": "diagnosis-tests",
+     "title": "Diagnostic tests",
+     "sentence": "Blood tests, scans and swabs give clues that a doctor combines to reach a diagnosis."
+    },
+    {
+     "id": "screening",
+     "title": "Screening and diagnosis",
+     "sentence": "A test for a rare illness can raise many false alarms, so how likely a positive result is to be right depends on how common the illness is."
+    },
+    {
+     "id": "medical-imaging",
+     "title": "Medical imaging",
+     "sentence": "X-rays, ultrasound, CT and MRI show the inside of the body in different ways."
+    },
+    {
+     "id": "drug-action",
+     "title": "How drugs work",
+     "sentence": "Most drugs work by fitting into a particular protein in the body, such as a receptor, and switching its action up or down."
+    },
+    {
+     "id": "drug-discovery",
+     "title": "Finding a new medicine",
+     "sentence": "Finding a medicine means choosing a target in the body, searching for molecules that act on it, and testing them step by step for safety."
+    },
+    {
+     "id": "dose-response",
+     "title": "Dose and response",
+     "sentence": "The effect of a drug depends on how much is taken and how the body handles it."
+    },
+    {
+     "id": "side-effects",
+     "title": "Side effects and safety",
+     "sentence": "Every drug acts on more than its target, so safety must be tested as well as benefit."
+    },
+    {
+     "id": "clinical-trial",
+     "title": "Clinical trials",
+     "sentence": "A clinical trial compares a treatment with a fair alternative, with people assigned by chance, to see whether it truly helps."
+    },
+    {
+     "id": "cancer",
+     "title": "Cancer",
+     "sentence": "Cancer begins when cells with damaged genes divide out of control."
+    },
+    {
+     "id": "personalised-medicine",
+     "title": "Personalised medicine",
+     "sentence": "Treatment can be chosen using a person's genes or the genes of their tumour."
+    },
+    {
+     "id": "medical-ethics",
+     "title": "Medical ethics and consent",
+     "sentence": "Patients must be told the risks and choose freely, and their data must be protected."
+    }
+   ]
+  }
+ ]
+}

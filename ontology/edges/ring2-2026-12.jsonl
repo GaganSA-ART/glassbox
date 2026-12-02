@@ -1,0 +1,629 @@
+{"from":"predictive-processing","type":"needs","to":"bayes","why":"The theory treats the brain as updating guesses with evidence, which is Bayes' rule in spirit.","status":"draft","by":"ring2-2026-12"}
+{"from":"long-term-memory","type":"needs","to":"working-memory","why":"Information passes through the small working space on its way into lasting memory.","status":"draft","by":"ring2-2026-12"}
+{"from":"episodic-semantic","type":"needs","to":"long-term-memory","why":"Both kinds of memory are parts of the long-term store.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory-consolidation","type":"needs","to":"episodic-semantic","why":"What gets strengthened and replayed is largely memory of events.","status":"draft","by":"ring2-2026-12"}
+{"from":"reconstructive-memory","type":"needs","to":"episodic-semantic","why":"Rebuilding is most clearly seen in memory for events.","status":"draft","by":"ring2-2026-12"}
+{"from":"dopamine-reward","type":"needs","to":"classical-conditioning","why":"The dopamine signal was found in animals learning what a cue predicts.","status":"draft","by":"ring2-2026-12"}
+{"from":"reward-schedules","type":"needs","to":"operant-conditioning","why":"Schedules describe how rewards are timed in this kind of learning.","status":"draft","by":"ring2-2026-12"}
+{"from":"habit-goal-control","type":"needs","to":"operant-conditioning","why":"Habits are what repeated rewarded actions turn into.","status":"draft","by":"ring2-2026-12"}
+{"from":"heuristics-biases","type":"needs","to":"probability","why":"Biases are judged by comparing people's guesses with what probability says.","status":"draft","by":"ring2-2026-12"}
+{"from":"dual-process","type":"needs","to":"heuristics-biases","why":"The fast-slow picture grew from studies of quick shortcuts and their errors.","status":"draft","by":"ring2-2026-12"}
+{"from":"prospect-theory","type":"needs","to":"probability","why":"The theory is about how people weigh outcomes that come with chances.","status":"draft","by":"ring2-2026-12"}
+{"from":"prospect-theory","type":"needs","to":"heuristics-biases","why":"Loss aversion is one of the best-known departures from simple rational choice.","status":"draft","by":"ring2-2026-12"}
+{"from":"representativeness-availability","type":"needs","to":"heuristics-biases","why":"These are two of the best-known mental shortcuts.","status":"draft","by":"ring2-2026-12"}
+{"from":"representativeness-availability","type":"needs","to":"conditional","why":"Judging likelihood by resemblance mixes up how likely A is given B with how likely B is given A.","status":"draft","by":"ring2-2026-12"}
+{"from":"confirmation-bias","type":"needs","to":"heuristics-biases","why":"It is a shortcut in how we search for and weigh evidence.","status":"draft","by":"ring2-2026-12"}
+{"from":"explore-exploit-minds","type":"needs","to":"operant-conditioning","why":"Choosing between known rewards and new options is studied in rewarded learning.","status":"draft","by":"ring2-2026-12"}
+{"from":"explore-exploit-minds","type":"needs","to":"probability","why":"The best choice depends on how uncertain the outcomes are.","status":"draft","by":"ring2-2026-12"}
+{"from":"statistical-learning","type":"needs","to":"conditional","why":"Babies seem to track how likely one sound is given the one before it.","status":"draft","by":"ring2-2026-12"}
+{"from":"concepts-categories","type":"needs","to":"similarity","why":"Judging a category by resemblance needs a sense of how similar two things are.","status":"draft","by":"ring2-2026-12"}
+{"from":"few-example-learning","type":"needs","to":"concepts-categories","why":"Learning a word from one example means placing it in a kind.","status":"draft","by":"ring2-2026-12"}
+{"from":"false-belief-test","type":"needs","to":"theory-of-mind","why":"The task is a way of testing this ability.","status":"draft","by":"ring2-2026-12"}
+{"from":"curiosity-intrinsic","type":"needs","to":"information","why":"One view is that curiosity is a pull towards information that reduces uncertainty.","status":"draft","by":"ring2-2026-12"}
+{"from":"intelligence-g","type":"needs","to":"correlation","why":"The g factor is a summary of how scores on different tests rise and fall together.","status":"draft","by":"ring2-2026-12"}
+{"from":"reliability-validity","type":"needs","to":"correlation","why":"Reliability and validity are usually measured as correlations between scores.","status":"draft","by":"ring2-2026-12"}
+{"from":"fluid-crystallised","type":"needs","to":"intelligence-g","why":"The split is a refinement of the general intelligence picture.","status":"draft","by":"ring2-2026-12"}
+{"from":"wisdom-crowds","type":"needs","to":"independence","why":"The effect depends on guesses being independent of each other.","status":"draft","by":"ring2-2026-12"}
+{"from":"wisdom-crowds","type":"needs","to":"average","why":"The group answer is the average of the individual guesses.","status":"draft","by":"ring2-2026-12"}
+{"from":"mental-models","type":"needs","to":"concepts-categories","why":"A model of how something works is built from the kinds of things involved.","status":"draft","by":"ring2-2026-12"}
+{"from":"metacognition","type":"needs","to":"working-memory","why":"Judging how well you know something is done while holding the task in mind.","status":"draft","by":"ring2-2026-12"}
+{"from":"convolution","type":"uses","to":"receptive-field","why":"Convolutional filters were designed after cells in the visual cortex that respond to a small patch.","status":"draft","by":"ring2-2026-12"}
+{"from":"self-supervised","type":"uses","to":"predictive-processing","why":"Learning by predicting hidden parts of the data parallels the idea of a brain that learns from prediction errors.","status":"draft","by":"ring2-2026-12"}
+{"from":"adversarial-examples","type":"confused-with","to":"perceptual-illusions","why":"Both fool a perceiver with a small change, but a machine is fooled by changes people cannot see.","status":"draft","by":"ring2-2026-12"}
+{"from":"clustering","type":"uses","to":"gestalt-grouping","why":"Clustering turns the rules of nearness and likeness into maths that group similar points.","status":"draft","by":"ring2-2026-12"}
+{"from":"attention","type":"confused-with","to":"attention-mind","why":"Same word, different thing: a model's attention is a weighted sum, not a mind's focus.","status":"draft","by":"ring2-2026-12"}
+{"from":"context","type":"confused-with","to":"working-memory","why":"Both hold limited material in view, but a context window is a fixed length of text and not a few effortful items.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory-kinds","type":"uses","to":"long-term-memory","why":"The split into short and long term memory in agents is borrowed from the study of human memory.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory","type":"uses","to":"episodic-semantic","why":"Agent memory often keeps a log of events apart from a store of facts, like this split.","status":"draft","by":"ring2-2026-12"}
+{"from":"experience-replay","type":"uses","to":"memory-consolidation","why":"Replaying stored experience during training was inspired in part by replay in the brain.","status":"draft","by":"ring2-2026-12"}
+{"from":"hallucination","type":"confused-with","to":"reconstructive-memory","why":"People rebuild memories with gaps filled in, and models fill in gaps too, but for different reasons.","status":"draft","by":"ring2-2026-12"}
+{"from":"td-learning","type":"uses","to":"classical-conditioning","why":"Temporal difference learning grew out of learning rules for how animals learn what predicts reward.","status":"draft","by":"ring2-2026-12"}
+{"from":"reinforcement","type":"uses","to":"operant-conditioning","why":"Reinforcement learning is named after and modelled on learning from consequences.","status":"draft","by":"ring2-2026-12"}
+{"from":"td-learning","type":"uses","to":"dopamine-reward","why":"The error term in temporal difference learning matches the dopamine reward signal in animals.","status":"draft","by":"ring2-2026-12"}
+{"from":"recommenders","type":"uses","to":"reward-schedules","why":"Feeds that deliver unpredictable rewards use the same effect that keeps animals pressing a lever.","status":"draft","by":"ring2-2026-12"}
+{"from":"planning","type":"uses","to":"habit-goal-control","why":"Planning with a model of the world corresponds to goal-directed choice, caching what worked to habit.","status":"draft","by":"ring2-2026-12"}
+{"from":"heuristics","type":"confused-with","to":"heuristics-biases","why":"Search heuristics are tricks that guide an algorithm, while the heuristics of psychology are shortcuts in human judgement.","status":"draft","by":"ring2-2026-12"}
+{"from":"reasoning","type":"confused-with","to":"dual-process","why":"Slow step-by-step answers from a model get compared with slow human thinking, but the comparison is loose.","status":"draft","by":"ring2-2026-12"}
+{"from":"utility","type":"confused-with","to":"prospect-theory","why":"Expected utility says how a rational agent should choose, and prospect theory records how people actually do.","status":"draft","by":"ring2-2026-12"}
+{"from":"base-rates","type":"uses","to":"representativeness-availability","why":"Neglecting base rates is a central case of judging by resemblance or by what comes to mind.","status":"draft","by":"ring2-2026-12"}
+{"from":"selection-bias","type":"confused-with","to":"confirmation-bias","why":"Both are called bias, but one skews which data is collected and the other skews how a person weighs evidence.","status":"draft","by":"ring2-2026-12"}
+{"from":"rational-agent","type":"uses","to":"bounded-rationality","why":"Real agents have limited compute and time, so rational choice is judged within limits.","status":"draft","by":"ring2-2026-12"}
+{"from":"bandits","type":"uses","to":"explore-exploit-minds","why":"Bandit algorithms formalise the choice that animals and people face between the known and the new.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"confused-with","to":"language-acquisition","why":"Both pick up language from exposure, but a child does it with far less text and with a world to point at.","status":"draft","by":"ring2-2026-12"}
+{"from":"n-grams","type":"uses","to":"statistical-learning","why":"Counting which words follow which is the machine version of what infants seem to track in speech sounds.","status":"draft","by":"ring2-2026-12"}
+{"from":"categories","type":"confused-with","to":"concepts-categories","why":"Categories in a knowledge base are crisp labels, while human concepts have fuzzy edges and typical examples.","status":"draft","by":"ring2-2026-12"}
+{"from":"embedding","type":"uses","to":"concepts-categories","why":"Placing similar things near each other in space matches the view of concepts as based on resemblance.","status":"draft","by":"ring2-2026-12"}
+{"from":"few-labels","type":"uses","to":"few-example-learning","why":"Methods for learning with few labels aim to match how a child learns from one or two examples.","status":"draft","by":"ring2-2026-12"}
+{"from":"world-models","type":"uses","to":"intuitive-physics","why":"Tests of what video and world models understand borrow experiments from infant studies.","status":"draft","by":"ring2-2026-12"}
+{"from":"multi-agent","type":"uses","to":"theory-of-mind","why":"Agents that cooperate or compete do better when they can model what the others know and want.","status":"draft","by":"ring2-2026-12"}
+{"from":"benchmarks","type":"uses","to":"false-belief-test","why":"Language models have been tested with these tasks, though the results depend heavily on wording.","status":"draft","by":"ring2-2026-12"}
+{"from":"labels","type":"uses","to":"emotion-expression","why":"Datasets that tag faces or voices with emotions assume a link between expression and feeling that is disputed.","status":"draft","by":"ring2-2026-12"}
+{"from":"rl-agents","type":"uses","to":"curiosity-intrinsic","why":"Intrinsic reward for novelty or learning progress gives agents a push to explore on their own.","status":"draft","by":"ring2-2026-12"}
+{"from":"goals","type":"uses","to":"goal-setting","why":"Agent done-criteria mirror findings that clear, checkable goals steer effort better than vague ones.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai","type":"confused-with","to":"intelligence-g","why":"Human intelligence as measured by tests is one thing and what AI does is another, though the word is shared.","status":"draft","by":"ring2-2026-12"}
+{"from":"evals","type":"uses","to":"reliability-validity","why":"Good evaluations of models need the same checks of consistency and meaning that test makers use.","status":"draft","by":"ring2-2026-12"}
+{"from":"benchmarks","type":"uses","to":"reliability-validity","why":"A high benchmark score only helps if the benchmark measures the ability it names.","status":"draft","by":"ring2-2026-12"}
+{"from":"reasoning","type":"uses","to":"fluid-crystallised","why":"Puzzle sets that aim to test new reasoning separate it from stored knowledge in the same way.","status":"draft","by":"ring2-2026-12"}
+{"from":"sycophancy","type":"confused-with","to":"conformity","why":"A model that agrees with the user resembles people going along with a group, but it comes from training, not social fear.","status":"draft","by":"ring2-2026-12"}
+{"from":"imitation","type":"uses","to":"social-learning","why":"Learning from demonstrations is a machine version of learning by watching others.","status":"draft","by":"ring2-2026-12"}
+{"from":"ensembles","type":"uses","to":"wisdom-crowds","why":"Averaging many models works for the same reason as averaging many independent guesses.","status":"draft","by":"ring2-2026-12"}
+{"from":"values","type":"uses","to":"moral-judgement","why":"Writing down values for a model means choosing among views that people themselves disagree about.","status":"draft","by":"ring2-2026-12"}
+{"from":"world-models","type":"uses","to":"mental-models","why":"A world model is a learned version of a mental model, a picture of how things change.","status":"draft","by":"ring2-2026-12"}
+{"from":"calibration","type":"uses","to":"metacognition","why":"A calibrated model has the confidence people try to have when they judge how well they know something.","status":"draft","by":"ring2-2026-12"}
+{"from":"uncertainty","type":"confused-with","to":"metacognition","why":"Both are about not knowing, but metacognition is a mind judging its own knowledge.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-memory","type":"same-idea","to":"working-memory","why":"Working memory is the short-term store taught in school psychology.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-memory","type":"same-idea","to":"long-term-memory","why":"Long-term memory is the lasting store taught in the memory topic.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-memory","type":"same-idea","to":"episodic-semantic","why":"The memory topic separates memory for events from memory for facts.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-memory","type":"same-idea","to":"reconstructive-memory","why":"The memory topic covers how recall can be rebuilt and distorted.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-attention","type":"same-idea","to":"attention-mind","why":"The attention topic is about how people select what to notice.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-perception","type":"same-idea","to":"perceptual-illusions","why":"Illusions are a standard way of showing how perception works.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-perception","type":"same-idea","to":"gestalt-grouping","why":"Grouping rules are a classic part of the study of perception.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-conditioning","type":"same-idea","to":"classical-conditioning","why":"The conditioning topic starts with learned association.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-conditioning","type":"same-idea","to":"operant-conditioning","why":"The conditioning topic covers learning from reward and punishment.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-conditioning","type":"same-idea","to":"reward-schedules","why":"Reward timing is part of how conditioning works.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-biases","type":"same-idea","to":"heuristics-biases","why":"The biases topic is about mental shortcuts and their errors.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-biases","type":"same-idea","to":"confirmation-bias","why":"Confirmation bias is a standard example in the biases topic.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-biases","type":"same-idea","to":"representativeness-availability","why":"These shortcuts are core cases in the biases topic.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-language","type":"same-idea","to":"language-acquisition","why":"The language topic covers how children pick up speech.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-development","type":"same-idea","to":"intuitive-physics","why":"Infant experiments on expectations are part of the study of development.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-development","type":"same-idea","to":"theory-of-mind","why":"Understanding other minds develops in childhood and is covered in development.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-methods","type":"same-idea","to":"reliability-validity","why":"Research methods teach how to judge whether a measure is consistent and meaningful.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-social","type":"same-idea","to":"conformity","why":"The social influence topic covers going along with groups.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-social","type":"same-idea","to":"social-learning","why":"Learning by watching others is a form of social influence.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-sleep","type":"works-like","to":"memory-consolidation","why":"The sleep topic includes how sleep helps keep what was learned.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-bias","type":"same-idea","to":"confirmation-bias","why":"Bias in how we weigh evidence is a core theme of this topic.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-incentives","type":"works-like","to":"reward-schedules","why":"Incentives shape behaviour in the way rewards shape learning.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic-code","type":"needs","to":"dna-structure","why":"Reading the code means first knowing that DNA is a string of four letters.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic-code","type":"needs","to":"encoding","why":"A code that maps groups of letters to meanings is a case of turning the world into symbols.","status":"draft","by":"ring2-2026-12"}
+{"from":"gene-regulation","type":"needs","to":"genetic-code","why":"Switching genes on and off only makes sense once you know what a gene produces.","status":"draft","by":"ring2-2026-12"}
+{"from":"mutation","type":"needs","to":"dna-structure","why":"A copying mistake is a change in the DNA letters.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic-variation","type":"needs","to":"mutation","why":"Differences between people begin as mutations that were passed on.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic-variation","type":"needs","to":"inheritance","why":"Variants spread through families by the rules of inheritance.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-structure","type":"needs","to":"genetic-code","why":"A protein chain is the product of reading the genetic code.","status":"draft","by":"ring2-2026-12"}
+{"from":"enzymes","type":"needs","to":"protein-structure","why":"An enzyme works because of the exact shape its chain folds into.","status":"draft","by":"ring2-2026-12"}
+{"from":"natural-selection","type":"needs","to":"mutation","why":"Selection needs a supply of new variation, and mutation provides it.","status":"draft","by":"ring2-2026-12"}
+{"from":"natural-selection","type":"needs","to":"inheritance","why":"Traits only spread if they can be passed to offspring.","status":"draft","by":"ring2-2026-12"}
+{"from":"fitness-landscape","type":"needs","to":"natural-selection","why":"The landscape is a picture of what selection favours.","status":"draft","by":"ring2-2026-12"}
+{"from":"phylogeny","type":"needs","to":"natural-selection","why":"Branching from shared ancestors is the long result of selection and descent.","status":"draft","by":"ring2-2026-12"}
+{"from":"phylogeny","type":"needs","to":"similarity","why":"Trees are built by measuring how alike two species or sequences are.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic-drift","type":"needs","to":"genetic-variation","why":"Drift changes how common each variant is in a population.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic-drift","type":"needs","to":"probability","why":"Drift is a matter of chance, so it needs the idea of random sampling.","status":"draft","by":"ring2-2026-12"}
+{"from":"coevolution","type":"needs","to":"natural-selection","why":"Each side of an arms race is shaped by selection.","status":"draft","by":"ring2-2026-12"}
+{"from":"cooperation-evolution","type":"needs","to":"natural-selection","why":"The question is how selection can favour helping others.","status":"draft","by":"ring2-2026-12"}
+{"from":"predator-prey","type":"needs","to":"exp-log","why":"Populations grow and shrink by rates that compound, as in exponential growth.","status":"draft","by":"ring2-2026-12"}
+{"from":"antibodies","type":"needs","to":"protein-structure","why":"An antibody recognises a target through its folded shape.","status":"draft","by":"ring2-2026-12"}
+{"from":"antibodies","type":"needs","to":"innate-adaptive","why":"Antibodies are a main tool of the adaptive part of immunity.","status":"draft","by":"ring2-2026-12"}
+{"from":"immune-memory","type":"needs","to":"antibodies","why":"Remembering a germ means keeping the cells that make its antibody.","status":"draft","by":"ring2-2026-12"}
+{"from":"synaptic-plasticity","type":"needs","to":"living-neuron","why":"Synapses are the contacts between neurons, so you need to know what a neuron does.","status":"draft","by":"ring2-2026-12"}
+{"from":"dopamine-reward","type":"needs","to":"synaptic-plasticity","why":"The reward signal teaches by changing the strength of connections.","status":"draft","by":"ring2-2026-12"}
+{"from":"cortex-layers","type":"needs","to":"living-neuron","why":"The cortex is made of layers of neurons.","status":"draft","by":"ring2-2026-12"}
+{"from":"receptive-field","type":"needs","to":"cortex-layers","why":"Receptive fields are found in the neurons of the sensory cortex.","status":"draft","by":"ring2-2026-12"}
+{"from":"visual-hierarchy","type":"needs","to":"receptive-field","why":"Each step up the visual ladder combines the small patterns found below it.","status":"draft","by":"ring2-2026-12"}
+{"from":"hearing-brain","type":"needs","to":"cortex-layers","why":"Sound signals are processed in layers of auditory cortex.","status":"draft","by":"ring2-2026-12"}
+{"from":"hearing-brain","type":"needs","to":"fourier","why":"The ear splits sound into frequencies, which is the idea behind the Fourier transform.","status":"draft","by":"ring2-2026-12"}
+{"from":"working-memory","type":"needs","to":"attention-mind","why":"What stays in working memory is chosen by attention.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory-consolidation","type":"needs","to":"synaptic-plasticity","why":"Lasting memories are stored by changes in connection strength.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory-consolidation","type":"needs","to":"working-memory","why":"Consolidation moves what is held briefly into long-term storage.","status":"draft","by":"ring2-2026-12"}
+{"from":"predictive-processing","type":"needs","to":"probability","why":"A guess that is updated by evidence is a matter of probabilities.","status":"draft","by":"ring2-2026-12"}
+{"from":"population-coding","type":"needs","to":"living-neuron","why":"The code is made of the firing of many individual neurons.","status":"draft","by":"ring2-2026-12"}
+{"from":"population-coding","type":"needs","to":"vector","why":"A pattern across many cells can be written as a list of numbers, a vector.","status":"draft","by":"ring2-2026-12"}
+{"from":"brain-regions","type":"needs","to":"cortex-layers","why":"The regions are mostly areas of the cortex with different jobs.","status":"draft","by":"ring2-2026-12"}
+{"from":"connectome","type":"needs","to":"graphs","why":"A wiring diagram is a graph of nodes and links.","status":"draft","by":"ring2-2026-12"}
+{"from":"connectome","type":"needs","to":"brain-regions","why":"Wiring is studied at the scale of regions as well as single cells.","status":"draft","by":"ring2-2026-12"}
+{"from":"brain-energy","type":"needs","to":"living-neuron","why":"Most of the energy goes to keeping neurons ready to fire.","status":"draft","by":"ring2-2026-12"}
+{"from":"perceptual-illusions","type":"needs","to":"predictive-processing","why":"Many illusions arise because the brain fills in what it expects.","status":"draft","by":"ring2-2026-12"}
+{"from":"self-organisation","type":"needs","to":"algorithm","why":"Simple local rules that every part follows are a kind of algorithm.","status":"draft","by":"ring2-2026-12"}
+{"from":"clinical-trial","type":"needs","to":"hypothesis-tests","why":"Deciding whether a treatment helped uses a significance test.","status":"draft","by":"ring2-2026-12"}
+{"from":"clinical-trial","type":"needs","to":"sampling-stats","why":"A trial studies a sample to draw conclusions about everyone.","status":"draft","by":"ring2-2026-12"}
+{"from":"drug-action","type":"needs","to":"enzymes","why":"Many drug targets are enzymes or similar proteins whose action a drug can change.","status":"draft","by":"ring2-2026-12"}
+{"from":"drug-discovery","type":"needs","to":"drug-action","why":"A search for a medicine starts from how a drug acts on a target.","status":"draft","by":"ring2-2026-12"}
+{"from":"drug-discovery","type":"needs","to":"protein-structure","why":"Knowing the shape of the target helps in finding molecules that fit.","status":"draft","by":"ring2-2026-12"}
+{"from":"screening","type":"needs","to":"conditional","why":"How often a positive test is right is a conditional probability.","status":"draft","by":"ring2-2026-12"}
+{"from":"screening","type":"needs","to":"bayes","why":"Combining test accuracy with how common an illness is uses Bayes theorem.","status":"draft","by":"ring2-2026-12"}
+{"from":"epidemic-models","type":"needs","to":"exp-log","why":"Early spread grows exponentially.","status":"draft","by":"ring2-2026-12"}
+{"from":"epidemic-models","type":"needs","to":"graphs","why":"Who meets whom forms a contact network.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"uses","to":"dna-structure","why":"Language models are trained on DNA sequences as if the four letters were text.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-folding","type":"uses","to":"genetic-code","why":"Predicting a shape starts from the chain of building blocks that the genetic code gives.","status":"draft","by":"ring2-2026-12"}
+{"from":"bayes-nets","type":"uses","to":"gene-regulation","why":"Bayesian networks are used to map which genes influence which others.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic","type":"uses","to":"mutation","why":"Evolutionary search copies random change as a way to explore new solutions.","status":"draft","by":"ring2-2026-12"}
+{"from":"regression","type":"uses","to":"genetic-variation","why":"Regression is a main tool for linking variants to traits.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic","type":"uses","to":"inheritance","why":"Evolutionary search mixes the parts of two solutions as parents pass on genes.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-folding","type":"uses","to":"protein-structure","why":"Shape prediction is the task of working out how a chain folds.","status":"draft","by":"ring2-2026-12"}
+{"from":"generative","type":"uses","to":"enzymes","why":"Generative models are used to propose new enzyme designs.","status":"draft","by":"ring2-2026-12"}
+{"from":"genetic","type":"uses","to":"natural-selection","why":"Evolutionary search repeats vary, test and keep the best, as selection does.","status":"draft","by":"ring2-2026-12"}
+{"from":"loss-landscape","type":"uses","to":"fitness-landscape","why":"Both ideas picture search as moving over high and low ground.","status":"draft","by":"ring2-2026-12"}
+{"from":"hierarchical-clustering","type":"uses","to":"phylogeny","why":"Trees of life are built with clustering methods that group by similarity.","status":"draft","by":"ring2-2026-12"}
+{"from":"drift","type":"confused-with","to":"genetic-drift","why":"Same word, different thing: change in data over time versus chance change in gene versions.","status":"draft","by":"ring2-2026-12"}
+{"from":"gan","type":"uses","to":"coevolution","why":"Two networks improve against each other, like species in an arms race.","status":"draft","by":"ring2-2026-12"}
+{"from":"game-theory","type":"uses","to":"cooperation-evolution","why":"Game theory was applied to animal behaviour and now guides groups of AI agents.","status":"draft","by":"ring2-2026-12"}
+{"from":"multi-agent","type":"uses","to":"cooperation-evolution","why":"Teams of agents face the same question of when cooperating pays.","status":"draft","by":"ring2-2026-12"}
+{"from":"feedback-loops","type":"uses","to":"predator-prey","why":"Both are loops where change in one part feeds back on itself.","status":"draft","by":"ring2-2026-12"}
+{"from":"feedback-loops","type":"uses","to":"homeostasis","why":"Body control is the classic example of a feedback loop.","status":"draft","by":"ring2-2026-12"}
+{"from":"anomaly","type":"uses","to":"innate-adaptive","why":"Artificial immune systems copy how the body spots what does not belong.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-folding","type":"uses","to":"antibodies","why":"Shape prediction helps design antibodies that fit a target.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory","type":"confused-with","to":"immune-memory","why":"Immune memory is living cells that recall a germ, not stored data.","status":"draft","by":"ring2-2026-12"}
+{"from":"backprop","type":"confused-with","to":"synaptic-plasticity","why":"Both change connection strengths, but the brain is not known to use backpropagation.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-models","type":"uses","to":"synaptic-plasticity","why":"Hopfield networks store patterns with a Hebbian rule.","status":"draft","by":"ring2-2026-12"}
+{"from":"reinforcement","type":"uses","to":"dopamine-reward","why":"The learning signal in reinforcement learning matches dopamine firing.","status":"draft","by":"ring2-2026-12"}
+{"from":"q-learning","type":"uses","to":"dopamine-reward","why":"Temporal difference error in Q-learning resembles the dopamine signal.","status":"draft","by":"ring2-2026-12"}
+{"from":"layer","type":"confused-with","to":"cortex-layers","why":"Same word, but a cortical layer is living tissue and a network layer is a calculation.","status":"draft","by":"ring2-2026-12"}
+{"from":"vision","type":"uses","to":"visual-hierarchy","why":"Image networks learn a ladder from edges to objects like the visual cortex.","status":"draft","by":"ring2-2026-12"}
+{"from":"convolution","type":"uses","to":"visual-hierarchy","why":"Convolution was inspired by how the visual cortex builds up patterns.","status":"draft","by":"ring2-2026-12"}
+{"from":"pooling","type":"uses","to":"receptive-field","why":"Pooling widens what each unit sees, as receptive fields widen up the visual system.","status":"draft","by":"ring2-2026-12"}
+{"from":"speech","type":"uses","to":"hearing-brain","why":"Speech systems begin with a map of frequencies over time, as the ear does.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory-kinds","type":"uses","to":"working-memory","why":"Short-term and long-term stores in agents are modelled on human memory.","status":"draft","by":"ring2-2026-12"}
+{"from":"deep-rl","type":"uses","to":"memory-consolidation","why":"Experience replay stores past events and replays them, as the hippocampus does.","status":"draft","by":"ring2-2026-12"}
+{"from":"next-token","type":"uses","to":"predictive-processing","why":"Predicting what comes next is the learning goal in both pictures.","status":"draft","by":"ring2-2026-12"}
+{"from":"embedding","type":"uses","to":"population-coding","why":"Meaning spread over many numbers resembles a pattern across many neurons.","status":"draft","by":"ring2-2026-12"}
+{"from":"moe","type":"confused-with","to":"brain-regions","why":"Experts in a model are loosely like brain regions, but are built and trained differently.","status":"draft","by":"ring2-2026-12"}
+{"from":"graph-data","type":"uses","to":"connectome","why":"A brain wiring map is a graph and is analysed with graph methods.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy","type":"uses","to":"brain-energy","why":"The brain is often used as a benchmark for how little energy thinking can need.","status":"draft","by":"ring2-2026-12"}
+{"from":"ab-test","type":"uses","to":"clinical-trial","why":"Random assignment to compare two versions is the design of a trial.","status":"draft","by":"ring2-2026-12"}
+{"from":"generative","type":"uses","to":"drug-action","why":"Generative models propose molecules that should fit a chosen protein.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-folding","type":"uses","to":"drug-discovery","why":"Predicted shapes of targets help narrow the search for medicines.","status":"draft","by":"ring2-2026-12"}
+{"from":"bayes-opt","type":"uses","to":"drug-discovery","why":"Choosing which molecule to test next is a search problem for Bayesian optimisation.","status":"draft","by":"ring2-2026-12"}
+{"from":"precision-recall","type":"uses","to":"screening","why":"False alarms and missed cases are judged with precision and recall.","status":"draft","by":"ring2-2026-12"}
+{"from":"thresholds","type":"uses","to":"screening","why":"Choosing where to call a test positive trades false alarms against misses.","status":"draft","by":"ring2-2026-12"}
+{"from":"time-series","type":"uses","to":"epidemic-models","why":"Forecasting methods are applied to case counts over time.","status":"draft","by":"ring2-2026-12"}
+{"from":"gnn","type":"uses","to":"epidemic-models","why":"Graph networks model spread across contact networks.","status":"draft","by":"ring2-2026-12"}
+{"from":"emergence","type":"uses","to":"self-organisation","why":"Complex behaviour from many simple parts is the shared idea.","status":"draft","by":"ring2-2026-12"}
+{"from":"multi-agent","type":"uses","to":"self-organisation","why":"Groups of agents following local rules can organise without a leader.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory","type":"confused-with","to":"working-memory","why":"Agent memory is stored data; working memory is a mental workspace.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-dna","type":"same-idea","to":"dna-structure","why":"The topic teaches DNA and genes.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-dna","type":"same-idea","to":"genetic-code","why":"The topic covers how DNA codes for proteins.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-dna","type":"same-idea","to":"mutation","why":"The topic covers mutation and its effects.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-dna","type":"same-idea","to":"inheritance","why":"The topic covers how genes pass from parents to children.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-proteins","type":"same-idea","to":"protein-structure","why":"The topic covers protein shape and what it does.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-proteins","type":"same-idea","to":"enzymes","why":"The topic covers enzymes and how they work.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-evolution","type":"same-idea","to":"natural-selection","why":"The topic teaches evolution by natural selection.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-immune","type":"same-idea","to":"innate-adaptive","why":"The topic teaches how the immune system defends the body.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-immune","type":"same-idea","to":"immune-memory","why":"The topic covers vaccination and immunity.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-homeostasis","type":"same-idea","to":"homeostasis","why":"The topic teaches homeostasis and feedback.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-neurons","type":"works-like","to":"synaptic-plasticity","why":"The topic covers synapses, which plasticity changes.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-nervous","type":"works-like","to":"brain-regions","why":"The topic covers parts of the nervous system and their jobs.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-eye","type":"works-like","to":"visual-hierarchy","why":"The eye is where the sight the cortex builds on begins.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-brain","type":"same-idea","to":"brain-regions","why":"The topic teaches brain areas and what they do.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-memory","type":"same-idea","to":"memory-consolidation","why":"The topic covers how memories are stored over time.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-conditioning","type":"works-like","to":"dopamine-reward","why":"Learning from reward is what dopamine signals.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-methods","type":"works-like","to":"clinical-trial","why":"Fair comparison and chance assignment are research methods.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-health","type":"works-like","to":"epidemic-models","why":"The topic covers how disease spreads.","status":"draft","by":"ring2-2026-12"}
+{"from":"bi-food-webs","type":"works-like","to":"predator-prey","why":"Predator and prey numbers link through the food web.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-waves","type":"works-like","to":"hearing-brain","why":"The topic covers sound waves and frequency, which the ear analyses.","status":"draft","by":"ring2-2026-12"}
+{"from":"marginal-thinking","type":"needs","to":"opportunity-cost","why":"Weighing the extra gain against the extra cost builds on the idea of what a choice gives up.","status":"draft","by":"ring2-2026-12"}
+{"from":"supply-demand","type":"needs","to":"function","why":"Demand and supply are curves, that is, functions linking price to quantity.","status":"draft","by":"ring2-2026-12"}
+{"from":"supply-demand","type":"needs","to":"opportunity-cost","why":"Sellers and buyers decide by what they give up, which sets the shape of the curves.","status":"draft","by":"ring2-2026-12"}
+{"from":"price-signals","type":"needs","to":"supply-demand","why":"A price only carries news because it moves with supply and demand.","status":"draft","by":"ring2-2026-12"}
+{"from":"price-signals","type":"needs","to":"information","why":"A price works as a short message that tells many people about scarcity.","status":"draft","by":"ring2-2026-12"}
+{"from":"elasticity","type":"needs","to":"supply-demand","why":"Elasticity describes how steep the demand and supply curves are.","status":"draft","by":"ring2-2026-12"}
+{"from":"elasticity","type":"needs","to":"function","why":"It measures how one quantity changes in response to another.","status":"draft","by":"ring2-2026-12"}
+{"from":"incentives","type":"needs","to":"opportunity-cost","why":"People respond to rewards by comparing what they gain with what they give up.","status":"draft","by":"ring2-2026-12"}
+{"from":"comparative-advantage","type":"needs","to":"opportunity-cost","why":"The idea compares what each party gives up to do a job.","status":"draft","by":"ring2-2026-12"}
+{"from":"productivity","type":"needs","to":"opportunity-cost","why":"Raising output frees time and resources that could go to other uses.","status":"draft","by":"ring2-2026-12"}
+{"from":"productivity","type":"needs","to":"average","why":"Productivity is an average, output per worker or per hour.","status":"draft","by":"ring2-2026-12"}
+{"from":"general-purpose-tech","type":"needs","to":"productivity","why":"The long-run effect of such technologies is judged by how they raise output.","status":"draft","by":"ring2-2026-12"}
+{"from":"economies-of-scale","type":"needs","to":"productivity","why":"Falling average cost is a gain in output per unit of input.","status":"draft","by":"ring2-2026-12"}
+{"from":"economies-of-scale","type":"needs","to":"marginal-thinking","why":"The idea depends on comparing fixed costs with the cost of one more unit.","status":"draft","by":"ring2-2026-12"}
+{"from":"transaction-costs","type":"needs","to":"price-signals","why":"Markets save effort by passing information through prices, and dealing still costs something.","status":"draft","by":"ring2-2026-12"}
+{"from":"transaction-costs","type":"needs","to":"incentives","why":"Whether to trade or to organise inside a firm depends on the incentives and costs.","status":"draft","by":"ring2-2026-12"}
+{"from":"externalities","type":"needs","to":"incentives","why":"Because the chooser ignores outside costs, the incentive points the wrong way.","status":"draft","by":"ring2-2026-12"}
+{"from":"externalities","type":"needs","to":"price-signals","why":"The problem is that the price leaves out some costs or benefits.","status":"draft","by":"ring2-2026-12"}
+{"from":"public-goods","type":"needs","to":"externalities","why":"A public good is a case where benefits spill to people who did not pay.","status":"draft","by":"ring2-2026-12"}
+{"from":"principal-agent","type":"needs","to":"incentives","why":"Aligning the helper's reward with the delegator's goals is an incentive problem.","status":"draft","by":"ring2-2026-12"}
+{"from":"prisoners-dilemma","type":"needs","to":"incentives","why":"The dilemma arises because each player's reward favours betrayal.","status":"draft","by":"ring2-2026-12"}
+{"from":"nash-equilibrium","type":"needs","to":"prisoners-dilemma","why":"This game is the standard first example of a stable but poor outcome.","status":"draft","by":"ring2-2026-12"}
+{"from":"nash-equilibrium","type":"needs","to":"function","why":"Players' payoffs are functions of everyone's choices.","status":"draft","by":"ring2-2026-12"}
+{"from":"repeated-games","type":"needs","to":"prisoners-dilemma","why":"Repeating the dilemma is what makes cooperation possible.","status":"draft","by":"ring2-2026-12"}
+{"from":"repeated-games","type":"needs","to":"nash-equilibrium","why":"Strategies for repeated play are judged by whether they form an equilibrium.","status":"draft","by":"ring2-2026-12"}
+{"from":"mechanism-design","type":"needs","to":"nash-equilibrium","why":"A designer checks what players will choose once they settle into an equilibrium.","status":"draft","by":"ring2-2026-12"}
+{"from":"mechanism-design","type":"needs","to":"principal-agent","why":"Designing rules is a way of dealing with hidden information and different goals.","status":"draft","by":"ring2-2026-12"}
+{"from":"auctions","type":"needs","to":"mechanism-design","why":"An auction is a rule set designed to draw out true valuations.","status":"draft","by":"ring2-2026-12"}
+{"from":"auctions","type":"needs","to":"price-signals","why":"The winning bid is a price formed by competing offers.","status":"draft","by":"ring2-2026-12"}
+{"from":"network-effects","type":"needs","to":"graphs","why":"Users and their links form a network, which is a graph.","status":"draft","by":"ring2-2026-12"}
+{"from":"network-effects","type":"needs","to":"economies-of-scale","why":"Both make larger providers more attractive, in different ways.","status":"draft","by":"ring2-2026-12"}
+{"from":"small-world","type":"needs","to":"graphs","why":"The idea describes a pattern in how nodes and links are arranged.","status":"draft","by":"ring2-2026-12"}
+{"from":"small-world","type":"needs","to":"probability","why":"Adding a few random long links is what shortens the paths.","status":"draft","by":"ring2-2026-12"}
+{"from":"voting-systems","type":"needs","to":"incentives","why":"Voters and candidates act on incentives, which counting rules change.","status":"draft","by":"ring2-2026-12"}
+{"from":"arrow-theorem","type":"needs","to":"voting-systems","why":"The theorem is a result about every possible counting rule.","status":"draft","by":"ring2-2026-12"}
+{"from":"commons","type":"needs","to":"public-goods","why":"A shared resource is a public good that can be used up.","status":"draft","by":"ring2-2026-12"}
+{"from":"commons","type":"needs","to":"nash-equilibrium","why":"Overuse is a stable outcome when each user acts alone.","status":"draft","by":"ring2-2026-12"}
+{"from":"institutions","type":"needs","to":"incentives","why":"Rules matter because they change what people gain from their choices.","status":"draft","by":"ring2-2026-12"}
+{"from":"institutions","type":"needs","to":"transaction-costs","why":"Lasting rules make dealing with strangers cheaper.","status":"draft","by":"ring2-2026-12"}
+{"from":"precedent-law","type":"needs","to":"institutions","why":"Courts and legal rules are institutions that tie later decisions to earlier ones.","status":"draft","by":"ring2-2026-12"}
+{"from":"property-rights","type":"needs","to":"institutions","why":"Property is created and kept by laws and customs.","status":"draft","by":"ring2-2026-12"}
+{"from":"property-rights","type":"needs","to":"externalities","why":"Clear ownership is one way to make people bear the effects of their choices.","status":"draft","by":"ring2-2026-12"}
+{"from":"information-revolutions","type":"needs","to":"writing-systems","why":"The first great change in storing knowledge was the invention of writing.","status":"draft","by":"ring2-2026-12"}
+{"from":"information-revolutions","type":"needs","to":"information","why":"Each revolution changed how cheaply information could be stored and sent.","status":"draft","by":"ring2-2026-12"}
+{"from":"printing-press","type":"needs","to":"writing-systems","why":"Printing copies written text, so it builds on writing.","status":"draft","by":"ring2-2026-12"}
+{"from":"printing-press","type":"needs","to":"information-revolutions","why":"The press is the best-known example in the series.","status":"draft","by":"ring2-2026-12"}
+{"from":"writing-systems","type":"needs","to":"encoding","why":"A script is a way of encoding speech or meaning as marks.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-families","type":"needs","to":"language-change","why":"Families form as one language slowly splits into several.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-families","type":"needs","to":"graphs","why":"Relations between languages are drawn as a family tree.","status":"draft","by":"ring2-2026-12"}
+{"from":"morphology","type":"needs","to":"phonemes","why":"Word parts are made of sound units.","status":"draft","by":"ring2-2026-12"}
+{"from":"syntax","type":"needs","to":"morphology","why":"Words are built before they are combined into sentences.","status":"draft","by":"ring2-2026-12"}
+{"from":"syntax","type":"needs","to":"graphs","why":"Sentence structure is drawn as a tree.","status":"draft","by":"ring2-2026-12"}
+{"from":"formal-grammars","type":"needs","to":"syntax","why":"Formal grammars make the rules of sentence structure exact.","status":"draft","by":"ring2-2026-12"}
+{"from":"formal-grammars","type":"needs","to":"algorithm","why":"A grammar can be turned into a step-by-step procedure for building or checking sentences.","status":"draft","by":"ring2-2026-12"}
+{"from":"compositionality","type":"needs","to":"syntax","why":"Meaning is combined according to how the sentence is structured.","status":"draft","by":"ring2-2026-12"}
+{"from":"compositionality","type":"needs","to":"function","why":"Combining meanings works like applying a function to its inputs.","status":"draft","by":"ring2-2026-12"}
+{"from":"ambiguity","type":"needs","to":"syntax","why":"Many ambiguities come from two possible sentence structures.","status":"draft","by":"ring2-2026-12"}
+{"from":"semantics","type":"needs","to":"compositionality","why":"Sentence meaning is built from word meanings and structure.","status":"draft","by":"ring2-2026-12"}
+{"from":"pragmatics","type":"needs","to":"semantics","why":"Implied meaning is read on top of the literal meaning.","status":"draft","by":"ring2-2026-12"}
+{"from":"pragmatics","type":"needs","to":"ambiguity","why":"Listeners use context to choose between readings.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-acquisition","type":"needs","to":"phonemes","why":"Children first learn the sounds of their language.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-acquisition","type":"needs","to":"syntax","why":"Children go on to produce sentences that follow grammar.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-change","type":"needs","to":"phonemes","why":"Sound changes are a main driver of how a language drifts.","status":"draft","by":"ring2-2026-12"}
+{"from":"zipf-law","type":"needs","to":"distribution","why":"The law describes how word counts are spread.","status":"draft","by":"ring2-2026-12"}
+{"from":"zipf-law","type":"needs","to":"exp-log","why":"The pattern is clearest when frequency and rank are plotted on log scales.","status":"draft","by":"ring2-2026-12"}
+{"from":"distributional-meaning","type":"needs","to":"semantics","why":"The idea is a claim about where meaning comes from.","status":"draft","by":"ring2-2026-12"}
+{"from":"distributional-meaning","type":"needs","to":"vector","why":"Contexts are counted into a list of numbers, a vector.","status":"draft","by":"ring2-2026-12"}
+{"from":"distributional-meaning","type":"needs","to":"similarity","why":"Words are close in meaning when their context patterns are similar.","status":"draft","by":"ring2-2026-12"}
+{"from":"bounded-rationality","type":"needs","to":"opportunity-cost","why":"Thinking itself has a cost, so people stop searching when more effort is not worth it.","status":"draft","by":"ring2-2026-12"}
+{"from":"flops","type":"uses","to":"opportunity-cost","why":"A fixed compute budget forces teams to choose what not to train.","status":"draft","by":"ring2-2026-12"}
+{"from":"compute-optimal","type":"uses","to":"opportunity-cost","why":"Splitting a fixed budget between model size and data is a trade-off between alternatives.","status":"draft","by":"ring2-2026-12"}
+{"from":"value-of-information","type":"uses","to":"marginal-thinking","why":"More information is worth getting only while its extra benefit exceeds its extra cost.","status":"draft","by":"ring2-2026-12"}
+{"from":"compute","type":"uses","to":"supply-demand","why":"The price and availability of chips are set by demand meeting limited supply.","status":"draft","by":"ring2-2026-12"}
+{"from":"cost","type":"uses","to":"supply-demand","why":"Prices for model use move as demand and supply of capacity change.","status":"draft","by":"ring2-2026-12"}
+{"from":"unit-economics","type":"uses","to":"price-signals","why":"The price per answer tells builders which uses are worth running.","status":"draft","by":"ring2-2026-12"}
+{"from":"cost","type":"uses","to":"elasticity","why":"Falling prices change how much people use a model, which is a question of elasticity.","status":"draft","by":"ring2-2026-12"}
+{"from":"spec-gaming","type":"uses","to":"incentives","why":"A system that exploits a badly set reward is responding to incentives exactly as designed.","status":"draft","by":"ring2-2026-12"}
+{"from":"goodharts-law","type":"uses","to":"incentives","why":"A measure becomes a poor guide once people are rewarded for hitting it.","status":"draft","by":"ring2-2026-12"}
+{"from":"model-routing","type":"uses","to":"comparative-advantage","why":"Sending each task to the model with the lowest relative cost follows the same logic.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-society","type":"uses","to":"comparative-advantage","why":"Deciding which tasks people keep and which go to AI is a question of relative advantage.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-society","type":"uses","to":"productivity","why":"Debates about AI and work turn on whether it raises output per person.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-society","type":"uses","to":"general-purpose-tech","why":"AI is often compared with steam and electricity as a technology that reaches every sector.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-society","type":"uses","to":"information-revolutions","why":"AI is placed in the line of writing, printing and the internet.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-coding","type":"uses","to":"productivity","why":"Studies of coding assistants measure changes in output per developer.","status":"draft","by":"ring2-2026-12"}
+{"from":"scaling","type":"confused-with","to":"economies-of-scale","why":"Scaling laws describe how quality grows with size, not how cost per unit falls.","status":"draft","by":"ring2-2026-12"}
+{"from":"unit-economics","type":"uses","to":"economies-of-scale","why":"A large fixed training cost spread over many cheap answers is scale economics.","status":"draft","by":"ring2-2026-12"}
+{"from":"mcp","type":"uses","to":"transaction-costs","why":"A shared protocol lowers the cost of connecting each tool to each model.","status":"draft","by":"ring2-2026-12"}
+{"from":"integration","type":"uses","to":"transaction-costs","why":"The cost of fitting a system into others is a cost of dealing.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy","type":"uses","to":"externalities","why":"The power and water used by data centres affect people who did not choose them.","status":"draft","by":"ring2-2026-12"}
+{"from":"deepfakes","type":"uses","to":"externalities","why":"Harm from fake media falls on people who are not the maker or the user.","status":"draft","by":"ring2-2026-12"}
+{"from":"open-weights","type":"uses","to":"public-goods","why":"Released models are shared resources that anyone may use.","status":"draft","by":"ring2-2026-12"}
+{"from":"alignment","type":"uses","to":"principal-agent","why":"Getting an AI to serve its user is a delegation problem with hidden information.","status":"draft","by":"ring2-2026-12"}
+{"from":"autonomy","type":"uses","to":"principal-agent","why":"The more freedom an agent has, the harder it is to check it is working for you.","status":"draft","by":"ring2-2026-12"}
+{"from":"game-theory","type":"uses","to":"prisoners-dilemma","why":"This is the standard example of players who are all worse off from rational choices.","status":"draft","by":"ring2-2026-12"}
+{"from":"game-theory","type":"uses","to":"nash-equilibrium","why":"Equilibrium is the main solution idea in the theory of games.","status":"draft","by":"ring2-2026-12"}
+{"from":"gan","type":"uses","to":"nash-equilibrium","why":"Training a generator against a discriminator aims for an equilibrium between them.","status":"draft","by":"ring2-2026-12"}
+{"from":"game-search","type":"uses","to":"nash-equilibrium","why":"Choosing the best move against a best-playing opponent is finding an equilibrium.","status":"draft","by":"ring2-2026-12"}
+{"from":"multi-agent","type":"uses","to":"repeated-games","why":"Agents that meet again and again can learn trust and retaliation.","status":"draft","by":"ring2-2026-12"}
+{"from":"multi-agent","type":"uses","to":"prisoners-dilemma","why":"Groups of agents can face social dilemmas where each gains by defecting.","status":"draft","by":"ring2-2026-12"}
+{"from":"reward-models","type":"uses","to":"mechanism-design","why":"Writing the reward that guides a model is designing rules so the wanted behaviour pays best.","status":"draft","by":"ring2-2026-12"}
+{"from":"ranking","type":"uses","to":"auctions","why":"Sponsored results are placed by auctions among advertisers.","status":"draft","by":"ring2-2026-12"}
+{"from":"mcp","type":"uses","to":"network-effects","why":"A shared standard becomes more useful as more tools and models adopt it.","status":"draft","by":"ring2-2026-12"}
+{"from":"adoption","type":"uses","to":"network-effects","why":"People adopt tools their colleagues already use, which helps a few win.","status":"draft","by":"ring2-2026-12"}
+{"from":"graph-data","type":"uses","to":"small-world","why":"Social graphs have short paths and hubs, which shapes how methods on them behave.","status":"draft","by":"ring2-2026-12"}
+{"from":"gnn","type":"uses","to":"small-world","why":"Message passing reaches the whole network in a few steps when paths are short.","status":"draft","by":"ring2-2026-12"}
+{"from":"ensembles","type":"uses","to":"voting-systems","why":"Many models can be combined by taking a majority vote.","status":"draft","by":"ring2-2026-12"}
+{"from":"arena","type":"uses","to":"voting-systems","why":"Ranking models from many people's votes needs a rule for counting them.","status":"draft","by":"ring2-2026-12"}
+{"from":"preference-data","type":"uses","to":"arrow-theorem","why":"Combining many people's rankings into one training signal runs into its limits.","status":"draft","by":"ring2-2026-12"}
+{"from":"values","type":"uses","to":"arrow-theorem","why":"Deciding whose values an AI follows is a problem of aggregating different rankings.","status":"draft","by":"ring2-2026-12"}
+{"from":"web-text","type":"uses","to":"commons","why":"The open web is a shared pool that heavy scraping can wear down.","status":"draft","by":"ring2-2026-12"}
+{"from":"governance","type":"uses","to":"institutions","why":"Rules and bodies that guide AI are institutions in the plain sense.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-law","type":"uses","to":"institutions","why":"Laws and regulators are among the institutions that shape AI.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-law","type":"uses","to":"precedent-law","why":"Cases about AI are building up decisions that later courts will follow.","status":"draft","by":"ring2-2026-12"}
+{"from":"copyright","type":"uses","to":"property-rights","why":"Training data disputes are arguments about who owns what.","status":"draft","by":"ring2-2026-12"}
+{"from":"data-governance","type":"uses","to":"property-rights","why":"Deciding who may use which data rests on claims of ownership and consent.","status":"draft","by":"ring2-2026-12"}
+{"from":"copyright","type":"uses","to":"printing-press","why":"Copyright grew out of the problems cheap copying raised in early printing.","status":"draft","by":"ring2-2026-12"}
+{"from":"tokeniser","type":"uses","to":"writing-systems","why":"A tokeniser has to handle many scripts, from letters to whole-word symbols.","status":"draft","by":"ring2-2026-12"}
+{"from":"multilingual","type":"uses","to":"writing-systems","why":"Models work across languages written in very different scripts.","status":"draft","by":"ring2-2026-12"}
+{"from":"multilingual","type":"uses","to":"language-families","why":"Related languages share words and patterns, so learning transfers between them.","status":"draft","by":"ring2-2026-12"}
+{"from":"nlp-tasks","type":"uses","to":"syntax","why":"Tasks such as parsing and tagging are about sentence structure.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"uses","to":"syntax","why":"Models learn the patterns of word order from text.","status":"draft","by":"ring2-2026-12"}
+{"from":"structured-output","type":"uses","to":"formal-grammars","why":"A grammar can force output to follow a valid format.","status":"draft","by":"ring2-2026-12"}
+{"from":"tokeniser","type":"uses","to":"morphology","why":"Subword pieces may or may not line up with real word parts.","status":"draft","by":"ring2-2026-12"}
+{"from":"bpe","type":"uses","to":"morphology","why":"Merging frequent pieces gives subwords that sometimes match prefixes and endings.","status":"draft","by":"ring2-2026-12"}
+{"from":"speech","type":"uses","to":"phonemes","why":"Recognition and synthesis work with the sound units of a language.","status":"draft","by":"ring2-2026-12"}
+{"from":"word-vectors","type":"uses","to":"semantics","why":"Vectors are a way of giving words meanings that can be measured.","status":"draft","by":"ring2-2026-12"}
+{"from":"embedding","type":"uses","to":"semantics","why":"An embedding places an item by what it means.","status":"draft","by":"ring2-2026-12"}
+{"from":"prompt","type":"uses","to":"pragmatics","why":"A prompt works when the model reads the intent behind the words.","status":"draft","by":"ring2-2026-12"}
+{"from":"context-engineering","type":"uses","to":"pragmatics","why":"Supplying what is left unsaid helps the model read the request properly.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"uses","to":"compositionality","why":"How well models combine familiar parts into new meanings is a test of understanding.","status":"draft","by":"ring2-2026-12"}
+{"from":"query-rewriting","type":"uses","to":"ambiguity","why":"Rewriting a question often removes a vague or double meaning.","status":"draft","by":"ring2-2026-12"}
+{"from":"nlp-tasks","type":"uses","to":"ambiguity","why":"Tagging and translating require choosing between several readings.","status":"draft","by":"ring2-2026-12"}
+{"from":"pretraining","type":"uses","to":"language-acquisition","why":"Comparing the data a model needs with what a child hears sharpens questions about learning.","status":"draft","by":"ring2-2026-12"}
+{"from":"drift","type":"uses","to":"language-change","why":"Words and meanings shift over time, so a fixed model goes stale.","status":"draft","by":"ring2-2026-12"}
+{"from":"n-grams","type":"uses","to":"zipf-law","why":"Counts of word sequences show the same long tail of rare items.","status":"draft","by":"ring2-2026-12"}
+{"from":"tokeniser","type":"uses","to":"zipf-law","why":"The long tail of rare words is why tokenisers split words into pieces.","status":"draft","by":"ring2-2026-12"}
+{"from":"word-vectors","type":"uses","to":"distributional-meaning","why":"Word vectors are built from the contexts words appear in.","status":"draft","by":"ring2-2026-12"}
+{"from":"embedding","type":"uses","to":"distributional-meaning","why":"Embeddings learned from text rest on the idea that use reveals meaning.","status":"draft","by":"ring2-2026-12"}
+{"from":"heuristics","type":"uses","to":"bounded-rationality","why":"Rules of thumb are the shortcuts that limited decision makers use.","status":"draft","by":"ring2-2026-12"}
+{"from":"rational-agent","type":"confused-with","to":"bounded-rationality","why":"A rational agent is assumed to choose the best option, while real deciders only reach good enough.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-choice","type":"same-idea","to":"opportunity-cost","why":"Scarcity and opportunity cost is where this idea is taught.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-markets","type":"same-idea","to":"supply-demand","why":"This topic teaches supply, demand and price.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-markets","type":"works-like","to":"price-signals","why":"Prices carrying news about scarcity is part of how markets are taught.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-incentives","type":"same-idea","to":"incentives","why":"This topic is about how rewards shape behaviour.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-automation","type":"same-idea","to":"productivity","why":"The topic covers productivity, automation and jobs.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-games","type":"same-idea","to":"nash-equilibrium","why":"Game theory at school level introduces stable choices.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-games","type":"same-idea","to":"prisoners-dilemma","why":"The dilemma is the usual first example in game theory.","status":"draft","by":"ring2-2026-12"}
+{"from":"hi-industrial","type":"works-like","to":"general-purpose-tech","why":"Steam power in the Industrial Revolution is the standard example.","status":"draft","by":"ring2-2026-12"}
+{"from":"en-grammar","type":"same-idea","to":"syntax","why":"Grammar and sentences covers the patterns that make up syntax.","status":"draft","by":"ring2-2026-12"}
+{"from":"en-vocabulary","type":"same-idea","to":"semantics","why":"Meaning in context is the school face of semantics.","status":"draft","by":"ring2-2026-12"}
+{"from":"en-phonics","type":"works-like","to":"phonemes","why":"Phonics links letters to the sound units of speech.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-biases","type":"works-like","to":"bounded-rationality","why":"Thinking shortcuts are a case of limited, good enough deciding.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-rules","type":"works-like","to":"institutions","why":"Rules, laws and society is the school form of this idea.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-rules","type":"works-like","to":"precedent-law","why":"Courts following earlier decisions is part of how laws work.","status":"draft","by":"ring2-2026-12"}
+{"from":"en-translation","type":"works-like","to":"language-families","why":"Learning another language often shows words shared across related languages.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-language","type":"works-like","to":"pragmatics","why":"Language and thought covers how context shapes what is meant.","status":"draft","by":"ring2-2026-12"}
+{"from":"knowledge-engineering","type":"uses","to":"what-is-knowledge","why":"Writing knowledge into a machine forces you to say what counts as knowing something.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-evidence","type":"same-idea","to":"what-is-knowledge","why":"Both ask how we come to know things and what makes a claim count as knowledge.","status":"draft","by":"ring2-2026-12"}
+{"from":"learning","type":"uses","to":"rationalism-empiricism","why":"Learning from examples is the empiricist side of the debate; the choice of what to build in is the rationalist side.","status":"draft","by":"ring2-2026-12"}
+{"from":"rules","type":"uses","to":"rationalism-empiricism","why":"Rules written by hand are a rationalist way to give a machine knowledge.","status":"draft","by":"ring2-2026-12"}
+{"from":"degrees-of-belief","type":"needs","to":"probability","why":"Understanding degrees of belief needs probability first.","status":"draft","by":"ring2-2026-12"}
+{"from":"calibration","type":"uses","to":"degrees-of-belief","why":"A calibrated model is one whose stated confidence matches how often it is right, which is the test for good degrees of belief.","status":"draft","by":"ring2-2026-12"}
+{"from":"bayesian-ml","type":"uses","to":"degrees-of-belief","why":"Bayesian learning treats a model as holding degrees of belief that are updated by evidence.","status":"draft","by":"ring2-2026-12"}
+{"from":"hallucination-checks","type":"uses","to":"justification","why":"Checking a claim against evidence is a practical act of justification.","status":"draft","by":"ring2-2026-12"}
+{"from":"faithfulness","type":"uses","to":"justification","why":"Whether an answer is supported by its sources is a question about justification.","status":"draft","by":"ring2-2026-12"}
+{"from":"uncertainty","type":"uses","to":"scepticism","why":"Knowing what it does not know is a practical answer to the sceptic's worry about being wrong without noticing.","status":"draft","by":"ring2-2026-12"}
+{"from":"adversarial-examples","type":"uses","to":"scepticism","why":"Inputs built to fool a model show that confident perception can be systematically mistaken.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-certainty","type":"same-idea","to":"scepticism","why":"Both ask whether certainty is possible and how doubt should be handled.","status":"draft","by":"ring2-2026-12"}
+{"from":"problem-of-induction","type":"needs","to":"probability","why":"Understanding the problem of induction needs probability first.","status":"draft","by":"ring2-2026-12"}
+{"from":"generalisation","type":"uses","to":"problem-of-induction","why":"Generalising from examples to new cases is induction, and it carries the same risk of being wrong.","status":"draft","by":"ring2-2026-12"}
+{"from":"drift","type":"uses","to":"problem-of-induction","why":"Drift is what happens when the future stops resembling the past that the model learned from.","status":"draft","by":"ring2-2026-12"}
+{"from":"regularisation","type":"uses","to":"simplicity-occam","why":"Regularisation builds a taste for simpler models into training.","status":"draft","by":"ring2-2026-12"}
+{"from":"overfitting","type":"uses","to":"simplicity-occam","why":"Overfitting is what happens when a model is too elaborate for the evidence it has.","status":"draft","by":"ring2-2026-12"}
+{"from":"red-teaming","type":"uses","to":"falsification","why":"Red-teaming looks for evidence that a system is unsafe, which follows the idea that a claim should be tested by trying to break it.","status":"draft","by":"ring2-2026-12"}
+{"from":"evals","type":"uses","to":"falsification","why":"A useful evaluation is one that could come out badly for the model.","status":"draft","by":"ring2-2026-12"}
+{"from":"scientific-method","type":"needs","to":"falsification","why":"Understanding the scientific method needs falsification first.","status":"draft","by":"ring2-2026-12"}
+{"from":"scientific-method","type":"needs","to":"problem-of-induction","why":"Understanding the scientific method needs the problem of induction first.","status":"draft","by":"ring2-2026-12"}
+{"from":"scientific-method","type":"needs","to":"hypothesis-tests","why":"Understanding the scientific method needs significance tests first.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-for-science","type":"uses","to":"scientific-method","why":"AI used as a scientific instrument sits inside the method of proposing and testing explanations.","status":"draft","by":"ring2-2026-12"}
+{"from":"experiment-tracking","type":"uses","to":"scientific-method","why":"Keeping a record of each experiment is routine scientific practice applied to model building.","status":"draft","by":"ring2-2026-12"}
+{"from":"ps-methods","type":"works-like","to":"scientific-method","why":"Research methods in psychology are the scientific method applied to people.","status":"draft","by":"ring2-2026-12"}
+{"from":"evidence-confirmation","type":"needs","to":"bayes","why":"Understanding evidence and confirmation needs bayes’ theorem first.","status":"draft","by":"ring2-2026-12"}
+{"from":"evidence-confirmation","type":"needs","to":"degrees-of-belief","why":"Understanding evidence and confirmation needs degrees of belief first.","status":"draft","by":"ring2-2026-12"}
+{"from":"bayesian-ml","type":"uses","to":"evidence-confirmation","why":"Bayesian learning applies the theory of confirmation to model parameters.","status":"draft","by":"ring2-2026-12"}
+{"from":"evidence","type":"uses","to":"evidence-confirmation","why":"What an observation is evidence for is the question this idea answers.","status":"draft","by":"ring2-2026-12"}
+{"from":"explain-predictions","type":"uses","to":"scientific-explanation","why":"Explaining a prediction is an attempt to answer why, and the philosophy asks what a good answer is.","status":"draft","by":"ring2-2026-12"}
+{"from":"interpretability","type":"uses","to":"scientific-explanation","why":"Looking inside models is a search for explanation, not only prediction.","status":"draft","by":"ring2-2026-12"}
+{"from":"causality","type":"uses","to":"causation-meaning","why":"Causal methods in AI formalise one view of what causing means.","status":"draft","by":"ring2-2026-12"}
+{"from":"hi-causes","type":"works-like","to":"causation-meaning","why":"Historians and philosophers both ask what counts as a cause and how to tell causes from background conditions.","status":"draft","by":"ring2-2026-12"}
+{"from":"counterfactuals","type":"needs","to":"causation-meaning","why":"Understanding counterfactuals needs what causing means first.","status":"draft","by":"ring2-2026-12"}
+{"from":"causality","type":"uses","to":"counterfactuals","why":"Causal models answer what-if questions, which are counterfactuals.","status":"draft","by":"ring2-2026-12"}
+{"from":"explain-predictions","type":"uses","to":"counterfactuals","why":"One common explanation says what small change would have given a different answer.","status":"draft","by":"ring2-2026-12"}
+{"from":"theorem-proving","type":"uses","to":"validity-soundness","why":"Automatic provers search for valid arguments and check them step by step.","status":"draft","by":"ring2-2026-12"}
+{"from":"chain-of-thought","type":"uses","to":"validity-soundness","why":"A chain of thought is an argument whose steps may or may not be valid.","status":"draft","by":"ring2-2026-12"}
+{"from":"ma-proof","type":"works-like","to":"validity-soundness","why":"A mathematical proof is a valid argument from accepted starting points.","status":"draft","by":"ring2-2026-12"}
+{"from":"default-reasoning","type":"uses","to":"abduction","why":"Reasoning to a likely conclusion that may later be withdrawn is the same style of inference.","status":"draft","by":"ring2-2026-12"}
+{"from":"reasoning","type":"uses","to":"abduction","why":"Models that think before answering often reason from evidence to a likely explanation.","status":"draft","by":"ring2-2026-12"}
+{"from":"godel-limits","type":"needs","to":"algorithm","why":"Understanding the limits of formal proof needs algorithm first.","status":"draft","by":"ring2-2026-12"}
+{"from":"theorem-proving","type":"uses","to":"godel-limits","why":"Any automatic prover works inside the limits set by this result.","status":"draft","by":"ring2-2026-12"}
+{"from":"verification","type":"uses","to":"godel-limits","why":"Formal verification can only prove what a formal system can reach.","status":"draft","by":"ring2-2026-12"}
+{"from":"neuron","type":"uses","to":"functionalism","why":"Modelling a neuron by what it computes, not what it is made of, is a functionalist move.","status":"draft","by":"ring2-2026-12"}
+{"from":"network","type":"uses","to":"functionalism","why":"Claims that a network could think rest on the view that function is what counts.","status":"draft","by":"ring2-2026-12"}
+{"from":"representation","type":"uses","to":"intentionality","why":"What a representation inside a network is about is the puzzle of aboutness.","status":"draft","by":"ring2-2026-12"}
+{"from":"probing","type":"uses","to":"intentionality","why":"Probing asks what internal states carry information about, which is a test of aboutness.","status":"draft","by":"ring2-2026-12"}
+{"from":"symbol-grounding","type":"needs","to":"intentionality","why":"Understanding the symbol grounding problem needs aboutness first.","status":"draft","by":"ring2-2026-12"}
+{"from":"multimodal","type":"uses","to":"symbol-grounding","why":"Linking text to images and sound is one way to ground words.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"uses","to":"symbol-grounding","why":"A model trained only on text is the case that makes the grounding problem sharp.","status":"draft","by":"ring2-2026-12"}
+{"from":"benchmarks","type":"uses","to":"turing-test","why":"A benchmark is a descendant of Turing's idea of judging a machine by its behaviour.","status":"draft","by":"ring2-2026-12"}
+{"from":"arena","type":"uses","to":"turing-test","why":"Judges comparing anonymous replies is close in form to the imitation game.","status":"draft","by":"ring2-2026-12"}
+{"from":"chinese-room","type":"needs","to":"turing-test","why":"Understanding the chinese room needs the turing test first.","status":"draft","by":"ring2-2026-12"}
+{"from":"chinese-room","type":"needs","to":"intentionality","why":"Understanding the chinese room needs aboutness first.","status":"draft","by":"ring2-2026-12"}
+{"from":"chinese-room","type":"needs","to":"algorithm","why":"Understanding the chinese room needs algorithm first.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"uses","to":"chinese-room","why":"The argument is the best known challenge to the claim that a program that handles language understands it.","status":"draft","by":"ring2-2026-12"}
+{"from":"next-token","type":"uses","to":"chinese-room","why":"Predicting the next word by rule is the case people compare with the person in the room.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"uses","to":"consciousness","why":"Whether a system that talks about its feelings has any is a question the idea sharpens.","status":"draft","by":"ring2-2026-12"}
+{"from":"hard-problem","type":"needs","to":"consciousness","why":"Understanding the hard problem needs consciousness first.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai","type":"uses","to":"hard-problem","why":"Claims that an AI could feel anything run straight into this problem.","status":"draft","by":"ring2-2026-12"}
+{"from":"sentience","type":"needs","to":"consciousness","why":"Understanding sentience needs consciousness first.","status":"draft","by":"ring2-2026-12"}
+{"from":"reinforcement","type":"confused-with","to":"sentience","why":"A reward signal in training is a number, and nothing shows it feels like pleasure; the words are easy to mix up.","status":"draft","by":"ring2-2026-12"}
+{"from":"memory","type":"uses","to":"personal-identity","why":"Memory is one of the classic answers to what makes a person continue, and agents are given memory to behave as one continuing helper.","status":"draft","by":"ring2-2026-12"}
+{"from":"checkpoints","type":"uses","to":"personal-identity","why":"A saved model can be copied and resumed, which makes the puzzle of sameness easy to state.","status":"draft","by":"ring2-2026-12"}
+{"from":"autonomy","type":"confused-with","to":"free-will","why":"Autonomy for an agent means how much it may do without checking in, which is different from philosophical free will.","status":"draft","by":"ring2-2026-12"}
+{"from":"determinism-chance","type":"needs","to":"probability","why":"Understanding determinism and chance needs probability first.","status":"draft","by":"ring2-2026-12"}
+{"from":"determinism","type":"confused-with","to":"determinism-chance","why":"Reproducible training is about getting the same run twice, a narrower thing than the philosophical thesis about the universe.","status":"draft","by":"ring2-2026-12"}
+{"from":"word-vectors","type":"uses","to":"meaning-as-use","why":"Placing words by the company they keep is a computational version of meaning as use.","status":"draft","by":"ring2-2026-12"}
+{"from":"language-model","type":"uses","to":"meaning-as-use","why":"A language model learns from use and nothing else, so it tests the theory.","status":"draft","by":"ring2-2026-12"}
+{"from":"en-vocabulary","type":"works-like","to":"meaning-as-use","why":"Working out a word from its context is meaning as use in practice.","status":"draft","by":"ring2-2026-12"}
+{"from":"ontologies","type":"uses","to":"sense-and-reference","why":"A shared vocabulary for things and their names relies on a clear account of reference.","status":"draft","by":"ring2-2026-12"}
+{"from":"knowledge-graphs","type":"uses","to":"sense-and-reference","why":"Linking a name in text to one node in a graph is the problem of reference.","status":"draft","by":"ring2-2026-12"}
+{"from":"generalisation","type":"uses","to":"compositionality","why":"Handling new combinations of familiar parts is generalisation of a compositional kind.","status":"draft","by":"ring2-2026-12"}
+{"from":"transformer","type":"uses","to":"compositionality","why":"Whether transformers learn compositional structure is a standing research question.","status":"draft","by":"ring2-2026-12"}
+{"from":"utility","type":"uses","to":"consequentialism","why":"Choosing the action with the best expected result is a consequentialist rule.","status":"draft","by":"ring2-2026-12"}
+{"from":"rational-agent","type":"uses","to":"consequentialism","why":"A rational agent picks the best outcome as it sees it.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-ethics","type":"same-idea","to":"consequentialism","why":"Right and wrong judged by outcomes is one of the main answers taught in ethics courses.","status":"draft","by":"ring2-2026-12"}
+{"from":"utilitarianism","type":"needs","to":"consequentialism","why":"Understanding utilitarianism needs consequentialism first.","status":"draft","by":"ring2-2026-12"}
+{"from":"utilitarianism","type":"needs","to":"probability","why":"Understanding utilitarianism needs probability first.","status":"draft","by":"ring2-2026-12"}
+{"from":"multi-goal","type":"uses","to":"utilitarianism","why":"Weighing several goals into one score is a utilitarian move.","status":"draft","by":"ring2-2026-12"}
+{"from":"value-of-information","type":"uses","to":"utilitarianism","why":"Choosing what to learn by its expected benefit is expected-value reasoning from the same tradition.","status":"draft","by":"ring2-2026-12"}
+{"from":"guardrails","type":"uses","to":"deontology","why":"A guardrail is a rule that holds regardless of what the objective would prefer.","status":"draft","by":"ring2-2026-12"}
+{"from":"constitutional","type":"uses","to":"deontology","why":"Training from written principles is a way of giving a system duties to follow.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-ethics","type":"same-idea","to":"deontology","why":"Rules that bind regardless of outcome are the second main answer in ethics courses.","status":"draft","by":"ring2-2026-12"}
+{"from":"values","type":"uses","to":"virtue-ethics","why":"Describing the character a system should show is a virtue-style approach.","status":"draft","by":"ring2-2026-12"}
+{"from":"constitutional","type":"uses","to":"virtue-ethics","why":"A written set of principles often reads as a description of virtues.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-ethics","type":"same-idea","to":"virtue-ethics","why":"Good character is the third main answer taught in ethics courses.","status":"draft","by":"ring2-2026-12"}
+{"from":"alignment","type":"uses","to":"is-ought","why":"Alignment has to decide what ought to be done, which cannot be read from data about what is done.","status":"draft","by":"ring2-2026-12"}
+{"from":"values","type":"uses","to":"is-ought","why":"Writing values down is the act of supplying the ought that data cannot give.","status":"draft","by":"ring2-2026-12"}
+{"from":"constitutional","type":"uses","to":"reflective-equilibrium","why":"Drafting principles and testing them against difficult cases follows the same back and forth.","status":"draft","by":"ring2-2026-12"}
+{"from":"rubrics","type":"uses","to":"reflective-equilibrium","why":"Rubrics are principles tuned against examples until they agree.","status":"draft","by":"ring2-2026-12"}
+{"from":"moral-uncertainty","type":"needs","to":"degrees-of-belief","why":"Understanding moral uncertainty needs degrees of belief first.","status":"draft","by":"ring2-2026-12"}
+{"from":"uncertainty","type":"uses","to":"moral-uncertainty","why":"Admitting uncertainty about values, not only about facts, extends the same idea.","status":"draft","by":"ring2-2026-12"}
+{"from":"alignment","type":"uses","to":"moral-uncertainty","why":"Whose values to align to is a case of moral uncertainty.","status":"draft","by":"ring2-2026-12"}
+{"from":"fairness","type":"uses","to":"distributive-justice","why":"Fairness in AI is a question of how benefits and errors are shared.","status":"draft","by":"ring2-2026-12"}
+{"from":"fairness-definitions","type":"uses","to":"distributive-justice","why":"Each definition of fairness matches a different view of what a fair share is.","status":"draft","by":"ring2-2026-12"}
+{"from":"ec-choice","type":"works-like","to":"distributive-justice","why":"Choosing how to share scarce things is where economics and justice meet.","status":"draft","by":"ring2-2026-12"}
+{"from":"veil-of-ignorance","type":"needs","to":"distributive-justice","why":"Understanding the veil of ignorance needs distributive justice first.","status":"draft","by":"ring2-2026-12"}
+{"from":"fairness","type":"uses","to":"veil-of-ignorance","why":"Judging a system as if you might be any of its users follows the same test.","status":"draft","by":"ring2-2026-12"}
+{"from":"equality-discrimination","type":"needs","to":"distributive-justice","why":"Understanding equality and discrimination needs distributive justice first.","status":"draft","by":"ring2-2026-12"}
+{"from":"data-bias","type":"uses","to":"equality-discrimination","why":"Unfair patterns in data are how past discrimination reaches a model.","status":"draft","by":"ring2-2026-12"}
+{"from":"fairness-definitions","type":"uses","to":"equality-discrimination","why":"Each definition of fairness is a way of defining equal treatment.","status":"draft","by":"ring2-2026-12"}
+{"from":"privacy","type":"uses","to":"rights","why":"Privacy is treated as a right to control information about yourself.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-law","type":"uses","to":"rights","why":"Laws about AI are largely statements of which rights the technology must respect.","status":"draft","by":"ring2-2026-12"}
+{"from":"tk-rules","type":"works-like","to":"rights","why":"Laws and rules in society are often written as rights and duties.","status":"draft","by":"ring2-2026-12"}
+{"from":"moral-status","type":"needs","to":"sentience","why":"Understanding moral status needs sentience first.","status":"draft","by":"ring2-2026-12"}
+{"from":"agent","type":"uses","to":"moral-status","why":"As agents become more capable, people ask whether they could ever matter morally themselves.","status":"draft","by":"ring2-2026-12"}
+{"from":"robotics","type":"uses","to":"moral-status","why":"Robots that look and act like living things raise the question of what we owe them.","status":"draft","by":"ring2-2026-12"}
+{"from":"moral-responsibility","type":"needs","to":"free-will","why":"Understanding moral responsibility needs free will first.","status":"draft","by":"ring2-2026-12"}
+{"from":"governance","type":"uses","to":"moral-responsibility","why":"Governance sets out who is accountable for what a system does.","status":"draft","by":"ring2-2026-12"}
+{"from":"human-in-loop","type":"uses","to":"moral-responsibility","why":"Keeping a person in the loop is a way of leaving someone responsible.","status":"draft","by":"ring2-2026-12"}
+{"from":"trolley-problems","type":"needs","to":"consequentialism","why":"Understanding trolley problems needs consequentialism first.","status":"draft","by":"ring2-2026-12"}
+{"from":"trolley-problems","type":"needs","to":"deontology","why":"Understanding trolley problems needs duties and rules first.","status":"draft","by":"ring2-2026-12"}
+{"from":"robotics","type":"uses","to":"trolley-problems","why":"Vehicles and robots that must act in the world are where these dilemmas are raised.","status":"draft","by":"ring2-2026-12"}
+{"from":"heat-and-temperature","type":"needs","to":"conservation-of-energy","why":"To follow heat and temperature you first need energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"heat-transfer","type":"needs","to":"heat-and-temperature","why":"To follow conduction, convection and radiation you first need heat and temperature.","status":"draft","by":"ring2-2026-12"}
+{"from":"entropy-physics","type":"needs","to":"heat-and-temperature","why":"To follow entropy in physics you first need heat and temperature.","status":"draft","by":"ring2-2026-12"}
+{"from":"entropy-physics","type":"needs","to":"probability","why":"To follow entropy in physics you first need probability.","status":"draft","by":"ring2-2026-12"}
+{"from":"boltzmann-distribution","type":"needs","to":"entropy-physics","why":"To follow the Boltzmann distribution you first need entropy in physics.","status":"draft","by":"ring2-2026-12"}
+{"from":"boltzmann-distribution","type":"needs","to":"exp-log","why":"To follow the Boltzmann distribution you first need growth and logarithms.","status":"draft","by":"ring2-2026-12"}
+{"from":"free-energy","type":"needs","to":"boltzmann-distribution","why":"To follow free energy you first need the Boltzmann distribution.","status":"draft","by":"ring2-2026-12"}
+{"from":"free-energy","type":"needs","to":"conservation-of-energy","why":"To follow free energy you first need energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"magnetism-spin","type":"needs","to":"charge-current","why":"To follow magnetism and spin you first need charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
+{"from":"ising-model","type":"needs","to":"magnetism-spin","why":"To follow magnets and the Ising model you first need magnetism and spin.","status":"draft","by":"ring2-2026-12"}
+{"from":"ising-model","type":"needs","to":"boltzmann-distribution","why":"To follow magnets and the Ising model you first need the Boltzmann distribution.","status":"draft","by":"ring2-2026-12"}
+{"from":"phase-transitions","type":"needs","to":"free-energy","why":"To follow phase transitions you first need free energy.","status":"draft","by":"ring2-2026-12"}
+{"from":"landauer","type":"needs","to":"entropy-physics","why":"To follow the cost of erasing a bit you first need entropy in physics.","status":"draft","by":"ring2-2026-12"}
+{"from":"landauer","type":"needs","to":"bits","why":"To follow the cost of erasing a bit you first need bits.","status":"draft","by":"ring2-2026-12"}
+{"from":"brownian-motion","type":"needs","to":"heat-and-temperature","why":"To follow brownian motion and random walks you first need heat and temperature.","status":"draft","by":"ring2-2026-12"}
+{"from":"brownian-motion","type":"needs","to":"probability","why":"To follow brownian motion and random walks you first need probability.","status":"draft","by":"ring2-2026-12"}
+{"from":"differential-equations","type":"needs","to":"derivative","why":"To follow differential equations you first need derivative.","status":"draft","by":"ring2-2026-12"}
+{"from":"differential-equations","type":"needs","to":"integrals","why":"To follow differential equations you first need integrals.","status":"draft","by":"ring2-2026-12"}
+{"from":"pde-fields","type":"needs","to":"differential-equations","why":"To follow fields and partial differential equations you first need differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"pde-fields","type":"needs","to":"partial-derivative","why":"To follow fields and partial differential equations you first need partial derivatives.","status":"draft","by":"ring2-2026-12"}
+{"from":"chaos-sensitivity","type":"needs","to":"differential-equations","why":"To follow chaos and sensitive dependence you first need differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"dynamical-attractors","type":"needs","to":"differential-equations","why":"To follow attractors and stable states you first need differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"power-laws","type":"needs","to":"exp-log","why":"To follow power laws and scale you first need growth and logarithms.","status":"draft","by":"ring2-2026-12"}
+{"from":"symmetry-conservation","type":"needs","to":"conservation-of-energy","why":"To follow symmetry and conservation laws you first need energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"newton-laws","type":"needs","to":"vector","why":"To follow forces and Newton's laws you first need vector.","status":"draft","by":"ring2-2026-12"}
+{"from":"momentum","type":"needs","to":"newton-laws","why":"To follow momentum you first need forces and Newton's laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"hamiltonian-mechanics","type":"needs","to":"newton-laws","why":"To follow hamiltonian mechanics you first need forces and Newton's laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"hamiltonian-mechanics","type":"needs","to":"conservation-of-energy","why":"To follow hamiltonian mechanics you first need energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"hamiltonian-mechanics","type":"needs","to":"differential-equations","why":"To follow hamiltonian mechanics you first need differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"waves-frequency","type":"needs","to":"function","why":"To follow waves and frequency you first need function.","status":"draft","by":"ring2-2026-12"}
+{"from":"wave-interference","type":"needs","to":"waves-frequency","why":"To follow interference and diffraction you first need waves and frequency.","status":"draft","by":"ring2-2026-12"}
+{"from":"sampling-theorem","type":"needs","to":"waves-frequency","why":"To follow sampling a signal you first need waves and frequency.","status":"draft","by":"ring2-2026-12"}
+{"from":"sampling-theorem","type":"needs","to":"fourier","why":"To follow sampling a signal you first need the Fourier transform.","status":"draft","by":"ring2-2026-12"}
+{"from":"noise-signal","type":"needs","to":"waves-frequency","why":"To follow signal and noise you first need waves and frequency.","status":"draft","by":"ring2-2026-12"}
+{"from":"noise-signal","type":"needs","to":"average","why":"To follow signal and noise you first need average and spread.","status":"draft","by":"ring2-2026-12"}
+{"from":"em-light","type":"needs","to":"waves-frequency","why":"To follow light as an electromagnetic wave you first need waves and frequency.","status":"draft","by":"ring2-2026-12"}
+{"from":"em-light","type":"needs","to":"charge-current","why":"To follow light as an electromagnetic wave you first need charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
+{"from":"optics-lenses","type":"needs","to":"em-light","why":"To follow lenses, cameras and the eye you first need light as an electromagnetic wave.","status":"draft","by":"ring2-2026-12"}
+{"from":"lasers-fibre","type":"needs","to":"em-light","why":"To follow lasers and optical fibre you first need light as an electromagnetic wave.","status":"draft","by":"ring2-2026-12"}
+{"from":"lasers-fibre","type":"needs","to":"atomic-energy-levels","why":"To follow lasers and optical fibre you first need energy levels and quantisation.","status":"draft","by":"ring2-2026-12"}
+{"from":"electrical-power","type":"needs","to":"charge-current","why":"To follow electrical power and heating you first need charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
+{"from":"electrical-power","type":"needs","to":"conservation-of-energy","why":"To follow electrical power and heating you first need energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"semiconductor-bands","type":"needs","to":"atomic-energy-levels","why":"To follow band gaps and doping you first need energy levels and quantisation.","status":"draft","by":"ring2-2026-12"}
+{"from":"semiconductor-bands","type":"needs","to":"charge-current","why":"To follow band gaps and doping you first need charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
+{"from":"atoms-structure","type":"needs","to":"charge-current","why":"To follow atoms: nuclei and electrons you first need charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
+{"from":"periodic-table","type":"needs","to":"atoms-structure","why":"To follow the periodic table you first need atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
+{"from":"chemical-bonds","type":"needs","to":"periodic-table","why":"To follow chemical bonds you first need the periodic table.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-landscapes","type":"needs","to":"chemical-bonds","why":"To follow energy landscapes of molecules you first need chemical bonds.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-landscapes","type":"needs","to":"conservation-of-energy","why":"To follow energy landscapes of molecules you first need energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"crystals-lattices","type":"needs","to":"chemical-bonds","why":"To follow crystals and lattices you first need chemical bonds.","status":"draft","by":"ring2-2026-12"}
+{"from":"quantum-wavefunction","type":"needs","to":"waves-frequency","why":"To follow wave functions and probability you first need waves and frequency.","status":"draft","by":"ring2-2026-12"}
+{"from":"quantum-wavefunction","type":"needs","to":"probability","why":"To follow wave functions and probability you first need probability.","status":"draft","by":"ring2-2026-12"}
+{"from":"quantum-wavefunction","type":"needs","to":"complex-numbers","why":"To follow wave functions and probability you first need complex numbers.","status":"draft","by":"ring2-2026-12"}
+{"from":"atomic-energy-levels","type":"needs","to":"quantum-wavefunction","why":"To follow energy levels and quantisation you first need wave functions and probability.","status":"draft","by":"ring2-2026-12"}
+{"from":"atomic-energy-levels","type":"needs","to":"atoms-structure","why":"To follow energy levels and quantisation you first need atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
+{"from":"uncertainty-principle","type":"needs","to":"quantum-wavefunction","why":"To follow the uncertainty principle you first need wave functions and probability.","status":"draft","by":"ring2-2026-12"}
+{"from":"uncertainty-principle","type":"needs","to":"fourier","why":"To follow the uncertainty principle you first need the Fourier transform.","status":"draft","by":"ring2-2026-12"}
+{"from":"weather-climate-models","type":"needs","to":"pde-fields","why":"To follow weather and climate models you first need fields and partial differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"weather-climate-models","type":"needs","to":"chaos-sensitivity","why":"To follow weather and climate models you first need chaos and sensitive dependence.","status":"draft","by":"ring2-2026-12"}
+{"from":"weather-climate-models","type":"needs","to":"heat-transfer","why":"To follow weather and climate models you first need conduction, convection and radiation.","status":"draft","by":"ring2-2026-12"}
+{"from":"fluid-flow","type":"needs","to":"newton-laws","why":"To follow fluids and turbulence you first need forces and Newton's laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"fluid-flow","type":"needs","to":"pde-fields","why":"To follow fluids and turbulence you first need fields and partial differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"measurement-error","type":"needs","to":"average","why":"To follow measurement error and uncertainty you first need average and spread.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy","type":"uses","to":"conservation-of-energy","why":"Energy and the planet draws on energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"cooling","type":"uses","to":"heat-and-temperature","why":"Getting heat out draws on heat and temperature.","status":"draft","by":"ring2-2026-12"}
+{"from":"cooling","type":"uses","to":"heat-transfer","why":"Getting heat out draws on conduction, convection and radiation.","status":"draft","by":"ring2-2026-12"}
+{"from":"cross-entropy","type":"uses","to":"entropy-physics","why":"Cross-entropy draws on entropy in physics.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-models","type":"uses","to":"entropy-physics","why":"Older networks draws on entropy in physics.","status":"draft","by":"ring2-2026-12"}
+{"from":"sampling","type":"uses","to":"boltzmann-distribution","why":"Sampling and temperature draws on the Boltzmann distribution.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-models","type":"uses","to":"boltzmann-distribution","why":"Older networks draws on the Boltzmann distribution.","status":"draft","by":"ring2-2026-12"}
+{"from":"vae","type":"uses","to":"free-energy","why":"Variational autoencoders draws on free energy.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-models","type":"uses","to":"free-energy","why":"Older networks draws on free energy.","status":"draft","by":"ring2-2026-12"}
+{"from":"qubit-hardware","type":"uses","to":"magnetism-spin","why":"How qubits are built draws on magnetism and spin.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-models","type":"uses","to":"ising-model","why":"Older networks draws on magnets and the Ising model.","status":"draft","by":"ring2-2026-12"}
+{"from":"hopfield-attention","type":"uses","to":"ising-model","why":"Attention as associative memory draws on magnets and the Ising model.","status":"draft","by":"ring2-2026-12"}
+{"from":"emergence","type":"uses","to":"phase-transitions","why":"Emergent abilities draws on phase transitions.","status":"draft","by":"ring2-2026-12"}
+{"from":"double-descent","type":"uses","to":"phase-transitions","why":"Double descent draws on phase transitions.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy","type":"uses","to":"landauer","why":"Energy and the planet draws on the cost of erasing a bit.","status":"draft","by":"ring2-2026-12"}
+{"from":"diffusion","type":"uses","to":"brownian-motion","why":"Diffusion models draws on brownian motion and random walks.","status":"draft","by":"ring2-2026-12"}
+{"from":"flow-matching","type":"uses","to":"differential-equations","why":"Flow matching draws on differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"diffusion","type":"uses","to":"differential-equations","why":"Diffusion models draws on differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-for-science","type":"uses","to":"pde-fields","why":"AI as a scientific instrument draws on fields and partial differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"weather-ai","type":"uses","to":"pde-fields","why":"Forecasting weather with AI draws on fields and partial differential equations.","status":"draft","by":"ring2-2026-12"}
+{"from":"weather-ai","type":"uses","to":"chaos-sensitivity","why":"Forecasting weather with AI draws on chaos and sensitive dependence.","status":"draft","by":"ring2-2026-12"}
+{"from":"time-series","type":"uses","to":"chaos-sensitivity","why":"Forecasting draws on chaos and sensitive dependence.","status":"draft","by":"ring2-2026-12"}
+{"from":"chaos","type":"confused-with","to":"chaos-sensitivity","why":"Chaos testing breaks systems on purpose, while physical chaos is about tiny changes growing huge; the word is shared, the idea is not.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy-models","type":"uses","to":"dynamical-attractors","why":"Older networks draws on attractors and stable states.","status":"draft","by":"ring2-2026-12"}
+{"from":"sequence-nets","type":"uses","to":"dynamical-attractors","why":"Networks with memory draws on attractors and stable states.","status":"draft","by":"ring2-2026-12"}
+{"from":"scaling","type":"uses","to":"power-laws","why":"Scaling laws draws on power laws and scale.","status":"draft","by":"ring2-2026-12"}
+{"from":"convolution","type":"uses","to":"symmetry-conservation","why":"Convolution draws on symmetry and conservation laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"gnn","type":"uses","to":"symmetry-conservation","why":"Graph networks draws on symmetry and conservation laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-folding","type":"uses","to":"symmetry-conservation","why":"Predicting protein shapes draws on symmetry and conservation laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"robotics","type":"uses","to":"newton-laws","why":"Robots draws on forces and Newton's laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"world-models","type":"uses","to":"newton-laws","why":"Video and world models draws on forces and Newton's laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"optimisers","type":"uses","to":"momentum","why":"Momentum and Adam draws on momentum.","status":"draft","by":"ring2-2026-12"}
+{"from":"bayesian-ml","type":"uses","to":"hamiltonian-mechanics","why":"Bayesian learning draws on hamiltonian mechanics.","status":"draft","by":"ring2-2026-12"}
+{"from":"speech","type":"uses","to":"waves-frequency","why":"Speech in and out draws on waves and frequency.","status":"draft","by":"ring2-2026-12"}
+{"from":"interference","type":"uses","to":"wave-interference","why":"Interference draws on interference and diffraction.","status":"draft","by":"ring2-2026-12"}
+{"from":"speech","type":"uses","to":"sampling-theorem","why":"Speech in and out draws on sampling a signal.","status":"draft","by":"ring2-2026-12"}
+{"from":"images","type":"uses","to":"sampling-theorem","why":"Images as data draws on sampling a signal.","status":"draft","by":"ring2-2026-12"}
+{"from":"kalman","type":"uses","to":"noise-signal","why":"Kalman filters draws on signal and noise.","status":"draft","by":"ring2-2026-12"}
+{"from":"diffusion","type":"uses","to":"noise-signal","why":"Diffusion models draws on signal and noise.","status":"draft","by":"ring2-2026-12"}
+{"from":"interconnects","type":"uses","to":"em-light","why":"Links between chips draws on light as an electromagnetic wave.","status":"draft","by":"ring2-2026-12"}
+{"from":"images","type":"uses","to":"optics-lenses","why":"Images as data draws on lenses, cameras and the eye.","status":"draft","by":"ring2-2026-12"}
+{"from":"vision","type":"uses","to":"optics-lenses","why":"Networks that see draws on lenses, cameras and the eye.","status":"draft","by":"ring2-2026-12"}
+{"from":"interconnects","type":"uses","to":"lasers-fibre","why":"Links between chips draws on lasers and optical fibre.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-chips","type":"uses","to":"charge-current","why":"TPUs and other AI chips draws on charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
+{"from":"energy","type":"uses","to":"electrical-power","why":"Energy and the planet draws on electrical power and heating.","status":"draft","by":"ring2-2026-12"}
+{"from":"datacentres","type":"uses","to":"electrical-power","why":"Data centres draws on electrical power and heating.","status":"draft","by":"ring2-2026-12"}
+{"from":"ai-chips","type":"uses","to":"semiconductor-bands","why":"TPUs and other AI chips draws on band gaps and doping.","status":"draft","by":"ring2-2026-12"}
+{"from":"chip-design","type":"uses","to":"semiconductor-bands","why":"How chips are designed and made draws on band gaps and doping.","status":"draft","by":"ring2-2026-12"}
+{"from":"materials-discovery","type":"uses","to":"atoms-structure","why":"Discovering new materials draws on atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
+{"from":"materials-discovery","type":"uses","to":"periodic-table","why":"Discovering new materials draws on the periodic table.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-folding","type":"uses","to":"chemical-bonds","why":"Predicting protein shapes draws on chemical bonds.","status":"draft","by":"ring2-2026-12"}
+{"from":"materials-discovery","type":"uses","to":"chemical-bonds","why":"Discovering new materials draws on chemical bonds.","status":"draft","by":"ring2-2026-12"}
+{"from":"loss-landscape","type":"uses","to":"energy-landscapes","why":"Loss landscapes draws on energy landscapes of molecules.","status":"draft","by":"ring2-2026-12"}
+{"from":"protein-folding","type":"uses","to":"energy-landscapes","why":"Predicting protein shapes draws on energy landscapes of molecules.","status":"draft","by":"ring2-2026-12"}
+{"from":"materials-discovery","type":"uses","to":"crystals-lattices","why":"Discovering new materials draws on crystals and lattices.","status":"draft","by":"ring2-2026-12"}
+{"from":"quantum-simulation","type":"uses","to":"quantum-wavefunction","why":"Simulating nature draws on wave functions and probability.","status":"draft","by":"ring2-2026-12"}
+{"from":"qubit-hardware","type":"uses","to":"atomic-energy-levels","why":"How qubits are built draws on energy levels and quantisation.","status":"draft","by":"ring2-2026-12"}
+{"from":"quantum-simulation","type":"uses","to":"atomic-energy-levels","why":"Simulating nature draws on energy levels and quantisation.","status":"draft","by":"ring2-2026-12"}
+{"from":"measurement-q","type":"uses","to":"uncertainty-principle","why":"Measuring a qubit draws on the uncertainty principle.","status":"draft","by":"ring2-2026-12"}
+{"from":"weather-ai","type":"uses","to":"weather-climate-models","why":"Forecasting weather with AI draws on weather and climate models.","status":"draft","by":"ring2-2026-12"}
+{"from":"weather-ai","type":"uses","to":"fluid-flow","why":"Forecasting weather with AI draws on fluids and turbulence.","status":"draft","by":"ring2-2026-12"}
+{"from":"cooling","type":"uses","to":"fluid-flow","why":"Getting heat out draws on fluids and turbulence.","status":"draft","by":"ring2-2026-12"}
+{"from":"uncertainty","type":"uses","to":"measurement-error","why":"Knowing what it does not know draws on measurement error and uncertainty.","status":"draft","by":"ring2-2026-12"}
+{"from":"calibration","type":"uses","to":"measurement-error","why":"Calibration draws on measurement error and uncertainty.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-energy","type":"same-idea","to":"conservation-of-energy","why":"The school topic Energy stores and transfers teaches energy and its conservation.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-particles","type":"same-idea","to":"heat-and-temperature","why":"The school topic Particles and temperature teaches heat and temperature.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-entropy","type":"same-idea","to":"entropy-physics","why":"The school topic Entropy and thermodynamics teaches entropy in physics.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-magnetism","type":"same-idea","to":"magnetism-spin","why":"The school topic Magnetism and electromagnetism teaches magnetism and spin.","status":"draft","by":"ring2-2026-12"}
+{"from":"ch-diffusion","type":"works-like","to":"brownian-motion","why":"The school topic Diffusion teaches brownian motion and random walks.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-waves","type":"same-idea","to":"waves-frequency","why":"The school topic Waves, sound and frequency teaches waves and frequency.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-spectrum","type":"same-idea","to":"em-light","why":"The school topic The electromagnetic spectrum teaches light as an electromagnetic wave.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-light","type":"same-idea","to":"optics-lenses","why":"The school topic Light, lenses and the eye teaches lenses, cameras and the eye.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-circuits","type":"same-idea","to":"charge-current","why":"The school topic Electricity and circuits teaches charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-power","type":"same-idea","to":"electrical-power","why":"The school topic Electrical power and heating teaches electrical power and heating.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-conductors","type":"same-idea","to":"semiconductor-bands","why":"The school topic Conductors, insulators and semiconductors teaches band gaps and doping.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-atoms","type":"same-idea","to":"atoms-structure","why":"The school topic Atomic structure teaches atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
+{"from":"ch-elements","type":"same-idea","to":"atoms-structure","why":"The school topic Atoms, elements and compounds teaches atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
+{"from":"ch-periodic-table","type":"same-idea","to":"periodic-table","why":"The school topic The periodic table teaches the periodic table.","status":"draft","by":"ring2-2026-12"}
+{"from":"ch-bonding","type":"same-idea","to":"chemical-bonds","why":"The school topic Bonding and structure teaches chemical bonds.","status":"draft","by":"ring2-2026-12"}
+{"from":"ch-crystals","type":"same-idea","to":"crystals-lattices","why":"The school topic Crystals and new materials teaches crystals and lattices.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-forces","type":"same-idea","to":"newton-laws","why":"The school topic Forces and motion teaches forces and Newton's laws.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-momentum","type":"same-idea","to":"momentum","why":"The school topic Momentum teaches momentum.","status":"draft","by":"ring2-2026-12"}
+{"from":"es-modelling","type":"works-like","to":"weather-climate-models","why":"The school topic Modelling populations and climate teaches weather and climate models.","status":"draft","by":"ring2-2026-12"}
+{"from":"ph-uncertainty","type":"same-idea","to":"measurement-error","why":"The school topic Measurement and uncertainty teaches measurement error and uncertainty.","status":"draft","by":"ring2-2026-12"}

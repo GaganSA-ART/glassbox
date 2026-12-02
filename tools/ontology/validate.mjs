@@ -44,7 +44,8 @@ const reviewers = Object.fromEntries(S.reviewers.map(r => [r.id, r]));
 const turnIds = new Set(V.turns.map(t => t.id)), subjectIds = new Set(V.subjects.map(s => s.id));
 S.ideas.forEach(n => {
   if (n.turn && !turnIds.has(n.turn)) err(n.id, `unknown turn ${n.turn}`);
-  if (!n.turn && !['math', 'comp'].includes(n.base)) err(n.id, 'only maths and computing backbone ideas may leave turn empty');
+  if (!n.turn && !(V.bases[n.base] && V.bases[n.base].backbone)) err(n.id, 'only backbone ideas may leave turn empty');
+  if (n.turn && V.bases[n.base] && V.bases[n.base].backbone) err(n.id, 'backbone ideas have no turn');
   if (!V.kinds[n.kind]) err(n.id, `unknown kind ${n.kind}`);
 });
 S.topics.forEach(n => {
@@ -122,7 +123,11 @@ if (!args.has('--store')){
     if (O.META.total !== live.length) err('compiled', `site has ${O.META.total} links, store has ${live.length}: run the compiler`);
     let order = 0; G.journey.forEach((id, i) => G.req(id).forEach(r => { if (G.step[r] > i + 1) order++; }));
     if (order) err('journey', `${order} ideas come before something they need`);
-    const regress = G.journey.filter((id, i) => i && G.turnIx[O.byId[id].st] < G.turnIx[O.byId[G.journey[i - 1]].st]);
+    /* Backbone ideas that no AI idea needs (spare maths and the other fields) sit after the AI journey as an appendix, so the turn-order rule covers the AI journey only. */
+    const needed = new Set(); S.ideas.filter(n => n.turn).forEach(n => { needed.add(n.id); G.ancestors(n.id).forEach(x => needed.add(x)); });
+    const appendix = id => !needed.has(id);
+    const main = G.journey.filter(id => !appendix(id));
+    const regress = main.filter((id, i) => i && G.turnIx[O.byId[id].st] < G.turnIx[O.byId[main[i - 1]].st]);
     if (regress.length) err('journey', `the reading order steps back a turn at ${regress.join(', ')}`);
     graphReport = {edges: G.edges.length, maxLevel: G.maxLevel, journey: G.journey.length};
   } catch (e) { err('compiled', e.message); }

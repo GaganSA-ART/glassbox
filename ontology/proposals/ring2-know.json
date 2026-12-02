@@ -1,0 +1,1674 @@
+{
+ "nodes": [
+  {
+   "id": "what-is-knowledge",
+   "type": "idea",
+   "title": "What knowing is",
+   "aka": [
+    "justified true belief",
+    "theory of knowledge",
+    "epistemology"
+   ],
+   "kind": "idea",
+   "sentence": "Many philosophers say you know something when it is true, you believe it, and you have good reason for believing it, though they argue about whether that is enough.",
+   "turn": null,
+   "base": "know",
+   "question": "What must be true of a belief before we call it knowledge?",
+   "today": "Builders of AI argue over whether a model that gives right answers knows anything, or only produces text that happens to be correct.",
+   "ahead": "Tests for what a model knows, as opposed to what it can say, are one way the old question is being turned into experiments."
+  },
+  {
+   "id": "rationalism-empiricism",
+   "type": "idea",
+   "title": "Reason or experience",
+   "aka": [
+    "rationalism and empiricism",
+    "innate ideas",
+    "nature versus nurture of knowledge"
+   ],
+   "kind": "idea",
+   "sentence": "Rationalists hold that important knowledge comes from reasoning and built-in structure, while empiricists hold that it comes from experience, and most views today mix the two.",
+   "turn": null,
+   "base": "know",
+   "question": "How much of what we know is built in, and how much is learned from the world?",
+   "today": "Machine learning replays this argument when people compare hand-written rules with learning from data, and when they ask how much structure to build into a network.",
+   "ahead": "Researchers keep testing how much built-in structure a learner needs to do well with less data."
+  },
+  {
+   "id": "degrees-of-belief",
+   "type": "idea",
+   "title": "Degrees of belief",
+   "aka": [
+    "credence",
+    "subjective probability",
+    "partial belief"
+   ],
+   "kind": "idea",
+   "sentence": "Instead of believing or not believing, we can hold a belief more or less strongly, and many thinkers say the strengths should follow the rules of probability.",
+   "turn": null,
+   "base": "know",
+   "question": "How strongly should I believe something, given what I have seen?",
+   "today": "Probabilistic models give each answer a number that works like a strength of belief, and calibration asks whether those numbers are honest.",
+   "ahead": "Methods that make models report how sure they really are are a growing part of safe use."
+  },
+  {
+   "id": "justification",
+   "type": "idea",
+   "title": "Justifying a belief",
+   "aka": [
+    "foundationalism",
+    "coherentism",
+    "epistemic justification"
+   ],
+   "kind": "idea",
+   "sentence": "One view says beliefs rest on a few basic ones that need no support, another says they are justified by fitting together well, and each view has careful defenders.",
+   "turn": null,
+   "base": "know",
+   "question": "What makes a reason good enough to hold a belief?",
+   "today": "Systems that check an answer against sources are doing a small version of justification, and people ask whether the model shows its real reasons.",
+   "ahead": "Work on tracing answers back to evidence aims to make machine claims easier to check."
+  },
+  {
+   "id": "scepticism",
+   "type": "idea",
+   "title": "Scepticism",
+   "aka": [
+    "radical doubt",
+    "brain in a vat",
+    "cartesian doubt"
+   ],
+   "kind": "idea",
+   "sentence": "Scepticism asks how we can be sure of anything, for example whether we might be dreaming or deceived, and philosophers answer it in many different ways.",
+   "turn": null,
+   "base": "know",
+   "question": "Could everything I believe be wrong without my being able to tell?",
+   "today": "The question returns whenever a system must act on inputs it cannot check, from sensors that may be fooled to text that may be false.",
+   "ahead": "As systems act more on their own, how they handle doubt about their own inputs matters more."
+  },
+  {
+   "id": "problem-of-induction",
+   "type": "idea",
+   "title": "The problem of induction",
+   "aka": [
+    "Hume's problem",
+    "induction",
+    "reasoning from past to future"
+   ],
+   "kind": "idea",
+   "sentence": "We expect the future to resemble the past, but no argument from past cases can guarantee it, and this puzzle has shaped how people think about science and prediction.",
+   "turn": null,
+   "base": "know",
+   "question": "Why should what happened before tell us what will happen next?",
+   "today": "Every trained model bets that new cases will look like its training data, which is the same bet in a different form.",
+   "ahead": "Work on models that cope when the world changes is a practical attack on the old puzzle."
+  },
+  {
+   "id": "simplicity-occam",
+   "type": "idea",
+   "title": "Simplicity and Occam's razor",
+   "aka": [
+    "Occam's razor",
+    "parsimony",
+    "prefer the simpler theory"
+   ],
+   "kind": "idea",
+   "sentence": "When two explanations fit the facts equally well, many scientists prefer the simpler one, though thinkers disagree about why simplicity should point to the truth.",
+   "turn": null,
+   "base": "know",
+   "question": "Why would a simpler explanation be more likely to be right?",
+   "today": "Penalties on model size and complexity apply a version of this preference, and it explains why overly complex models can fit noise.",
+   "ahead": "Odd findings about very large models have reopened the question of what simplicity means for a learner."
+  },
+  {
+   "id": "falsification",
+   "type": "idea",
+   "title": "Falsification",
+   "aka": [
+    "Popper",
+    "testable claims",
+    "refutation"
+   ],
+   "kind": "idea",
+   "sentence": "Karl Popper argued that a claim is scientific only if some possible observation could show it to be wrong, though other philosophers think science is messier than that.",
+   "turn": null,
+   "base": "know",
+   "question": "What would it take to show that I am wrong?",
+   "today": "Good tests of AI systems try to find cases where they fail, rather than collecting examples where they succeed.",
+   "ahead": "Automated searches for failures are becoming a standard part of checking models before release."
+  },
+  {
+   "id": "scientific-method",
+   "type": "idea",
+   "title": "The scientific method",
+   "aka": [
+    "hypothesis and experiment",
+    "empirical method",
+    "how science works"
+   ],
+   "kind": "idea",
+   "sentence": "Science proceeds by proposing explanations, testing them against observation and revising them, and philosophers debate how closely real practice matches that tidy picture.",
+   "turn": null,
+   "base": "know",
+   "question": "What makes a way of finding out count as science?",
+   "today": "AI is now used as a tool inside science, and AI research itself leans on experiments, controls and repeat tests.",
+   "ahead": "Systems that suggest hypotheses and plan experiments raise the question of which parts of method a machine can do."
+  },
+  {
+   "id": "evidence-confirmation",
+   "type": "idea",
+   "title": "Evidence and confirmation",
+   "aka": [
+    "confirmation theory",
+    "Bayesian confirmation",
+    "what counts as evidence"
+   ],
+   "kind": "idea",
+   "sentence": "Evidence supports a theory when it makes the theory more believable, and Bayesian thinkers measure this by how much it raises the strength of belief.",
+   "turn": null,
+   "base": "know",
+   "question": "How much does one observation change what I should believe?",
+   "today": "Bayes' theorem is the working tool for updating a model on new data, and it is the same idea at small scale.",
+   "ahead": "Better ways to combine many weak signals into one honest belief are a steady line of research."
+  },
+  {
+   "id": "scientific-explanation",
+   "type": "idea",
+   "title": "Explanation versus prediction",
+   "aka": [
+    "why-explanations",
+    "explaining versus predicting",
+    "scientific explanation"
+   ],
+   "kind": "idea",
+   "sentence": "To explain something is to say why it happens, which is more than predicting that it will, and philosophers disagree about what a good explanation needs.",
+   "turn": null,
+   "base": "know",
+   "question": "Is a model that predicts well the same as a model that explains?",
+   "today": "Accurate models are often opaque, so tools that explain a single answer are asked to supply a why without being sure of the real cause.",
+   "ahead": "Researchers are debating how much explanation a model should owe in medicine, law and science."
+  },
+  {
+   "id": "causation-meaning",
+   "type": "idea",
+   "title": "What causing means",
+   "aka": [
+    "causation",
+    "necessary and sufficient conditions",
+    "cause and effect in philosophy"
+   ],
+   "kind": "idea",
+   "sentence": "Philosophers ask what it is for one thing to cause another, and they offer answers such as regular succession, making a difference, and physical processes.",
+   "turn": null,
+   "base": "know",
+   "question": "What is the difference between a cause and something that merely goes along with it?",
+   "today": "Statistical models find patterns and correlations, so the line between correlation and cause is where careful users have to be most alert.",
+   "ahead": "Methods that learn cause from data and from experiments are a main aim for more reliable systems."
+  },
+  {
+   "id": "counterfactuals",
+   "type": "idea",
+   "title": "Counterfactuals",
+   "aka": [
+    "what if reasoning",
+    "would have happened",
+    "contrary-to-fact claims"
+   ],
+   "kind": "idea",
+   "sentence": "A counterfactual is a claim about what would have happened if things had gone differently, and many accounts of cause lean on such claims.",
+   "turn": null,
+   "base": "know",
+   "question": "What would have happened if I had done otherwise?",
+   "today": "Explanations that say what would need to change to flip a decision are counterfactuals, and so are simulations used to test agents.",
+   "ahead": "Models that reason about what might have been are being studied for fairer decisions and better planning."
+  },
+  {
+   "id": "validity-soundness",
+   "type": "idea",
+   "title": "Valid arguments",
+   "aka": [
+    "deductive validity",
+    "soundness",
+    "premises and conclusion"
+   ],
+   "kind": "idea",
+   "sentence": "An argument is valid when its conclusion must be true if its premises are, and sound when it is valid and the premises really are true.",
+   "turn": null,
+   "base": "know",
+   "question": "If the starting points are true, must the conclusion follow?",
+   "today": "Checking that each step of a chain of reasoning follows from the last is a task that models are now trained and tested on.",
+   "ahead": "Pairing language models with proof checkers is a route to answers that come with a check."
+  },
+  {
+   "id": "abduction",
+   "type": "idea",
+   "title": "Inference to the best explanation",
+   "aka": [
+    "abductive reasoning",
+    "best explanation",
+    "diagnostic inference"
+   ],
+   "kind": "idea",
+   "sentence": "We often reason from what we see to the explanation that would best account for it, as a doctor does from symptoms, though the result is likely rather than certain.",
+   "turn": null,
+   "base": "know",
+   "question": "How do we pick the most likely story behind the evidence?",
+   "today": "Diagnosis systems and reasoning models both work from signs to the likeliest cause, and they can be confidently wrong in the same way people can.",
+   "ahead": "Combining this kind of reasoning with checks against data is a live area for scientific assistants."
+  },
+  {
+   "id": "godel-limits",
+   "type": "idea",
+   "title": "The limits of formal proof",
+   "aka": [
+    "Godel's theorems",
+    "incompleteness",
+    "what formal systems cannot prove"
+   ],
+   "kind": "idea",
+   "sentence": "Kurt Godel showed that any consistent system of rules strong enough for arithmetic has true statements it cannot prove, which sets a limit on what proof can do.",
+   "turn": null,
+   "base": "know",
+   "question": "Can everything true be proved by following fixed rules?",
+   "today": "The result sits behind limits on automated proof and is sometimes argued, though disputed, to bear on what machines can understand.",
+   "ahead": "It remains a reference point for how far automatic reasoning and checking of programs can go."
+  },
+  {
+   "id": "functionalism",
+   "type": "idea",
+   "title": "Functionalism",
+   "aka": [
+    "mind as software",
+    "multiple realisability",
+    "machine functionalism"
+   ],
+   "kind": "idea",
+   "sentence": "Functionalists hold that a mental state is defined by what it does, its causes and effects, rather than by what it is made of, so in principle other materials could think.",
+   "turn": null,
+   "base": "know",
+   "question": "If something does everything a mind does, is it a mind?",
+   "today": "The view is the usual philosophical backing for the idea that a machine could have a mind, and its critics are just as often cited.",
+   "ahead": "Better tests of what systems do inside, not only outside, bear on how far the view can be pushed."
+  },
+  {
+   "id": "intentionality",
+   "type": "idea",
+   "title": "Aboutness",
+   "aka": [
+    "intentionality",
+    "mental content",
+    "what thoughts are about"
+   ],
+   "kind": "idea",
+   "sentence": "Thoughts and words are about things, and philosophers ask what makes a mental state or a sentence be about something rather than being just a mark or a pattern.",
+   "turn": null,
+   "base": "know",
+   "question": "What makes a thought be about something?",
+   "today": "When a model produces a sentence, people ask whether it is about the world in the way a person's sentence is, or only follows patterns of text.",
+   "ahead": "Studies of what models represent internally give some evidence, though not a settled answer."
+  },
+  {
+   "id": "symbol-grounding",
+   "type": "idea",
+   "title": "The symbol grounding problem",
+   "aka": [
+    "grounding",
+    "meaning of symbols",
+    "words and the world"
+   ],
+   "kind": "idea",
+   "sentence": "The problem is how symbols such as words get their meaning, if they are only linked to other symbols and never to the things themselves.",
+   "turn": null,
+   "base": "know",
+   "question": "How can a word mean anything if all it connects to is more words?",
+   "today": "Language models learn from text alone, which makes the problem concrete; adding images, sound and action is one proposed remedy.",
+   "ahead": "Models that learn by acting in the world are being used to test whether grounding changes what they understand."
+  },
+  {
+   "id": "turing-test",
+   "type": "idea",
+   "title": "The Turing test",
+   "aka": [
+    "imitation game",
+    "Turing's game",
+    "can machines think test"
+   ],
+   "kind": "idea",
+   "sentence": "Alan Turing proposed replacing the question whether machines can think with a game in which a judge tries to tell a machine from a person by conversation alone.",
+   "turn": null,
+   "base": "know",
+   "question": "If you cannot tell it from a person, does that settle whether it thinks?",
+   "today": "Chatbots now hold conversations that many people find lifelike, so debate has moved to whether passing such a test shows much.",
+   "ahead": "Evaluation is shifting toward tests that look at ability and reliability, not only how human a reply sounds."
+  },
+  {
+   "id": "chinese-room",
+   "type": "idea",
+   "title": "The Chinese room",
+   "aka": [
+    "Searle's argument",
+    "Chinese room argument",
+    "syntax and semantics"
+   ],
+   "kind": "idea",
+   "sentence": "John Searle imagined a person following rules to answer in Chinese without understanding it, to argue that running a program is not enough for understanding, and many thinkers reply to this.",
+   "turn": null,
+   "base": "know",
+   "question": "Can following rules ever amount to understanding?",
+   "today": "Whether language models understand or merely shuffle symbols is argued with this story as a reference point, and the replies to it are still disputed.",
+   "ahead": "The argument keeps shaping how people talk about what to test when asking whether a system understands."
+  },
+  {
+   "id": "consciousness",
+   "type": "idea",
+   "title": "Consciousness",
+   "aka": [
+    "subjective experience",
+    "what it is like",
+    "phenomenal consciousness"
+   ],
+   "kind": "idea",
+   "sentence": "Consciousness is the fact that there is something it is like to be you, and scientists and philosophers disagree about what it is and what could have it.",
+   "turn": null,
+   "base": "know",
+   "question": "What is it like to be something, and which things have it?",
+   "today": "No system is known to be conscious, but people ask the question of chatbots, and some researchers test models against scientific theories of consciousness.",
+   "ahead": "Agreeing on how to tell, and what follows if the answer is yes, remains open."
+  },
+  {
+   "id": "hard-problem",
+   "type": "idea",
+   "title": "The hard problem",
+   "aka": [
+    "hard problem of consciousness",
+    "explanatory gap",
+    "why experience at all"
+   ],
+   "kind": "idea",
+   "sentence": "The hard problem asks why physical processing in a brain is accompanied by experience at all, and some thinkers say it is a real puzzle while others say it will dissolve.",
+   "turn": null,
+   "base": "know",
+   "question": "Why does any physical process feel like something?",
+   "today": "People use it to explain why behaving like a mind would not by itself prove a model has experience.",
+   "ahead": "Brain science and theory may narrow the gap, though views differ on whether they can close it."
+  },
+  {
+   "id": "sentience",
+   "type": "idea",
+   "title": "Sentience",
+   "aka": [
+    "capacity to suffer",
+    "feeling pleasure and pain",
+    "sentient beings"
+   ],
+   "kind": "idea",
+   "sentence": "Sentience is the ability to have experiences that feel good or bad, and many ethical views give it great weight when deciding whose interests count.",
+   "turn": null,
+   "base": "know",
+   "question": "Which beings can be harmed in a way they feel?",
+   "today": "AI systems that are trained with rewards invite the question whether anything could feel good or bad, though reward in training is not known to be the same as feeling.",
+   "ahead": "Researchers are trying to find signs of sentience that could be tested, in animals and in machines."
+  },
+  {
+   "id": "personal-identity",
+   "type": "idea",
+   "title": "Personal identity",
+   "aka": [
+    "what makes you you",
+    "persistence of the self",
+    "psychological continuity"
+   ],
+   "kind": "idea",
+   "sentence": "Philosophers ask what makes a person the same person over time, and offer answers such as the same body, the same memories, or a continuing chain of mental states.",
+   "turn": null,
+   "base": "know",
+   "question": "What keeps you the same person as you were years ago?",
+   "today": "Agents that keep memory between tasks make the memory theory of identity feel concrete, and so do copies of one model running at once.",
+   "ahead": "Persistent agents and digital copies of people make these puzzles into design questions."
+  },
+  {
+   "id": "free-will",
+   "type": "idea",
+   "title": "Free will",
+   "aka": [
+    "freedom of the will",
+    "libertarian free will",
+    "compatibilism"
+   ],
+   "kind": "idea",
+   "sentence": "The free will debate asks whether we can choose otherwise if our choices are caused, and positions range from denying it, to saying it needs no escape from causes, to saying it needs one.",
+   "turn": null,
+   "base": "know",
+   "question": "Are we the authors of our choices if everything has a cause?",
+   "today": "When people say an AI agent chose something, they mean it selected an action by its design and training, which keeps the word apart from the philosophical sense.",
+   "ahead": "As agents act more independently, debates about who is responsible lean on the same ideas."
+  },
+  {
+   "id": "determinism-chance",
+   "type": "idea",
+   "title": "Determinism and chance",
+   "aka": [
+    "causal determinism",
+    "causal closure",
+    "randomness in nature"
+   ],
+   "kind": "idea",
+   "sentence": "Determinism says that the past and the laws fix what follows, and philosophers ask how that sits with chance, with prediction and with our sense of choosing.",
+   "turn": null,
+   "base": "know",
+   "question": "If everything is fixed by earlier causes, what is chance?",
+   "today": "A program with the same inputs and the same random seed does the same thing, which makes a handy small model of the idea.",
+   "ahead": "Debates about repeatable results in AI keep the practical side of the question alive."
+  },
+  {
+   "id": "meaning-as-use",
+   "type": "idea",
+   "title": "Meaning as use",
+   "aka": [
+    "Wittgenstein on meaning",
+    "use theory of meaning",
+    "language games"
+   ],
+   "kind": "idea",
+   "sentence": "On this view, the meaning of a word is found in how it is used in the life of a community rather than in a thing it points to.",
+   "turn": null,
+   "base": "know",
+   "question": "Is the meaning of a word just the way people use it?",
+   "today": "Word vectors and language models learn from how words are used with other words, which is a technical echo of the idea that use fixes meaning.",
+   "ahead": "Whether use alone can give a model the meaning a person has is the question under many debates about understanding."
+  },
+  {
+   "id": "sense-and-reference",
+   "type": "idea",
+   "title": "Sense and reference",
+   "aka": [
+    "Frege on meaning",
+    "what a name refers to",
+    "naming and referring"
+   ],
+   "kind": "idea",
+   "sentence": "Gottlob Frege separated what a word refers to from the way it presents that thing, which explains how two names for one object can still carry different information.",
+   "turn": null,
+   "base": "know",
+   "question": "How can two different names refer to the same thing and still tell us different things?",
+   "today": "Systems that link names in text to entries in a database must settle which thing is meant, which is reference in practice.",
+   "ahead": "Handling names that mean different things in different places is still a hard practical problem."
+  },
+  {
+   "id": "compositionality",
+   "type": "idea",
+   "title": "Compositionality",
+   "aka": [
+    "meaning of the whole from the parts",
+    "principle of compositionality",
+    "systematicity"
+   ],
+   "kind": "idea",
+   "sentence": "The meaning of a sentence is often built from the meanings of its parts and the way they are combined, which explains how we understand sentences we have never heard.",
+   "turn": null,
+   "base": "know",
+   "question": "How do we understand a sentence we have never met before?",
+   "today": "Tests that give models new combinations of familiar parts show where they handle compositional structure and where they stumble.",
+   "ahead": "Whether current designs can capture this reliably, or need new structure, is still argued."
+  },
+  {
+   "id": "consequentialism",
+   "type": "idea",
+   "title": "Consequentialism",
+   "aka": [
+    "judging acts by outcomes",
+    "outcome-based ethics",
+    "teleological ethics"
+   ],
+   "kind": "idea",
+   "sentence": "Consequentialists hold that the right act is the one with the best results, and they disagree about what counts as best and whose results count.",
+   "turn": null,
+   "base": "know",
+   "question": "Is an act right just because of how things turn out?",
+   "today": "Training a system to maximise a score builds a consequentialist flavour into its behaviour, whatever its builders intended.",
+   "ahead": "Care is growing over how to avoid goals that reward results while ignoring how they were reached."
+  },
+  {
+   "id": "utilitarianism",
+   "type": "idea",
+   "title": "Utilitarianism",
+   "aka": [
+    "greatest happiness principle",
+    "Bentham and Mill",
+    "maximising welfare"
+   ],
+   "kind": "idea",
+   "sentence": "Utilitarians say the right act is the one that does the most good for everyone affected, counting each person equally, and critics worry that this can overlook individuals.",
+   "turn": null,
+   "base": "know",
+   "question": "Should we always do what gives the most good to the most people?",
+   "today": "Designs that sum up benefits across users, or trade one person's cost against another's gain, use a utilitarian style of reasoning.",
+   "ahead": "Fights over how to weigh groups against each other show up whenever systems make decisions at scale."
+  },
+  {
+   "id": "deontology",
+   "type": "idea",
+   "title": "Duties and rules",
+   "aka": [
+    "deontological ethics",
+    "Kant's ethics",
+    "moral rules"
+   ],
+   "kind": "idea",
+   "sentence": "Deontologists hold that some acts are required or forbidden whatever their results, such as keeping promises or not using people merely as a means.",
+   "turn": null,
+   "base": "know",
+   "question": "Are some things wrong even when they lead to good results?",
+   "today": "Hard limits on what a system may do, whatever the score, are a rule-based way of building in duties.",
+   "ahead": "Combining firm rules with flexible judgement is an open design problem for AI safety."
+  },
+  {
+   "id": "virtue-ethics",
+   "type": "idea",
+   "title": "Virtue ethics",
+   "aka": [
+    "Aristotle's ethics",
+    "good character",
+    "eudaimonia"
+   ],
+   "kind": "idea",
+   "sentence": "Virtue ethics asks what kind of person to be rather than what single act to do, and it stresses habits of character such as honesty, courage and fairness.",
+   "turn": null,
+   "base": "know",
+   "question": "What would a good person do here, and how do I become one?",
+   "today": "Writing down the character a model should have, such as honesty and care, borrows from this tradition.",
+   "ahead": "Ways to build and check stable character in a system, not only single good answers, are still being worked out."
+  },
+  {
+   "id": "is-ought",
+   "type": "idea",
+   "title": "Is and ought",
+   "aka": [
+    "Hume's guillotine",
+    "fact-value gap",
+    "naturalistic fallacy"
+   ],
+   "kind": "idea",
+   "sentence": "David Hume noted that facts about how things are do not by themselves tell us how things ought to be, so values cannot simply be read off data.",
+   "turn": null,
+   "base": "know",
+   "question": "Can we get a should from facts alone?",
+   "today": "A model trained on what people do learns what is, not what ought to be, which is why choosing the targets and rules is a human decision.",
+   "ahead": "Debates about whose values a system should follow stand on this gap."
+  },
+  {
+   "id": "reflective-equilibrium",
+   "type": "idea",
+   "title": "Reflective equilibrium",
+   "aka": [
+    "Rawls's method",
+    "balancing principles and cases",
+    "moral coherence"
+   ],
+   "kind": "idea",
+   "sentence": "This is a way of reaching moral views by adjusting general principles and judgements about particular cases until they fit together.",
+   "turn": null,
+   "base": "know",
+   "question": "How do we test a moral principle against cases we are sure about?",
+   "today": "Writing principles for a model and checking them against hard test cases, then revising both, follows the same loop.",
+   "ahead": "Collecting people's judgements on hard cases to refine rules is an active practice in model design."
+  },
+  {
+   "id": "moral-uncertainty",
+   "type": "idea",
+   "title": "Moral uncertainty",
+   "aka": [
+    "acting when ethics is unclear",
+    "uncertainty between theories",
+    "weighing theories"
+   ],
+   "kind": "idea",
+   "sentence": "When we are not sure which moral view is right, we can ask how to act in a way that respects the chance that each view is correct.",
+   "turn": null,
+   "base": "know",
+   "question": "How should I act when I am not sure what is right?",
+   "today": "Systems that serve many people with different views must choose how to act while no one view is agreed.",
+   "ahead": "Methods for weighing different moral views, rather than picking one, are discussed for future systems."
+  },
+  {
+   "id": "distributive-justice",
+   "type": "idea",
+   "title": "Distributive justice",
+   "aka": [
+    "fair shares",
+    "fair distribution",
+    "who gets what"
+   ],
+   "kind": "idea",
+   "sentence": "Distributive justice asks how goods, burdens and chances should be shared out, with views that favour equal shares, need, desert or free exchange.",
+   "turn": null,
+   "base": "know",
+   "question": "What makes a way of sharing fair?",
+   "today": "Choosing a fairness measure for a model means choosing a view of how benefits and errors should be shared.",
+   "ahead": "Because several fairness measures cannot all hold at once, the choice of view matters more as systems spread."
+  },
+  {
+   "id": "veil-of-ignorance",
+   "type": "idea",
+   "title": "The veil of ignorance",
+   "aka": [
+    "Rawls's original position",
+    "original position",
+    "justice as fairness"
+   ],
+   "kind": "idea",
+   "sentence": "John Rawls proposed choosing rules for society without knowing your own place in it, on the thought that this would make the rules fair to everyone.",
+   "turn": null,
+   "base": "know",
+   "question": "What rules would you choose if you did not know who you would be?",
+   "today": "Reviewing a model by asking how it treats the worst-off group, whoever you might be, is close in spirit.",
+   "ahead": "Methods that test systems from the standpoint of those with least power are drawing on this thought."
+  },
+  {
+   "id": "equality-discrimination",
+   "type": "idea",
+   "title": "Equality and discrimination",
+   "aka": [
+    "equal treatment",
+    "unfair discrimination",
+    "equality of opportunity"
+   ],
+   "kind": "idea",
+   "sentence": "Equality asks when treating people differently is wrong, and discrimination is the unfair kind of difference, which can be direct or arise from patterns that harm one group.",
+   "turn": null,
+   "base": "know",
+   "question": "When is treating people differently unfair?",
+   "today": "Models trained on past decisions can copy old unfairness, so checking for unequal effects is a standard part of review.",
+   "ahead": "Law and practice are still catching up with discrimination that no one intended."
+  },
+  {
+   "id": "rights",
+   "type": "idea",
+   "title": "Rights",
+   "aka": [
+    "human rights",
+    "moral rights",
+    "claims and entitlements"
+   ],
+   "kind": "idea",
+   "sentence": "A right is a claim that others must respect, such as a claim to privacy or to a fair hearing, and thinkers argue about where rights come from and when they can be outweighed.",
+   "turn": null,
+   "base": "know",
+   "question": "What do people have a claim to, whatever the result?",
+   "today": "Privacy and data rules, and the rights to an explanation or to challenge a decision, are the rights that AI most often meets.",
+   "ahead": "New law and practice are still setting which rights apply to automated decisions."
+  },
+  {
+   "id": "moral-status",
+   "type": "idea",
+   "title": "Moral status",
+   "aka": [
+    "moral standing",
+    "who counts morally",
+    "moral patients"
+   ],
+   "kind": "idea",
+   "sentence": "A being has moral status if its interests matter for their own sake, and views differ about what gives it, such as sentience, reason or relationships.",
+   "turn": null,
+   "base": "know",
+   "question": "Which beings do we owe something to for their own sake?",
+   "today": "The question is now raised about advanced AI, and some researchers argue that it deserves attention before it is urgent, while others think it is premature.",
+   "ahead": "Developers and ethicists are starting to set out how they would recognise a case that matters."
+  },
+  {
+   "id": "moral-responsibility",
+   "type": "idea",
+   "title": "Moral responsibility",
+   "aka": [
+    "blame and praise",
+    "accountability",
+    "responsibility gap"
+   ],
+   "kind": "idea",
+   "sentence": "Being responsible means that praise or blame can fairly attach to you, and it is usually linked to knowing what you do and being free to choose.",
+   "turn": null,
+   "base": "know",
+   "question": "Who is to blame when something goes wrong?",
+   "today": "When an automated system causes harm, it can be hard to say whether the maker, the user or the owner is responsible, and this is called a responsibility gap.",
+   "ahead": "Rules that fix who answers for an agent's actions are being drafted in law and in company policy."
+  },
+  {
+   "id": "trolley-problems",
+   "type": "idea",
+   "title": "Trolley problems",
+   "aka": [
+    "trolley problem",
+    "the doctrine of double effect",
+    "moral dilemmas"
+   ],
+   "kind": "idea",
+   "sentence": "These thought experiments set a choice between harms, such as diverting a runaway trolley, to test whether outcomes or the manner of acting matter more.",
+   "turn": null,
+   "base": "know",
+   "question": "Does it matter whether I cause harm or only allow it?",
+   "today": "They are often cited about self-driving vehicles, though the real engineering questions are usually about avoiding such choices rather than making them.",
+   "ahead": "Expect continued argument over how much such puzzles should guide real machine decisions."
+  }
+ ],
+ "edges": [
+  {
+   "from": "knowledge-engineering",
+   "type": "uses",
+   "to": "what-is-knowledge",
+   "why": "Writing knowledge into a machine forces you to say what counts as knowing something.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-evidence",
+   "type": "same-idea",
+   "to": "what-is-knowledge",
+   "why": "Both ask how we come to know things and what makes a claim count as knowledge.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "learning",
+   "type": "uses",
+   "to": "rationalism-empiricism",
+   "why": "Learning from examples is the empiricist side of the debate; the choice of what to build in is the rationalist side.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "rules",
+   "type": "uses",
+   "to": "rationalism-empiricism",
+   "why": "Rules written by hand are a rationalist way to give a machine knowledge.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "degrees-of-belief",
+   "type": "needs",
+   "to": "probability",
+   "why": "Understanding degrees of belief needs probability first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "calibration",
+   "type": "uses",
+   "to": "degrees-of-belief",
+   "why": "A calibrated model is one whose stated confidence matches how often it is right, which is the test for good degrees of belief.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bayesian-ml",
+   "type": "uses",
+   "to": "degrees-of-belief",
+   "why": "Bayesian learning treats a model as holding degrees of belief that are updated by evidence.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hallucination-checks",
+   "type": "uses",
+   "to": "justification",
+   "why": "Checking a claim against evidence is a practical act of justification.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "faithfulness",
+   "type": "uses",
+   "to": "justification",
+   "why": "Whether an answer is supported by its sources is a question about justification.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "uncertainty",
+   "type": "uses",
+   "to": "scepticism",
+   "why": "Knowing what it does not know is a practical answer to the sceptic's worry about being wrong without noticing.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "adversarial-examples",
+   "type": "uses",
+   "to": "scepticism",
+   "why": "Inputs built to fool a model show that confident perception can be systematically mistaken.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-certainty",
+   "type": "same-idea",
+   "to": "scepticism",
+   "why": "Both ask whether certainty is possible and how doubt should be handled.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "problem-of-induction",
+   "type": "needs",
+   "to": "probability",
+   "why": "Understanding the problem of induction needs probability first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "generalisation",
+   "type": "uses",
+   "to": "problem-of-induction",
+   "why": "Generalising from examples to new cases is induction, and it carries the same risk of being wrong.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "drift",
+   "type": "uses",
+   "to": "problem-of-induction",
+   "why": "Drift is what happens when the future stops resembling the past that the model learned from.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "regularisation",
+   "type": "uses",
+   "to": "simplicity-occam",
+   "why": "Regularisation builds a taste for simpler models into training.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "overfitting",
+   "type": "uses",
+   "to": "simplicity-occam",
+   "why": "Overfitting is what happens when a model is too elaborate for the evidence it has.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "red-teaming",
+   "type": "uses",
+   "to": "falsification",
+   "why": "Red-teaming looks for evidence that a system is unsafe, which follows the idea that a claim should be tested by trying to break it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "evals",
+   "type": "uses",
+   "to": "falsification",
+   "why": "A useful evaluation is one that could come out badly for the model.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "scientific-method",
+   "type": "needs",
+   "to": "falsification",
+   "why": "Understanding the scientific method needs falsification first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "scientific-method",
+   "type": "needs",
+   "to": "problem-of-induction",
+   "why": "Understanding the scientific method needs the problem of induction first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "scientific-method",
+   "type": "needs",
+   "to": "hypothesis-tests",
+   "why": "Understanding the scientific method needs significance tests first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-for-science",
+   "type": "uses",
+   "to": "scientific-method",
+   "why": "AI used as a scientific instrument sits inside the method of proposing and testing explanations.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "experiment-tracking",
+   "type": "uses",
+   "to": "scientific-method",
+   "why": "Keeping a record of each experiment is routine scientific practice applied to model building.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ps-methods",
+   "type": "works-like",
+   "to": "scientific-method",
+   "why": "Research methods in psychology are the scientific method applied to people.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "evidence-confirmation",
+   "type": "needs",
+   "to": "bayes",
+   "why": "Understanding evidence and confirmation needs bayes’ theorem first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "evidence-confirmation",
+   "type": "needs",
+   "to": "degrees-of-belief",
+   "why": "Understanding evidence and confirmation needs degrees of belief first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "bayesian-ml",
+   "type": "uses",
+   "to": "evidence-confirmation",
+   "why": "Bayesian learning applies the theory of confirmation to model parameters.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "evidence",
+   "type": "uses",
+   "to": "evidence-confirmation",
+   "why": "What an observation is evidence for is the question this idea answers.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "explain-predictions",
+   "type": "uses",
+   "to": "scientific-explanation",
+   "why": "Explaining a prediction is an attempt to answer why, and the philosophy asks what a good answer is.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "interpretability",
+   "type": "uses",
+   "to": "scientific-explanation",
+   "why": "Looking inside models is a search for explanation, not only prediction.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "causality",
+   "type": "uses",
+   "to": "causation-meaning",
+   "why": "Causal methods in AI formalise one view of what causing means.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hi-causes",
+   "type": "works-like",
+   "to": "causation-meaning",
+   "why": "Historians and philosophers both ask what counts as a cause and how to tell causes from background conditions.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "counterfactuals",
+   "type": "needs",
+   "to": "causation-meaning",
+   "why": "Understanding counterfactuals needs what causing means first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "causality",
+   "type": "uses",
+   "to": "counterfactuals",
+   "why": "Causal models answer what-if questions, which are counterfactuals.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "explain-predictions",
+   "type": "uses",
+   "to": "counterfactuals",
+   "why": "One common explanation says what small change would have given a different answer.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "theorem-proving",
+   "type": "uses",
+   "to": "validity-soundness",
+   "why": "Automatic provers search for valid arguments and check them step by step.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chain-of-thought",
+   "type": "uses",
+   "to": "validity-soundness",
+   "why": "A chain of thought is an argument whose steps may or may not be valid.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ma-proof",
+   "type": "works-like",
+   "to": "validity-soundness",
+   "why": "A mathematical proof is a valid argument from accepted starting points.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "default-reasoning",
+   "type": "uses",
+   "to": "abduction",
+   "why": "Reasoning to a likely conclusion that may later be withdrawn is the same style of inference.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reasoning",
+   "type": "uses",
+   "to": "abduction",
+   "why": "Models that think before answering often reason from evidence to a likely explanation.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "godel-limits",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "Understanding the limits of formal proof needs algorithm first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "theorem-proving",
+   "type": "uses",
+   "to": "godel-limits",
+   "why": "Any automatic prover works inside the limits set by this result.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "verification",
+   "type": "uses",
+   "to": "godel-limits",
+   "why": "Formal verification can only prove what a formal system can reach.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "neuron",
+   "type": "uses",
+   "to": "functionalism",
+   "why": "Modelling a neuron by what it computes, not what it is made of, is a functionalist move.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "network",
+   "type": "uses",
+   "to": "functionalism",
+   "why": "Claims that a network could think rest on the view that function is what counts.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "representation",
+   "type": "uses",
+   "to": "intentionality",
+   "why": "What a representation inside a network is about is the puzzle of aboutness.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "probing",
+   "type": "uses",
+   "to": "intentionality",
+   "why": "Probing asks what internal states carry information about, which is a test of aboutness.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "symbol-grounding",
+   "type": "needs",
+   "to": "intentionality",
+   "why": "Understanding the symbol grounding problem needs aboutness first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multimodal",
+   "type": "uses",
+   "to": "symbol-grounding",
+   "why": "Linking text to images and sound is one way to ground words.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "symbol-grounding",
+   "why": "A model trained only on text is the case that makes the grounding problem sharp.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "benchmarks",
+   "type": "uses",
+   "to": "turing-test",
+   "why": "A benchmark is a descendant of Turing's idea of judging a machine by its behaviour.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "arena",
+   "type": "uses",
+   "to": "turing-test",
+   "why": "Judges comparing anonymous replies is close in form to the imitation game.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chinese-room",
+   "type": "needs",
+   "to": "turing-test",
+   "why": "Understanding the chinese room needs the turing test first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chinese-room",
+   "type": "needs",
+   "to": "intentionality",
+   "why": "Understanding the chinese room needs aboutness first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "chinese-room",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "Understanding the chinese room needs algorithm first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "chinese-room",
+   "why": "The argument is the best known challenge to the claim that a program that handles language understands it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "next-token",
+   "type": "uses",
+   "to": "chinese-room",
+   "why": "Predicting the next word by rule is the case people compare with the person in the room.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "consciousness",
+   "why": "Whether a system that talks about its feelings has any is a question the idea sharpens.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "hard-problem",
+   "type": "needs",
+   "to": "consciousness",
+   "why": "Understanding the hard problem needs consciousness first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai",
+   "type": "uses",
+   "to": "hard-problem",
+   "why": "Claims that an AI could feel anything run straight into this problem.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "sentience",
+   "type": "needs",
+   "to": "consciousness",
+   "why": "Understanding sentience needs consciousness first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "reinforcement",
+   "type": "confused-with",
+   "to": "sentience",
+   "why": "A reward signal in training is a number, and nothing shows it feels like pleasure; the words are easy to mix up.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "memory",
+   "type": "uses",
+   "to": "personal-identity",
+   "why": "Memory is one of the classic answers to what makes a person continue, and agents are given memory to behave as one continuing helper.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "checkpoints",
+   "type": "uses",
+   "to": "personal-identity",
+   "why": "A saved model can be copied and resumed, which makes the puzzle of sameness easy to state.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "autonomy",
+   "type": "confused-with",
+   "to": "free-will",
+   "why": "Autonomy for an agent means how much it may do without checking in, which is different from philosophical free will.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "determinism-chance",
+   "type": "needs",
+   "to": "probability",
+   "why": "Understanding determinism and chance needs probability first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "determinism",
+   "type": "confused-with",
+   "to": "determinism-chance",
+   "why": "Reproducible training is about getting the same run twice, a narrower thing than the philosophical thesis about the universe.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "word-vectors",
+   "type": "uses",
+   "to": "meaning-as-use",
+   "why": "Placing words by the company they keep is a computational version of meaning as use.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "language-model",
+   "type": "uses",
+   "to": "meaning-as-use",
+   "why": "A language model learns from use and nothing else, so it tests the theory.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "en-vocabulary",
+   "type": "works-like",
+   "to": "meaning-as-use",
+   "why": "Working out a word from its context is meaning as use in practice.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ontologies",
+   "type": "uses",
+   "to": "sense-and-reference",
+   "why": "A shared vocabulary for things and their names relies on a clear account of reference.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "knowledge-graphs",
+   "type": "uses",
+   "to": "sense-and-reference",
+   "why": "Linking a name in text to one node in a graph is the problem of reference.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "generalisation",
+   "type": "uses",
+   "to": "compositionality",
+   "why": "Handling new combinations of familiar parts is generalisation of a compositional kind.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "transformer",
+   "type": "uses",
+   "to": "compositionality",
+   "why": "Whether transformers learn compositional structure is a standing research question.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "utility",
+   "type": "uses",
+   "to": "consequentialism",
+   "why": "Choosing the action with the best expected result is a consequentialist rule.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "rational-agent",
+   "type": "uses",
+   "to": "consequentialism",
+   "why": "A rational agent picks the best outcome as it sees it.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-ethics",
+   "type": "same-idea",
+   "to": "consequentialism",
+   "why": "Right and wrong judged by outcomes is one of the main answers taught in ethics courses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "utilitarianism",
+   "type": "needs",
+   "to": "consequentialism",
+   "why": "Understanding utilitarianism needs consequentialism first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "utilitarianism",
+   "type": "needs",
+   "to": "probability",
+   "why": "Understanding utilitarianism needs probability first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "multi-goal",
+   "type": "uses",
+   "to": "utilitarianism",
+   "why": "Weighing several goals into one score is a utilitarian move.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "value-of-information",
+   "type": "uses",
+   "to": "utilitarianism",
+   "why": "Choosing what to learn by its expected benefit is expected-value reasoning from the same tradition.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "guardrails",
+   "type": "uses",
+   "to": "deontology",
+   "why": "A guardrail is a rule that holds regardless of what the objective would prefer.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "constitutional",
+   "type": "uses",
+   "to": "deontology",
+   "why": "Training from written principles is a way of giving a system duties to follow.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-ethics",
+   "type": "same-idea",
+   "to": "deontology",
+   "why": "Rules that bind regardless of outcome are the second main answer in ethics courses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "values",
+   "type": "uses",
+   "to": "virtue-ethics",
+   "why": "Describing the character a system should show is a virtue-style approach.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "constitutional",
+   "type": "uses",
+   "to": "virtue-ethics",
+   "why": "A written set of principles often reads as a description of virtues.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-ethics",
+   "type": "same-idea",
+   "to": "virtue-ethics",
+   "why": "Good character is the third main answer taught in ethics courses.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "alignment",
+   "type": "uses",
+   "to": "is-ought",
+   "why": "Alignment has to decide what ought to be done, which cannot be read from data about what is done.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "values",
+   "type": "uses",
+   "to": "is-ought",
+   "why": "Writing values down is the act of supplying the ought that data cannot give.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "constitutional",
+   "type": "uses",
+   "to": "reflective-equilibrium",
+   "why": "Drafting principles and testing them against difficult cases follows the same back and forth.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "rubrics",
+   "type": "uses",
+   "to": "reflective-equilibrium",
+   "why": "Rubrics are principles tuned against examples until they agree.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "moral-uncertainty",
+   "type": "needs",
+   "to": "degrees-of-belief",
+   "why": "Understanding moral uncertainty needs degrees of belief first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "uncertainty",
+   "type": "uses",
+   "to": "moral-uncertainty",
+   "why": "Admitting uncertainty about values, not only about facts, extends the same idea.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "alignment",
+   "type": "uses",
+   "to": "moral-uncertainty",
+   "why": "Whose values to align to is a case of moral uncertainty.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fairness",
+   "type": "uses",
+   "to": "distributive-justice",
+   "why": "Fairness in AI is a question of how benefits and errors are shared.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fairness-definitions",
+   "type": "uses",
+   "to": "distributive-justice",
+   "why": "Each definition of fairness matches a different view of what a fair share is.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ec-choice",
+   "type": "works-like",
+   "to": "distributive-justice",
+   "why": "Choosing how to share scarce things is where economics and justice meet.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "veil-of-ignorance",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "Understanding the veil of ignorance needs distributive justice first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fairness",
+   "type": "uses",
+   "to": "veil-of-ignorance",
+   "why": "Judging a system as if you might be any of its users follows the same test.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "equality-discrimination",
+   "type": "needs",
+   "to": "distributive-justice",
+   "why": "Understanding equality and discrimination needs distributive justice first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "data-bias",
+   "type": "uses",
+   "to": "equality-discrimination",
+   "why": "Unfair patterns in data are how past discrimination reaches a model.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "fairness-definitions",
+   "type": "uses",
+   "to": "equality-discrimination",
+   "why": "Each definition of fairness is a way of defining equal treatment.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "privacy",
+   "type": "uses",
+   "to": "rights",
+   "why": "Privacy is treated as a right to control information about yourself.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "ai-law",
+   "type": "uses",
+   "to": "rights",
+   "why": "Laws about AI are largely statements of which rights the technology must respect.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "tk-rules",
+   "type": "works-like",
+   "to": "rights",
+   "why": "Laws and rules in society are often written as rights and duties.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "moral-status",
+   "type": "needs",
+   "to": "sentience",
+   "why": "Understanding moral status needs sentience first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "agent",
+   "type": "uses",
+   "to": "moral-status",
+   "why": "As agents become more capable, people ask whether they could ever matter morally themselves.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "robotics",
+   "type": "uses",
+   "to": "moral-status",
+   "why": "Robots that look and act like living things raise the question of what we owe them.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "moral-responsibility",
+   "type": "needs",
+   "to": "free-will",
+   "why": "Understanding moral responsibility needs free will first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "governance",
+   "type": "uses",
+   "to": "moral-responsibility",
+   "why": "Governance sets out who is accountable for what a system does.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "human-in-loop",
+   "type": "uses",
+   "to": "moral-responsibility",
+   "why": "Keeping a person in the loop is a way of leaving someone responsible.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "trolley-problems",
+   "type": "needs",
+   "to": "consequentialism",
+   "why": "Understanding trolley problems needs consequentialism first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "trolley-problems",
+   "type": "needs",
+   "to": "deontology",
+   "why": "Understanding trolley problems needs duties and rules first.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  },
+  {
+   "from": "robotics",
+   "type": "uses",
+   "to": "trolley-problems",
+   "why": "Vehicles and robots that must act in the world are where these dilemmas are raised.",
+   "status": "draft",
+   "by": "ring2-2026-12"
+  }
+ ]
+}

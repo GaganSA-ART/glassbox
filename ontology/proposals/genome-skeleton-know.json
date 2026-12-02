@@ -1,0 +1,880 @@
+{
+ "field": "Knowledge and ethics",
+ "areas": [
+  {
+   "area": "Claims and arguments",
+   "ideas": [
+    {
+     "id": "statements-claims",
+     "title": "Statements and claims",
+     "sentence": "A claim is a sentence that says how things are, so it can be true or false, unlike a question or a command."
+    },
+    {
+     "id": "argument-structure",
+     "title": "Premises and conclusions",
+     "sentence": "An argument offers some claims, the premises, as reasons to accept another claim, the conclusion."
+    },
+    {
+     "id": "necessary-sufficient",
+     "title": "Necessary and sufficient conditions",
+     "sentence": "A condition is necessary if the thing cannot happen without it, and sufficient if having it guarantees the thing."
+    },
+    {
+     "id": "conditionals",
+     "title": "If and only if",
+     "sentence": "An if-then claim is false only when its first part is true and its second part is false, and care is needed with the reverse."
+    },
+    {
+     "id": "validity-soundness",
+     "title": "Valid arguments",
+     "sentence": "An argument is valid when its conclusion must be true if its premises are, and sound when it is valid and the premises really are true."
+    },
+    {
+     "id": "deduction-induction",
+     "title": "Deduction and induction",
+     "sentence": "Deduction guarantees its conclusion from its premises, while induction only makes the conclusion likely."
+    },
+    {
+     "id": "abduction",
+     "title": "Inference to the best explanation",
+     "sentence": "We often reason from what we see to the explanation that would best account for it, as a doctor does from symptoms, though the result is likely rather than certain."
+    },
+    {
+     "id": "counterexamples",
+     "title": "Counterexamples",
+     "sentence": "One case that fits the premises but breaks the conclusion shows that an argument or a rule fails."
+    },
+    {
+     "id": "reductio",
+     "title": "Proof by contradiction",
+     "sentence": "To show a claim is false, assume it and show that something impossible follows."
+    },
+    {
+     "id": "informal-fallacies",
+     "title": "Common fallacies",
+     "sentence": "Fallacies are patterns of poor reasoning that look convincing, such as attacking the speaker instead of the argument."
+    },
+    {
+     "id": "circular-reasoning",
+     "title": "Circular reasoning",
+     "sentence": "An argument is circular when its conclusion is assumed in its premises, so it gives no new reason."
+    },
+    {
+     "id": "false-dilemma",
+     "title": "False dilemmas",
+     "sentence": "A false dilemma presents two options as the only ones when others exist."
+    },
+    {
+     "id": "formal-systems",
+     "title": "Formal systems",
+     "sentence": "A formal system is a set of symbols and rules for combining them, so that a proof is just following the rules."
+    },
+    {
+     "id": "paradoxes",
+     "title": "Paradoxes",
+     "sentence": "A paradox is a set of apparently sound steps that ends in a contradiction, which signals that a hidden assumption is wrong."
+    },
+    {
+     "id": "godel-limits",
+     "title": "The limits of formal proof",
+     "sentence": "Kurt Godel showed that any consistent system of rules strong enough for arithmetic has true statements it cannot prove, which sets a limit on what proof can do."
+    },
+    {
+     "id": "possible-worlds",
+     "title": "Possibility and necessity",
+     "sentence": "Philosophers talk about what could have been and what must be by imagining other possible ways the world might have been."
+    }
+   ]
+  },
+  {
+   "area": "Knowledge and belief",
+   "ideas": [
+    {
+     "id": "truth-theories",
+     "title": "What truth is",
+     "sentence": "Theories of truth say that a claim is true because it matches the facts, fits with other claims, or works in practice."
+    },
+    {
+     "id": "what-is-knowledge",
+     "title": "What knowing is",
+     "sentence": "Many philosophers say you know something when it is true, you believe it, and you have good reason for believing it, though they argue about whether that is enough."
+    },
+    {
+     "id": "gettier-cases",
+     "title": "Gettier cases",
+     "sentence": "These examples show someone with a justified true belief that seems to be luck, which suggests knowledge needs more than three parts."
+    },
+    {
+     "id": "degrees-of-belief",
+     "title": "Degrees of belief",
+     "sentence": "Instead of believing or not believing, we can hold a belief more or less strongly, and many thinkers say the strengths should follow the rules of probability."
+    },
+    {
+     "id": "justification",
+     "title": "Justifying a belief",
+     "sentence": "One view says beliefs rest on a few basic ones that need no support, another says they are justified by fitting together well, and each view has careful defenders."
+    },
+    {
+     "id": "reliable-processes",
+     "title": "Reliable processes",
+     "sentence": "Some philosophers say a belief counts as knowledge if it was produced by a method that usually gets things right."
+    },
+    {
+     "id": "a-priori-empirical",
+     "title": "Known by thought or by experience",
+     "sentence": "Some things can be known by thinking alone, such as arithmetic, while others need observation."
+    },
+    {
+     "id": "rationalism-empiricism",
+     "title": "Reason or experience",
+     "sentence": "Rationalists hold that important knowledge comes from reasoning and built-in structure, while empiricists hold that it comes from experience, and most views today mix the two."
+    },
+    {
+     "id": "knowing-how",
+     "title": "Knowing how and knowing that",
+     "sentence": "Knowing how to ride a bike is a different thing from knowing facts about bikes."
+    },
+    {
+     "id": "perception-knowledge",
+     "title": "Knowing through the senses",
+     "sentence": "Seeing is a main route to knowledge, yet illusions show that appearances can mislead."
+    },
+    {
+     "id": "testimony-trust",
+     "title": "Knowing from what others say",
+     "sentence": "Much of what we know comes from other people, so we need ways to judge whom to trust."
+    },
+    {
+     "id": "expertise-authority",
+     "title": "Expertise and authority",
+     "sentence": "Experts know more in their field, and we must decide when to defer to them and when to ask for reasons."
+    },
+    {
+     "id": "epistemic-virtues",
+     "title": "Habits of a good thinker",
+     "sentence": "Curiosity, care and fairness to other views are habits that help us form better beliefs."
+    },
+    {
+     "id": "disagreement",
+     "title": "Disagreement",
+     "sentence": "When equally careful people disagree, we ask whether that should shake our confidence."
+    },
+    {
+     "id": "epistemic-injustice",
+     "title": "Unfairness about knowledge",
+     "sentence": "People can be unfairly doubted or left without the words to describe their experience, which harms them as knowers."
+    },
+    {
+     "id": "scepticism",
+     "title": "Scepticism",
+     "sentence": "Scepticism asks how we can be sure of anything, for example whether we might be dreaming or deceived, and philosophers answer it in many different ways."
+    }
+   ]
+  },
+  {
+   "area": "Science and evidence",
+   "ideas": [
+    {
+     "id": "observation-theory",
+     "title": "Observation and theory",
+     "sentence": "What we see is shaped by what we expect, so observation and theory are tied together."
+    },
+    {
+     "id": "problem-of-induction",
+     "title": "The problem of induction",
+     "sentence": "We expect the future to resemble the past, but no argument from past cases can guarantee it, and this puzzle has shaped how people think about science and prediction."
+    },
+    {
+     "id": "simplicity-occam",
+     "title": "Simplicity and Occam's razor",
+     "sentence": "When two explanations fit the facts equally well, many scientists prefer the simpler one, though thinkers disagree about why simplicity should point to the truth."
+    },
+    {
+     "id": "falsification",
+     "title": "Falsification",
+     "sentence": "Karl Popper argued that a claim is scientific only if some possible observation could show it to be wrong, though other philosophers think science is messier than that."
+    },
+    {
+     "id": "scientific-method",
+     "title": "The scientific method",
+     "sentence": "Science proceeds by proposing explanations, testing them against observation and revising them, and philosophers debate how closely real practice matches that tidy picture."
+    },
+    {
+     "id": "evidence-confirmation",
+     "title": "Evidence and confirmation",
+     "sentence": "Evidence supports a theory when it makes the theory more believable, and Bayesian thinkers measure this by how much it raises the strength of belief."
+    },
+    {
+     "id": "underdetermination",
+     "title": "Evidence that leaves choices open",
+     "sentence": "The same evidence can fit more than one theory, so other reasons must help us choose."
+    },
+    {
+     "id": "paradigms",
+     "title": "Paradigms and revolutions",
+     "sentence": "Thomas Kuhn argued that science runs inside shared frameworks that are sometimes replaced in sudden shifts."
+    },
+    {
+     "id": "scientific-realism",
+     "title": "Do theories describe reality",
+     "sentence": "Realists say successful theories are roughly true of the world, while others say they are only useful tools."
+    },
+    {
+     "id": "models-idealisation",
+     "title": "Models and idealisation",
+     "sentence": "A scientific model leaves out detail on purpose so that something can be understood or predicted."
+    },
+    {
+     "id": "scientific-explanation",
+     "title": "Explanation versus prediction",
+     "sentence": "To explain something is to say why it happens, which is more than predicting that it will, and philosophers disagree about what a good explanation needs."
+    },
+    {
+     "id": "laws-of-nature",
+     "title": "Laws of nature",
+     "sentence": "Philosophers ask whether laws of nature are just patterns we find or something that makes events happen."
+    },
+    {
+     "id": "measurement-validity",
+     "title": "Measurement and validity",
+     "sentence": "A measurement is useful only if it captures the thing we mean to measure."
+    },
+    {
+     "id": "replication",
+     "title": "Replication",
+     "sentence": "A result is trusted more when other people can repeat it and get the same finding."
+    },
+    {
+     "id": "pseudoscience",
+     "title": "Science and pseudoscience",
+     "sentence": "Pseudoscience looks like science but avoids tests that could show it wrong."
+    },
+    {
+     "id": "peer-review",
+     "title": "Peer review and trust in science",
+     "sentence": "Scientific claims gain trust when others check them, though the system has weaknesses."
+    },
+    {
+     "id": "statistical-evidence",
+     "title": "Statistics as evidence",
+     "sentence": "Numbers from samples support claims only as far as the sample and method allow."
+    }
+   ]
+  },
+  {
+   "area": "Cause and effect",
+   "ideas": [
+    {
+     "id": "causation-meaning",
+     "title": "What causing means",
+     "sentence": "Philosophers ask what it is for one thing to cause another, and they offer answers such as regular succession, making a difference, and physical processes."
+    },
+    {
+     "id": "regularity-theory",
+     "title": "Causes as regular patterns",
+     "sentence": "One view says a cause is just the kind of event that is always followed by the effect."
+    },
+    {
+     "id": "counterfactuals",
+     "title": "Counterfactuals",
+     "sentence": "A counterfactual is a claim about what would have happened if things had gone differently, and many accounts of cause lean on such claims."
+    },
+    {
+     "id": "correlation-cause",
+     "title": "Correlation is not causation",
+     "sentence": "Two things moving together may be linked by a third thing or by chance, not by one causing the other."
+    },
+    {
+     "id": "confounders",
+     "title": "Hidden common causes",
+     "sentence": "A hidden cause behind two things can make them look linked when neither affects the other."
+    },
+    {
+     "id": "mechanisms",
+     "title": "Mechanisms",
+     "sentence": "Explaining a cause often means showing the steps by which it brings about its effect."
+    },
+    {
+     "id": "probabilistic-causation",
+     "title": "Causes that raise chances",
+     "sentence": "Many causes only make an effect more likely, such as smoking and illness."
+    },
+    {
+     "id": "interventions",
+     "title": "Intervening to test",
+     "sentence": "Changing one thing on purpose and seeing what follows is the surest way to find a cause."
+    },
+    {
+     "id": "causal-graphs",
+     "title": "Causal diagrams",
+     "sentence": "Arrows between variables can show which things cause which and what to adjust for."
+    },
+    {
+     "id": "causes-and-blame",
+     "title": "Causes and blame",
+     "sentence": "Saying something caused a harm is different from saying someone is to blame for it."
+    },
+    {
+     "id": "explaining-history",
+     "title": "Causes in history and society",
+     "sentence": "Historians and social scientists look for causes in settings where experiments are rare."
+    }
+   ]
+  },
+  {
+   "area": "Mind and consciousness",
+   "ideas": [
+    {
+     "id": "mind-body",
+     "title": "The mind-body problem",
+     "sentence": "This asks how mental life, such as thinking and feeling, relates to the physical brain."
+    },
+    {
+     "id": "dualism",
+     "title": "Dualism",
+     "sentence": "Dualists hold that mind and body are different kinds of thing."
+    },
+    {
+     "id": "physicalism",
+     "title": "Physicalism",
+     "sentence": "Physicalists hold that everything about the mind is in the end physical."
+    },
+    {
+     "id": "behaviourism",
+     "title": "Behaviourism",
+     "sentence": "Behaviourists say that talk about the mind can be turned into talk about behaviour."
+    },
+    {
+     "id": "functionalism",
+     "title": "Functionalism",
+     "sentence": "Functionalists hold that a mental state is defined by what it does, its causes and effects, rather than by what it is made of, so in principle other materials could think."
+    },
+    {
+     "id": "mental-states",
+     "title": "Mental states",
+     "sentence": "Beliefs, desires and feelings are called mental states, and philosophers ask what they are and how they cause action."
+    },
+    {
+     "id": "intentionality",
+     "title": "Aboutness",
+     "sentence": "Thoughts and words are about things, and philosophers ask what makes a mental state or a sentence be about something rather than being just a mark or a pattern."
+    },
+    {
+     "id": "consciousness",
+     "title": "Consciousness",
+     "sentence": "Consciousness is the fact that there is something it is like to be you, and scientists and philosophers disagree about what it is and what could have it."
+    },
+    {
+     "id": "hard-problem",
+     "title": "The hard problem",
+     "sentence": "The hard problem asks why physical processing in a brain is accompanied by experience at all, and some thinkers say it is a real puzzle while others say it will dissolve."
+    },
+    {
+     "id": "qualia",
+     "title": "Qualia",
+     "sentence": "Qualia are the felt qualities of experience, such as how red looks, and some argue they cannot be captured by physical description."
+    },
+    {
+     "id": "other-minds",
+     "title": "Other minds",
+     "sentence": "We cannot directly see anyone else's experience, so we ask how we know that others have minds."
+    },
+    {
+     "id": "sentience",
+     "title": "Sentience",
+     "sentence": "Sentience is the ability to have experiences that feel good or bad, and many ethical views give it great weight when deciding whose interests count."
+    },
+    {
+     "id": "emotion-theory",
+     "title": "What emotions are",
+     "sentence": "Emotions have been seen as feelings, as judgements, and as bodily responses, and views differ on how they connect."
+    },
+    {
+     "id": "animal-minds",
+     "title": "Animal minds",
+     "sentence": "We ask which animals think and feel, and how we could tell from their behaviour."
+    },
+    {
+     "id": "extended-mind",
+     "title": "The extended mind",
+     "sentence": "Some argue that tools such as notebooks can become part of a thinking process."
+    },
+    {
+     "id": "embodied-cognition",
+     "title": "Embodied cognition",
+     "sentence": "This view says that thinking depends on having a body that acts in the world."
+    },
+    {
+     "id": "turing-test",
+     "title": "The Turing test",
+     "sentence": "Alan Turing proposed replacing the question whether machines can think with a game in which a judge tries to tell a machine from a person by conversation alone."
+    },
+    {
+     "id": "chinese-room",
+     "title": "The Chinese room",
+     "sentence": "John Searle imagined a person following rules to answer in Chinese without understanding it, to argue that running a program is not enough for understanding, and many thinkers reply to this."
+    },
+    {
+     "id": "machine-minds",
+     "title": "Could a machine have a mind",
+     "sentence": "The question is whether any system built by people could think or feel, and it divides philosophers."
+    },
+    {
+     "id": "mental-causation",
+     "title": "Mental causation",
+     "sentence": "If a mind is not a physical thing, it is hard to see how a thought could make an arm move."
+    }
+   ]
+  },
+  {
+   "area": "Self and agency",
+   "ideas": [
+    {
+     "id": "personal-identity",
+     "title": "Personal identity",
+     "sentence": "Philosophers ask what makes a person the same person over time, and offer answers such as the same body, the same memories, or a continuing chain of mental states."
+    },
+    {
+     "id": "ship-of-theseus",
+     "title": "The ship of Theseus",
+     "sentence": "If every part of a thing is replaced one by one, we can ask whether it is still the same thing."
+    },
+    {
+     "id": "teletransport",
+     "title": "Copies and the self",
+     "sentence": "Thought experiments about perfect copies ask whether a copy of you would be you."
+    },
+    {
+     "id": "self-narrative",
+     "title": "The self as a story",
+     "sentence": "Some thinkers say we are who we are through the story we tell about our lives."
+    },
+    {
+     "id": "free-will",
+     "title": "Free will",
+     "sentence": "The free will debate asks whether we can choose otherwise if our choices are caused, and positions range from denying it, to saying it needs no escape from causes, to saying it needs one."
+    },
+    {
+     "id": "determinism-chance",
+     "title": "Determinism and chance",
+     "sentence": "Determinism says that the past and the laws fix what follows, and philosophers ask how that sits with chance, with prediction and with our sense of choosing."
+    },
+    {
+     "id": "compatibilism",
+     "title": "Compatibilism",
+     "sentence": "Compatibilists say free will can exist even if every choice has a cause."
+    },
+    {
+     "id": "intention-action",
+     "title": "Intention and action",
+     "sentence": "An action is something done for a reason, which separates it from a twitch or an accident."
+    },
+    {
+     "id": "weakness-of-will",
+     "title": "Weakness of will",
+     "sentence": "People sometimes do what they judge they should not, and philosophers ask how that is possible."
+    },
+    {
+     "id": "moral-responsibility",
+     "title": "Moral responsibility",
+     "sentence": "Being responsible means that praise or blame can fairly attach to you, and it is usually linked to knowing what you do and being free to choose."
+    },
+    {
+     "id": "autonomy-persons",
+     "title": "Autonomy of persons",
+     "sentence": "To be autonomous is to govern yourself by reasons you can call your own."
+    }
+   ]
+  },
+  {
+   "area": "Language and meaning",
+   "ideas": [
+    {
+     "id": "meaning-as-use",
+     "title": "Meaning as use",
+     "sentence": "On this view, the meaning of a word is found in how it is used in the life of a community rather than in a thing it points to."
+    },
+    {
+     "id": "sense-and-reference",
+     "title": "Sense and reference",
+     "sentence": "Gottlob Frege separated what a word refers to from the way it presents that thing, which explains how two names for one object can still carry different information."
+    },
+    {
+     "id": "compositionality",
+     "title": "Compositionality",
+     "sentence": "The meaning of a sentence is often built from the meanings of its parts and the way they are combined, which explains how we understand sentences we have never heard."
+    },
+    {
+     "id": "symbol-grounding",
+     "title": "The symbol grounding problem",
+     "sentence": "The problem is how symbols such as words get their meaning, if they are only linked to other symbols and never to the things themselves."
+    },
+    {
+     "id": "names-descriptions",
+     "title": "Names and descriptions",
+     "sentence": "Philosophers ask whether a name is just a label or hides a description of the thing."
+    },
+    {
+     "id": "speech-acts",
+     "title": "Speech acts",
+     "sentence": "Saying something can be doing something, as in promising or warning."
+    },
+    {
+     "id": "implicature",
+     "title": "What is meant beyond what is said",
+     "sentence": "Speakers often mean more than their words state, and listeners use shared rules to work it out."
+    },
+    {
+     "id": "vagueness",
+     "title": "Vagueness",
+     "sentence": "Words such as tall or heap have no sharp edge, which causes puzzles about where they stop applying."
+    },
+    {
+     "id": "ambiguity",
+     "title": "Ambiguity",
+     "sentence": "A word or sentence is ambiguous when it can be read in more than one way."
+    },
+    {
+     "id": "concepts-categories",
+     "title": "Concepts and categories",
+     "sentence": "Concepts are the ideas we sort the world with, and thinkers disagree about what holds a category together."
+    },
+    {
+     "id": "metaphor",
+     "title": "Metaphor",
+     "sentence": "A metaphor describes one thing in terms of another and shapes how we think about it."
+    },
+    {
+     "id": "translation-indeterminacy",
+     "title": "Translation",
+     "sentence": "W. V. Quine argued that there may be many equally good ways to translate between languages."
+    },
+    {
+     "id": "private-language",
+     "title": "Language as shared",
+     "sentence": "Wittgenstein argued that meaning needs shared rules that others can check."
+    }
+   ]
+  },
+  {
+   "area": "Foundations of ethics",
+   "ideas": [
+    {
+     "id": "right-wrong",
+     "title": "Right and wrong",
+     "sentence": "Ethics asks what makes an act right or wrong and how we should live."
+    },
+    {
+     "id": "moral-intuitions",
+     "title": "Moral intuitions",
+     "sentence": "We often feel strongly that an act is wrong before we have a reason, and we ask how far to trust that feeling."
+    },
+    {
+     "id": "is-ought",
+     "title": "Is and ought",
+     "sentence": "David Hume noted that facts about how things are do not by themselves tell us how things ought to be, so values cannot simply be read off data."
+    },
+    {
+     "id": "moral-relativism",
+     "title": "Moral relativism",
+     "sentence": "Relativists say that what is right depends on a culture or a person, while critics say this makes criticism of any practice impossible."
+    },
+    {
+     "id": "moral-realism",
+     "title": "Moral realism",
+     "sentence": "Realists say there are moral facts that hold whatever anyone thinks."
+    },
+    {
+     "id": "moral-motivation",
+     "title": "Why be moral",
+     "sentence": "This asks what reason a person has to do what is right when it costs them."
+    },
+    {
+     "id": "egoism",
+     "title": "Self-interest and ethics",
+     "sentence": "Egoists say we ought to look after our own interests, and others reply that ethics needs concern for others."
+    },
+    {
+     "id": "reflective-equilibrium",
+     "title": "Reflective equilibrium",
+     "sentence": "This is a way of reaching moral views by adjusting general principles and judgements about particular cases until they fit together."
+    },
+    {
+     "id": "moral-uncertainty",
+     "title": "Moral uncertainty",
+     "sentence": "When we are not sure which moral view is right, we can ask how to act in a way that respects the chance that each view is correct."
+    },
+    {
+     "id": "ethics-religion",
+     "title": "Ethics and religion",
+     "sentence": "Some people ground right and wrong in religion, and others ground it in reason or human nature."
+    },
+    {
+     "id": "evolution-morality",
+     "title": "Where morality comes from",
+     "sentence": "Scientists and philosophers ask how caring and fairness arose in humans and what that tells us about their authority."
+    }
+   ]
+  },
+  {
+   "area": "Ethical theories",
+   "ideas": [
+    {
+     "id": "consequentialism",
+     "title": "Consequentialism",
+     "sentence": "Consequentialists hold that the right act is the one with the best results, and they disagree about what counts as best and whose results count."
+    },
+    {
+     "id": "utilitarianism",
+     "title": "Utilitarianism",
+     "sentence": "Utilitarians say the right act is the one that does the most good for everyone affected, counting each person equally, and critics worry that this can overlook individuals."
+    },
+    {
+     "id": "hedonic-preference",
+     "title": "Pleasure or preference",
+     "sentence": "Utilitarians disagree about whether the good is pleasure, satisfied wishes, or something wider."
+    },
+    {
+     "id": "act-rule",
+     "title": "Act and rule views",
+     "sentence": "Act views judge each act by its result, while rule views judge the rule that would do most good."
+    },
+    {
+     "id": "deontology",
+     "title": "Duties and rules",
+     "sentence": "Deontologists hold that some acts are required or forbidden whatever their results, such as keeping promises or not using people merely as a means."
+    },
+    {
+     "id": "kantian-ethics",
+     "title": "Kant and respect for persons",
+     "sentence": "Immanuel Kant held that we must act on rules everyone could follow and never treat people only as tools."
+    },
+    {
+     "id": "duty-conflicts",
+     "title": "When duties conflict",
+     "sentence": "When two duties clash, we need ways to decide which wins."
+    },
+    {
+     "id": "virtue-ethics",
+     "title": "Virtue ethics",
+     "sentence": "Virtue ethics asks what kind of person to be rather than what single act to do, and it stresses habits of character such as honesty, courage and fairness."
+    },
+    {
+     "id": "care-ethics",
+     "title": "Ethics of care",
+     "sentence": "Care ethics stresses relationships and responsibility for those who depend on us."
+    },
+    {
+     "id": "contractualism",
+     "title": "Contractualism",
+     "sentence": "Contractualists say an act is wrong if it breaks rules that no one could reasonably reject."
+    },
+    {
+     "id": "double-effect",
+     "title": "Double effect",
+     "sentence": "Some hold that harm caused as a side effect is easier to excuse than harm that is aimed at."
+    },
+    {
+     "id": "trolley-problems",
+     "title": "Trolley problems",
+     "sentence": "These thought experiments set a choice between harms, such as diverting a runaway trolley, to test whether outcomes or the manner of acting matter more."
+    },
+    {
+     "id": "supererogation",
+     "title": "Beyond the call of duty",
+     "sentence": "Some good acts are admirable but not required, and philosophers ask where the line lies."
+    }
+   ]
+  },
+  {
+   "area": "Justice and fairness",
+   "ideas": [
+    {
+     "id": "distributive-justice",
+     "title": "Distributive justice",
+     "sentence": "Distributive justice asks how goods, burdens and chances should be shared out, with views that favour equal shares, need, desert or free exchange."
+    },
+    {
+     "id": "equal-opportunity",
+     "title": "Equality of opportunity",
+     "sentence": "This asks whether people should have an equal chance to succeed whatever their background."
+    },
+    {
+     "id": "desert-merit",
+     "title": "Desert and merit",
+     "sentence": "Some say rewards should follow effort or merit, and others doubt how far anyone deserves their talents."
+    },
+    {
+     "id": "veil-of-ignorance",
+     "title": "The veil of ignorance",
+     "sentence": "John Rawls proposed choosing rules for society without knowing your own place in it, on the thought that this would make the rules fair to everyone."
+    },
+    {
+     "id": "libertarian-justice",
+     "title": "Justice as fair exchange",
+     "sentence": "Libertarians say a distribution is just if it came about through free and fair transfers."
+    },
+    {
+     "id": "procedural-justice",
+     "title": "Fair procedures",
+     "sentence": "A decision is fairer when made by a process that is open, consistent and lets people be heard."
+    },
+    {
+     "id": "punishment",
+     "title": "Punishment",
+     "sentence": "Thinkers disagree whether punishment is for deterrence, for repayment, or for repairing harm."
+    },
+    {
+     "id": "equality-discrimination",
+     "title": "Equality and discrimination",
+     "sentence": "Equality asks when treating people differently is wrong, and discrimination is the unfair kind of difference, which can be direct or arise from patterns that harm one group."
+    },
+    {
+     "id": "social-contract",
+     "title": "The social contract",
+     "sentence": "Some thinkers explain the state by an agreement among people to live under shared rules."
+    },
+    {
+     "id": "legitimacy",
+     "title": "Legitimate authority",
+     "sentence": "This asks when a government or an institution has the right to command us."
+    },
+    {
+     "id": "civil-disobedience",
+     "title": "Civil disobedience",
+     "sentence": "Breaking a law openly and peacefully to protest an injustice raises questions about duty to the law."
+    },
+    {
+     "id": "global-justice",
+     "title": "Justice across borders",
+     "sentence": "This asks what rich and poor countries and people owe each other."
+    },
+    {
+     "id": "intergenerational-justice",
+     "title": "Justice between generations",
+     "sentence": "We ask what we owe people who will live after us."
+    }
+   ]
+  },
+  {
+   "area": "Rights and who counts",
+   "ideas": [
+    {
+     "id": "rights",
+     "title": "Rights",
+     "sentence": "A right is a claim that others must respect, such as a claim to privacy or to a fair hearing, and thinkers argue about where rights come from and when they can be outweighed."
+    },
+    {
+     "id": "negative-positive-rights",
+     "title": "Freedom from and claims to",
+     "sentence": "Negative rights stop others interfering, while positive rights give a claim to help."
+    },
+    {
+     "id": "consent",
+     "title": "Consent",
+     "sentence": "Consent changes what it is right to do to someone, and it must be informed and free to count."
+    },
+    {
+     "id": "privacy-right",
+     "title": "Privacy as a right",
+     "sentence": "This asks why a private sphere matters and how much control people should have over information about themselves."
+    },
+    {
+     "id": "free-speech",
+     "title": "Freedom of speech",
+     "sentence": "Defenders say open speech helps truth and freedom, and limits are debated where speech causes harm."
+    },
+    {
+     "id": "harm-principle",
+     "title": "The harm principle",
+     "sentence": "John Stuart Mill argued that power over a person is justified only to prevent harm to others."
+    },
+    {
+     "id": "paternalism",
+     "title": "Paternalism",
+     "sentence": "Paternalism is overriding someone's choice for their own good, and it is debated when this is fair."
+    },
+    {
+     "id": "human-dignity",
+     "title": "Human dignity",
+     "sentence": "Many thinkers hold that every person has a worth that must be respected and cannot be traded away."
+    },
+    {
+     "id": "moral-status",
+     "title": "Moral status",
+     "sentence": "A being has moral status if its interests matter for their own sake, and views differ about what gives it, such as sentience, reason or relationships."
+    },
+    {
+     "id": "animal-ethics",
+     "title": "Animals and ethics",
+     "sentence": "This asks what we owe animals and whether their suffering counts as much as ours."
+    },
+    {
+     "id": "environment-value",
+     "title": "Valuing nature",
+     "sentence": "Some say nature has value only for people, and others say it matters in itself."
+    },
+    {
+     "id": "future-people",
+     "title": "Future people",
+     "sentence": "We ask whether people who do not yet exist have claims on us."
+    }
+   ]
+  },
+  {
+   "area": "Responsibility and ethics in practice",
+   "ideas": [
+    {
+     "id": "responsibility-causes",
+     "title": "Responsibility and knowledge",
+     "sentence": "People are usually held responsible for what they knew or should have known."
+    },
+    {
+     "id": "collective-responsibility",
+     "title": "Shared responsibility",
+     "sentence": "When a group acts, it is hard to say who is to blame."
+    },
+    {
+     "id": "honesty-deception",
+     "title": "Honesty and deception",
+     "sentence": "Lying and misleading are widely seen as wrong, and thinkers argue about when they might be excused."
+    },
+    {
+     "id": "trust-ethics",
+     "title": "Trust",
+     "sentence": "Trust lets us rely on others, and breaking it harms more than the single act."
+    },
+    {
+     "id": "risk-ethics",
+     "title": "Ethics of risk",
+     "sentence": "We ask how much risk may be imposed on others and who should decide."
+    },
+    {
+     "id": "dual-use",
+     "title": "Dual use and misuse",
+     "sentence": "Knowledge and tools made for good can be turned to harm."
+    },
+    {
+     "id": "whistleblowing",
+     "title": "Whistleblowing",
+     "sentence": "Revealing wrongdoing from the inside can be a duty and a risk."
+    },
+    {
+     "id": "professional-ethics",
+     "title": "Professional ethics",
+     "sentence": "Professions set standards of conduct because others rely on their skill."
+    },
+    {
+     "id": "bioethics",
+     "title": "Bioethics",
+     "sentence": "Bioethics covers consent, life and death, and fair care in medicine and research."
+    },
+    {
+     "id": "tech-ethics",
+     "title": "Ethics of technology",
+     "sentence": "This asks who gains and who is harmed when new technology is built and used."
+    }
+   ]
+  }
+ ]
+}
