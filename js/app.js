@@ -923,7 +923,7 @@ function renderAtlas(key, term){
   if (!WL){ v.innerHTML = '<div class="wrap"><p>The Atlas could not load.</p></div>'; return; }
   const sel = atlasParse(key);
   if (!$('#atlasHost', v) || !atlasInst.page){
-    v.innerHTML = `<div class="atlaspage"><div class="wrap">${atlasHead(false)}</div><div class="atlas-host" id="atlasHost"></div><div class="wrap">${atlasLegend()}</div><div class="lens" id="lens"></div></div>`;
+    v.innerHTML = `<div class="atlaspage"><div class="wrap">${atlasHead(false)}</div><div class="lens" id="lens"></div><div class="wrap athead"><h2>Every topic at once</h2><p>Each row is a subject, Year 1 on the left to Year 13 on the right. Tap any bar to see the topic and where it leads in AI.</p></div><div class="atlas-host" id="atlasHost"></div><div class="wrap">${atlasLegend()}</div></div>`;
     mountAtlas($('#atlasHost', v), h => selectInAtlas(h, true), 'page');
     wireAtlasHead(v);
     $('#lens', v).addEventListener('click', e => {
@@ -948,6 +948,7 @@ function selectInAtlas(h, scroll){
 function renderLens(sel, term){
   const box = $('#lens', views.atlas); if (!box) return;
   box.style.removeProperty('--c');
+  $('.atlaspage', views.atlas) && $('.atlaspage', views.atlas).classList.toggle('picked', !!sel);
   if (!sel){ document.title = 'Subjects · glassbox'; box.innerHTML = introLens(); return; }
   if (sel.kind === 'g'){ document.title = `${C[sel.id].t} · Subjects · glassbox`; fitInto(box, sel.id, term, {eyebrow: 'In the AI genome', school: schoolSection(sel.id)}); return; }
   if (sel.kind === 's'){ document.title = `${WL.subjectById[sel.id].name} · Subjects · glassbox`; box.innerHTML = subjectLens(sel.id); return; }
@@ -1175,18 +1176,30 @@ function renderJourney(arg){
 
 /* One idea, many fields: the ideas that school meets under the most different subjects. */
 function renderAcross(){
-  const v = views.across, rows = [];
+  const v = views.across, rows = [], subj = {};
   Object.keys(WL.toGenome).forEach(id => {
     if (!C[id]) return;
     const by = {};
     WL.toGenome[id].forEach(x => { const t = WL.byId[x.w]; if (t && !by[t.s]) by[t.s] = {t, why: x.why}; });
-    const n = Object.keys(by).length; if (n >= 3) rows.push({id, n, by});
+    const n = Object.keys(by).length; if (n < 3) return;
+    rows.push({id, n, by}); Object.keys(by).forEach(k => subj[k] = (subj[k] || 0) + 1);
   });
   rows.sort((a, b) => b.n - a.n || C[a.id].t.localeCompare(C[b.id].t));
+  const subs = Object.keys(subj).sort((a, b) => subj[b] - subj[a]);
+  const line = x => `<li><a href="#atlas/${x.t.id}"><b>${esc(WL.subjectById[x.t.s].name)}</b><span>${esc(x.t.t)}</span></a>${x.why ? `<em>${esc(x.why)}</em>` : ''}</li>`;
+  const card = (r, first) => { const xs = Object.values(r.by), lead = first ? xs.filter(x => x.t.s === first) : [], rest = xs.filter(x => !lead.includes(x)), show = [...lead, ...rest].slice(0, 2), more = [...lead, ...rest].slice(2);
+    return `<section class="acard" style="--rc:${colorOf(r.id)}"><header><a class="at" href="#idea/${r.id}" data-ref="${r.id}">${esc(C[r.id].t)}</a><span class="an">${r.n} subjects</span></header><p>${esc(C[r.id].s)}</p>
+      <ul>${show.map(line).join('')}</ul>${more.length ? `<details><summary>${more.length} more subject${more.length === 1 ? '' : 's'}</summary><ul>${more.map(line).join('')}</ul></details>` : ''}</section>`; };
+  const paint = (f, all) => { const list = rows.filter(r => !f || r.by[f]), cut = all || f ? list : list.slice(0, 12);
+    $('.acr', v).innerHTML = cut.map(r => card(r, f)).join('') + (cut.length < list.length ? `<button class="amore" data-all>Show all ${list.length} ideas</button>` : '');
+    const m = $('.amore', v); if (m) m.addEventListener('click', () => paint(f, true));
+    $$('.afilt button', v).forEach(b => b.setAttribute('aria-pressed', String((b.dataset.s || '') === (f || '')))); };
   v.innerHTML = `<div class="wrap"><div class="jhead"><h1>One idea, many fields.</h1>
-    <p>These ${rows.length} ideas turn up in three or more school subjects, often under different names. Each one is a place where separate lessons turn out to be the same thing.</p></div>
-    <div class="acr">${rows.map(r => `<section class="acard" style="--rc:${colorOf(r.id)}"><h2><a href="#idea/${r.id}" data-ref="${r.id}">${esc(C[r.id].t)}</a><span>${r.n} subjects</span></h2><p>${esc(C[r.id].s)}</p>
-      <ul>${Object.values(r.by).map(x => `<li><a href="#atlas/${x.t.id}"><b>${esc(WL.subjectById[x.t.s].name)}</b> ${esc(x.t.t)}</a>${x.why ? ` <em>${esc(x.why)}</em>` : ''}</li>`).join('')}</ul></section>`).join('')}</div></div>`;
+    <p>${rows.length} ideas turn up in three or more school subjects, often under different names. Pick a subject you know and see where it leads.</p></div>
+    <div class="afilt" role="group" aria-label="Choose a subject"><button data-s="">All</button>${subs.map(k => `<button data-s="${k}">${esc(WL.subjectById[k].name)}</button>`).join('')}</div>
+    <div class="acr"></div></div>`;
+  $$('.afilt button', v).forEach(b => b.addEventListener('click', () => paint(b.dataset.s)));
+  paint('');
   document.title = 'One idea, many fields · glassbox';
 }
 function renderGenome(){
@@ -1234,18 +1247,20 @@ function renderIdea(id, depthArg){
       <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#turn/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
     </nav>
     <article class="cmain">
-      <div class="ctop"><a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a><span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${G.backbone(id) ? ', just in time' : ''}</span><span class="dot"></span><span>Idea ${G.step[id]} of ${G.ids.length}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
+      <div class="ctop"><a class="st" href="#turn/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a><span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${G.backbone(id) ? ', just in time' : ''}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
       <h1 class="ctitle">${esc(c.t)}</h1>
       ${c.q ? `<p class="chook">${esc(c.q)}</p>` : `<p class="chook">${esc(baseOf(id).q)}</p>`}
+      ${c.written ? lensHTML(depth) : ''}
+      <div class="depth" id="depth"></div>
+      ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
+      ${c.written ? `<div class="cards2"><div class="note"><div class="k">In one sentence</div><p>${MD.inline(c.say, ref)}</p></div>${c.mixup ? `<div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div>` : ''}</div>` : ''}
+      <section class="cplace">
       ${nowPanel(id)}
       ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(r => pill(r, whyOf(id, r))).join('')}</div>
         ${req.some(r => whyOf(id, r)) ? `<details class="whys"><summary>Why ${req.length === 1 ? 'this comes' : 'these come'} first</summary><ul>${req.filter(r => whyOf(id, r)).map(r => `<li style="--pc:${colorOf(r)}"><a href="#idea/${r}" data-ref="${r}">${esc(C[r].t)}</a><span>${esc(whyOf(id, r))}</span></li>`).join('')}</ul></details>` : ''}` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
       ${G.backbone(id) && G.firstUse[id] ? `<div class="crests" style="margin-top:-18px"><span>You need it for</span>${pill(G.firstUse[id])}</div>` : ''}
       <a class="divein sm" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Dive in</b>See where it sits in the whole map</span><span class="ar">→</span></a>
-      ${c.written ? lensHTML(depth) : ''}
-      <div class="depth" id="depth"></div>
-      ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
-      ${c.written ? `<div class="cards2"><div class="note"><div class="k">In one sentence</div><p>${MD.inline(c.say, ref)}</p></div>${c.mixup ? `<div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div>` : ''}</div>` : ''}
+      </section>
       <section class="conn"><h3>Where it sits</h3>
         ${opens.length ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(x => pill(x, whyOf(x, id))).join('')}</div></div>` : ''}
         ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...xs].map(([x, w]) => pill(x, w)).join('')}</div></div>`).join('')}
@@ -1506,7 +1521,7 @@ function diveBeats(id, topic){
       sub: link[2] || `It leads straight into ${c.t}.`, topic, cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few - 1), ...over.slice(0, few - 1)], 2.3); m.ripple(id, near); }});
   }
   B.push({k: 'arrive', label: 'Where it lives', say: c.s,
-    sub: `It lives in turn ${st.n} of ${O.TURNS.length}, ${st.title}, on the ${base.name} strand, which asks: ${base.q}`,
+    sub: `It is one of the ideas behind ${lc(st.title)}. ${base.q.replace(/^./, ch => ch.toUpperCase())} That is the question it helps answer.`,
     cam: m => { m.clear(); m.select(id); m.focusOn(id, [id, ...under.slice(0, few), ...over.slice(0, few)], 2.3); if (!topic) m.ripple(id, near); }});
   if (anc.length) B.push({k: 'roots', label: 'What it stands on',
     say: `It stands on ${anc.length} idea${anc.length === 1 ? '' : 's'}, ${G.level[id]} layer${G.level[id] === 1 ? '' : 's'} deep.`,
@@ -1553,6 +1568,7 @@ function diveShell(v){
     <div class="dvstage" id="dvStage"></div>
     <svg class="dvhud" id="dvHud" aria-hidden="true"></svg>
     <div class="dvdoors" id="dvDoors"></div>
+    <aside class="dvlocal" id="dvLocal" aria-label="What this idea stands on and opens"></aside>
     <header class="dvtop">
       <button class="dvx" data-dvclose aria-label="Leave the dive">${'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>'}</button>
       <nav class="dvtrail" id="dvTrail" aria-label="Your dive so far"></nav>
@@ -1597,7 +1613,7 @@ function renderDive(key){
       if (dive.untick) dive.untick();
       dive.untick = m.onTick(diveHud);
     }
-    if (!target){ diveHush(); dive.id = null; dive.beats = []; $('#dvCap').innerHTML = ''; $('#dvDoors').innerHTML = ''; $('#dvHud').innerHTML = '';
+    if (!target){ diveHush(); dive.id = null; dive.beats = []; $('#dvCap').innerHTML = ''; $('#dvDoors').innerHTML = ''; $('#dvLocal').innerHTML = ''; delete $('#dvLocal').dataset.id; $('#dvHud').innerHTML = '';
       if (m){ m.clear(); m.home(); m.spin(true); } return divePicker(); }
     $('#dvPick').hidden = true; $('.dive').classList.remove('picking');
     const fresh = dive.id !== target.id || dive.topic !== target.topic;
@@ -1626,7 +1642,7 @@ function diveGo(i, byHand){
   if (byHand && dive.beats[dive.i].deep) dive.playing = false;
   const b = dive.beats[dive.i];
   if (dive.map) b.cam(dive.map);
-  diveCaption(); diveDoorsPaint(); diveSay();
+  diveCaption(); diveDoorsPaint(); diveLocal(); diveSay();
 }
 function diveSay(){
   const b = dive.beats[dive.i]; if (!b) return;
@@ -1663,6 +1679,23 @@ function diveDepth(){
     <a class="dvfull" href="#idea/${id}/${n}">Open the full page, with checks <span class="ar">→</span></a>
     <div class="dvnext">${under.length ? `<div><small>Dive down</small>${under.slice(0, 4).map(x => diveChip(x)).join('')}</div>` : ''}${over.length ? `<div><small>Dive up</small>${over.slice(0, 4).map(x => diveChip(x)).join('')}</div>` : ''}</div>`;
   const rd = $('.dvread', box); if (rd) rd.scrollTop = 0;
+}
+
+/* The local map: the idea, what it stands on and what it opens, in words you can read and tap.
+   The 3D network behind it is the backdrop; this is the part you use. */
+function diveLocal(){
+  const el = $('#dvLocal'), id = dive.id; if (!el) return;
+  if (!id || (el.dataset.id === id && el.dataset.topic === (dive.topic || ''))) return;
+  el.dataset.id = id; el.dataset.topic = dive.topic || '';
+  const c = C[id], under = G.req(id), over = G.leadsTo(id), doors = (diveDoors(id).doors || []).slice(0, 3);
+  const row = (cls, label, ids, chip) => ids.length ? `<div class="lrow ${cls}"><small>${label}</small><div>${ids.slice(0, 4).map(chip).join('')}${ids.length > 4 ? `<span class="lmore">and ${ids.length - 4} more</span>` : ''}</div></div>` : '';
+  const school = w => { const t = WL.byId[w], sj = WL.subjectById[t.s]; return `<button class="lchip" data-dive="${w}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span>${esc(t.t)}<small>${esc(sj.name)}</small></span></button>`; };
+  const idea = x => `<button class="lchip" data-dive="${x}" style="--c:${nodeColor(x)}"><i></i><span>${esc(nodeTitle(x))}</span></button>`;
+  el.innerHTML = `${row('up', 'It opens the way to', over, idea)}
+    <a class="lme" href="#idea/${id}" style="--c:${colorOf(id)}"><b>${esc(c.t)}</b><span>${esc(c.s)}</span></a>
+    ${row('down', 'It stands on', under, idea)}
+    ${row('met', 'You have met it at school as', doors.map(d => d.w), school)}`;
+  el.classList.remove('in'); void el.offsetWidth; el.classList.add('in');
 }
 function diveTrail(){
   const t = $('#dvTrail'); if (!t) return;

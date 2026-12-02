@@ -1,7 +1,66 @@
-.acr{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:24px 0 90px}
-.acard{border:1px solid color-mix(in srgb,var(--rc) 35%,transparent);border-radius:16px;padding:18px 20px;background:color-mix(in srgb,var(--rc) 6%,transparent)}
-.acard h2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:1.15rem;margin:0 0 6px}
-.acard h2 span{font-size:.75rem;opacity:.6;white-space:nowrap}
-.acard p{margin:0 0 10px;opacity:.85}
-.acard ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.acard li em{display:block;font-style:normal;opacity:.65;font-size:.9rem}
+.afilt{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;margin:8px 0 6px;scrollbar-width:none;position:sticky;top:56px;z-index:5;background:var(--ink)}
+.afilt::-webkit-scrollbar{display:none}
+.afilt button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:.92rem;cursor:pointer;transition:background .2s,color .2s}
+.afilt button[aria-pressed=true]{background:var(--tx);color:var(--ink);border-color:transparent}
+.acr{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:10px 0 90px}
+.acard{border:1px solid color-mix(in srgb,var(--rc) 28%,transparent);border-radius:18px;padding:20px 22px;background:color-mix(in srgb,var(--rc) 5%,transparent);animation:arise .35s ease both}
+.acard header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.acard .at{font:600 1.15rem var(--serif);color:inherit;text-decoration:none}
+.acard .at:hover{color:var(--rc)}
+.acard .an{font-size:.75rem;opacity:.55;white-space:nowrap}
+.acard p{margin:0 0 14px;opacity:.8;line-height:1.5}
+.acard ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.acard li a{display:flex;flex-direction:column;min-height:44px;justify-content:center;padding:6px 0;color:inherit;text-decoration:none;border-top:1px solid var(--line)}
+.acard li a b{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--rc);font-weight:600}
+.acard li a span{font-weight:500}
+.acard li em{display:block;font-style:normal;opacity:.62;font-size:.88rem;line-height:1.45;padding:0 0 8px}
+.acard details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:.88rem;opacity:.7;border-top:1px solid var(--line);list-style:none}
+.acard details summary::before{content:"+";margin-right:8px;font-weight:600}
+.acard details[open] summary::before{content:"\2212"}
+@keyframes arise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.acard{animation:none}}
+
+/* Dive: the readable local map beside the 3D backdrop */
+.dvlocal{position:absolute;right:28px;top:50%;transform:translateY(-50%);z-index:4;width:320px;display:flex;flex-direction:column;gap:14px;pointer-events:auto}
+.dvlocal:empty{display:none}
+.dvlocal.in > *{animation:arise .45s var(--ease) both}
+.dvlocal.in > *:nth-child(2){animation-delay:.06s}.dvlocal.in > *:nth-child(3){animation-delay:.12s}.dvlocal.in > *:nth-child(4){animation-delay:.18s}
+.lrow small{display:block;font:500 .7rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);margin:0 0 8px 2px}
+.lrow > div{display:flex;flex-wrap:wrap;gap:8px}
+.lchip{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:8px 14px;border-radius:14px;border:1px solid var(--line2);background:color-mix(in srgb,#041119 72%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--tx);font:500 .9rem var(--sans);text-align:left;cursor:pointer;transition:border-color .2s,transform .2s var(--ease)}
+.lchip:hover{border-color:var(--c);transform:translateY(-1px)}
+.lchip i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.lchip small{display:block;font-size:.74rem;color:var(--tx3);font-weight:400}
+.lmore{align-self:center;font-size:.8rem;color:var(--tx3);padding:0 4px}
+.lme{display:block;padding:18px 20px;border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 12%,#041119 80%);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--tx);text-decoration:none;box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 7%,transparent)}
+.lme b{display:block;font:600 1.35rem/1.2 var(--serif);margin-bottom:6px}
+.lme span{display:block;font-size:.9rem;line-height:1.5;color:var(--tx2)}
+.lrow.met{display:none}
+.dive.deepopen .dvlocal,.dive.picking .dvlocal{display:none}
+@media (max-width:1100px){ .dvlocal{width:280px;right:18px} }
+@media (max-width:860px){
+  .dvlocal{left:14px;right:14px;top:62px;transform:none;width:auto;max-height:calc(54vh - 70px);overflow-y:auto;gap:12px;padding-bottom:6px}
+  .dive:not(.picking) .dvstage{opacity:.32;transition:opacity .6s}
+  .dvdoors,.dvhud{display:none}
+  .lrow.met{display:block}
+  .lme b{font-size:1.2rem}
+}
+@media (max-width:860px){ .lme span{display:none} .lme{padding:14px 18px} }
+
+/* Subjects: the readable list first; the full chart below it, with a heading. When a topic is picked, its card moves under the chart where you tapped. */
+.atlaspage{display:flex;flex-direction:column}
+.atlaspage > *{min-width:0;max-width:100%}
+.atlaspage .athead h2{font:600 1.4rem var(--serif);margin:40px 0 6px}
+.atlaspage .athead p{color:var(--tx2);margin:0 0 14px;max-width:60ch}
+.atlaspage.picked .lens{order:9}
+.atlaspage.picked > .wrap:last-child{order:8}
+
+/* Touch: every tappable thing at least 44px tall */
+@media (pointer:coarse){
+  .crests .pill,.conn .pill,.crail a,.dvchip,.chips button,.ask-ex button,.dvtrail button,.crumb a{min-height:44px;display:inline-flex;align-items:center}
+}
+.amore{grid-column:1/-1;justify-self:center;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--tx);font:500 .95rem var(--sans);cursor:pointer}
+.acard .at{display:inline-flex;align-items:center;min-height:44px}
+@media (pointer:coarse){
+  .rchip,.linkish,.prevlink,.ystep,.mlens a,.ctop .st{min-height:44px;display:inline-flex;align-items:center}
+}
