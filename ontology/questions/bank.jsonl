@@ -77,3 +77,5 @@
 {"id":"q-geom-2","who":"Year 7 pupil","q":"Where do angles fit?","expect":{"ok":true,"focus":"ma-angles","mentions":["similarity"]}}
 {"id":"q-geom-3","who":"Year 8 pupil","q":"Why do prime numbers matter?","expect":{"ok":true,"focus":"ma-number-properties","mentions":["crypto"]}}
 {"id":"q-geom-4","who":"Year 10 pupil","q":"histograms","expect":{"ok":true,"focus":"ma-charts"}}
+{"id":"q-ring3-1","who":"Student","q":"What is a black hole?","expect":{"ok":true,"mentions":["black-holes"]}}
+{"id":"q-ring3-2","who":"Year 10 pupil","q":"How does the greenhouse effect connect to AI?","expect":{"ok":true,"mentions":["greenhouse"]}}

@@ -22,5 +22,11 @@
   "name": "Second ring, December 2026",
   "role": "seed",
   "note": "Ideas from other fields added in December 2026 with AI assistance. Not yet reviewed by a teacher or subject expert."
+ },
+ {
+  "id": "ring3-2026-12",
+  "name": "Full genome, December 2026",
+  "role": "seed",
+  "note": "Ideas completing each field's own genome, added in December 2026 with AI assistance. Not yet reviewed by a teacher or subject expert."
  }
 ]
