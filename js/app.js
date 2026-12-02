@@ -292,6 +292,21 @@ function startHook(){
     setTimeout(() => { i = (i + 1) % HOOK.length; a.textContent = HOOK[i][0]; b.textContent = HOOK[i][1] + '.'; a.classList.remove('out'); b.classList.remove('out'); }, 420);
   }, 3200);
 }
+
+/* The four promises under the hero. Each is a door into the thing it describes, with live numbers. */
+function homeHooks(){
+  const deep = 'cross-entropy', anc = C[deep] ? G.ancestors(deep).size : 0;
+  const lay = C[deep] ? new Set([...G.ancestors(deep), deep].map(x => G.level[x])).size - 1 : 0;
+  const many = WL ? Object.keys(WL.toGenome).filter(id => C[id] && new Set(WL.toGenome[id].map(x => WL.byId[x.w] && WL.byId[x.w].s)).size >= 3).length : 0;
+  const H = [
+    ['#roots/' + deep, 'Go down the rabbit hole', `Cross-entropy rests on ${anc} other ideas, ${lay} layers deep. See every one, then climb back up.`],
+    ['#idea/attention', 'Pick your depth', 'Every idea five ways: a picture, plain words, how it works, the maths, and what is still unsolved.'],
+    ['#atlas', 'Start from school', `${WL ? WL.concepts.length : 0} topics from ${WL ? WL.SUBJECTS.length : 0} subjects, from fractions to the eye, each one a door into AI.`],
+    ['#across', 'One idea, many fields', `${many} ideas you have already met in maths, physics, biology or music, under another name.`]
+  ];
+  return `<div class="hooks">${H.map(([h, t, d], i) => `<a class="hook" href="${h}" style="--i:${i}"><b>${t}</b><span>${d}</span><i aria-hidden="true">→</i></a>`).join('')}</div>
+    <p class="proof">${G.ids.length} ideas · ${G.edges.filter(e => ['req', 'vs', 'pair', 'isa', 'part', 'uses', 'guards'].includes(e.type)).length.toLocaleString('en-GB')} links between them, each with a reason · free, open, no sign-up</p>`;
+}
 function renderHome(){
   const v = views.home, s = S(), last = s.last && C[s.last] ? s.last : null;
   const first = G.journey[0];
@@ -301,9 +316,10 @@ function renderHome(){
     <div class="hlead">
       <div class="eyebrow">Free and open · the genome of AI</div>
       <h1 class="hookh" aria-label="The maths you’re learning runs ChatGPT. So does the rest of what you learn.">The <span class="rw" id="rwA">maths</span> you’re learning runs <span class="rw" id="rwB">ChatGPT.</span></h1>
-      <p class="lead">Bring anything you’re learning, or stuck on. See every place it leads in AI, and each step in between. Nothing you learn is wasted.</p>
+      <p class="lead">Every idea behind modern AI, traced back to something you already met at school. Ask about anything you are learning, or stuck on, and follow it as deep as you want to go.</p>
       ${askBox('', false)}
       <div class="askex" aria-label="Questions to try">${HOME_ASK.map(q => `<a href="#ask/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
+      ${homeHooks()}
     </div>
     <div class="route" aria-roledescription="carousel" aria-label="Five routes from school into AI">
       <div class="eyebrow live"><i></i>Worked out live from the graph</div>
