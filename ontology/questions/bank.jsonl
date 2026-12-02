@@ -73,3 +73,7 @@
 {"id":"q-ring2-2","who":"Curious adult","q":"What is the Chinese room?","expect":{"ok":true,"mentions":["chinese-room"]}}
 {"id":"q-ring2-3","who":"Student","q":"What is the prisoner's dilemma?","expect":{"ok":true,"mentions":["prisoners-dilemma"]}}
 {"id":"q-ring2-4","who":"Year 9 pupil","q":"I'm learning the periodic table, where does it fit?","expect":{"ok":true}}
+{"id":"q-geom-1","who":"Year 9 pupil","q":"Circle geometry","expect":{"ok":true,"focus":"ma-circles"}}
+{"id":"q-geom-2","who":"Year 7 pupil","q":"Where do angles fit?","expect":{"ok":true,"focus":"ma-angles","mentions":["similarity"]}}
+{"id":"q-geom-3","who":"Year 8 pupil","q":"Why do prime numbers matter?","expect":{"ok":true,"focus":"ma-number-properties","mentions":["crypto"]}}
+{"id":"q-geom-4","who":"Year 10 pupil","q":"histograms","expect":{"ok":true,"focus":"ma-charts"}}

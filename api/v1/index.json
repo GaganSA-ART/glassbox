@@ -9,13 +9,13 @@
  "homepage": "https://glassbox.page",
  "counts": {
   "ideas": 945,
-  "topics": 169,
+  "topics": 177,
   "subjects": 15,
-  "links": 2639,
+  "links": 2661,
   "derivedMentions": 7775,
   "sources": 23,
   "byStatus": {
-   "draft": 2639
+   "draft": 2661
   }
  },
  "endpoints": {
