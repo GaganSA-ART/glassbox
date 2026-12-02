@@ -18,7 +18,7 @@ let n = 0;
 const SKIP = new Set([path.join(ROOT, 'api/v1/nodes')]);
 const walk = (from, to) => { if (SKIP.has(from)) return; const st = fs.statSync(from);
   if (st.isDirectory()){ fs.mkdirSync(to, {recursive: true}); fs.readdirSync(from).forEach(f => walk(path.join(from, f), path.join(to, f))); }
-  else if (!/package\.json$/.test(from)){ fs.copyFileSync(from, to); n++; } };
+  else if (!/package\.json$/.test(from) && !/js\/figs-ideas[^/]*\.js$/.test(from)){ fs.copyFileSync(from, to); n++; } };   // figure sources are bundled into data/figs.js
 KEEP.forEach(f => { if (fs.existsSync(path.join(ROOT, f))) walk(path.join(ROOT, f), path.join(DIST, f)); });
 /* Every script and stylesheet the pages load is stamped with a hash of its contents
    (app.js?v=1a2b3c4d). A new deploy changes the address of whatever changed, so a returning
@@ -40,4 +40,6 @@ const ROUTES = {version: 1, include: ['/mcp', '/api/ask', '/api/signal', '/api/v
 fs.writeFileSync(path.join(DIST, '_routes.json'), JSON.stringify(ROUTES, null, 2) + '\n'); n++;
 const kb = Math.round(fs.statSync(path.join(DIST, '_worker.js')).size / 1024);
 console.log(`dist/: ${n} files, including _worker.js (${kb} KB: the engine, the graph and the MCP server)`);
-if (n > 950) { console.error('Too close to the 1,000-file limit for a Pages drag-and-drop upload.'); process.exit(1); }
+/* The site is deployed with wrangler, whose limit is 20,000 files. (Drag-and-drop upload stops at 1,000 and is no longer possible at this size.) */
+if (n > 15000) { console.error('Too close to the 20,000-file limit for a wrangler Pages deploy.'); process.exit(1); }
+if (n > 1000) console.log('note: over 1,000 files, so this build can only be deployed with wrangler, not by drag and drop.');

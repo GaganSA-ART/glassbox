@@ -525,8 +525,6 @@
 {"from":"semiconductor-bands","type":"needs","to":"atomic-energy-levels","why":"To follow band gaps and doping you first need energy levels and quantisation.","status":"draft","by":"ring2-2026-12"}
 {"from":"semiconductor-bands","type":"needs","to":"charge-current","why":"To follow band gaps and doping you first need charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
 {"from":"atoms-structure","type":"needs","to":"charge-current","why":"To follow atoms: nuclei and electrons you first need charge, current and voltage.","status":"draft","by":"ring2-2026-12"}
-{"from":"periodic-table","type":"needs","to":"atoms-structure","why":"To follow the periodic table you first need atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
-{"from":"chemical-bonds","type":"needs","to":"periodic-table","why":"To follow chemical bonds you first need the periodic table.","status":"draft","by":"ring2-2026-12"}
 {"from":"energy-landscapes","type":"needs","to":"chemical-bonds","why":"To follow energy landscapes of molecules you first need chemical bonds.","status":"draft","by":"ring2-2026-12"}
 {"from":"energy-landscapes","type":"needs","to":"conservation-of-energy","why":"To follow energy landscapes of molecules you first need energy and its conservation.","status":"draft","by":"ring2-2026-12"}
 {"from":"crystals-lattices","type":"needs","to":"chemical-bonds","why":"To follow crystals and lattices you first need chemical bonds.","status":"draft","by":"ring2-2026-12"}
@@ -592,7 +590,6 @@
 {"from":"ai-chips","type":"uses","to":"semiconductor-bands","why":"TPUs and other AI chips draws on band gaps and doping.","status":"draft","by":"ring2-2026-12"}
 {"from":"chip-design","type":"uses","to":"semiconductor-bands","why":"How chips are designed and made draws on band gaps and doping.","status":"draft","by":"ring2-2026-12"}
 {"from":"materials-discovery","type":"uses","to":"atoms-structure","why":"Discovering new materials draws on atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
-{"from":"materials-discovery","type":"uses","to":"periodic-table","why":"Discovering new materials draws on the periodic table.","status":"draft","by":"ring2-2026-12"}
 {"from":"protein-folding","type":"uses","to":"chemical-bonds","why":"Predicting protein shapes draws on chemical bonds.","status":"draft","by":"ring2-2026-12"}
 {"from":"materials-discovery","type":"uses","to":"chemical-bonds","why":"Discovering new materials draws on chemical bonds.","status":"draft","by":"ring2-2026-12"}
 {"from":"loss-landscape","type":"uses","to":"energy-landscapes","why":"Loss landscapes draws on energy landscapes of molecules.","status":"draft","by":"ring2-2026-12"}
@@ -620,7 +617,6 @@
 {"from":"ph-conductors","type":"same-idea","to":"semiconductor-bands","why":"The school topic Conductors, insulators and semiconductors teaches band gaps and doping.","status":"draft","by":"ring2-2026-12"}
 {"from":"ph-atoms","type":"same-idea","to":"atoms-structure","why":"The school topic Atomic structure teaches atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
 {"from":"ch-elements","type":"same-idea","to":"atoms-structure","why":"The school topic Atoms, elements and compounds teaches atoms: nuclei and electrons.","status":"draft","by":"ring2-2026-12"}
-{"from":"ch-periodic-table","type":"same-idea","to":"periodic-table","why":"The school topic The periodic table teaches the periodic table.","status":"draft","by":"ring2-2026-12"}
 {"from":"ch-bonding","type":"same-idea","to":"chemical-bonds","why":"The school topic Bonding and structure teaches chemical bonds.","status":"draft","by":"ring2-2026-12"}
 {"from":"ch-crystals","type":"same-idea","to":"crystals-lattices","why":"The school topic Crystals and new materials teaches crystals and lattices.","status":"draft","by":"ring2-2026-12"}
 {"from":"ph-forces","type":"same-idea","to":"newton-laws","why":"The school topic Forces and motion teaches forces and Newton's laws.","status":"draft","by":"ring2-2026-12"}

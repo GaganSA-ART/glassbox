@@ -69,3 +69,7 @@
 {"id": "q-think-4", "who": "Practitioner", "q": "How is a premortem different from red-teaming?", "expect": {"ok": true, "mentions": ["premortem", "red-teaming"]}}
 {"id": "q-think-5", "who": "Practitioner", "q": "How do I estimate how long a new AI project will really take?", "expect": {"ok": true, "mentions": ["reference-class", "back-of-envelope"]}}
 {"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "mentions": ["systems-feedback", "feedback-loops"]}}
+{"id":"q-ring2-1","who":"Student","q":"What is natural selection?","expect":{"ok":true,"mentions":["natural-selection"]}}
+{"id":"q-ring2-2","who":"Curious adult","q":"What is the Chinese room?","expect":{"ok":true,"mentions":["chinese-room"]}}
+{"id":"q-ring2-3","who":"Student","q":"What is the prisoner's dilemma?","expect":{"ok":true,"mentions":["prisoners-dilemma"]}}
+{"id":"q-ring2-4","who":"Year 9 pupil","q":"I'm learning the periodic table, where does it fit?","expect":{"ok":true}}
