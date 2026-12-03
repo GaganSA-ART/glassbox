@@ -1,0 +1,2 @@
+# Fact-check a full-genome batch
+Follow tools/briefs/VERIFY2.md exactly, except: your file and batch json are the two paths you are given (not the 6NN names); the lint command is python3 tools/briefs/lint.py <file> <batch json>; write your log to tools/briefs/logs/<file name>. Extra care: medical, mental-health, legal and financial topics must describe, never advise; contested matters must read as contested.
