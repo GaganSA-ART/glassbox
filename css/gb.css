@@ -1408,3 +1408,20 @@ body[data-view=dive] .bar{display:none}
 .hookh .rw.out{opacity:0;transform:translateY(.12em);filter:blur(4px)}
 @media (prefers-reduced-motion:reduce){.hookh .rw{transition:none}}
 .loadingw{color:var(--tx3);padding:120px 0;font-size:15px}
+
+/* Where are you starting from? */
+.who h2{max-width:none}
+.whotabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0}
+.whotabs button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--tx2);font:500 15px/1.2 inherit;font-family:inherit;cursor:pointer;transition:color .2s,border-color .2s,background .25s}
+.whotabs button:hover{color:var(--tx);border-color:var(--line2)}
+.whotabs button[aria-selected="true"]{color:var(--tx);border-color:color-mix(in srgb,var(--c) 45%,transparent);background:color-mix(in srgb,var(--c) 11%,transparent)}
+.whotabs button:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.whopanel{margin-top:18px}
+.whoin{border-radius:22px;border:1px solid color-mix(in srgb,var(--c) 22%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--c) 6%,transparent),transparent 70%);padding:clamp(20px,3vw,32px);animation:whoin .45s var(--ease) both}
+.whol{font:500 clamp(20px,2.4vw,26px)/1.3 var(--serif);letter-spacing:-.01em;margin:0;max-width:34ch}
+.whoin .askex{margin-top:20px}
+.whogo{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:18px;font-weight:600;font-size:15px;color:var(--tx);text-decoration:none}
+.whogo .ar{color:var(--c);transition:transform .2s var(--ease)} .whogo:hover .ar{transform:translateX(3px)}
+@keyframes whoin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.endask .askbox{max-width:640px}
+@media (prefers-reduced-motion:reduce){.whoin{animation:none}}

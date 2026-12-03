@@ -312,6 +312,40 @@ function homeHooks(){
   return `<div class="hooks">${H.map(([h, t, d], i) => `<a class="hook" href="${h}" style="--i:${i}"><b>${t}</b><span>${d}</span><i aria-hidden="true">→</i></a>`).join('')}</div>
     <p class="proof">${G.ids.length} ideas · ${G.edges.filter(e => ['req', 'vs', 'pair', 'isa', 'part', 'uses', 'guards'].includes(e.type)).length.toLocaleString('en-GB')} links between them, each with a reason · free, open, no sign-up</p>`;
 }
+/* "Where are you starting from?": five starting points, each with a first step and three questions that are known to answer well. */
+const WHO = [
+  {k: 'pupil', t: 'At school', c: '#3E7BD6', line: 'Start from a topic you are learning now, and see where it leads in AI.', go: ['#atlas', 'Pick a school subject'],
+   q: ['Where does the maths I am learning show up in AI?', 'What is a vector?', 'How does ChatGPT work?']},
+  {k: 'teacher', t: 'Teaching', c: '#2F9E6E', line: 'Find the bridge from your syllabus to the AI your students already use.', go: ['#atlas', 'Browse topics by subject'],
+   q: ['How does probability connect to AI?', 'How do I explain gradient descent to a class?', 'Is attention in psychology the same as attention in AI?']},
+  {k: 'switch', t: 'Changing career', c: '#D9952B', line: 'Learn it in order, one idea at a time, from a single prediction to agents.', go: ['#journey', 'Start the journey'],
+   q: ['Where do I start with machine learning?', 'What do I need before transformers?', 'What is a foundation model?']},
+  {k: 'work', t: 'Working with AI', c: '#7262E0', line: 'Get straight to the ideas behind the tools you meet at work, and their limits.', go: ['#idea/language-model', 'Begin with language models'],
+   q: ['How do banks spot unusual card payments', 'What is RAG?', 'Why do models make things up?']},
+  {k: 'research', t: 'Researching', c: '#D35F8E', line: 'Go down to the roots of an idea, across fields, to what is still unsolved.', go: ['#roots/cross-entropy', 'Go down to the roots'],
+   q: ['How is entropy in physics related to cross entropy?', 'What is still unsolved about attention?', 'What do I need before backprop?']}
+];
+function mountWho(root){
+  if (!root) return;
+  const tabs = $('.whotabs', root), panel = $('.whopanel', root);
+  let pick = 0; try { const k = localStorage.getItem('gb.who'); const i = WHO.findIndex(w => w.k === k); if (i >= 0) pick = i; } catch (e) {}
+  tabs.innerHTML = WHO.map((w, i) => `<button type="button" role="tab" id="who-${w.k}" aria-controls="whop" style="--c:${w.c}">${w.t}</button>`).join('');
+  const show = (i, remember) => {
+    pick = i; const w = WHO[i];
+    [...tabs.children].forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
+    panel.setAttribute('aria-labelledby', 'who-' + w.k);
+    panel.innerHTML = `<div class="whoin" style="--c:${w.c}"><p class="whol">${esc(w.line)}</p>
+      <div class="askex">${w.q.map(q => `<a href="#ask/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
+      <a class="whogo" href="${w.go[0]}">${esc(w.go[1])} <span class="ar">→</span></a></div>`;
+    if (remember){ try { localStorage.setItem('gb.who', w.k); } catch (e) {} }
+  };
+  tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show([...tabs.children].indexOf(b), true); });
+  tabs.addEventListener('keydown', e => {
+    const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
+    e.preventDefault(); const i = (pick + d + WHO.length) % WHO.length; show(i, true); tabs.children[i].focus();
+  });
+  show(pick, false);
+}
 function renderHome(){
   const v = views.home, s = S(), last = s.last && C[s.last] ? s.last : null;
   const first = G.journey[0];
@@ -333,6 +367,13 @@ function renderHome(){
     </div>
   </div></section>
 
+  <section class="sec who" aria-labelledby="whoh"><div class="wrap">
+    <div class="eyebrow">Start where you are</div>
+    <h2 id="whoh">Where are you starting from?</h2>
+    <div class="whotabs" role="tablist" aria-label="Where are you starting from?"></div>
+    <div class="whopanel" role="tabpanel" id="whop"></div>
+  </div></section>
+
   <section class="sec hcore"><div class="wrap">
     <h2>Three ways in.</h2>
     <div class="cores">
@@ -351,8 +392,15 @@ function renderHome(){
     </div>
   </div></section>
 
-  <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">For builders: API and MCP</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths.</span></div></footer>`;
+  <section class="sec endask"><div class="wrap">
+    <h2>What are you stuck on?</h2>
+    <p class="sub">Ask in your own words. glassbox shows where it fits, what it stands on, and where it leads.</p>
+    ${askBox('', false)}
+  </div></section>
+
+  <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">For builders: API and MCP</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths. Every page is an AI-assisted draft until an expert has checked it. No adverts, no tracking.</span></div></footer>`;
   startHook();
+  mountWho($('.who', v));
   mountRoutes($('.route', v));
   const cores = $('.cores', v);
   if ('IntersectionObserver' in window){ const io = new IntersectionObserver(([en]) => { if (en.isIntersecting){ cores.classList.add('seen'); io.disconnect(); } }, {threshold: .3}); io.observe(cores); }
