@@ -363,11 +363,11 @@ So the story is not "two brains in one", but one brain that runs both languages 
 >> Experiments show that both languages are active even when only one is in use.
 
 ## 2
-**Bilingualism** is the use of two or more languages in everyday life. It is common: a large share of the world's people use more than one language, and in many countries it is the normal condition of growing up ([[language-acquisition]], learning a second language).
+**Bilingualism** is the use of two or more languages in everyday life. It is common: a large share of the world's people use more than one language, and in many countries it is the normal condition of growing up ([[language-acquisition]], [[second-language]]).
 
 **What the research shows.**
 
-- **Both languages are active.** Listening to a word in one language activates words in the other (words in the mind).
+- **Both languages are active.** Listening to a word in one language activates words in the other ([[lexicon]]).
 - **Control is needed.** The mind must select the language in use and hold back the other, which uses the control system described in [[cognitive-control]].
 - **Languages influence each other.** Words, sounds and grammar can carry over, in both directions.
 - **Switching has a cost.** Changing language mid-sentence is slightly slower than staying in one.

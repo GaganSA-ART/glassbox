@@ -1,3 +1,247 @@
+{"from": "argument-structure", "type": "needs", "to": "statements-claims", "why": "Premises and conclusions are both claims, so you need to know what a claim is first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "necessary-sufficient", "type": "needs", "to": "statements-claims", "why": "Each condition is a claim whose truth depends on another claim.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "conditionals", "type": "needs", "to": "statements-claims", "why": "An if-then claim joins two claims, so you need to know what a claim is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "conditionals", "type": "needs", "to": "necessary-sufficient", "why": "If A then B says that A is enough for B and B is needed for A.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "deduction-induction", "type": "needs", "to": "argument-structure", "why": "Both kinds of reasoning move from premises to a conclusion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "deduction-induction", "type": "needs", "to": "validity-soundness", "why": "Deduction is the case where the argument is valid.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "counterexamples", "type": "needs", "to": "argument-structure", "why": "A counterexample attacks the link between premises and conclusion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "counterexamples", "type": "needs", "to": "validity-soundness", "why": "An argument is valid only if no case makes the premises true and the conclusion false.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reductio", "type": "needs", "to": "validity-soundness", "why": "The method works because a valid argument from a true claim cannot reach something impossible.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reductio", "type": "needs", "to": "conditionals", "why": "Assuming a claim and drawing out what follows is an if-then step.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "informal-fallacies", "type": "needs", "to": "argument-structure", "why": "A fallacy is a flaw in how premises support a conclusion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circular-reasoning", "type": "needs", "to": "informal-fallacies", "why": "Circularity is one of the standard named fallacies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circular-reasoning", "type": "needs", "to": "validity-soundness", "why": "A circular argument can be valid yet give no one a reason to accept it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "false-dilemma", "type": "needs", "to": "informal-fallacies", "why": "It is a named fallacy of leaving out possibilities.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "formal-systems", "type": "needs", "to": "deduction-induction", "why": "A formal system is a way of making deduction mechanical.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "formal-systems", "type": "needs", "to": "validity-soundness", "why": "Its rules are designed to keep valid steps valid.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "paradoxes", "type": "needs", "to": "argument-structure", "why": "A paradox is an argument whose conclusion we cannot accept.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "paradoxes", "type": "needs", "to": "reductio", "why": "Showing the premises lead to a contradiction is the same shape as proof by contradiction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "possible-worlds", "type": "needs", "to": "statements-claims", "why": "Possibility and necessity are ways a claim can be true.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "possible-worlds", "type": "needs", "to": "counterfactuals", "why": "Thinking about what would have happened uses the same idea of other ways things could be.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "truth-theories", "type": "needs", "to": "statements-claims", "why": "Truth is the property that a claim has or lacks.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gettier-cases", "type": "needs", "to": "what-is-knowledge", "why": "The cases are aimed at the idea that knowledge is justified true belief.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gettier-cases", "type": "needs", "to": "justification", "why": "Each case turns on a belief that is justified yet still lucky.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reliable-processes", "type": "needs", "to": "justification", "why": "It is one answer to what makes a belief justified.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reliable-processes", "type": "needs", "to": "gettier-cases", "why": "It is one of the ideas offered to handle lucky true beliefs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "a-priori-empirical", "type": "needs", "to": "what-is-knowledge", "why": "The split is a way of sorting the sources of knowledge.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "a-priori-empirical", "type": "needs", "to": "rationalism-empiricism", "why": "Rationalists and empiricists disagree about how far thought alone can take us.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "knowing-how", "type": "needs", "to": "what-is-knowledge", "why": "It asks whether skill is a kind of knowledge at all.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "perception-knowledge", "type": "needs", "to": "what-is-knowledge", "why": "Perception is one of the sources that might give us knowledge.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "perception-knowledge", "type": "needs", "to": "scepticism", "why": "Illusions are the sceptic's first reason to doubt the senses.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "testimony-trust", "type": "needs", "to": "what-is-knowledge", "why": "It treats other people as a source of knowledge.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "testimony-trust", "type": "needs", "to": "justification", "why": "Trusting a source needs some reason to count as justified.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expertise-authority", "type": "needs", "to": "testimony-trust", "why": "Deferring to an expert is a special case of trusting what others say.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "epistemic-virtues", "type": "needs", "to": "justification", "why": "These habits are what good justification looks like in a person.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "disagreement", "type": "needs", "to": "degrees-of-belief", "why": "The question is how much our confidence should change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "disagreement", "type": "needs", "to": "testimony-trust", "why": "Another person's view is itself a piece of evidence from a source.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "epistemic-injustice", "type": "needs", "to": "testimony-trust", "why": "The harm arises when trust in a speaker is wrongly lowered.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "observation-theory", "type": "needs", "to": "perception-knowledge", "why": "Observation is a use of perception.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "observation-theory", "type": "needs", "to": "scientific-method", "why": "The tie matters because science tests theories against observations.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "underdetermination", "type": "needs", "to": "evidence-confirmation", "why": "The idea is that confirmation by evidence can leave rival theories standing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "underdetermination", "type": "needs", "to": "observation-theory", "why": "Our observations are read through theories, which feeds the problem.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "paradigms", "type": "needs", "to": "scientific-method", "why": "Kuhn's account is a challenge to the simple picture of the method.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "paradigms", "type": "needs", "to": "observation-theory", "why": "He argued that scientists in different frameworks see the evidence differently.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "scientific-realism", "type": "needs", "to": "scientific-explanation", "why": "The argument is about whether explanations in science are literally true.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "scientific-realism", "type": "needs", "to": "underdetermination", "why": "Anti-realists point to rival theories that fit the same evidence.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "models-idealisation", "type": "needs", "to": "scientific-explanation", "why": "Models are one of the main ways science explains things.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "models-idealisation", "type": "needs", "to": "scientific-method", "why": "Models are built, tested and revised as part of the method.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "laws-of-nature", "type": "needs", "to": "scientific-explanation", "why": "Laws are often what scientific explanations appeal to.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "laws-of-nature", "type": "needs", "to": "causation-meaning", "why": "The question of whether laws make things happen links straight to what causing is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measurement-validity", "type": "needs", "to": "scientific-method", "why": "Measurement is how theories are connected to the world.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measurement-validity", "type": "needs", "to": "measurement-error", "why": "A valid measure still has error, and the two problems are different.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "pseudoscience", "type": "needs", "to": "falsification", "why": "One proposed test is whether a claim could be shown wrong.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "pseudoscience", "type": "needs", "to": "scientific-method", "why": "Pseudoscience is defined by contrast with the method.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "peer-review", "type": "needs", "to": "scientific-method", "why": "Checking by others is part of how the method works in practice.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "peer-review", "type": "needs", "to": "testimony-trust", "why": "Trust in published science is trust in a chain of sources.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "statistical-evidence", "type": "needs", "to": "evidence-confirmation", "why": "Statistics is a careful way of saying how much evidence supports a claim.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "statistical-evidence", "type": "needs", "to": "sampling-distribution", "why": "The reach of a sample is described by how results vary from sample to sample.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "regularity-theory", "type": "needs", "to": "causation-meaning", "why": "It is one answer to what causing means.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "correlation-cause", "type": "needs", "to": "causation-meaning", "why": "The point is a distinction inside the meaning of causing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "correlation-cause", "type": "needs", "to": "correlation", "why": "Correlation is the statistical measure that is being warned about.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "confounders", "type": "needs", "to": "correlation-cause", "why": "Confounding is the most common reason a correlation misleads.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mechanisms", "type": "needs", "to": "causation-meaning", "why": "A mechanism is a detailed account of how one thing causes another.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "probabilistic-causation", "type": "needs", "to": "causation-meaning", "why": "It extends the idea of causing to cases without certainty.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "probabilistic-causation", "type": "needs", "to": "probability", "why": "The idea is stated using conditional chances.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "interventions", "type": "needs", "to": "correlation-cause", "why": "Interventions are the way round the problem of mere correlation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "interventions", "type": "needs", "to": "confounders", "why": "Random assignment breaks the link between the change and hidden causes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "causal-graphs", "type": "needs", "to": "graphs", "why": "The diagram is a directed graph of variables.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "causal-graphs", "type": "needs", "to": "interventions", "why": "The arrows are read as what would change if we intervened.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "causal-graphs", "type": "needs", "to": "confounders", "why": "The diagram shows where hidden causes sit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "causes-and-blame", "type": "needs", "to": "causation-meaning", "why": "Blame is claimed on the basis of a causal story.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "causes-and-blame", "type": "needs", "to": "moral-responsibility", "why": "Blame needs more than cause: it depends on what the person knew and could do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "explaining-history", "type": "needs", "to": "causation-meaning", "why": "It applies the idea of causing to large human events.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "explaining-history", "type": "needs", "to": "counterfactuals", "why": "Historians often ask what would have happened if one thing had gone differently.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mind-body", "type": "needs", "to": "consciousness", "why": "The puzzle is sharpest for conscious experience.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dualism", "type": "needs", "to": "mind-body", "why": "It is one of the main answers to the mind-body problem.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "physicalism", "type": "needs", "to": "mind-body", "why": "It is one of the main answers to the mind-body problem.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "behaviourism", "type": "needs", "to": "mental-states", "why": "It is a claim about what mental states really are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "behaviourism", "type": "needs", "to": "mind-body", "why": "It is an attempt to answer the mind-body problem without a hidden inner world.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mental-states", "type": "needs", "to": "mind-body", "why": "The question of what mental states are is part of the mind-body problem.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "qualia", "type": "needs", "to": "consciousness", "why": "Qualia are what makes up the content of conscious experience.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "qualia", "type": "needs", "to": "mental-states", "why": "They are proposed as one feature of mental states.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "other-minds", "type": "needs", "to": "mental-states", "why": "The question is whether others have the states we know in ourselves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "other-minds", "type": "needs", "to": "scepticism", "why": "It is a case of the general worry that we may be wrong about what we cannot check.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "emotion-theory", "type": "needs", "to": "mental-states", "why": "Emotions are one kind of mental state.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "animal-minds", "type": "needs", "to": "sentience", "why": "Which animals can feel is the question of animal sentience.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "animal-minds", "type": "needs", "to": "other-minds", "why": "We have only behaviour and biology to judge by, as with any other mind.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "extended-mind", "type": "needs", "to": "mental-states", "why": "It claims that mental states can be partly outside the body.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "extended-mind", "type": "needs", "to": "functionalism", "why": "The argument rests on counting by what a part does, not what it is made of.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "embodied-cognition", "type": "needs", "to": "mental-states", "why": "It is a claim about what lies behind mental states.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "machine-minds", "type": "needs", "to": "functionalism", "why": "One main view says a mind is a matter of what a system does.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "machine-minds", "type": "needs", "to": "mental-states", "why": "The question is whether a machine could have beliefs, desires or feelings.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "machine-minds", "type": "needs", "to": "other-minds", "why": "We face the same problem of checking from outside, as we do with other people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mental-causation", "type": "needs", "to": "mental-states", "why": "The question is how mental states can cause things.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mental-causation", "type": "needs", "to": "dualism", "why": "It is the classic objection to dualism.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mental-causation", "type": "needs", "to": "physicalism", "why": "Physicalists face a related worry about what the mental adds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "teletransport", "type": "needs", "to": "personal-identity", "why": "It tests the views on what makes a person the same person.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "teletransport", "type": "needs", "to": "ship-of-theseus", "why": "It is the same puzzle about replacement, applied to a person.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ab-test", "type": "uses", "to": "interventions", "why": "An A/B test is an intervention: it changes one thing for one group and compares the result.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "benchmarks", "type": "uses", "to": "measurement-validity", "why": "A benchmark score is only useful if it really measures the ability it claims to.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "model", "type": "kind-of", "to": "models-idealisation", "why": "A machine learning model is a deliberate simplification of the world, like a scientific model.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tk-certainty", "type": "same-idea", "to": "truth-theories", "why": "The topic on truth, belief and certainty covers the question of what makes a claim true.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hi-causes", "type": "same-idea", "to": "explaining-history", "why": "Both ask how historians find and rank the causes of events.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ma-scatter", "type": "works-like", "to": "correlation-cause", "why": "Scatter graphs are where students first see that correlation does not show cause.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ma-proof", "type": "works-like", "to": "reductio", "why": "Proof by contradiction is one of the standard proof methods taught in school maths.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cs-logic", "type": "works-like", "to": "conditionals", "why": "Boolean logic uses the same truth rules for if-then and if and only if.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-perception", "type": "works-like", "to": "perception-knowledge", "why": "The perception and illusions topic shows how the senses can mislead us about the world.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hi-sources", "type": "works-like", "to": "testimony-trust", "why": "Judging a historical source is judging how far to trust what someone else reports.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hi-propaganda", "type": "works-like", "to": "informal-fallacies", "why": "Propaganda often works through the fallacies, such as false dilemmas and attacks on the speaker.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "self-narrative", "type": "needs", "to": "personal-identity", "why": "The story view is one answer to what keeps a person the same person over time.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "self-narrative", "type": "needs", "to": "reconstructive-memory", "why": "Life stories are built from memory, and memory is rebuilt each time, so the story can shift.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "compatibilism", "type": "needs", "to": "free-will", "why": "Compatibilism is one major answer to the free will question, so it rests on knowing what the question is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "compatibilism", "type": "needs", "to": "determinism-chance", "why": "The view only matters if every event might have a cause, which is the claim of determinism.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intention-action", "type": "needs", "to": "intentionality", "why": "An intention is a state that is about something and aims at it, which is the idea of aboutness.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intention-action", "type": "needs", "to": "mental-causation", "why": "Saying a reason makes an action happen needs some account of how mental states cause things.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "weakness-of-will", "type": "needs", "to": "intention-action", "why": "The puzzle asks how someone can act on a want that goes against what they judge best.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "weakness-of-will", "type": "needs", "to": "habit-goal-control", "why": "Psychology offers a partial answer in the clash between automatic habits and deliberate goals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "autonomy-persons", "type": "needs", "to": "intention-action", "why": "Self-government means acting on reasons, so it builds on what makes something an action for a reason.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "autonomy-persons", "type": "needs", "to": "free-will", "why": "Autonomy is a kind of freedom, and the free will debate asks what freedom requires.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "alignment", "type": "confused-with", "to": "autonomy-persons", "why": "Autonomy asks whether a person governs themselves, while alignment asks whether an AI follows human goals, and the two get mixed up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "names-descriptions", "type": "needs", "to": "sense-and-reference", "why": "Frege's split between what a name means and what it picks out is where the dispute starts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "names-descriptions", "type": "needs", "to": "semantics", "why": "The question is about how words relate to things, which is a core question of semantics.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speech-acts", "type": "needs", "to": "pragmatics", "why": "Speech acts are one part of how language works in use, which is the study of pragmatics.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speech-acts", "type": "needs", "to": "meaning-as-use", "why": "The view that saying is doing grows from the idea that meaning lies in how words are used.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-persuasive", "type": "works-like", "to": "speech-acts", "why": "Persuasive writing works through speech acts such as urging, warning and promising, where words aim to do something.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "implicature", "type": "needs", "to": "pragmatics", "why": "Implicature is the main example of meaning that comes from context and shared expectations.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "implicature", "type": "needs", "to": "semantics", "why": "It is defined by contrast with what the words literally mean, which is semantics.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-model", "type": "uses", "to": "implicature", "why": "Language models are tested on implied meaning because they learn it only from patterns in text.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-inference", "type": "works-like", "to": "implicature", "why": "Inferring what a writer implies from what they state is the same skill as working out implicature in speech.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vagueness", "type": "needs", "to": "ambiguity", "why": "Vagueness is a different problem from ambiguity, and seeing the difference needs ambiguity first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vagueness", "type": "needs", "to": "paradoxes", "why": "The heap puzzle is a classic paradox built from small steps that each look sound.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "metaphor", "type": "needs", "to": "semantics", "why": "A metaphor says something that is not literally true, so it is set against literal meaning.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "metaphor", "type": "needs", "to": "concepts-categories", "why": "Many metaphors work by carrying the structure of one concept over to another.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-figurative", "type": "same-idea", "to": "metaphor", "why": "The school topic Figurative language teaches metaphor and its related figures.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "translation-indeterminacy", "type": "needs", "to": "meaning-as-use", "why": "Quine argued that if meaning is use, the behaviour that fixes meaning may fit more than one translation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "translation-indeterminacy", "type": "needs", "to": "sense-and-reference", "why": "His example of a word for rabbit shows that pointing at a thing does not fix what is referred to.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-translation", "type": "works-like", "to": "translation-indeterminacy", "why": "Learning another language shows in practice that words rarely match one to one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "private-language", "type": "needs", "to": "meaning-as-use", "why": "The argument continues Wittgenstein's view that meaning lies in shared practice.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "private-language", "type": "needs", "to": "symbol-grounding", "why": "It bears on how symbols can mean something without outside checks.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "right-wrong", "type": "needs", "to": "is-ought", "why": "Ethics deals with what we ought to do, and care is needed in moving from facts to oughts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tk-ethics", "type": "same-idea", "to": "right-wrong", "why": "The school topic Right and wrong teaches the basic questions of ethics.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-intuitions", "type": "needs", "to": "moral-judgement", "why": "The psychology of how people judge right and wrong shows where intuitions come from.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-intuitions", "type": "needs", "to": "reflective-equilibrium", "why": "The method of balancing principles against intuitions treats them as evidence to weigh.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-relativism", "type": "needs", "to": "right-wrong", "why": "The view is an answer to what makes things right or wrong.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-relativism", "type": "needs", "to": "is-ought", "why": "Relativists and their critics both argue about whether facts about cultures settle what is right.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-realism", "type": "needs", "to": "right-wrong", "why": "Realism is a claim about the status of right and wrong.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-realism", "type": "needs", "to": "is-ought", "why": "Realists must explain how moral facts relate to ordinary facts about the world.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-motivation", "type": "needs", "to": "right-wrong", "why": "The question asks what reason there is to follow the answers ethics gives.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-motivation", "type": "needs", "to": "incentives", "why": "Part of the answer is that rewards and penalties can make doing right easier.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "egoism", "type": "needs", "to": "right-wrong", "why": "Egoism is one answer to what we ought to do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "egoism", "type": "needs", "to": "prisoners-dilemma", "why": "The dilemma shows how self-interested choices can leave everyone worse off.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ethics-religion", "type": "needs", "to": "right-wrong", "why": "The topic asks what the source of right and wrong is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ethics-religion", "type": "needs", "to": "moral-realism", "why": "One part of the debate is whether moral facts exist apart from any command.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "evolution-morality", "type": "needs", "to": "cooperation-evolution", "why": "Cooperation and caring can be explained as traits that helped groups survive.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "evolution-morality", "type": "needs", "to": "moral-judgement", "why": "Psychology of moral judgement studies the feelings that evolution may have shaped.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hedonic-preference", "type": "needs", "to": "utilitarianism", "why": "The dispute is inside utilitarianism, over what the good is that should be added up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "utility", "type": "uses", "to": "hedonic-preference", "why": "Utility in AI stands for what an agent prefers, which borrows the preference side of this debate.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "act-rule", "type": "needs", "to": "utilitarianism", "why": "Both versions start from the aim of doing the most good.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "act-rule", "type": "needs", "to": "deontology", "why": "Rule views move towards duties and rules, which is the home ground of deontology.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kantian-ethics", "type": "needs", "to": "deontology", "why": "Kant's view is the best known case of ethics based on duties and rules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kantian-ethics", "type": "needs", "to": "autonomy-persons", "why": "His argument rests on persons being able to govern themselves by reason.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "duty-conflicts", "type": "needs", "to": "deontology", "why": "Conflicts arise because rule-based ethics gives several duties that can pull apart.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "duty-conflicts", "type": "needs", "to": "moral-uncertainty", "why": "Deciding when unsure which duty is correct is a related problem.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "care-ethics", "type": "needs", "to": "virtue-ethics", "why": "Care ethics shares with virtue ethics a focus on character and relationships over fixed rules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "care-ethics", "type": "needs", "to": "moral-status", "why": "It asks us to look at who is dependent and vulnerable, which links to who counts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "contractualism", "type": "needs", "to": "veil-of-ignorance", "why": "Both ask what rules people could accept when they judge fairly.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "contractualism", "type": "needs", "to": "rights", "why": "The view explains duties we owe to each person, which links to rights.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "double-effect", "type": "needs", "to": "intention-action", "why": "The idea depends on what a person intends and how that differs from what they foresee.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "double-effect", "type": "needs", "to": "trolley-problems", "why": "Trolley cases are the usual test of whether aim and side effect matter.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "supererogation", "type": "needs", "to": "deontology", "why": "Duty sets the line that extra acts go beyond.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "supererogation", "type": "needs", "to": "utilitarianism", "why": "Maximising views put pressure on the idea, since they seem to require the best act always.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "equal-opportunity", "type": "needs", "to": "equality-discrimination", "why": "Equal opportunity is one way of saying what equal treatment means.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "equal-opportunity", "type": "needs", "to": "distributive-justice", "why": "It is one answer to how chances and goods should be shared out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fairness", "type": "uses", "to": "equal-opportunity", "why": "Some fairness measures for AI ask whether people with the same ability get the same chance of a good outcome.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "desert-merit", "type": "needs", "to": "distributive-justice", "why": "Desert is one view of how rewards should be shared out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "desert-merit", "type": "needs", "to": "moral-responsibility", "why": "Whether people deserve credit depends on how far they are responsible for what they did.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "libertarian-justice", "type": "needs", "to": "distributive-justice", "why": "It is a rival answer to how goods should be shared out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "libertarian-justice", "type": "needs", "to": "property-rights", "why": "The theory holds that people may rightly own what they gain through just acquisition and exchange.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "procedural-justice", "type": "needs", "to": "institutions", "why": "Fair procedures are set by the rules and bodies that make decisions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "procedural-justice", "type": "needs", "to": "equality-discrimination", "why": "Consistent treatment of like cases is a form of equal treatment.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "governance", "type": "uses", "to": "procedural-justice", "why": "Governance rules for AI often require that affected people can ask for reasons and an appeal.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "punishment", "type": "needs", "to": "moral-responsibility", "why": "Punishing someone assumes they are responsible for what they did.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "punishment", "type": "needs", "to": "incentives", "why": "Deterrence works by changing the costs people face when they choose.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-contract", "type": "needs", "to": "institutions", "why": "The theory explains why shared rules and a state could be justified.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-contract", "type": "needs", "to": "prisoners-dilemma", "why": "One version says people accept rules because acting alone leaves everyone worse off.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "legitimacy", "type": "needs", "to": "social-contract", "why": "Consent is one of the main answers offered for why rule is legitimate.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "legitimacy", "type": "needs", "to": "institutions", "why": "Authority is held by institutions, and their rules and fairness shape how legitimate they seem.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "governance", "type": "uses", "to": "legitimacy", "why": "Debates about who should regulate AI are about who has legitimate authority to set the rules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tk-rules", "type": "works-like", "to": "legitimacy", "why": "The school topic Rules, laws and society teaches why people follow rules and who has the right to make them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "civil-disobedience", "type": "needs", "to": "legitimacy", "why": "The question asks when the duty to obey the law can be outweighed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "civil-disobedience", "type": "needs", "to": "moral-uncertainty", "why": "Deciding whether a law is unjust enough involves weighing uncertain moral claims.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "global-justice", "type": "needs", "to": "distributive-justice", "why": "It applies questions of fair shares to the whole world.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "global-justice", "type": "needs", "to": "moral-status", "why": "The debate turns on whether distance changes who counts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intergenerational-justice", "type": "needs", "to": "distributive-justice", "why": "It asks how benefits and burdens should be shared between those alive now and those to come.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intergenerational-justice", "type": "needs", "to": "externalities", "why": "Environmental harm passed to later people is a cost placed on others who had no say.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "es-sustainability", "type": "works-like", "to": "intergenerational-justice", "why": "The school topic Sustainability and resources raises the duty to leave resources for later people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "negative-positive-rights", "type": "needs", "to": "rights", "why": "It divides rights into two main kinds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "negative-positive-rights", "type": "needs", "to": "public-goods", "why": "Positive rights often require resources that the public must provide.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "consent", "type": "needs", "to": "autonomy-persons", "why": "Consent matters because it expresses a person's control over their own life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "consent", "type": "needs", "to": "rights", "why": "Consent is the way a person uses rights over body and property.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "privacy", "type": "uses", "to": "consent", "why": "Privacy rules often depend on consent to collect and use personal data.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "privacy-right", "type": "needs", "to": "rights", "why": "Privacy is argued to be a right of individuals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "privacy-right", "type": "needs", "to": "consent", "why": "Control over personal information is usually exercised by giving or refusing consent.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "privacy", "type": "uses", "to": "privacy-right", "why": "The technical ideas in AI privacy aim to protect a person's claim to control information about themselves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "differential-privacy", "type": "uses", "to": "privacy-right", "why": "Differential privacy is a tool for respecting the privacy claim while still learning from data.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tk-privacy", "type": "same-idea", "to": "privacy-right", "why": "The school topic Privacy and staying safe online teaches why personal information needs protection.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "free-speech", "type": "needs", "to": "rights", "why": "Free speech is among the most cited rights.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "free-speech", "type": "needs", "to": "harm-principle", "why": "Limits on speech are often argued using the idea that harm to others can justify them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "harm-principle", "type": "needs", "to": "utilitarianism", "why": "Mill defended the principle as part of a view that aims at human welfare in the long run.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "harm-principle", "type": "needs", "to": "autonomy-persons", "why": "The principle protects a person's right to run their own life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "paternalism", "type": "needs", "to": "autonomy-persons", "why": "Paternalism is a challenge to a person's right to decide for themselves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "paternalism", "type": "needs", "to": "harm-principle", "why": "The harm principle is the classic argument against interfering for someone's own good.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "human-dignity", "type": "needs", "to": "rights", "why": "Many accounts of human rights begin with dignity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "human-dignity", "type": "needs", "to": "moral-status", "why": "Dignity is a claim about the worth of persons, which links to who has moral standing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "animal-ethics", "type": "needs", "to": "sentience", "why": "Many arguments say that the ability to suffer is what gives a being claims on us.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "animal-ethics", "type": "needs", "to": "moral-status", "why": "The question is what makes a being count for moral purposes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "environment-value", "type": "needs", "to": "moral-status", "why": "The question is whether nature itself has standing or only people and animals do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "environment-value", "type": "needs", "to": "externalities", "why": "Damage to nature is often an unpriced cost that falls on others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "es-sustainability", "type": "works-like", "to": "environment-value", "why": "The school topic Sustainability and resources asks why and how nature should be protected.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "future-people", "type": "needs", "to": "moral-status", "why": "The question is whether those who do not yet exist have standing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "future-people", "type": "needs", "to": "rights", "why": "It asks whether rights can belong to people who are not yet alive.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "responsibility-causes", "type": "needs", "to": "moral-responsibility", "why": "This sharpens the idea of responsibility by adding what a person knew.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "responsibility-causes", "type": "needs", "to": "causes-and-blame", "why": "Blame needs a link between what someone did and what resulted.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "collective-responsibility", "type": "needs", "to": "moral-responsibility", "why": "The question extends responsibility from single persons to groups.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "collective-responsibility", "type": "needs", "to": "institutions", "why": "Companies and governments are organised groups that act through rules and roles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "honesty-deception", "type": "needs", "to": "implicature", "why": "Misleading by implication uses the gap between what is said and what is meant.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "honesty-deception", "type": "needs", "to": "trust-ethics", "why": "Honesty matters because deception damages trust.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "alignment", "type": "uses", "to": "honesty-deception", "why": "A goal in AI alignment work is that systems report truthfully and do not mislead the people they serve.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "trust-ethics", "type": "needs", "to": "testimony-trust", "why": "Believing others is one way we trust.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "trust-ethics", "type": "needs", "to": "repeated-games", "why": "Trust is built and kept through repeated dealings, as in repeated games.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-ethics", "type": "needs", "to": "rights", "why": "A risk to someone can wrong them even if no harm follows, which is why rights matter here.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-ethics", "type": "needs", "to": "consent", "why": "Whether the exposed people agreed changes what risks are acceptable.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-frameworks", "type": "uses", "to": "risk-ethics", "why": "Risk frameworks put into practice the question of what risk is acceptable and who decides.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-uncertainty", "type": "uses", "to": "risk-ethics", "why": "Telling risk from uncertainty affects how decision makers weigh harm to others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dual-use", "type": "needs", "to": "risk-ethics", "why": "Choosing whether to release a tool is a decision about risk to others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dual-use", "type": "needs", "to": "responsibility-causes", "why": "Creators are asked how far they are responsible for foreseeable misuse.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "safety-training", "type": "uses", "to": "dual-use", "why": "Training for safety tries to reduce harm from a system that could be used for good or harm.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "whistleblowing", "type": "needs", "to": "honesty-deception", "why": "Staying silent about known wrongdoing can be a form of concealment.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "whistleblowing", "type": "needs", "to": "duty-conflicts", "why": "The whistleblower faces a clash between loyalty and duty to others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bioethics", "type": "needs", "to": "consent", "why": "Medical ethics is built around informed consent.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bioethics", "type": "needs", "to": "distributive-justice", "why": "Deciding who gets scarce care is a question of fair shares.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tech-ethics", "type": "needs", "to": "risk-ethics", "why": "Technology brings new risks that others must bear.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tech-ethics", "type": "needs", "to": "distributive-justice", "why": "The benefits and harms of technology are often unevenly shared.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ai", "type": "uses", "to": "tech-ethics", "why": "Questions about what AI should be used for come from the ethics of technology.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cs-ethics", "type": "same-idea", "to": "tech-ethics", "why": "The school topic Ethics, law and technology teaches how to judge the effects of technology.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "cells", "type": "needs", "to": "life-features", "why": "A cell is the smallest unit that meets the checklist of life, so you need that checklist first.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "microscopes", "type": "needs", "to": "cells", "why": "Microscopes matter because cells are too small to see, so you need to know what is being looked for.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "microscopes", "type": "needs", "to": "optics-lenses", "why": "Light microscopes use lenses to bend light and magnify, the same optics as in cameras and the eye.", "status": "draft", "by": "ring3-2026-12"}
@@ -525,6 +769,283 @@
 {"from": "ps-brain", "type": "same-idea", "to": "brain-imaging", "why": "School work on the brain includes how scans show active regions.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "ps-social", "type": "same-idea", "to": "obedience", "why": "Social influence topics in school include obedience studies.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "hi-propaganda", "type": "same-idea", "to": "persuasion", "why": "Propaganda is persuasion used on large groups through the media.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "needs-wants", "type": "needs", "to": "scarcity", "why": "Wants only collide with what is available because resources are limited.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "factors-production", "type": "needs", "to": "needs-wants", "why": "The inputs are named by asking what is needed to meet wants.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "econ-models", "type": "needs", "to": "scarcity", "why": "Most simple models start by picking how people use limited means.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "econ-models", "type": "needs", "to": "function", "why": "Models state how one quantity depends on another, which is what a function describes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "positive-normative", "type": "needs", "to": "econ-models", "why": "The distinction matters once models are used to describe results and then to recommend action.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "utility-econ", "type": "needs", "to": "opportunity-cost", "why": "Ranking outcomes is how you tell which option is the best one given up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "utility-econ", "type": "needs", "to": "needs-wants", "why": "Preferences are the ordered form of what people want.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-choice", "type": "needs", "to": "probability", "why": "Weighing chances against prizes needs a number for how likely each outcome is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-choice", "type": "needs", "to": "utility-econ", "why": "How much a prize is worth to someone decides whether a gamble is attractive.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "time-preference", "type": "needs", "to": "utility-econ", "why": "Preferring sooner to later is a pattern in how people rank outcomes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "behavioural-econ", "type": "needs", "to": "utility-econ", "why": "It is defined by where real choices depart from the standard model of ranked preferences.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "behavioural-econ", "type": "needs", "to": "heuristics-biases", "why": "Many of its findings come from the mental shortcuts that psychologists first catalogued.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "behavioural-econ", "type": "needs", "to": "bounded-rationality", "why": "It accepts that people have limited time and attention when they choose.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "demand-shifts", "type": "needs", "to": "supply-demand", "why": "A shift is a move of the demand curve in the basic model.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "demand-shifts", "type": "needs", "to": "needs-wants", "why": "Changes in tastes and incomes work by changing what people want and can pay for.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "supply-shifts", "type": "needs", "to": "supply-demand", "why": "A shift is a move of the supply curve in the basic model.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "supply-shifts", "type": "needs", "to": "factors-production", "why": "Costs of land, labour and equipment decide how much sellers offer.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "price-controls", "type": "needs", "to": "supply-demand", "why": "Shortages and surpluses appear where a fixed price differs from the level that clears the market.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "price-controls", "type": "needs", "to": "price-signals", "why": "A fixed price stops the price carrying its message about scarcity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "substitutes-complements", "type": "needs", "to": "demand-shifts", "why": "A change in another good's price is one of the causes that moves demand.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "consumer-producer-surplus", "type": "needs", "to": "supply-demand", "why": "Surplus is read off as areas between the demand and supply curves and the price.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "consumer-producer-surplus", "type": "needs", "to": "opportunity-cost", "why": "A gain is measured against the next best option the person gives up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "competition", "type": "needs", "to": "supply-demand", "why": "Competitive markets are the setting where price and quantity settle by many buyers and sellers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "competition", "type": "needs", "to": "costs-curves", "why": "Rivalry pushes price towards cost, so the firm's costs sit at its centre.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "monopoly", "type": "needs", "to": "barriers-entry", "why": "A seller stays alone in a market only if something keeps rivals out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "monopoly", "type": "needs", "to": "consumer-producer-surplus", "why": "The harm of market power is shown as lost surplus compared with competition.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oligopoly", "type": "needs", "to": "monopoly", "why": "Few sellers sit between one seller and many, and share some market power.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oligopoly", "type": "needs", "to": "nash-equilibrium", "why": "Each firm's best price or output depends on its rivals', which is a Nash setting.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "barriers-entry", "type": "needs", "to": "competition", "why": "Barriers matter because they stop rivals from entering and competing prices down.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "barriers-entry", "type": "needs", "to": "economies-of-scale", "why": "Falling average cost with size is a main reason a newcomer cannot match an incumbent.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "labour-market", "type": "needs", "to": "supply-demand", "why": "Wages are a price found where worker supply meets demand from firms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "labour-market", "type": "needs", "to": "factors-production", "why": "Labour is one of the inputs firms combine, so demand for it comes from production.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "capital-markets", "type": "needs", "to": "time-preference", "why": "Savers give up spending now for more later, and the price of waiting shapes finance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "capital-markets", "type": "needs", "to": "risk-choice", "why": "Lenders and investors decide how much risk they will take for a given return.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stock-markets", "type": "needs", "to": "capital-markets", "why": "Shares are one of the main ways finance moves from savers to firms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stock-markets", "type": "needs", "to": "price-signals", "why": "Share prices gather what many buyers and sellers think about a firm's prospects.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "absolute-advantage", "type": "needs", "to": "productivity", "why": "Being better at making something means producing more with the same inputs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "costs-curves", "type": "needs", "to": "marginal-thinking", "why": "The cost of one more unit is the key figure in choosing how much to make.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "costs-curves", "type": "needs", "to": "factors-production", "why": "Costs come from paying for the land, workers and equipment used.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "division-labour", "type": "needs", "to": "productivity", "why": "The point of specialising is to raise output per worker.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "division-labour", "type": "needs", "to": "factors-production", "why": "It is a way of organising labour and tools more effectively.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "entrepreneurship", "type": "needs", "to": "incentives", "why": "People take the risk of starting a firm because of the profit and status they hope for.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "entrepreneurship", "type": "needs", "to": "costs-curves", "why": "A new firm survives only if its sales can cover its costs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "automation-jobs", "type": "needs", "to": "productivity", "why": "Machines are adopted because they raise output per hour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "automation-jobs", "type": "needs", "to": "labour-market", "why": "What happens to workers depends on how demand for different skills changes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "human-capital", "type": "needs", "to": "labour-market", "why": "Higher skills show up as better pay and different job demand.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "human-capital", "type": "needs", "to": "productivity", "why": "Skills raise what a worker produces per hour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "supply-chains", "type": "needs", "to": "trade", "why": "Chains cross borders, so they are made of international trade in parts and goods.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "supply-chains", "type": "needs", "to": "division-labour", "why": "Each firm in the chain specialises in one step of making a product.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "trade", "type": "needs", "to": "comparative-advantage", "why": "Countries gain from trade when each focuses on what it gives up least to make.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "trade", "type": "needs", "to": "absolute-advantage", "why": "Trade is easiest to grasp by first seeing why being best at everything does not end it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tariffs", "type": "needs", "to": "trade", "why": "A tariff is a tax on trade, so it needs the picture of how trade works.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tariffs", "type": "needs", "to": "supply-demand", "why": "A tariff shifts supply and raises the price paid by buyers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gdp", "type": "needs", "to": "measuring-economy", "why": "GDP is a statistical estimate built from surveys and records.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gdp", "type": "needs", "to": "factors-production", "why": "Output comes from combining land, labour and capital.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inflation", "type": "needs", "to": "money", "why": "Inflation is a fall in what a unit of money can buy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inflation", "type": "needs", "to": "measuring-economy", "why": "It is tracked through price statistics gathered by official bodies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "money", "type": "needs", "to": "transaction-costs", "why": "Money exists because swapping goods directly is costly and slow.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "banks-credit", "type": "needs", "to": "money", "why": "Banks create and move the money that people use to pay.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "banks-credit", "type": "needs", "to": "interest-rates", "why": "Lending is priced through the rate charged to borrowers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "interest-rates", "type": "needs", "to": "time-preference", "why": "The rate reflects how much people prefer money now to money later.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "interest-rates", "type": "needs", "to": "supply-demand", "why": "The rate settles where the supply of savings meets the demand for loans.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "business-cycle", "type": "needs", "to": "gdp", "why": "Booms and slumps are the rises and falls of national output.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "business-cycle", "type": "needs", "to": "banks-credit", "why": "Swings in lending often make booms bigger and slumps deeper.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "unemployment", "type": "needs", "to": "labour-market", "why": "Unemployment is a result of how workers and jobs match up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "unemployment", "type": "needs", "to": "business-cycle", "why": "Joblessness rises in slumps, which is one of its main causes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fiscal-policy", "type": "needs", "to": "gdp", "why": "Government spending and taxes are used to influence national output.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fiscal-policy", "type": "needs", "to": "public-goods", "why": "Many things governments pay for are shared goods that markets under-supply.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "monetary-policy", "type": "needs", "to": "interest-rates", "why": "Central banks work mainly by moving short-term interest rates.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "monetary-policy", "type": "needs", "to": "inflation", "why": "Keeping prices steady is the main goal in most cases.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "monetary-policy", "type": "needs", "to": "banks-credit", "why": "Rate changes reach the economy through bank lending.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inequality", "type": "needs", "to": "average", "why": "Describing how incomes spread needs averages and measures of spread.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inequality", "type": "needs", "to": "labour-market", "why": "Pay differences are a large part of why incomes differ.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "development-econ", "type": "needs", "to": "gdp", "why": "Growth in output per person is the usual measure of becoming richer.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "development-econ", "type": "needs", "to": "human-capital", "why": "Schooling and health are widely seen as sources of growth.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "development-econ", "type": "needs", "to": "institutions", "why": "Courts, property rules and government quality are argued to shape growth.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "economic-history", "type": "needs", "to": "gdp", "why": "The long records are series of output and income.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "economic-history", "type": "needs", "to": "general-purpose-tech", "why": "Steam, electricity and similar technologies are central in accounts of the rise in living standards.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measuring-economy", "type": "needs", "to": "sampling-stats", "why": "Many figures come from surveys of a sample of people and firms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measuring-economy", "type": "needs", "to": "average", "why": "Prices and incomes are summed up with averages and indices.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "information-asymmetry", "type": "needs", "to": "price-signals", "why": "The trouble arises when prices fail to reveal what one side knows about quality.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "taxes-subsidies", "type": "needs", "to": "externalities", "why": "They are the standard tool for making people bear or enjoy outside effects.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "taxes-subsidies", "type": "needs", "to": "supply-demand", "why": "A tax or subsidy shifts a curve and changes price and quantity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "regulation", "type": "needs", "to": "externalities", "why": "Rules often limit harm that firms would otherwise pass on to others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "regulation", "type": "needs", "to": "information-asymmetry", "why": "Safety and disclosure rules protect buyers who cannot judge quality themselves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "competition-policy", "type": "needs", "to": "monopoly", "why": "The policy exists to check firms with market power.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "competition-policy", "type": "needs", "to": "regulation", "why": "It is a branch of the wider rules that govern business behaviour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "welfare-state", "type": "needs", "to": "inequality", "why": "Many schemes aim to reduce hardship and gaps in income.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "welfare-state", "type": "needs", "to": "fiscal-policy", "why": "They are paid for through taxes and public spending.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "environmental-econ", "type": "needs", "to": "commons", "why": "Shared air, water and fish stocks are classic cases of overuse.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "environmental-econ", "type": "needs", "to": "externalities", "why": "Pollution is the standard example of a cost that falls on others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cost-benefit", "type": "needs", "to": "opportunity-cost", "why": "Costs are counted as what is given up by choosing the policy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cost-benefit", "type": "needs", "to": "time-preference", "why": "Benefits that come later are weighed against those that come sooner.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "games-basics", "type": "needs", "to": "utility-econ", "why": "Each player's payoffs come from how they rank outcomes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "games-basics", "type": "needs", "to": "incentives", "why": "What players choose depends on what rewards and penalties they face.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "payoff-matrix", "type": "needs", "to": "games-basics", "why": "The table is a way to write down a game once its players and choices are set.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dominant-strategy", "type": "needs", "to": "payoff-matrix", "why": "You find a dominant choice by comparing rows or columns of the payoff table.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "zero-sum", "type": "needs", "to": "payoff-matrix", "why": "A zero-sum game is one whose payoffs in each cell add to nothing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mixed-strategies", "type": "needs", "to": "nash-equilibrium", "why": "Randomising is how an equilibrium can exist when no single choice is stable.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mixed-strategies", "type": "needs", "to": "probability", "why": "The best mix is a set of probabilities that leaves the opponent indifferent.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sequential-games", "type": "needs", "to": "payoff-matrix", "why": "A game in turns is solved by working back through the payoffs at each step.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "coordination", "type": "needs", "to": "nash-equilibrium", "why": "Each matching choice is an equilibrium, so players must pick which one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "signalling", "type": "needs", "to": "information-asymmetry", "why": "Signals matter because one side holds information the other cannot see.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "signalling", "type": "needs", "to": "sequential-games", "why": "The informed side acts first and the other side reads the action.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "evolutionary-games", "type": "needs", "to": "nash-equilibrium", "why": "A strategy that cannot be beaten by a rare rival is a refined kind of equilibrium.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "evolutionary-games", "type": "needs", "to": "natural-selection", "why": "Strategies spread by the same process that spreads successful traits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bargaining", "type": "needs", "to": "sequential-games", "why": "Offers and counter-offers happen in turns, so backward reasoning applies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bargaining", "type": "needs", "to": "consumer-producer-surplus", "why": "Bargaining is about how the gain from a deal is divided.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-ties", "type": "needs", "to": "graphs", "why": "A network of people is a graph of nodes and links.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hubs", "type": "needs", "to": "social-ties", "why": "Hubs are the people or places with an unusually large number of links.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hubs", "type": "needs", "to": "power-laws", "why": "The spread of link counts often follows a power law with a long tail.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "contagion", "type": "needs", "to": "social-ties", "why": "Spread follows the links people have with each other.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "contagion", "type": "needs", "to": "epidemic-models", "why": "Models of disease spread are the template used for rumours and habits too.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "platforms", "type": "needs", "to": "network-effects", "why": "A platform grows more useful to one group as the other group grows.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "platforms", "type": "needs", "to": "transaction-costs", "why": "Platforms exist largely to cut the cost of finding and trusting a trading partner.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "herding", "type": "needs", "to": "social-learning", "why": "Copying others is a form of learning from what they do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "herding", "type": "needs", "to": "contagion", "why": "A cascade is a spread of a behaviour through a population.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "majority-rule", "type": "needs", "to": "voting-systems", "why": "Majority rule is one rule among the possible ways to turn votes into a result.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "median-voter", "type": "needs", "to": "majority-rule", "why": "The median voter result follows from how majority votes pick between options.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "utility", "type": "uses", "to": "utility-econ", "why": "Decision-making in AI borrows the economist's idea of ranking outcomes by value.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rational-agent", "type": "uses", "to": "utility-econ", "why": "A rational agent in AI is defined as one that acts to get the outcome it ranks highest.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "multi-goal", "type": "uses", "to": "utility-econ", "why": "Weighing several goals at once relies on turning different preferences into a single ranking.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "game-theory", "type": "uses", "to": "games-basics", "why": "Work on many agents with different goals starts from the basic game-theory setup.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "game-theory", "type": "uses", "to": "payoff-matrix", "why": "Multi-agent work often writes interactions down as payoff tables.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "game-search", "type": "uses", "to": "zero-sum", "why": "Minimax search for board games relies on one player's gain being the other's loss.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "chance-games", "type": "uses", "to": "risk-choice", "why": "Games with dice or cards are played by weighing chances against prizes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mdp", "type": "uses", "to": "time-preference", "why": "The discount factor in sequential decisions puts a weight on later rewards, as people do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "unit-economics", "type": "uses", "to": "costs-curves", "why": "Cost per answer is a costs-and-revenue calculation for an AI service.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cost-sensitive", "type": "uses", "to": "cost-benefit", "why": "Choosing a model by the cost of different mistakes follows the weigh-up of costs and benefits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "graph-data", "type": "uses", "to": "social-ties", "why": "Social networks are a common example of data stored as people and links.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "governance", "type": "uses", "to": "regulation", "why": "Rules for AI are a case of the wider ways governments regulate products and firms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ec-choice", "type": "same-idea", "to": "scarcity", "why": "Both are about limited resources forcing choices.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ec-profit", "type": "same-idea", "to": "costs-curves", "why": "Both cover revenue, costs and profit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ec-automation", "type": "same-idea", "to": "automation-jobs", "why": "Both cover how machines change which jobs exist.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ec-games", "type": "same-idea", "to": "games-basics", "why": "Both cover choices that depend on what others do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ec-banking", "type": "same-idea", "to": "banks-credit", "why": "Both cover how banks take deposits and lend.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ec-interest", "type": "same-idea", "to": "interest-rates", "why": "Both cover the price of borrowing and the reward for saving.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gg-development", "type": "same-idea", "to": "development-econ", "why": "Both ask why some countries are richer than others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "es-sustainability", "type": "works-like", "to": "environmental-econ", "why": "Both deal with keeping shared resources from being overused.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "public-choice", "type": "needs", "to": "incentives", "why": "Public choice starts from the idea that politicians and officials, like firms, respond to what rewards them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "public-choice", "type": "needs", "to": "voting-systems", "why": "The way votes are counted shapes what politicians must do to win, so the voting rules sit at the centre of the theory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "collective-action", "type": "needs", "to": "public-goods", "why": "The group-sized version of the free-rider problem comes from benefits that cannot be kept from non-contributors.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "collective-action", "type": "needs", "to": "prisoners-dilemma", "why": "Each member choosing to hold back while everyone would gain from joining in has the same shape as the prisoner's dilemma.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-norms", "type": "needs", "to": "conformity", "why": "People follow a norm partly because they copy and want to fit in with others around them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-norms", "type": "needs", "to": "cooperation-evolution", "why": "Norms are one of the ways that human groups keep cooperation going without a central authority.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "contracts", "type": "needs", "to": "property-rights", "why": "A contract mostly promises to hand over, use or pay for something, which only makes sense if people can own things.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "contracts", "type": "needs", "to": "transaction-costs", "why": "Written contracts exist partly to cut the cost of checking, bargaining and policing a deal.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rule-law", "type": "needs", "to": "institutions", "why": "The rule of law is a lasting arrangement of rules and bodies that has to be built and kept up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "legislation", "type": "needs", "to": "institutions", "why": "Lawmaking bodies are institutions with their own rules about who proposes, debates and votes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "legislation", "type": "needs", "to": "rule-law", "why": "Laws only mean something if they are public, clear and apply to everyone.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "courts", "type": "needs", "to": "rule-law", "why": "Courts matter because they apply the same public rules to everyone who comes before them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "courts", "type": "needs", "to": "institutions", "why": "A court is an institution with set procedures, roles and ways to appeal.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "civil-criminal", "type": "needs", "to": "courts", "why": "Both kinds of case are decided in courts, which is where the differences in process and proof show.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "liability", "type": "needs", "to": "civil-criminal", "why": "Liability for harm is mostly a civil matter of compensation between the parties.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "liability", "type": "needs", "to": "externalities", "why": "Liability rules try to make people pay for harm they would otherwise push onto others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "separation-powers", "type": "needs", "to": "constitutions", "why": "The branches and their limits are usually set out in a constitution.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "separation-powers", "type": "needs", "to": "legislation", "why": "One branch writes laws, so you need to know what lawmaking is to see what the others check.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "separation-powers", "type": "needs", "to": "courts", "why": "Judges are the usual third branch, able to review what the others do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "federalism", "type": "needs", "to": "constitutions", "why": "The split of powers between levels is normally written down in a constitution.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "constitutions", "type": "needs", "to": "rule-law", "why": "A constitution is the highest statement of the rule of law, binding rulers as well as citizens.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "constitutions", "type": "needs", "to": "institutions", "why": "It is the main way a country builds its institutions and fixes their powers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "corruption", "type": "needs", "to": "principal-agent", "why": "An official is an agent who is meant to act for the public but may serve themselves instead.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "corruption", "type": "needs", "to": "rule-law", "why": "Corruption is a breach of equal, public rules, so it is hardest to sustain where those rules are enforced.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "international-law", "type": "needs", "to": "rule-law", "why": "International law is an attempt to extend equal public rules from people to states.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "international-law", "type": "needs", "to": "repeated-games", "why": "States tend to keep treaties because they will deal with each other again and a bad name has a cost.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "standards", "type": "needs", "to": "network-effects", "why": "A standard is valuable because more users and makers adopting it makes it worth more to everyone.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "standards", "type": "needs", "to": "transaction-costs", "why": "Agreed standards cut the cost of making each firm negotiate its own format with every other.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oral-cultures", "type": "needs", "to": "what-is-language", "why": "Oral cultures rest on spoken language as the only means of storing and passing on knowledge.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oral-cultures", "type": "needs", "to": "long-term-memory", "why": "Oral knowledge depends on skilled use of long-term memory, helped by rhythm, rhyme and story.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "origin-writing", "type": "needs", "to": "oral-cultures", "why": "Writing arrived in societies that already depended on speech and memory, and it added a way to store records outside heads.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "alphabets-history", "type": "needs", "to": "origin-writing", "why": "Alphabets grew out of earlier systems of marks and signs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "alphabets-history", "type": "needs", "to": "writing-systems", "why": "An alphabet is one kind of writing system, and its history is easier to follow once you know the others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "alphabets-history", "type": "needs", "to": "phonemes", "why": "Alphabet letters mostly stand for the sound units of a language.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "paper-books", "type": "needs", "to": "origin-writing", "why": "Books and paper only matter once writing already exists to be recorded on them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "literacy", "type": "needs", "to": "origin-writing", "why": "Literacy is the skill of using the writing that people invented.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "literacy", "type": "needs", "to": "paper-books", "why": "Cheaper books and paper made reading practice available to many more people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "newspapers", "type": "needs", "to": "printing-press", "why": "Regular newspapers depend on cheap printing in large numbers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "newspapers", "type": "needs", "to": "literacy", "why": "A paper needs readers, so the spread of reading made the press possible.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "telegraph", "type": "needs", "to": "charge-current", "why": "The telegraph works by switching an electric current on and off along a wire.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "telegraph", "type": "needs", "to": "information-revolutions", "why": "The telegraph was one of the big steps in how cheaply and quickly information could move.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "broadcasting", "type": "needs", "to": "telegraph", "why": "Broadcasting grew out of the earlier work on sending signals over distance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "broadcasting", "type": "needs", "to": "waves-frequency", "why": "Radio and television send information on waves of particular frequencies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "broadcasting", "type": "needs", "to": "em-light", "why": "Broadcast signals are electromagnetic waves, in the same family as light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "internet-web", "type": "needs", "to": "networks", "why": "The internet is a network of networks, so you need networking first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "internet-web", "type": "needs", "to": "information-revolutions", "why": "It is the latest step in a long run of changes in how information moves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "censorship", "type": "needs", "to": "rights", "why": "Free expression is usually treated as a right, and the debate is over where it should stop.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "censorship", "type": "needs", "to": "printing-press", "why": "Printing made controlling what was said hard, so licensing and censorship grew alongside it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "propaganda-media", "type": "needs", "to": "newspapers", "why": "Mass persuasion grew with newspapers and the public conversation they created.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "propaganda-media", "type": "needs", "to": "broadcasting", "why": "Radio and television made it possible to reach a whole nation with one carefully made message.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "propaganda-media", "type": "needs", "to": "heuristics-biases", "why": "Persuaders use predictable mental shortcuts such as repetition, social proof and strong feelings.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "libraries-archives", "type": "needs", "to": "origin-writing", "why": "Archives exist because writing lets records outlive the people who made them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "libraries-archives", "type": "needs", "to": "paper-books", "why": "Books and paper were the main store of knowledge that libraries gathered.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cryptography-history", "type": "needs", "to": "writing-systems", "why": "Ciphers work by changing the letters or symbols of a writing system.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speech-production", "type": "needs", "to": "what-is-language", "why": "Speech is the most common way that language is carried from one person to another.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speech-production", "type": "needs", "to": "waves-frequency", "why": "Speech sounds are waves of air with particular frequencies, shaped by the mouth.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "syllables-stress", "type": "needs", "to": "speech-production", "why": "Stress is made by changing how forcefully and for how long a sound is produced.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "syllables-stress", "type": "needs", "to": "phonemes", "why": "Syllables are built from the sound units of a language and follow its rules for combining them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intonation", "type": "needs", "to": "speech-production", "why": "Pitch comes from how fast the vocal folds vibrate, controlled by the speaker.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intonation", "type": "needs", "to": "waves-frequency", "why": "Pitch is how people hear the frequency of a sound wave.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-classes", "type": "needs", "to": "what-is-language", "why": "Word classes are one of the ways language is organised into rules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-classes", "type": "needs", "to": "morphology", "why": "The shape of a word, such as its endings, is one clue to its class.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "lexicon", "type": "needs", "to": "what-is-language", "why": "The mental store of words is one half of language, alongside the rules for combining them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "lexicon", "type": "needs", "to": "long-term-memory", "why": "Word knowledge is kept in long-term memory and recalled when needed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "phrases-clauses", "type": "needs", "to": "word-classes", "why": "Phrases are built around a main word of some class, such as a noun or a verb.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "phrases-clauses", "type": "needs", "to": "syntax", "why": "Phrases and clauses are the pieces that syntax rules put together.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-order-types", "type": "needs", "to": "syntax", "why": "Word order is one of the main ways that syntax marks who did what.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-order-types", "type": "needs", "to": "phrases-clauses", "why": "The order described is of the main parts of a clause.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "agreement-case", "type": "needs", "to": "morphology", "why": "Case and agreement are carried by endings, which are the building blocks studied in morphology.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "agreement-case", "type": "needs", "to": "word-classes", "why": "Agreement links words of particular classes, such as an adjective with its noun.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "recursion-language", "type": "needs", "to": "phrases-clauses", "why": "Recursion happens when a phrase or clause sits inside another one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "recursion-language", "type": "needs", "to": "formal-grammars", "why": "Formal grammars show precisely how a few rules can produce endless nesting.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "universal-grammar", "type": "needs", "to": "recursion-language", "why": "A key claim in the debate is that nesting is built into the human capacity for language.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "universal-grammar", "type": "needs", "to": "language-acquisition", "why": "The argument starts from how quickly children learn a language from limited speech.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "universal-grammar", "type": "needs", "to": "language-typology", "why": "Evidence for or against a shared plan comes from comparing the types of language across the world.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-relations", "type": "needs", "to": "semantics", "why": "These relations are some of the basic facts about word meaning.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-relations", "type": "needs", "to": "lexicon", "why": "The relations link words that are stored together in the mind.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polysemy", "type": "needs", "to": "semantics", "why": "Polysemy is a puzzle about how words carry meaning.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polysemy", "type": "needs", "to": "ambiguity", "why": "A word with several senses makes sentences ambiguous until context helps.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polysemy", "type": "needs", "to": "lexicon", "why": "The several senses of a word are stored together in the mental lexicon.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "logic-meaning", "type": "needs", "to": "semantics", "why": "Truth conditions are one theory of what semantics studies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "logic-meaning", "type": "needs", "to": "compositionality", "why": "The truth of a long sentence is worked out from the parts and how they combine.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "logic-meaning", "type": "needs", "to": "validity-soundness", "why": "Truth conditions give the link between statements that logic uses to test arguments.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "implicature", "type": "needs", "to": "theory-of-mind", "why": "To infer what a speaker meant, you have to model what the speaker knows and wants.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "deixis", "type": "needs", "to": "pragmatics", "why": "The meaning of a pointing word is fixed only by the situation of use.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "deixis", "type": "needs", "to": "semantics", "why": "Pointing words show that part of meaning is a rule for finding the answer in context.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "politeness", "type": "needs", "to": "conversation", "why": "Politeness is shown in how people make requests, answers and refusals in talk.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "politeness", "type": "needs", "to": "social-norms", "why": "What counts as polite depends on unwritten rules about respect and rank.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "discourse", "type": "needs", "to": "semantics", "why": "A text's meaning is built from the meanings of its sentences and the links between them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "discourse", "type": "needs", "to": "pragmatics", "why": "Readers use context and guesses about the writer's purpose to link sentences.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "world-languages", "type": "needs", "to": "language-families", "why": "Languages around the world are grouped into families by shared ancestry.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "world-languages", "type": "needs", "to": "what-is-language", "why": "Counting languages starts from being clear on what makes something a language.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-typology", "type": "needs", "to": "morphology", "why": "Types such as isolating or agglutinative are defined by how words are built from pieces.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-typology", "type": "needs", "to": "word-order-types", "why": "Word order is another main feature used to sort languages.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-typology", "type": "needs", "to": "world-languages", "why": "Typology depends on a wide sample of the world's languages.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sound-change", "type": "needs", "to": "phonemes", "why": "Sound change is a change in the sound units of a language.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sound-change", "type": "needs", "to": "language-change", "why": "Regular sound shifts are one of the main kinds of change in a language.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "borrowing", "type": "needs", "to": "language-change", "why": "Taking in words from other languages is one way a language changes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "borrowing", "type": "needs", "to": "lexicon", "why": "Borrowed words enter the stock of words that speakers know and use.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dialects", "type": "needs", "to": "language-change", "why": "Dialects are what happens when a language changes in different ways in different places and groups.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-contact", "type": "needs", "to": "borrowing", "why": "Pidgins draw heavily on words from the languages that meet.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-contact", "type": "needs", "to": "dialects", "why": "Both involve groups shaping speech in new directions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "endangered-languages", "type": "needs", "to": "world-languages", "why": "The scale of the risk is clear only when you know how many languages exist and how many speakers each has.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "endangered-languages", "type": "needs", "to": "language-change", "why": "Language loss is an extreme end of language change, when speakers shift to another language.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "second-language", "type": "needs", "to": "language-acquisition", "why": "Second-language learners compare with the way first languages are picked up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "second-language", "type": "needs", "to": "lexicon", "why": "Building a large store of words is a big part of learning another language.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bilingualism", "type": "needs", "to": "second-language", "why": "Many bilinguals acquired their second language after the first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bilingualism", "type": "needs", "to": "lexicon", "why": "A bilingual keeps two sets of words that can compete when choosing what to say.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sign-languages", "type": "needs", "to": "what-is-language", "why": "Sign languages show that language does not depend on sound.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sign-languages", "type": "needs", "to": "phonemes", "why": "Signs have a small set of building blocks, such as handshape and movement, that work like sounds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-disorders", "type": "needs", "to": "language-acquisition", "why": "Some are noticed first as delays in learning to talk and read.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "corpus-linguistics", "type": "needs", "to": "zipf-law", "why": "Word counts in a large corpus follow a regular pattern that guides how to read them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "corpus-linguistics", "type": "needs", "to": "lexicon", "why": "Corpora show how words are used, which tells us about the words speakers know.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "corpus-linguistics", "type": "needs", "to": "sampling-stats", "why": "Deciding what a collection of text can tell us about a whole language is a question of sampling.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "translation", "type": "needs", "to": "semantics", "why": "A translator has to keep meaning, not just words.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "translation", "type": "needs", "to": "bilingualism", "why": "Translators need deep knowledge of both languages and cultures.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "lexicography", "type": "needs", "to": "lexicon", "why": "A dictionary tries to record the words and senses held by a community of speakers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "lexicography", "type": "needs", "to": "corpus-linguistics", "why": "Evidence from large text collections is the main source for entries.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "lexicography", "type": "needs", "to": "polysemy", "why": "Writing an entry means deciding how to split a word into separate senses.", "status": "draft", "by": "ring3-2026-12"}
 {"from": "seq2seq", "type": "uses", "to": "translation", "why": "Encoder-decoder models were first built to turn a sentence in one language into a sentence in another.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "n-grams", "type": "uses", "to": "corpus-linguistics", "why": "Counting word sequences is the same method that corpus linguists use on large text collections.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "web-text", "type": "uses", "to": "internet-web", "why": "Large training sets of text are gathered from pages that the web made it possible to publish.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "deepfakes", "type": "uses", "to": "propaganda-media", "why": "Fake media is often made as part of campaigns built to move opinion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ai-law", "type": "uses", "to": "legislation", "why": "Rules on AI come from lawmaking bodies that write them and courts that later interpret them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ai-law", "type": "uses", "to": "liability", "why": "A central question in AI law is who must pay when an automated system causes harm.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mcp", "type": "kind-of", "to": "standards", "why": "The Model Context Protocol is an open shared specification that lets tools from different makers work together.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "multilingual", "type": "uses", "to": "world-languages", "why": "Building one model for many languages starts from how unevenly the world's languages are spread and recorded.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speech", "type": "uses", "to": "intonation", "why": "Speech systems must handle pitch patterns to sound natural and to get questions and tone right.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speech", "type": "uses", "to": "speech-production", "why": "Making and recognising speech depends on how the mouth shapes sound.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ontologies", "type": "uses", "to": "word-relations", "why": "Ontologies encode relations such as kind-of between concepts, as words do in hierarchies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-grammar", "type": "same-idea", "to": "word-classes", "why": "Grammar lessons on nouns, verbs and adjectives are lessons on word classes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-grammar", "type": "same-idea", "to": "phrases-clauses", "why": "Grammar lessons on clauses and phrases teach how sentences are built from nested groups of words.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-vocabulary", "type": "same-idea", "to": "lexicon", "why": "Vocabulary lessons build up the store of words that the mind keeps.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-translation", "type": "same-idea", "to": "second-language", "why": "Learning another language is the school form of second-language learning.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hi-propaganda", "type": "same-idea", "to": "propaganda-media", "why": "The history topic on propaganda is about messages built to move opinion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-media", "type": "works-like", "to": "propaganda-media", "why": "Media literacy teaches how to spot messages built to persuade rather than inform.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hi-codebreaking", "type": "origin", "to": "cryptography-history", "why": "Second World War codebreaking built on a long history of codes and ciphers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cs-web", "type": "same-idea", "to": "internet-web", "why": "The web pages topic covers the same web that grew from linked computers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-language", "type": "same-idea", "to": "what-is-language", "why": "The psychology topic on language and thought starts from what language is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tk-rules", "type": "same-idea", "to": "rule-law", "why": "The topic on rules and laws in society covers equal public rules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "en-persuasive", "type": "works-like", "to": "propaganda-media", "why": "Persuasive writing uses the same devices as messages built to move opinion.", "status": "draft", "by": "ring3-2026-12"}

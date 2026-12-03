@@ -605,7 +605,7 @@ The big question is how far this goes. Do animals have a language, or something 
 
 **Why signals exist.** Signals are shaped by what they do for survival and reproduction, so they evolve ([[natural-selection]]). That is why alarm calls are urgent and songs are showy.
 
-**What makes human language different.** Researchers point to several features: unlimited new messages from a finite set of parts, grammar that gives meaning to word order ([[syntax]]), talking about things not present, and learning from other people (what language is). Animal systems show some of these, but none show all.
+**What makes human language different.** Researchers point to several features: unlimited new messages from a finite set of parts, grammar that gives meaning to word order ([[syntax]]), talking about things not present, and learning from other people ([[what-is-language]]). Animal systems show some of these, but none show all.
 
 **What it is not.** It is not a code that can be looked up in a dictionary, and "animal language" headlines often overstate the findings.
 
@@ -672,7 +672,7 @@ The big question is how far this goes. Do animals have a language, or something 
 ## 5
 **The frontier.**
 
-**Where is the line?** Findings of combination in birds and monkeys, and of name-like calls in marmosets and elephants, have narrowed the gap, but they do not show the open-ended, rule-based combination of human syntax. Researchers continue to argue about whether the line is sharp (as followers of the "universal grammar" tradition tend to say, is there a universal grammar?) or a matter of degree.
+**Where is the line?** Findings of combination in birds and monkeys, and of name-like calls in marmosets and elephants, have narrowed the gap, but they do not show the open-ended, rule-based combination of human syntax. Researchers continue to argue about whether the line is sharp (as followers of the "universal grammar" tradition tend to say, [[universal-grammar]]) or a matter of degree.
 
 **Learning versus instinct.** Vocal learning looks like an important ingredient for language, and its evolution in only a few groups is a puzzle in itself ([[language-acquisition]]).
 

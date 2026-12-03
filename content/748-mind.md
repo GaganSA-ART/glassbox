@@ -253,7 +253,7 @@ Both times you were persuaded. But your mind took two different routes. On the q
 
 **Two routes.** The Elaboration Likelihood Model (Petty and Cacioppo, 1986) says there is a **central route**, where people weigh the arguments and the change that results lasts longer, and a **peripheral route**, where they use cues such as the source or the number of arguments, and the change is weaker and fades. A similar two-process view comes from Chaiken's heuristic-systematic model. These are versions of [[dual-process|fast and slow thinking]].
 
-**Where you meet it.** Adverts, health campaigns, political messages and propaganda (persuasion by design) all use these routes, and online platforms can now adjust a message to the person who receives it ([[recommenders]]).
+**Where you meet it.** Adverts, health campaigns, political messages and propaganda ([[propaganda-media]]) all use these routes, and online platforms can now adjust a message to the person who receives it ([[recommenders]]).
 
 **What it is not.** It is not the same as manipulation by force, and it is not always bad: a doctor persuading a patient to stop smoking is persuasion too.
 

@@ -271,7 +271,7 @@ So we weigh two things unevenly: **time** (how long we wait) and **risk** (how l
 ## 2
 A rational planner would weigh each outcome by how likely it is and discount it by how long it takes. People do both in a lopsided way.
 
-**Time.** Economists first modelled patience as **exponential discounting**: each day of delay cuts a reward's value by the same fraction, so choices stay consistent over time. People instead show **present bias**: a delay costs more when it begins now. This gives **preference reversals**: you prefer the larger later reward when both are distant, then switch to the smaller sooner one when it becomes imminent. See now or later.
+**Time.** Economists first modelled patience as **exponential discounting**: each day of delay cuts a reward's value by the same fraction, so choices stay consistent over time. People instead show **present bias**: a delay costs more when it begins now. This gives **preference reversals**: you prefer the larger later reward when both are distant, then switch to the smaller sooner one when it becomes imminent. See [[time-preference]].
 
 **Risk.** People tend to take a sure thing over a gamble with a higher average when gains are at stake, and take a gamble over a sure loss when losses are at stake. Small chances are over-weighted and near-certainties under-weighted; the **certainty effect** makes "sure" feel special. This pattern is captured by [[prospect-theory]] and rests on how we judge [[probability]].
 
@@ -412,7 +412,7 @@ The **self-concept** is the organised set of beliefs a person holds about themse
 
 **What it is not.** It is not a single "true self" waiting to be found. Nor is it fully accurate: people are often wrong about themselves, usually in a flattering direction.
 
-**How to think about it.** The self is a **model that you keep about yourself**, built the same way as any model of the world ([[mental-models]]). It is updated by evidence, but also steered by what we want to believe. It is linked to the stories we tell (the self as a story) and to the philosophical question of what makes you the same person over time ([[personal-identity]]).
+**How to think about it.** The self is a **model that you keep about yourself**, built the same way as any model of the world ([[mental-models]]). It is updated by evidence, but also steered by what we want to believe. It is linked to the stories we tell ([[self-narrative]]) and to the philosophical question of what makes you the same person over time ([[personal-identity]]).
 
 ?? Which source of self-concept does Cooley's "looking-glass self" describe?
 - Your reflection in a mirror.
@@ -528,7 +528,7 @@ Waiting looks like a test of strength. But look at what helps the waiters: they 
 
 **What it is not.** It is not a single trait you either have or lack. It varies by situation, and the same person can be patient with money and impatient with food.
 
-**How to think about it.** Self-control is a contest between a goal-driven system and a habit-driven one ([[habit-goal-control]]), helped when the goal stays clear ([[goal-setting]]). It is the practical side of how people weigh now against later ([[risk-time-choice]], now or later).
+**How to think about it.** Self-control is a contest between a goal-driven system and a habit-driven one ([[habit-goal-control]]), helped when the goal stays clear ([[goal-setting]]). It is the practical side of how people weigh now against later ([[risk-time-choice]], [[time-preference]]).
 
 ?? In Kidd and colleagues' study, why did some children wait much less?
 - They were hungrier.

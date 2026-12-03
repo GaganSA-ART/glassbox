@@ -807,7 +807,7 @@ These are the **schools of psychology**, and each left tools we still use.
 
 - **Structuralism and introspection** (1870s onward): Wilhelm Wundt opened a psychology laboratory in Leipzig in 1879. Trained observers reported on their own sensations and thoughts.
 - **Functionalism and psychoanalysis** (late 1800s to 1900s): William James asked what the mind is for. Sigmund Freud argued that hidden desires shape behaviour. Psychoanalysis is influential in culture but hard to test.
-- **Behaviourism** (1910s to 1950s): Watson, then B. F. Skinner, studied observable behaviour and how it is shaped by rewards and punishments (behaviourism).
+- **Behaviourism** (1910s to 1950s): Watson, then B. F. Skinner, studied observable behaviour and how it is shaped by rewards and punishments ([[behaviourism]]).
 - **The cognitive revolution** (1950s to 1960s): the mind treated as an information processor, with memory, attention and language studied by careful experiments.
 - **Later strands**: humanistic psychology, evolutionary and cultural views, and cognitive neuroscience, which links mind and brain ([[cognitive-neuroscience]]).
 
@@ -855,7 +855,7 @@ These are the **schools of psychology**, and each left tools we still use.
 
 **Methods of the cognitive era.** Reaction-time experiments (for example Sternberg's memory-scanning task), error analysis, and later brain imaging. Models are tested by making predictions about measurable things.
 
-**Limits and critiques.** The information-processing metaphor can leave out emotion, the body and the social world, which is what embodied, cultural and humanistic approaches add (embodied cognition). And replication problems have affected modern cognitive and social psychology as well ([[replication-crisis]]).
+**Limits and critiques.** The information-processing metaphor can leave out emotion, the body and the social world, which is what embodied, cultural and humanistic approaches add ([[embodied-cognition]]). And replication problems have affected modern cognitive and social psychology as well ([[replication-crisis]]).
 
 **Where AI meets it.** Closer than for most ideas. Artificial intelligence and cognitive psychology were born together: Newell and Simon's Logic Theorist (1956) was a program meant to model human reasoning, and the cognitive view of the mind as symbols and procedures shaped early AI. Learning from reward and punishment in reinforcement learning descends from behaviourist ideas of conditioning ([[reinforcement]]). The connectionist movement (Rumelhart, McClelland and colleagues, 1986) modelled cognition with networks of simple units, a bridge to today's neural networks. The correspondences are real but inexact: a trained network is a tool for prediction, and whether it is also a model of the human mind is debated.
 
@@ -1030,9 +1030,9 @@ People tend to use cues such as:
 
 **Where you meet it.** Medical advice, courtroom decisions and everyday blame all depend on causal judgements. AI work on cause and effect borrows from this research.
 
-**What it is not.** Not just correlation ([[correlation]], correlation is not causation). Two things can move together because a third thing drives both, or by chance. And an effect can have many causes, so asking "the" cause may be a mistake.
+**What it is not.** Not just correlation ([[correlation]], [[correlation-cause]]). Two things can move together because a third thing drives both, or by chance. And an effect can have many causes, so asking "the" cause may be a mistake.
 
-**How to think about it.** Judging cause is ordinary reasoning plus a model of how the world works. It rests on what we mean by "cause" ([[causation-meaning]], causes that raise chances), and it can be written as diagrams with arrows (causal diagrams). People are good at it in familiar settings and often bad at it with statistics, where they may be swayed by vivid cases ([[heuristics-biases]]).
+**How to think about it.** Judging cause is ordinary reasoning plus a model of how the world works. It rests on what we mean by "cause" ([[causation-meaning]], [[probabilistic-causation]]), and it can be written as diagrams with arrows ([[causal-graphs]]). People are good at it in familiar settings and often bad at it with statistics, where they may be swayed by vivid cases ([[heuristics-biases]]).
 
 ?? Ice cream sales and drownings rise together in summer. What is the best conclusion?
 - Ice cream causes drowning.
@@ -1077,7 +1077,7 @@ So the fertiliser is linked to a 40-percentage-point rise in flowering. People t
 
 **Interventions and counterfactuals.** Gopnik and colleagues, building on Pearl's work, showed that even young children can use interventions and patterns of dependence. In the "blicket detector" study (Gopnik and Sobel, 2000), young children decided which blocks made a machine light up and could do so from patterns such as "A and B together lights it; A alone lights it; B alone does not". Lewis (1973) formalised counterfactual accounts: A caused B if B would not have happened had A not.
 
-**Formal methods.** Pearl (2000) gave a calculus in which the effect of doing something ($P(Y \mid do(X))$) differs from the effect of observing it ($P(Y \mid X)$), and it can be worked out from a causal graph in many cases (causal diagrams).
+**Formal methods.** Pearl (2000) gave a calculus in which the effect of doing something ($P(Y \mid do(X))$) differs from the effect of observing it ($P(Y \mid X)$), and it can be worked out from a causal graph in many cases ([[causal-graphs]]).
 
 **Biases.** People often see cause in coincidence, favour cases that agree with their view ([[confirmation-bias]]), overuse one salient factor and give too little weight to the base rate. In induction, small samples, unrepresentative samples and generalising from one's own group are the main sources of error ([[bias-in-samples]]).
 
@@ -1099,7 +1099,7 @@ So the fertiliser is linked to a 40-percentage-point rise in flowering. People t
 
 **Causality in machine learning.** Schölkopf and colleagues (2021) argued that machine learning needs causal representations, since models that only fit correlations break when conditions shift, and set out a programme for learning them. Whether large models trained on text and images will acquire such representations without being designed for it is open. Tests of causal reasoning in language models are numerous but contested, partly because models can pass a test through memorised patterns.
 
-**Responsibility.** Everyday blame mixes causal judgement with moral judgement: the same causal chain is judged differently depending on intention, and on norms (causes and blame, responsibility and knowledge). Building systems that give causal explanations people accept is an unsolved design task.
+**Responsibility.** Everyday blame mixes causal judgement with moral judgement: the same causal chain is judged differently depending on intention, and on norms ([[causes-and-blame]], [[responsibility-causes]]). Building systems that give causal explanations people accept is an unsolved design task.
 
 Open: how people learn and represent cause, and whether machines can do the same without acting in the world.
 

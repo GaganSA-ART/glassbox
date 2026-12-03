@@ -525,7 +525,7 @@ A bundle of nerve fibres, the arcuate fasciculus, links them. Regions beyond the
 
 **What it is not.** It is not a single organ, and it is not the same as thinking. People with severe aphasia can often still reason, solve puzzles and understand the world.
 
-**How to think about it.** Think of a relay with branches rather than one switchboard. The picture links to how children learn language ([[language-acquisition]]) and to the study of speech, hearing and speaking ([[hearing-speech-perception]], making speech sounds).
+**How to think about it.** Think of a relay with branches rather than one switchboard. The picture links to how children learn language ([[language-acquisition]]) and to the study of speech, hearing and speaking ([[hearing-speech-perception]], [[speech-production]]).
 
 ?? What is aphasia?
 - Loss of hearing.
@@ -887,11 +887,11 @@ These two habits are the heart of **medical ethics**: tell the truth about benef
 
 **Informed consent** means the patient agrees to a treatment after being given the information needed, with a free choice. It has several parts: the patient must have **capacity** (can understand and weigh the information), receive the **information** (what the treatment is, benefits, risks and alternatives, including doing nothing), and decide **voluntarily**, without pressure.
 
-**Confidentiality and privacy** mean health information is shared only with those who need it for care, with the patient's agreement, or where the law requires it ([[privacy]], privacy as a right).
+**Confidentiality and privacy** mean health information is shared only with those who need it for care, with the patient's agreement, or where the law requires it ([[privacy]], [[privacy-right]]).
 
 **Four principles** often used to reason about cases (Beauchamp and Childress, from 1979):
 
-- **Autonomy**: respect the patient's right to decide (consent, [[rights]]).
+- **Autonomy**: respect the patient's right to decide ([[consent]], [[rights]]).
 - **Beneficence**: act to benefit the patient.
 - **Non-maleficence**: avoid harm.
 - **Justice**: be fair in who gets care and who bears risks.

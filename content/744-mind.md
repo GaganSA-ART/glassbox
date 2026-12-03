@@ -87,7 +87,7 @@ The faces differ but the feeling does not, so suppression gives the look of calm
 - **Culture matters.** Findings that suppression is harmful come mostly from Western samples; some work suggests the costs are smaller where restraint is a social norm, though this is still being tested.
 - **Process or trait?** The model describes what happens in a moment; many studies measure habits. These are different things, and moving from one to the other is a common gap.
 
-**Where AI meets it.** The link is real but loose. Software that coaches regulation, such as chatbots offering reframing exercises in the style of cognitive therapy, copies the strategies above, and researchers test whether they help; evidence is early and mixed. Systems that guess emotion from faces or voices depend on weak assumptions about how feelings show ([[emotion-expression]], what emotions are), and suppression is one reason a face may not match a feeling. Reappraisal is a human skill with no direct counterpart in current models, and it would be a mistake to say that a language model "regulates" anything.
+**Where AI meets it.** The link is real but loose. Software that coaches regulation, such as chatbots offering reframing exercises in the style of cognitive therapy, copies the strategies above, and researchers test whether they help; evidence is early and mixed. Systems that guess emotion from faces or voices depend on weak assumptions about how feelings show ([[emotion-expression]], [[emotion-theory]]), and suppression is one reason a face may not match a feeling. Reappraisal is a human skill with no direct counterpart in current models, and it would be a mistake to say that a language model "regulates" anything.
 
 ?? Why do researchers now speak of regulatory flexibility rather than one best strategy?
 - Because reappraisal has been shown to fail every time.
@@ -102,7 +102,7 @@ The faces differ but the feeling does not, so suppression gives the look of calm
 - **Cause or sign?** Most studies link habits of regulation to mental health, but people who feel worse may also choose different strategies. Trials that teach a strategy and follow people for months are fewer and often small.
 - **Which strategy, for whom, when?** Aldao and colleagues and later reviewers argue that one strategy's value depends on context. We lack good rules to predict, in a particular moment, which choice a person's situation favours.
 - **Do lab results travel?** Watching a film in a lab is far from a family argument. Smartphone sampling methods now ask people about their feelings and strategies many times a day, and these often show smaller effects than lab work.
-- **What is an emotion anyway?** Whether emotions are built from basic circuits or constructed by the brain from bodily signals and concepts is debated, and the answer changes what "regulating" one means (see what emotions are).
+- **What is an emotion anyway?** Whether emotions are built from basic circuits or constructed by the brain from bodily signals and concepts is debated, and the answer changes what "regulating" one means (see [[emotion-theory]]).
 
 **Landmark work.** Gross (1998) set out the process model that organises the field. Gross and John (2003) developed the habit questionnaire and linked suppression with worse social and emotional outcomes in everyday life. Aldao and colleagues (2010) gave the main meta-analytic picture.
 
@@ -258,7 +258,7 @@ One answer is that our ancestors who noticed snakes quickly, or bonded strongly 
 - Our minds are tuned to the **ancestral environment**, a long era of small groups, not to modern cities. A craving for sugar once helped and now misleads.
 - The mind has many specialised parts rather than one general-purpose learner. This claim, often called *massive modularity*, is the most contested.
 
-**Why it matters.** It gives new questions in psychology (why do people feel jealous? why do we help strangers?) and links psychology to biology ([[human-evolution]], where morality comes from, [[cooperation-evolution]]).
+**Why it matters.** It gives new questions in psychology (why do people feel jealous? why do we help strangers?) and links psychology to biology ([[human-evolution]], [[evolution-morality]], [[cooperation-evolution]]).
 
 **What it is not.** It is not "genes decide everything", and it does not say that what evolved is good or unchangeable. That mistake, calling something good because it is natural, is a famous fallacy. Culture and learning matter too.
 
@@ -318,7 +318,7 @@ Leda Cosmides (1989) argued that the results show a mind tuned for spotting peop
 - **Replication.** Some well-known results in the area, such as effects of the menstrual cycle on women's preferences, have not held up well in larger studies. The field has worked to improve methods but care is needed.
 - **Alternative accounts.** *Gene-culture coevolution* and *developmental systems* views stress that culture and learning interact with genes. Biological evolution may explain how learning is shaped, not only what is fixed.
 
-**Where AI meets it.** The connection is genuine at three points. First, **evolutionary algorithms** copy selection to search for good solutions in engineering, and **evolutionary games** model cooperation (games and evolution, [[game-theory]]). Second, the debate about how much is built in and how much is learned reappears in machine learning: a network's architecture is a built-in assumption, like an evolved bias, and training data supplies the rest. The monkey result, in which learning is quick for some links and slow for others, is a biological case of what ML people call an inductive bias. Third, researchers use evolved biases as hypotheses for why neural networks that learn from human text pick up human-like errors ([[heuristics-biases]]). The analogy is loose: networks have no ancestors facing predators, and their "biases" come from design decisions made by people, not from survival.
+**Where AI meets it.** The connection is genuine at three points. First, **evolutionary algorithms** copy selection to search for good solutions in engineering, and **evolutionary games** model cooperation ([[evolutionary-games]], [[game-theory]]). Second, the debate about how much is built in and how much is learned reappears in machine learning: a network's architecture is a built-in assumption, like an evolved bias, and training data supplies the rest. The monkey result, in which learning is quick for some links and slow for others, is a biological case of what ML people call an inductive bias. Third, researchers use evolved biases as hypotheses for why neural networks that learn from human text pick up human-like errors ([[heuristics-biases]]). The analogy is loose: networks have no ancestors facing predators, and their "biases" come from design decisions made by people, not from survival.
 
 ?? What did Gould and Lewontin (1979) warn about?
 - That evolution does not exist.
@@ -495,7 +495,7 @@ An **experiment** tests a cause by changing one factor (the *independent variabl
 - **Placebo**: a dummy treatment that looks real. Many people improve just from believing they were treated.
 - **Large enough sample**: with few people, chance differences can look like effects.
 
-**Why it matters.** A raw correlation, such as "people who eat breakfast do better at school", has many possible explanations (hidden common causes, [[causality]]). Only by assigning breakfast at random can you separate cause from company. Experiments are therefore how medicines are approved and how many teaching methods and website designs are tested ([[ab-test]]).
+**Why it matters.** A raw correlation, such as "people who eat breakfast do better at school", has many possible explanations ([[confounders]], [[causality]]). Only by assigning breakfast at random can you separate cause from company. Experiments are therefore how medicines are approved and how many teaching methods and website designs are tested ([[ab-test]]).
 
 **What it is not.** It is not any careful observation. Without a deliberate change and a comparison, you have a *survey* or an *observational study*, which cannot settle cause as cleanly. It is also not always possible or ethical to run one ([[ethics-research]]).
 
@@ -558,11 +558,11 @@ For a medium effect $d = 0.5$, $\alpha = 0.05$ and power 0.8: $2 \times (1.96 + 
 
 - **Attrition.** People drop out unevenly; analyse everyone as assigned (*intention to treat*).
 - **Spillover.** Treated people affect controls (students sharing tips), blurring differences.
-- **Flexible analysis.** Trying many outcomes and cut-offs until something is "significant" (statistics as evidence). Pre-registration, writing the plan before seeing the data, guards against this.
+- **Flexible analysis.** Trying many outcomes and cut-offs until something is "significant" ([[statistical-evidence]]). Pre-registration, writing the plan before seeing the data, guards against this.
 - **Demand effects.** Participants guess the purpose and play along.
 - **External validity.** An effect in a lab or in one school may not hold elsewhere.
 
-**Where AI meets it.** The meeting is direct. Technology firms run huge numbers of **online controlled experiments**, or A/B tests ([[ab-test]]), and the practice of splitting users at random and comparing a metric is the same logic, with sample sizes in the millions and the same dangers: peeking at results early, many metrics, and spillover through shared networks. Experimental thinking also sharpens how we check AI. Many AI benchmark claims lack a control condition: "the model scores 90%" means little unless we know what a baseline scores ([[benchmarks]], [[evals]]). Randomised trials of AI tools exist too. A 2025 trial by the group METR assigned 246 tasks at random, with or without AI help, to 16 experienced open-source developers. Tasks done with AI took about 19% longer, although the developers had expected AI to save them time; the study was small, so it is best read as a careful case rather than a final verdict. In causal inference, researchers also build tools that mimic randomisation when it is not possible (causal diagrams).
+**Where AI meets it.** The meeting is direct. Technology firms run huge numbers of **online controlled experiments**, or A/B tests ([[ab-test]]), and the practice of splitting users at random and comparing a metric is the same logic, with sample sizes in the millions and the same dangers: peeking at results early, many metrics, and spillover through shared networks. Experimental thinking also sharpens how we check AI. Many AI benchmark claims lack a control condition: "the model scores 90%" means little unless we know what a baseline scores ([[benchmarks]], [[evals]]). Randomised trials of AI tools exist too. A 2025 trial by the group METR assigned 246 tasks at random, with or without AI help, to 16 experienced open-source developers. Tasks done with AI took about 19% longer, although the developers had expected AI to save them time; the study was small, so it is best read as a careful case rather than a final verdict. In causal inference, researchers also build tools that mimic randomisation when it is not possible ([[causal-graphs]]).
 
 ?? A study with 20 people per group looks for a medium effect, d = 0.5. What is the main risk?
 - It will always find an effect.
@@ -624,7 +624,7 @@ So the master is not seeing more. They are seeing **bigger pieces**. Years of pl
 
 **Why it matters.** Hospitals, airlines and sports clubs study experts to train beginners: how a good radiologist reads a scan, or a pilot reads a situation. Some software also learns from expert decisions ([[imitation]], [[expert-systems]]).
 
-**What it is not.** It is not general intelligence, not a talent that appears from nothing, and not a guarantee of being right. Experts can be overconfident, and their skills often do not carry to other fields. It is also different from being a recognised authority (expertise and authority).
+**What it is not.** It is not general intelligence, not a talent that appears from nothing, and not a guarantee of being right. Experts can be overconfident, and their skills often do not carry to other fields. It is also different from being a recognised authority ([[expertise-authority]]).
 
 **How to think about it.** Think of expertise as a library, not a faster reader. The expert has the right books on the shelf and knows where to look. That library is slow to build and specific to one subject. It links directly to [[intuition-expert]]: when experts say "it just feels wrong", this is pattern recognition working below awareness. It works only when the patterns are reliable.
 

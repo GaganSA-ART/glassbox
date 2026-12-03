@@ -633,7 +633,7 @@ So for every stroke prevented, there is about one extra serious bleed. Whether t
 >> A rate needs both the events and the number exposed; reports supply neither fully.
 
 ## 5
-**Proving cause.** Telling a drug effect from the illness, or from other drugs, is difficult. Using large electronic health records and methods from causal inference, researchers try to copy a trial from routine data (causal diagrams), but unmeasured differences between people who get a drug and those who do not can still mislead.
+**Proving cause.** Telling a drug effect from the illness, or from other drugs, is difficult. Using large electronic health records and methods from causal inference, researchers try to copy a trial from routine data ([[causal-graphs]]), but unmeasured differences between people who get a drug and those who do not can still mislead.
 
 **Personalising safety.** Pharmacogenomics uses a person's genes to predict reactions, as with abacavir. Most gene-drug links are small or uncertain, and data is mostly from people of European ancestry, so predictions are less reliable for others ([[data-bias]]).
 

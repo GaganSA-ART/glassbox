@@ -759,7 +759,7 @@ At the heart of this quick system is a pair of almond-sized clusters called the 
 
 **What it is not.** It is not a simple split between "emotion" and "reason". Feeling and thinking work together, and people with damage to emotional regions often make poor decisions.
 
-**How to think about it.** Emotion is a fast evaluation system that steers attention, memory and action. It links the biology here to questions about what feelings are (what emotions are) and how they show in faces and voices ([[emotion-expression]]).
+**How to think about it.** Emotion is a fast evaluation system that steers attention, memory and action. It links the biology here to questions about what feelings are ([[emotion-theory]]) and how they show in faces and voices ([[emotion-expression]]).
 
 ?? What is the amygdala's role?
 - It stores all memories.

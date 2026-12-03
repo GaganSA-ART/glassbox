@@ -268,7 +268,7 @@ Key ideas:
 
 **Where you meet it.** Voice assistants and chatbots often feel awkward because of their gaps and interruptions, while conversation analysts study how people repair misunderstandings.
 
-**How to think about it.** Turn-taking is a joint prediction. It needs [[language-comprehension|understanding speech as it arrives]], and [[theory-of-mind|a model of what the other person knows and wants]]. It also underlies manners: how a refusal is softened is part of politeness and tone.
+**How to think about it.** Turn-taking is a joint prediction. It needs [[language-comprehension|understanding speech as it arrives]], and [[theory-of-mind|a model of what the other person knows and wants]]. It also underlies manners: how a refusal is softened is part of [[politeness]].
 
 ?? What is an adjacency pair?
 - Two people who sit next to each other.

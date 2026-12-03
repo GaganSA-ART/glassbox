@@ -82,3 +82,5 @@
 {"id":"q-crash-1","who":"Year 9 pupil","q":"business","expect":{}}
 {"id":"q-crash-2","who":"Year 5 pupil","q":"science","expect":{}}
 {"id":"q-crash-1b","who":"Year 9 pupil","q":"business","expect":{"ok":true,"focus":"ec-start-business"}}
+{"id":"q-ring3-3","who":"Student","q":"What is the trolley problem?","expect":{"ok":true}}
+{"id":"q-ring3-4","who":"Year 11 pupil","q":"What is inflation?","expect":{"ok":true,"mentions":["inflation"]}}
