@@ -374,6 +374,23 @@ function create(graph){
     'there their these those people someone something everything anything first second often always usually actually learn learning '+
     'important importance useful matters why how what explain explains explained difference differences similar similarity relate related relation describe simple simply understand understanding show shows tell question answer').split(' '));
   /* Several names, no question linking them: show each nearest idea on its own, plainly, and let the reader choose. Never invent a path. */
+  /* Search by meaning: data/meaning.json, built by tools/build-meaning.mjs. */
+  let MEAN = null, MEAN_MIN = 0;
+  const useMeaning = M => { MEAN = M && M.post ? M : null; return !!MEAN; };
+  function meaningRank(words, k = 4){
+    const sc = new Map();
+    for (const t of new Set(words)){ const p = Object.prototype.hasOwnProperty.call(MEAN.post, t) ? MEAN.post[t] : null; if (!p) continue; for (let i = 0; i < p.length; i += 2) sc.set(p[i], (sc.get(p[i]) || 0) + p[i + 1]); }
+    return [...sc].sort((x, y) => y[1] - x[1]).slice(0, k).map(([i, v]) => [MEAN.ids[i], v]).filter(([id]) => N.get(id));
+  }
+  function byMeaning(r, a){
+    a.intent = 'meaning'; a.partial = true;
+    a.say('note', 'Matched by meaning across glassbox’s pages, not by name. This is the nearest idea, not a certain answer.');
+    fit(r[0][0], a);
+    const more = r.slice(1, 3).map(x => x[0]);
+    if (more.length){ a.say('lead', 'Also close:'); more.forEach(id => a.say('topic', `${ref(id)}: ${(N.get(id) || {}).sentence || ''}`.trim(), [], {node: id})); }
+    a.alternatives = r.slice(0, 4).map(([id]) => Object.assign({id}, describe(id)));
+    return a;
+  }
   function closest(ids, a){
     ids = [...new Set(ids)].slice(0, 4);
     a.focus.push(...ids);
@@ -420,6 +437,17 @@ function create(graph){
     if (unknown.length && things.length === 1 && generic(things[0]) && !subjects.length) things.length = 0;
     if (things.length === 1 && intent === 'after' && /\bwhy (does|do|is|are)\b/.test(qn) && !/\b(matter|important|used for|useful|point of)\b/.test(qn)) intent = 'what';
     const a = Answer(text, intent);
+    /* A question in its own words (four or more telling words, no linking words) is matched by meaning across the written pages, once that index is loaded. Named prerequisite and "what next" questions keep the name match. */
+    const mw = mtoks(text);
+    const askLink = things.length >= 2 && /\b(vs|versus|between|link|linked|links|connect\w*|relat\w*|difference|different|differ|compar\w*|same)\b/.test(qn);
+    /* Meaning is for the words the name match could not place: nothing named at all, or three or more telling words left over. */
+    const placed = new Set(sp.items.flatMap(it => mtoks(it.phrase))), loose = mw.filter(w => !placed.has(w)).length;
+    const longQ = ((!things.length && mw.length >= 2) || loose >= 3) && !askLink && intent !== 'subject' && !(things.length === 1 && (intent === 'before' || intent === 'after'));
+    if (longQ && !MEAN) a.wantsMeaning = true;
+    if (longQ && MEAN){
+      const r = meaningRank(mw);
+      if (r.length && r[0][1] >= MEAN_MIN) return finish(byMeaning(r, a));
+    }
     if (unknown.length && (things.length || subjects.length)){
       a.partial = true;
       a.say('note', `glassbox has no idea named “${unknown.slice(0, 2).join('” or “')}” yet, so this is the nearest it has. Treat it as a hint, not an answer.`);
@@ -485,7 +513,7 @@ function create(graph){
   };
   return {version: VERSION, explain, node: id => N.get(id), nodes: () => [...N.values()], edge: id => E.get(id), edges: () => edges.slice(),
     linkType: id => LT[id], title, describe, find, spot, ask, connect, climb, climbs, ancestors, descendants, needs, neededBy, importance,
-    neighbourhood, toText, fill, landmarks: () => landmarks.slice(), subjects: () => Object.values(SUBJ)};
+    neighbourhood, toText, fill, useMeaning, meaningRank: (q, k) => MEAN ? meaningRank(mtoks(q), k) : [], landmarks: () => landmarks.slice(), subjects: () => Object.values(SUBJ)};
 }
 
 /* In the browser, build the same graph from the files the site already loads. */
@@ -509,5 +537,10 @@ function fromSite(O){
   return create({vocab, nodes, edges, landmarks: SCH.LANDMARKS || [], schoolTerms: SCH.TOPICS || []});
 }
 
-return {create, fromSite, norm, VERSION};
+/* Words for search by meaning. The index builder (tools/build-meaning.mjs) uses this same function, so the two always agree. */
+const MSTOP = new Set('a an the and or of to in on for with by from as at is are was were be been it its this that these those how what why when where who which do does did can could would should will may might your you i we they he she them their our his her not no yes if then than so such also into about over under more most less very just only one two there here all any each some much many get gets got make makes made use used using like way ways thing things'.split(' '));
+const mstem = w => w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 3 && /(sh|ch|x|ss|z)es$/.test(w) ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+const mtoks = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w && w.length > 1 && !MSTOP.has(w)).map(mstem);
+
+return {create, fromSite, norm, VERSION, mtoks};
 }));

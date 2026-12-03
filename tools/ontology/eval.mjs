@@ -15,6 +15,9 @@ const require = createRequire(import.meta.url);
 const GBE = require(path.join(ROOT, 'js/engine.js'));
 const graph = JSON.parse(fs.readFileSync(path.join(ROOT, 'api/v1/graph.json'), 'utf8'));
 const E = GBE.create(graph);
+/* Answer the way the site does: with search by meaning when its index has been built. */
+const MEANING = new URL('../../data/meaning.json', import.meta.url);
+if (fs.existsSync(MEANING)) E.useMeaning(JSON.parse(fs.readFileSync(MEANING, 'utf8')));
 const verbose = process.argv.includes('--verbose');
 const dir = path.join(ROOT, 'ontology/questions');
 const qs = fs.readdirSync(dir).filter(f => f.endsWith('.jsonl')).flatMap(f => readJsonl(path.join(dir, f)));

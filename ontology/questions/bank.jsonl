@@ -91,3 +91,5 @@
 {"id": "q-compound-5", "who": "Student", "q": "neural network loss function", "expect": {"ok": true, "intent": "fit", "focus": "loss"}}
 {"id": "q-compound-6", "who": "Student", "q": "transactions and models", "expect": {"ok": true, "intent": "connect"}}
 {"id": "q-compound-7", "who": "Developer", "q": "database transactions", "expect": {"ok": true, "intent": "fit", "focus": "transactions"}}
+{"id":"q-meaning-1","who":"Student","q":"A test is 99% accurate and says you have a rare illness. How worried should you be?","expect":{"ok":true,"intent":"meaning"}}
+{"id":"q-meaning-2","who":"Student","q":"How could a list of three numbers describe a colour, or a person, or a word?","expect":{"ok":true,"intent":"meaning","mentions":["vector"]}}

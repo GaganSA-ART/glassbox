@@ -118,6 +118,8 @@ const whyOf = (from, to, legacy = 'req') => (C[from] && C[from].w && C[from].w[l
 const md = src => MD.render(src, ref);
 /* Figures are loaded once, only when a page first needs one. */
 let figsP = null;
+let meaningP = null;
+const loadMeaning = E => meaningP || (meaningP = fetch('data/meaning.json').then(r => r.ok ? r.json() : null).then(M => !!(M && E.useMeaning(M))).catch(() => false));
 const loadFigs = () => figsP || (figsP = new Promise(res => { const sc = document.createElement('script'); sc.src = 'data/figs.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); }));
 const badge = id => { const b = C[id].b, B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}" title="${esc(B.name)}">${B.glyph || b}</span>`; };
 const pairsOf = id => [...(G.out[id].pair || []), ...(G.inc[id].pair || [])];
@@ -1099,6 +1101,8 @@ function renderAsk(q){
   if (!q){ v.innerHTML = `<div class="askpage"><div class="wrap ahead"><div class="eyebrow">Ask glassbox</div><h1>Ask how anything connects.</h1>${askBox('', true)}${askExamples(6)}</div></div>`; setTimeout(() => { const i = $('.askbox input', v); if (i && !isTouch) i.focus(); }, 60); return; }
   if (!E){ v.innerHTML = '<div class="wrap"><p>The engine could not load.</p></div>'; return; }
   const a = E.ask(q);
+  /* A question in its own words needs the meaning index; fetch it once, then answer again. */
+  if (a.wantsMeaning && !meaningP){ const h = location.hash; loadMeaning(E).then(ok => { if (ok && location.hash === h) renderAsk(q); }); }
   document.title = `${q} · Ask glassbox`;
   if (a.focus[0]) signal('asked', a.focus[0]);
   const alts = a.alternatives.length > 1 ? `<div class="aalt"><span>${a.ok ? 'Did you mean another one?' : 'Closest matches'}</span>${a.alternatives.map(x => `<a href="#atlas/${x.id}" style="--rc:${nodeColor(x.id)}">${esc(x.title)}<small>${esc(x.subjectName || (x.type === 'idea' ? 'AI genome' : ''))}</small></a>`).join('')}</div>` : '';
