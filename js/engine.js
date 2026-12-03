@@ -373,6 +373,16 @@ function create(graph){
     'works working works start starts begin begins change changes become becomes mean means called named different without within where which while '+
     'there their these those people someone something everything anything first second often always usually actually learn learning '+
     'important importance useful matters why how what explain explains explained difference differences similar similarity relate related relation describe simple simply understand understanding show shows tell question answer').split(' '));
+  /* Several names, no question linking them: show each nearest idea on its own, plainly, and let the reader choose. Never invent a path. */
+  function closest(ids, a){
+    ids = [...new Set(ids)].slice(0, 4);
+    a.focus.push(...ids);
+    a.say('lead', a.partial ? 'The nearest ideas, each on its own:' : `glassbox has no single idea for all of that together. The nearest ideas, each on its own:`);
+    ids.forEach(id => { const n = N.get(id); a.say('topic', `${ref(id)}: ${n && n.sentence ? n.sentence : ''}`.trim(), [], {node: id}); });
+    a.say('note', 'These may not mean what you meant together. Open one, or ask how two of them are linked.');
+    if (ids.length >= 2) a.followups.push(`How are ${title(ids[0]).toLowerCase()} and ${title(ids[1]).toLowerCase()} linked?`);
+    return a;
+  }
   function unknownWords(tokens, items){
     const covered = new Set(); items.forEach(it => { for (let i = it.start; i < it.start + it.len; i++) covered.add(i); });
     return [...new Set(tokens.filter((t, i) => !covered.has(i) && t.length >= 5 && !STOP.has(t) && !QWORDS.has(t) && !/^\d/.test(t) && !alias.has(t)))];
@@ -396,8 +406,10 @@ function create(graph){
     const subjects = items.filter(it => isSubject(it.choice.id));
     /* One idea named two ways in a question ("Goodhart", "target") is one thing; the same word twice stays two (Vector in physics and in AI). */
     const things = items.filter((it, i) => !isSubject(it.choice.id) && !items.slice(0, i).some(o => o.choice.id === it.choice.id && o.phrase !== it.phrase));
-    if (things.length >= 2) intent = 'connect';
-    else if (has(/\b(before|prerequisites?|prereqs?|need to know|do i need|need for|need first|need to learn|learn first|first learn|foundations?|ready for|ready to learn|groundwork)\b/)) intent = 'before';
+    /* Two names only make a 'how are these linked' question when the words ask for a link. "Transaction foundation model" is one thing described with several words, not a request for a path. */
+    const joinQ = /\b(and|vs|versus|between|link|linked|links|connect|connects|connected|connection|relate|relates|related|relation|relationship|difference|different|differ|compare|compared|same|similar|from|to)\b|&|,/.test(qn);
+    if (things.length >= 2) intent = joinQ ? 'connect' : 'closest';
+    else if (has(/\b(before|prerequisites?|prereqs?|need to know|do i need|need for|need first|need to learn|learn first|first learn|foundations?(?! models?\b)|ready for|ready to learn|groundwork)\b/)) intent = 'before';
     else if (has(/\b(lead to|leads to|lead on|after|comes next|next step|why (do|should|would|must) (i|we|you|people)|why does|why is|matter|important|used for|use of|good for|what can i do|unlock|opens?|useful|point of|go on to)\b/)) intent = 'after';
     else if (has(/\b(where|fit|fits|bigger picture|relevant|relevance|how does .* relate|real world)\b/) || has(/\b(i am|im|we are|were|i m) (learning|studying|doing|on|covering)\b/)) intent = 'fit';
     else if (has(/^(what is|what are|whats|what s|explain|define|definition|tell me about|meaning of|who)\b/) || has(/\bwhat does .* mean\b/)) intent = 'what';
@@ -412,6 +424,8 @@ function create(graph){
       a.partial = true;
       a.say('note', `glassbox has no idea named “${unknown.slice(0, 2).join('” or “')}” yet, so this is the nearest it has. Treat it as a hint, not an answer.`);
     }
+    /* A name filed under another title says so, so the reader knows why they landed here. */
+    things.slice(0, 1).forEach(t => { const n = N.get(t.choice.id); if (!n || !n.title) return; const ph = t.phrase, tt = plain(n.title); if (ph && tt !== ph && !tt.startsWith(ph) && !ph.startsWith(tt) && ph.split(' ').length > 1) a.say('note', `glassbox files “${ph}” under ${ref(n.id)}.`); });
     const firstAlts = things[0] ? things[0].alternatives : [];
     if (firstAlts.length) a.alternatives = [things[0].choice.id, ...firstAlts].map(id => Object.assign({id}, describe(id)));
 
@@ -426,6 +440,16 @@ function create(graph){
     const id = things[0].choice.id;
     if (intent === 'connect' && /\b(difference|different|differ|versus|vs)\b/.test(qn)){
       things.slice(0, 2).forEach(t => { const n = N.get(t.choice.id); if (n && n.sentence) a.say('head', `${ref(t.choice.id)}: ${n.sentence}`); });
+    }
+    if (intent === 'closest'){
+      /* Broad words (model, function, data) add nothing once something more specific is named. */
+      const BROAD = new Set(['model', 'models', 'function', 'functions', 'data', 'system', 'systems', 'method', 'algorithm', 'algorithms', 'network', 'networks']);
+      const specific = things.filter(t => !BROAD.has(t.phrase));
+      const use = specific.length ? specific : things;
+      if (use.length === 1){ a.intent = 'fit'; return finish(fit(use[0].choice.id, a)); }
+      /* Two directly linked names ("database transactions") are one thing and its setting: the last word is the thing asked about. */
+      if (use.length === 2 && E.size && [...E.values()].some(e => (e.from === use[0].choice.id && e.to === use[1].choice.id) || (e.from === use[1].choice.id && e.to === use[0].choice.id))){ a.intent = 'fit'; return finish(fit(use[1].choice.id, a)); }
+      return finish(closest(use.map(t => t.choice.id), a));
     }
     if (intent === 'connect') return finish(between(id, things[1].choice.id, a, sameQ));
     if (intent === 'before') return finish(before(id, a));

@@ -2,85 +2,92 @@
 // expect: intent, focus (first thing the answer is about), mentions (ids that must appear),
 // path [from, to] and max_steps, says (a pattern the plain-text answer must contain), ok (false = must admit it does not know).
 // gap: true marks a known hole in the graph. While it is a hole the answer must admit it; once filled, the run says so and passes.
-{"id":"q01","who":"Year 6 pupil","q":"I'm learning the periodic table, where does it fit?","expect":{"intent":"fit","focus":"ch-periodic-table","mentions":["tables","prediction","transistors","materials-discovery"]}}
-{"id":"q02","who":"Year 10 pupil","q":"We are doing vectors in maths. Why does it matter?","expect":{"focus":"ma-vectors","mentions":["vector"]}}
-{"id":"q03","who":"Year 11 pupil","q":"How is displacement connected to gradient descent?","expect":{"intent":"connect","path":["ph-displacement","gradient-descent"],"max_steps":4}}
-{"id":"q04","who":"Year 12 pupil","q":"Is attention in psychology the same as attention in AI?","expect":{"intent":"connect","mentions":["ps-attention","attention"],"says":"^No\\.","edge_types":["false-friend"]}}
-{"id":"q05","who":"Engineer","q":"What do I need before backprop?","expect":{"intent":"before","focus":"backprop","mentions":["chain-rule","gradient-descent"]}}
-{"id":"q06","who":"Year 8 pupil","q":"where does binary fit","expect":{"intent":"fit","focus":"cs-binary","mentions":["bits"]}}
-{"id":"q07","who":"Year 5 pupil","q":"how is the periodic table connected to chatgpt","expect":{"intent":"connect","path":["ch-periodic-table","rlhf"],"max_steps":9}}
-{"id":"q08","who":"Parent","q":"what is a transformer","expect":{"intent":"what","focus":"transformer","mentions":["attention"]}}
-{"id":"q09","who":"Year 9 pupil","q":"what connects coordinates to chatgpt","expect":{"intent":"connect","path":["ma-coordinates","rlhf"],"mentions":["vector"]}}
-{"id":"q10","who":"Year 7 pupil","q":"how are neurons in biology related to neural networks","expect":{"intent":"connect","path":["bi-neurons","network"],"max_steps":3}}
-{"id":"q11","who":"Teacher","q":"what does physics connect to","expect":{"intent":"subject"}}
-{"id":"q12","who":"Year 4 pupil","q":"photosynthesis","gap":true,"expect":{"ok":false}}
-{"id":"q13","who":"Anyone","q":"what is a flibbertigibbet","expect":{"ok":false}}
-{"id":"q14","who":"Year 10 pupil","q":"I'm studying differentiation","expect":{"intent":"fit","focus":"ma-differentiation","mentions":["derivative"]}}
-{"id":"q15","who":"Year 13 pupil","q":"What do I need to know before transformers?","expect":{"intent":"before","focus":"transformer","mentions":["attention"]}}
-{"id":"q16","who":"Engineer","q":"how is the kv cache related to attention","expect":{"intent":"connect","path":["kv-cache","attention"],"max_steps":2}}
-{"id":"q17","who":"Year 3 pupil","q":"times tables","expect":{"focus":"ma-multiplication","mentions":["neuron"]}}
-{"id":"q18","who":"Year 9 pupil","q":"What does probability lead to?","expect":{"intent":"after","focus":"probability"}}
-{"id":"q19","who":"Year 12 pupil","q":"where does the normal distribution fit","expect":{"intent":"fit","mentions":["gaussian"]}}
-{"id":"q20","who":"Year 11 pupil","q":"How is DNA connected to tokens?","expect":{"intent":"connect","mentions":["tokens"],"max_steps":4}}
-{"id":"q21","who":"Engineer","q":"What does CI/CD lead to?","expect":{"intent":"after","focus":"ci-cd"}}
-{"id":"q22","who":"Year 10 pupil","q":"I'm doing the history of codebreaking","expect":{"intent":"fit","focus":"hi-codebreaking"}}
-{"id":"q23","who":"Year 8 pupil","q":"Is a neural network the same as the brain?","expect":{"intent":"connect","mentions":["network"]}}
-{"id":"q24","who":"Year 12 pupil","q":"where does theory of knowledge fit in AI","expect":{"intent":"subject"}}
-{"id":"q25","who":"Engineer","q":"how does rag relate to embeddings","expect":{"intent":"connect","path":["rag","embedding"],"max_steps":3}}
-{"id":"q26","who":"Year 6 pupil","q":"averages","expect":{"focus":"ma-averages","mentions":["average","baseline"]}}
-{"id":"q27","who":"Year 11 pupil","q":"What is overfitting?","expect":{"intent":"what","focus":"overfitting"}}
-{"id":"q28","who":"Year 7 pupil","q":"how is music connected to ai","expect":{"intent":"subject"}}
-{"id":"q29","who":"Year 10 pupil","q":"why should I learn the chain rule","expect":{"mentions":["chain-rule","backprop"]}}
-{"id":"q30","who":"Engineer","q":"What do I need before kubernetes?","expect":{"intent":"before","focus":"kubernetes","mentions":["docker"]}}
-{"id":"q31","who":"Year 9 pupil","q":"How is evolution connected to AI?","expect":{"mentions":["bi-evolution"]}}
-{"id":"q32","who":"Year 13 pupil","q":"Is a vector in physics the same as a vector in AI?","expect":{"intent":"connect","says":"^Yes|Not exactly"}}
-{"id":"q33","who":"Year 5 pupil","q":"where does place value fit","expect":{"intent":"fit","focus":"ma-place-value","mentions":["bits"]}}
-{"id":"q34","who":"Teacher","q":"What is the link between the stock market and reinforcement learning?","expect":{"ok":true}}
-{"id":"q35","who":"Year 12 pupil","q":"What connects supply and demand to recommendation systems?","expect":{"intent":"connect","mentions":["recommenders"]}}
-{"id":"q36","who":"Engineer","q":"what is a gpu made of","expect":{"focus":"gpu"}}
-{"id":"q41","who":"Engineer","q":"What do I need before fine-tuning?","expect":{"intent":"before","focus":"fine-tuning","mentions":["transfer","pretraining"]}}
-{"id":"q42","who":"Engineer","q":"How is k-means connected to vector databases?","expect":{"intent":"connect","path":["k-means","vector-db"],"max_steps":3}}
-{"id":"q43","who":"Year 13 pupil","q":"What do Kalman filters lead to?","expect":{"intent":"after","focus":"kalman","mentions":["robotics"]}}
-{"id":"q44","who":"Engineer","q":"How is chain of thought connected to reason, then act?","expect":{"intent":"connect","path":["chain-of-thought","react"],"max_steps":2}}
-{"id":"q45","who":"Data scientist","q":"What do missing values lead to?","expect":{"intent":"after","focus":"missing-values","mentions":["data-quality"]}}
-{"id":"q46","who":"Engineer","q":"How is flow matching related to diffusion models?","expect":{"intent":"connect","path":["flow-matching","diffusion"],"max_steps":1}}
-{"id":"q47","who":"Engineer","q":"What do I need before running models locally?","expect":{"intent":"before","focus":"local-models","mentions":["open-weights","quantisation"]}}
-{"id":"q48","who":"Engineer","q":"How is the kill switch connected to corrigibility?","expect":{"intent":"connect","path":["kill-switch","corrigibility"],"max_steps":1}}
-{"id":"q49","who":"Engineer","q":"What do I need before attention?","expect":{"intent":"before","focus":"attention","mentions":["qkv","softmax"],"says":"how similar their vectors are"}}
-{"id":"q50","who":"Year 12 pupil","q":"What do I need before gradient descent?","expect":{"intent":"before","focus":"gradient-descent","says":"direction in which the loss falls fastest"}}
-{"id":"q51","who":"Year 11 pupil","q":"How are waves connected to quantum computers?","expect":{"intent":"connect","mentions":["ph-waves","interference"]}}
-{"id":"q52","who":"Engineer","q":"What do I need before Shor's algorithm?","expect":{"intent":"before","focus":"shor","mentions":["phase-estimation","crypto"]}}
-{"id":"q53","who":"Parent","q":"What is a qubit?","expect":{"intent":"what","focus":"qubit"}}
-{"id":"q54","who":"Banker","q":"What does Shor's algorithm lead to?","expect":{"intent":"after","focus":"shor","mentions":["pqc"]}}
-{"id":"q55","who":"Year 13 pupil","q":"How is entanglement related to qubits?","expect":{"intent":"connect","path":["entanglement","qubit"],"max_steps":3}}
-{"id":"q56","who":"Year 12 pupil","q":"Where does radioactivity fit?","expect":{"intent":"fit","focus":"ph-radioactivity","mentions":["measurement-q"]}}
-{"id":"q57","who":"Engineer","q":"How is simulated annealing connected to quantum annealing?","expect":{"intent":"connect","path":["annealing","quantum-annealing"],"max_steps":1}}
-{"id":"q-orbit-1","who":"Curious adult","q":"How does heat leave a data centre?","expect":{"ok":true,"mentions":["datacentres","cooling"]}}
-{"id":"q-orbit-2","who":"Curious adult","q":"Why is cooling hard in space?","expect":{"ok":true,"mentions":["cooling","ph-space"]}}
-{"id":"q-orbit-3","who":"Curious adult","q":"How is the electromagnetic spectrum connected to GPU clusters?","expect":{"ok":true,"mentions":["ph-spectrum","clusters"]}}
-{"id":"q-uc-1","who":"Curious adult","q":"What is a token?","expect":{"ok":true,"mentions":["tokens"]}}
-{"id":"q-uc-2","who":"Practitioner","q":"How do I evaluate a model?","expect":{"ok":true,"mentions":["evals","model"]}}
-{"id":"q-uc-3","who":"Curious adult","q":"How is hallucination connected to making things up?","expect":{"ok":true,"mentions":["hallucination"]}}
-{"id":"q-uc-4","who":"Student","q":"What maths do I need for neural networks?","expect":{"ok":true,"intent":"before","mentions":["network"]}}
-{"id":"q-uc-5","who":"Curious adult","q":"What is the difference between a model and an algorithm?","expect":{"ok":true,"mentions":["model","algorithm"]}}
+{"id": "q01", "who": "Year 6 pupil", "q": "I'm learning the periodic table, where does it fit?", "expect": {"intent": "fit", "focus": "ch-periodic-table", "mentions": ["tables", "prediction", "transistors", "materials-discovery"]}}
+{"id": "q02", "who": "Year 10 pupil", "q": "We are doing vectors in maths. Why does it matter?", "expect": {"focus": "ma-vectors", "mentions": ["vector"]}}
+{"id": "q03", "who": "Year 11 pupil", "q": "How is displacement connected to gradient descent?", "expect": {"intent": "connect", "path": ["ph-displacement", "gradient-descent"], "max_steps": 4}}
+{"id": "q04", "who": "Year 12 pupil", "q": "Is attention in psychology the same as attention in AI?", "expect": {"intent": "connect", "mentions": ["ps-attention", "attention"], "says": "^No\\.", "edge_types": ["false-friend"]}}
+{"id": "q05", "who": "Engineer", "q": "What do I need before backprop?", "expect": {"intent": "before", "focus": "backprop", "mentions": ["chain-rule", "gradient-descent"]}}
+{"id": "q06", "who": "Year 8 pupil", "q": "where does binary fit", "expect": {"intent": "fit", "focus": "cs-binary", "mentions": ["bits"]}}
+{"id": "q07", "who": "Year 5 pupil", "q": "how is the periodic table connected to chatgpt", "expect": {"intent": "connect", "path": ["ch-periodic-table", "rlhf"], "max_steps": 9}}
+{"id": "q08", "who": "Parent", "q": "what is a transformer", "expect": {"intent": "what", "focus": "transformer", "mentions": ["attention"]}}
+{"id": "q09", "who": "Year 9 pupil", "q": "what connects coordinates to chatgpt", "expect": {"intent": "connect", "path": ["ma-coordinates", "rlhf"], "mentions": ["vector"]}}
+{"id": "q10", "who": "Year 7 pupil", "q": "how are neurons in biology related to neural networks", "expect": {"intent": "connect", "path": ["bi-neurons", "network"], "max_steps": 3}}
+{"id": "q11", "who": "Teacher", "q": "what does physics connect to", "expect": {"intent": "subject"}}
+{"id": "q12", "who": "Year 4 pupil", "q": "photosynthesis", "gap": true, "expect": {"ok": false}}
+{"id": "q13", "who": "Anyone", "q": "what is a flibbertigibbet", "expect": {"ok": false}}
+{"id": "q14", "who": "Year 10 pupil", "q": "I'm studying differentiation", "expect": {"intent": "fit", "focus": "ma-differentiation", "mentions": ["derivative"]}}
+{"id": "q15", "who": "Year 13 pupil", "q": "What do I need to know before transformers?", "expect": {"intent": "before", "focus": "transformer", "mentions": ["attention"]}}
+{"id": "q16", "who": "Engineer", "q": "how is the kv cache related to attention", "expect": {"intent": "connect", "path": ["kv-cache", "attention"], "max_steps": 2}}
+{"id": "q17", "who": "Year 3 pupil", "q": "times tables", "expect": {"focus": "ma-multiplication", "mentions": ["neuron"]}}
+{"id": "q18", "who": "Year 9 pupil", "q": "What does probability lead to?", "expect": {"intent": "after", "focus": "probability"}}
+{"id": "q19", "who": "Year 12 pupil", "q": "where does the normal distribution fit", "expect": {"intent": "fit", "mentions": ["gaussian"]}}
+{"id": "q20", "who": "Year 11 pupil", "q": "How is DNA connected to tokens?", "expect": {"intent": "connect", "mentions": ["tokens"], "max_steps": 4}}
+{"id": "q21", "who": "Engineer", "q": "What does CI/CD lead to?", "expect": {"intent": "after", "focus": "ci-cd"}}
+{"id": "q22", "who": "Year 10 pupil", "q": "I'm doing the history of codebreaking", "expect": {"intent": "fit", "focus": "hi-codebreaking"}}
+{"id": "q23", "who": "Year 8 pupil", "q": "Is a neural network the same as the brain?", "expect": {"intent": "connect", "mentions": ["network"]}}
+{"id": "q24", "who": "Year 12 pupil", "q": "where does theory of knowledge fit in AI", "expect": {"intent": "subject"}}
+{"id": "q25", "who": "Engineer", "q": "how does rag relate to embeddings", "expect": {"intent": "connect", "path": ["rag", "embedding"], "max_steps": 3}}
+{"id": "q26", "who": "Year 6 pupil", "q": "averages", "expect": {"focus": "ma-averages", "mentions": ["average", "baseline"]}}
+{"id": "q27", "who": "Year 11 pupil", "q": "What is overfitting?", "expect": {"intent": "what", "focus": "overfitting"}}
+{"id": "q28", "who": "Year 7 pupil", "q": "how is music connected to ai", "expect": {"intent": "subject"}}
+{"id": "q29", "who": "Year 10 pupil", "q": "why should I learn the chain rule", "expect": {"mentions": ["chain-rule", "backprop"]}}
+{"id": "q30", "who": "Engineer", "q": "What do I need before kubernetes?", "expect": {"intent": "before", "focus": "kubernetes", "mentions": ["docker"]}}
+{"id": "q31", "who": "Year 9 pupil", "q": "How is evolution connected to AI?", "expect": {"mentions": ["bi-evolution"]}}
+{"id": "q32", "who": "Year 13 pupil", "q": "Is a vector in physics the same as a vector in AI?", "expect": {"intent": "connect", "says": "^Yes|Not exactly"}}
+{"id": "q33", "who": "Year 5 pupil", "q": "where does place value fit", "expect": {"intent": "fit", "focus": "ma-place-value", "mentions": ["bits"]}}
+{"id": "q34", "who": "Teacher", "q": "What is the link between the stock market and reinforcement learning?", "expect": {"ok": true}}
+{"id": "q35", "who": "Year 12 pupil", "q": "What connects supply and demand to recommendation systems?", "expect": {"intent": "connect", "mentions": ["recommenders"]}}
+{"id": "q36", "who": "Engineer", "q": "what is a gpu made of", "expect": {"focus": "gpu"}}
+{"id": "q41", "who": "Engineer", "q": "What do I need before fine-tuning?", "expect": {"intent": "before", "focus": "fine-tuning", "mentions": ["transfer", "pretraining"]}}
+{"id": "q42", "who": "Engineer", "q": "How is k-means connected to vector databases?", "expect": {"intent": "connect", "path": ["k-means", "vector-db"], "max_steps": 3}}
+{"id": "q43", "who": "Year 13 pupil", "q": "What do Kalman filters lead to?", "expect": {"intent": "after", "focus": "kalman", "mentions": ["robotics"]}}
+{"id": "q44", "who": "Engineer", "q": "How is chain of thought connected to reason, then act?", "expect": {"intent": "connect", "path": ["chain-of-thought", "react"], "max_steps": 2}}
+{"id": "q45", "who": "Data scientist", "q": "What do missing values lead to?", "expect": {"intent": "after", "focus": "missing-values", "mentions": ["data-quality"]}}
+{"id": "q46", "who": "Engineer", "q": "How is flow matching related to diffusion models?", "expect": {"intent": "connect", "path": ["flow-matching", "diffusion"], "max_steps": 1}}
+{"id": "q47", "who": "Engineer", "q": "What do I need before running models locally?", "expect": {"intent": "before", "focus": "local-models", "mentions": ["open-weights", "quantisation"]}}
+{"id": "q48", "who": "Engineer", "q": "How is the kill switch connected to corrigibility?", "expect": {"intent": "connect", "path": ["kill-switch", "corrigibility"], "max_steps": 1}}
+{"id": "q49", "who": "Engineer", "q": "What do I need before attention?", "expect": {"intent": "before", "focus": "attention", "mentions": ["qkv", "softmax"], "says": "how similar their vectors are"}}
+{"id": "q50", "who": "Year 12 pupil", "q": "What do I need before gradient descent?", "expect": {"intent": "before", "focus": "gradient-descent", "says": "direction in which the loss falls fastest"}}
+{"id": "q51", "who": "Year 11 pupil", "q": "How are waves connected to quantum computers?", "expect": {"intent": "connect", "mentions": ["ph-waves", "interference"]}}
+{"id": "q52", "who": "Engineer", "q": "What do I need before Shor's algorithm?", "expect": {"intent": "before", "focus": "shor", "mentions": ["phase-estimation", "crypto"]}}
+{"id": "q53", "who": "Parent", "q": "What is a qubit?", "expect": {"intent": "what", "focus": "qubit"}}
+{"id": "q54", "who": "Banker", "q": "What does Shor's algorithm lead to?", "expect": {"intent": "after", "focus": "shor", "mentions": ["pqc"]}}
+{"id": "q55", "who": "Year 13 pupil", "q": "How is entanglement related to qubits?", "expect": {"intent": "connect", "path": ["entanglement", "qubit"], "max_steps": 3}}
+{"id": "q56", "who": "Year 12 pupil", "q": "Where does radioactivity fit?", "expect": {"intent": "fit", "focus": "ph-radioactivity", "mentions": ["measurement-q"]}}
+{"id": "q57", "who": "Engineer", "q": "How is simulated annealing connected to quantum annealing?", "expect": {"intent": "connect", "path": ["annealing", "quantum-annealing"], "max_steps": 1}}
+{"id": "q-orbit-1", "who": "Curious adult", "q": "How does heat leave a data centre?", "expect": {"ok": true, "mentions": ["datacentres", "cooling"]}}
+{"id": "q-orbit-2", "who": "Curious adult", "q": "Why is cooling hard in space?", "expect": {"ok": true, "mentions": ["cooling", "ph-space"]}}
+{"id": "q-orbit-3", "who": "Curious adult", "q": "How is the electromagnetic spectrum connected to GPU clusters?", "expect": {"ok": true, "mentions": ["ph-spectrum", "clusters"]}}
+{"id": "q-uc-1", "who": "Curious adult", "q": "What is a token?", "expect": {"ok": true, "mentions": ["tokens"]}}
+{"id": "q-uc-2", "who": "Practitioner", "q": "How do I evaluate a model?", "expect": {"ok": true, "intent": "fit", "mentions": ["evals"]}, "note": "Changed 3 Dec 2026: used to expect a path from evals to model; a question about evaluating a model should land on Evaluations."}
+{"id": "q-uc-3", "who": "Curious adult", "q": "How is hallucination connected to making things up?", "expect": {"ok": true, "mentions": ["hallucination"]}}
+{"id": "q-uc-4", "who": "Student", "q": "What maths do I need for neural networks?", "expect": {"ok": true, "intent": "before", "mentions": ["network"]}}
+{"id": "q-uc-5", "who": "Curious adult", "q": "What is the difference between a model and an algorithm?", "expect": {"ok": true, "mentions": ["model", "algorithm"]}}
 {"id": "q-think-1", "who": "Practitioner", "q": "Why are most alerts from a rare-event detector false alarms?", "expect": {"ok": true, "focus": "base-rates"}}
 {"id": "q-think-2", "who": "Practitioner", "q": "Why do headline numbers get gamed once they are targets?", "expect": {"ok": true, "mentions": ["goodharts-law", "spec-gaming"]}}
 {"id": "q-think-3", "who": "Practitioner", "q": "What do I need before I can judge whether a result replicates?", "expect": {"ok": true, "mentions": ["replicating-results", "hypothesis-tests"]}}
 {"id": "q-think-4", "who": "Practitioner", "q": "How is a premortem different from red-teaming?", "expect": {"ok": true, "mentions": ["premortem", "red-teaming"]}}
 {"id": "q-think-5", "who": "Practitioner", "q": "How do I estimate how long a new AI project will really take?", "expect": {"ok": true, "mentions": ["reference-class", "back-of-envelope"]}}
 {"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "mentions": ["systems-feedback", "feedback-loops"]}}
-{"id":"q-ring2-1","who":"Student","q":"What is natural selection?","expect":{"ok":true,"mentions":["natural-selection"]}}
-{"id":"q-ring2-2","who":"Curious adult","q":"What is the Chinese room?","expect":{"ok":true,"mentions":["chinese-room"]}}
-{"id":"q-ring2-3","who":"Student","q":"What is the prisoner's dilemma?","expect":{"ok":true,"mentions":["prisoners-dilemma"]}}
-{"id":"q-ring2-4","who":"Year 9 pupil","q":"I'm learning the periodic table, where does it fit?","expect":{"ok":true}}
-{"id":"q-geom-1","who":"Year 9 pupil","q":"Circle geometry","expect":{"ok":true,"focus":"ma-circles"}}
-{"id":"q-geom-2","who":"Year 7 pupil","q":"Where do angles fit?","expect":{"ok":true,"focus":"ma-angles","mentions":["similarity"]}}
-{"id":"q-geom-3","who":"Year 8 pupil","q":"Why do prime numbers matter?","expect":{"ok":true,"focus":"ma-number-properties","mentions":["crypto"]}}
-{"id":"q-geom-4","who":"Year 10 pupil","q":"histograms","expect":{"ok":true,"focus":"ma-charts"}}
-{"id":"q-ring3-1","who":"Student","q":"What is a black hole?","expect":{"ok":true,"mentions":["black-holes"]}}
-{"id":"q-ring3-2","who":"Year 10 pupil","q":"How does the greenhouse effect connect to AI?","expect":{"ok":true,"mentions":["greenhouse"]}}
-{"id":"q-crash-1","who":"Year 9 pupil","q":"business","expect":{}}
-{"id":"q-crash-2","who":"Year 5 pupil","q":"science","expect":{}}
-{"id":"q-crash-1b","who":"Year 9 pupil","q":"business","expect":{"ok":true,"focus":"ec-start-business"}}
-{"id":"q-ring3-3","who":"Student","q":"What is the trolley problem?","expect":{"ok":true}}
-{"id":"q-ring3-4","who":"Year 11 pupil","q":"What is inflation?","expect":{"ok":true,"mentions":["inflation"]}}
+{"id": "q-ring2-1", "who": "Student", "q": "What is natural selection?", "expect": {"ok": true, "mentions": ["natural-selection"]}}
+{"id": "q-ring2-2", "who": "Curious adult", "q": "What is the Chinese room?", "expect": {"ok": true, "mentions": ["chinese-room"]}}
+{"id": "q-ring2-3", "who": "Student", "q": "What is the prisoner's dilemma?", "expect": {"ok": true, "mentions": ["prisoners-dilemma"]}}
+{"id": "q-ring2-4", "who": "Year 9 pupil", "q": "I'm learning the periodic table, where does it fit?", "expect": {"ok": true}}
+{"id": "q-geom-1", "who": "Year 9 pupil", "q": "Circle geometry", "expect": {"ok": true, "focus": "ma-circles"}}
+{"id": "q-geom-2", "who": "Year 7 pupil", "q": "Where do angles fit?", "expect": {"ok": true, "focus": "ma-angles", "mentions": ["similarity"]}}
+{"id": "q-geom-3", "who": "Year 8 pupil", "q": "Why do prime numbers matter?", "expect": {"ok": true, "focus": "ma-number-properties", "mentions": ["crypto"]}}
+{"id": "q-geom-4", "who": "Year 10 pupil", "q": "histograms", "expect": {"ok": true, "focus": "ma-charts"}}
+{"id": "q-ring3-1", "who": "Student", "q": "What is a black hole?", "expect": {"ok": true, "mentions": ["black-holes"]}}
+{"id": "q-ring3-2", "who": "Year 10 pupil", "q": "How does the greenhouse effect connect to AI?", "expect": {"ok": true, "mentions": ["greenhouse"]}}
+{"id": "q-crash-1", "who": "Year 9 pupil", "q": "business", "expect": {}}
+{"id": "q-crash-2", "who": "Year 5 pupil", "q": "science", "expect": {}}
+{"id": "q-crash-1b", "who": "Year 9 pupil", "q": "business", "expect": {"ok": true, "focus": "ec-start-business"}}
+{"id": "q-ring3-3", "who": "Student", "q": "What is the trolley problem?", "expect": {"ok": true}}
+{"id": "q-ring3-4", "who": "Year 11 pupil", "q": "What is inflation?", "expect": {"ok": true, "mentions": ["inflation"]}}
+{"id": "q-compound-1", "who": "Banker", "q": "Transaction foundation model", "expect": {"ok": true, "intent": "closest", "mentions": ["pretraining"]}}
+{"id": "q-compound-2", "who": "Student", "q": "foundation model", "expect": {"ok": true, "focus": "pretraining"}}
+{"id": "q-compound-3", "who": "Analyst", "q": "fraud detection", "expect": {"ok": true, "focus": "anomaly"}}
+{"id": "q-compound-4", "who": "Student", "q": "what are foundation models", "expect": {"ok": true, "intent": "what", "focus": "pretraining"}}
+{"id": "q-compound-5", "who": "Student", "q": "neural network loss function", "expect": {"ok": true, "intent": "fit", "focus": "loss"}}
+{"id": "q-compound-6", "who": "Student", "q": "transactions and models", "expect": {"ok": true, "intent": "connect"}}
+{"id": "q-compound-7", "who": "Developer", "q": "database transactions", "expect": {"ok": true, "intent": "fit", "focus": "transactions"}}
