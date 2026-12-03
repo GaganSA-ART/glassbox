@@ -1,0 +1,465 @@
+[
+ {
+  "title": "Foundation models",
+  "sentence": "One very large model pretrained on broad data, so it can be adapted to many tasks, from chat to code to images to tables, instead of building a new model for each task.",
+  "links": [
+   "pretraining",
+   "transfer",
+   "language-model",
+   "fine-tuning",
+   "scaling"
+  ],
+  "aka": [
+   "foundation model",
+   "base model",
+   "frontier model",
+   "tabular foundation model",
+   "time series foundation model",
+   "financial foundation model",
+   "pretrained foundation model"
+  ]
+ },
+ {
+  "title": "Transaction foundation models",
+  "sentence": "A model pretrained on huge histories of card, payment and account events, so each transaction becomes an embedding that fraud, credit, churn and next-best-action models can all reuse.",
+  "links": [
+   "embedding",
+   "pretraining",
+   "self-supervised",
+   "anomaly",
+   "time-series"
+  ],
+  "aka": [
+   "transaction foundation model",
+   "transaction model",
+   "transaction models",
+   "transaction embeddings",
+   "payments AI",
+   "payments foundation model"
+  ]
+ },
+ {
+  "title": "AI platforms",
+  "sentence": "The shared layer of data, compute, model access, serving, evaluation, monitoring and governance that lets many teams ship AI products without each rebuilding it.",
+  "links": [
+   "gateway",
+   "model-registry",
+   "feature-store",
+   "clusters",
+   "mlops-maturity"
+  ],
+  "aka": [
+   "AI platform",
+   "AI infrastructure",
+   "ML platform",
+   "machine learning platform",
+   "AI stack",
+   "enterprise AI platform"
+  ]
+ },
+ {
+  "title": "Financial crime detection",
+  "sentence": "Using rules, anomaly detection and graph analysis to spot money laundering, sanctions breaches and identity fraud among millions of payments, then handing alerts to investigators.",
+  "links": [
+   "anomaly",
+   "imbalance",
+   "graph-db",
+   "rule-engines"
+  ],
+  "aka": [
+   "anti money laundering",
+   "AML",
+   "KYC",
+   "know your customer",
+   "transaction monitoring",
+   "sanctions screening",
+   "behavioural biometrics",
+   "behavioral analytics"
+  ]
+ },
+ {
+  "title": "Credit scoring",
+  "sentence": "Estimating how likely a borrower is to repay from their history and features, and turning that probability into an approve, decline or price decision that must be explained and shown to be fair.",
+  "links": [
+   "classification",
+   "logistic",
+   "thresholds",
+   "model-risk",
+   "fairness"
+  ],
+  "aka": [
+   "credit scoring",
+   "credit risk",
+   "credit risk model",
+   "probability of default",
+   "default prediction",
+   "underwriting",
+   "loan approval",
+   "scorecard",
+   "risk scoring",
+   "adverse action"
+  ]
+ },
+ {
+  "title": "Customer analytics",
+  "sentence": "Predicting what each customer is worth and what to offer them next, from lifetime value to next-best-action, so that effort goes where it changes behaviour.",
+  "links": [
+   "classification",
+   "regression",
+   "recommenders",
+   "ab-test",
+   "causality"
+  ],
+  "aka": [
+   "customer lifetime value",
+   "CLV",
+   "next best action",
+   "next best offer",
+   "customer analytics"
+  ]
+ },
+ {
+  "title": "Dynamic pricing",
+  "sentence": "Setting prices that change with demand, stock, competitors and customer sensitivity, learned from past sales and tested live.",
+  "links": [
+   "elasticity",
+   "supply-demand",
+   "time-series",
+   "bandits",
+   "regression"
+  ],
+  "aka": [
+   "dynamic pricing",
+   "price optimization",
+   "price optimisation",
+   "pricing model",
+   "revenue management"
+  ]
+ },
+ {
+  "title": "AI in finance",
+  "sentence": "Where machine learning earns its keep in banks and insurers: fraud, credit, service chat, claims, advice and compliance, all under model-risk controls.",
+  "links": [
+   "anomaly",
+   "classification",
+   "model-risk",
+   "rule-engines",
+   "fairness"
+  ],
+  "aka": [
+   "AI in finance",
+   "AI in banking",
+   "conversational banking",
+   "insurance claims AI",
+   "claims automation",
+   "robo advisor",
+   "robo-advisor"
+  ]
+ },
+ {
+  "title": "Quantitative finance and market risk",
+  "sentence": "Models of prices and losses that banks use to size risk and test strategies: value at risk, stress tests and backtests, built on simulation and time series.",
+  "links": [
+   "monte-carlo",
+   "time-series",
+   "gaussian",
+   "model-risk"
+  ],
+  "aka": [
+   "quantitative finance",
+   "algorithmic trading",
+   "value at risk",
+   "market risk model",
+   "backtesting",
+   "stress testing",
+   "quant finance"
+  ]
+ },
+ {
+  "title": "AI in healthcare",
+  "sentence": "How models read scans, support diagnosis, speed drug discovery and personalise treatment, and why clinical use demands evidence and safety checks.",
+  "links": [
+   "medical-imaging",
+   "diagnosis-tests",
+   "drug-discovery",
+   "protein-folding",
+   "screening"
+  ],
+  "aka": [
+   "AI in healthcare",
+   "AI in medicine",
+   "healthcare AI",
+   "clinical AI"
+  ]
+ },
+ {
+  "title": "AI in industry",
+  "sentence": "Models that forecast demand, spot failing machines, inspect products and optimise routes and stock in factories, shops and supply chains.",
+  "links": [
+   "time-series",
+   "anomaly",
+   "detection",
+   "solvers",
+   "recommenders"
+  ],
+  "aka": [
+   "AI in manufacturing",
+   "AI in retail",
+   "industrial AI",
+   "AI in logistics"
+  ]
+ },
+ {
+  "title": "AI in education",
+  "sentence": "How tutoring systems, writing helpers and adaptive practice use models to personalise teaching, and what they cannot yet replace.",
+  "links": [
+   "education-learning",
+   "language-model",
+   "recommenders",
+   "ai-society"
+  ],
+  "aka": [
+   "AI in education",
+   "AI tutor",
+   "AI tutoring",
+   "educational AI"
+  ]
+ },
+ {
+  "title": "Data science and analytics",
+  "sentence": "The everyday work of turning data into decisions: querying, charting, summarising and dashboarding, with modelling as one tool among several.",
+  "links": [
+   "eda",
+   "sql",
+   "warehouse",
+   "business-metrics",
+   "learning"
+  ],
+  "aka": [
+   "data science",
+   "data scientist",
+   "data analytics",
+   "analytics",
+   "business intelligence",
+   "BI",
+   "dashboard",
+   "dashboards"
+  ]
+ },
+ {
+  "title": "Artificial general intelligence",
+  "sentence": "The idea of a system that can learn and do almost any intellectual task a person can, and the debate over how far away it is and what it would mean.",
+  "links": [
+   "ai",
+   "machine-minds",
+   "alignment",
+   "emergence",
+   "intelligence-g"
+  ],
+  "aka": [
+   "AGI",
+   "artificial general intelligence",
+   "superintelligence",
+   "technological singularity",
+   "human-level AI"
+  ]
+ },
+ {
+  "title": "Catastrophic forgetting",
+  "sentence": "Training a network on a new task can overwrite what it learned before, which is why continual learning needs replay, regularisation or separate adapters.",
+  "links": [
+   "transfer",
+   "fine-tuning",
+   "online-learning",
+   "continued-pretraining",
+   "experience-replay"
+  ],
+  "aka": [
+   "catastrophic forgetting",
+   "continual learning",
+   "lifelong learning"
+  ]
+ },
+ {
+  "title": "Scoring generated text",
+  "sentence": "Overlap scores such as BLEU and ROUGE compare a generated text with a reference; they are cheap but blunt, which is why model graders and human review now sit beside them.",
+  "links": [
+   "evals",
+   "nlp-tasks",
+   "llm-judge",
+   "perplexity"
+  ],
+  "aka": [
+   "BLEU",
+   "ROUGE",
+   "BLEU score",
+   "ROUGE score",
+   "text generation metrics"
+  ]
+ },
+ {
+  "title": "Digital twins",
+  "sentence": "A live simulated copy of a machine, building or process, kept in step with sensor data so people can test changes on the copy before touching the real thing.",
+  "links": [
+   "environments",
+   "world-models",
+   "sim-tests",
+   "anomaly"
+  ],
+  "aka": [
+   "digital twin",
+   "digital twins"
+  ]
+ },
+ {
+  "title": "Neural 3D scenes",
+  "sentence": "Neural radiance fields learn a 3D scene from a set of photographs so it can be viewed from new angles.",
+  "links": [
+   "images",
+   "world-models",
+   "text-to-image",
+   "vision"
+  ],
+  "aka": [
+   "NeRF",
+   "neural radiance fields",
+   "neural radiance field",
+   "Gaussian splatting"
+  ]
+ },
+ {
+  "title": "Neuromorphic computing",
+  "sentence": "Chips and networks that copy the brain's spikes and local memory, aiming for far lower energy use than GPUs.",
+  "links": [
+   "neuron",
+   "edge",
+   "brain-energy",
+   "ai-chips"
+  ],
+  "aka": [
+   "neuromorphic computing",
+   "neuromorphic chips",
+   "spiking neural network",
+   "spiking neural networks"
+  ]
+ },
+ {
+  "title": "AutoML",
+  "sentence": "Software that searches over models, features and settings automatically, so people with less expertise can get a reasonable model quickly.",
+  "links": [
+   "hyperparameters",
+   "sweeps",
+   "bayes-opt",
+   "grid-search"
+  ],
+  "aka": [
+   "AutoML",
+   "automated machine learning",
+   "neural architecture search",
+   "no-code AI",
+   "low-code AI"
+  ]
+ },
+ {
+  "title": "Robotic process automation",
+  "sentence": "Scripts that copy a person's clicks and keystrokes through old software screens, often paired with models to read documents or decide exceptions.",
+  "links": [
+   "workflows",
+   "rule-engines",
+   "computer-use",
+   "automation-jobs"
+  ],
+  "aka": [
+   "RPA",
+   "robotic process automation",
+   "intelligent automation"
+  ]
+ },
+ {
+  "title": "Meta-learning",
+  "sentence": "Learning how to learn: training across many small tasks so a model can adapt to a new one from a handful of examples.",
+  "links": [
+   "few-labels",
+   "transfer",
+   "in-context"
+  ],
+  "aka": [
+   "meta-learning",
+   "meta learning",
+   "learning to learn"
+  ]
+ },
+ {
+  "title": "Machine-learning libraries",
+  "sentence": "The everyday Python toolbox for classic machine learning, with ready-made models, splits, pipelines and metrics, before any deep-learning framework is needed.",
+  "links": [
+   "python",
+   "arrays",
+   "notebook",
+   "frameworks"
+  ],
+  "aka": [
+   "scikit-learn",
+   "sklearn",
+   "scikit learn"
+  ]
+ },
+ {
+  "title": "Survival analysis",
+  "sentence": "Modelling how long until an event such as churn, default or failure, while correctly handling cases where the event has not happened yet.",
+  "links": [
+   "time-series",
+   "regression",
+   "logistic",
+   "base-rates"
+  ],
+  "aka": [
+   "survival analysis",
+   "time to event",
+   "Kaplan-Meier"
+  ]
+ },
+ {
+  "title": "Neurosymbolic AI",
+  "sentence": "Combining neural networks that learn from data with symbolic logic and knowledge graphs that reason with explicit rules.",
+  "links": [
+   "logic",
+   "network",
+   "knowledge-graphs",
+   "reasoning"
+  ],
+  "aka": [
+   "neurosymbolic",
+   "neuro-symbolic",
+   "neurosymbolic AI"
+  ]
+ },
+ {
+  "title": "AIOps",
+  "sentence": "Using anomaly detection and language models on logs, metrics and tickets to find, group and explain IT incidents faster.",
+  "links": [
+   "monitoring",
+   "anomaly",
+   "alerting",
+   "incident-response"
+  ],
+  "aka": [
+   "AIOps",
+   "AI for IT operations"
+  ]
+ },
+ {
+  "title": "Curriculum learning",
+  "sentence": "Showing a model easy examples first and harder ones later, the way a teacher orders lessons, which can speed up and steady training.",
+  "links": [
+   "training-loop",
+   "data-mix",
+   "reinforcement",
+   "learning-rate"
+  ],
+  "aka": [
+   "curriculum learning",
+   "curriculum training"
+  ]
+ }
+]
