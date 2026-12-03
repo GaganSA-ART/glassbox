@@ -79,3 +79,6 @@
 {"id":"q-geom-4","who":"Year 10 pupil","q":"histograms","expect":{"ok":true,"focus":"ma-charts"}}
 {"id":"q-ring3-1","who":"Student","q":"What is a black hole?","expect":{"ok":true,"mentions":["black-holes"]}}
 {"id":"q-ring3-2","who":"Year 10 pupil","q":"How does the greenhouse effect connect to AI?","expect":{"ok":true,"mentions":["greenhouse"]}}
+{"id":"q-crash-1","who":"Year 9 pupil","q":"business","expect":{}}
+{"id":"q-crash-2","who":"Year 5 pupil","q":"science","expect":{}}
+{"id":"q-crash-1b","who":"Year 9 pupil","q":"business","expect":{"ok":true,"focus":"ec-start-business"}}

@@ -1,331 +1,331 @@
-{"from":"scalars-vectors","type":"needs","to":"vector","why":"A physical vector is the maths idea of an arrow with length and direction, applied to forces and motion.","status":"draft","by":"ring3-2026-12"}
-{"from":"dimensional-analysis","type":"needs","to":"units-si","why":"You can only compare the dimensions of two sides of an equation once the units are agreed.","status":"draft","by":"ring3-2026-12"}
-{"from":"orders-of-magnitude","type":"needs","to":"units-si","why":"A power-of-ten estimate needs quantities written in a clear, agreed unit.","status":"draft","by":"ring3-2026-12"}
-{"from":"orders-of-magnitude","type":"needs","to":"exp-log","why":"Powers of ten are the idea of logarithms in everyday form.","status":"draft","by":"ring3-2026-12"}
-{"from":"graphs-in-science","type":"needs","to":"line","why":"The simplest fit is a straight line, so slope and intercept come first.","status":"draft","by":"ring3-2026-12"}
-{"from":"graphs-in-science","type":"needs","to":"measurement-error","why":"A fit is only believable when each point comes with an honest error bar.","status":"draft","by":"ring3-2026-12"}
-{"from":"models-in-physics","type":"needs","to":"scientific-method","why":"Models are the testable guesses that the scientific method sets against measurements.","status":"draft","by":"ring3-2026-12"}
-{"from":"speed-velocity","type":"needs","to":"scalars-vectors","why":"Velocity is the vector version of speed, so the idea of direction comes first.","status":"draft","by":"ring3-2026-12"}
-{"from":"speed-velocity","type":"needs","to":"units-si","why":"Speed is a distance divided by a time, so it needs agreed units of both.","status":"draft","by":"ring3-2026-12"}
-{"from":"acceleration","type":"needs","to":"speed-velocity","why":"Acceleration is the rate at which velocity changes, so velocity has to be clear first.","status":"draft","by":"ring3-2026-12"}
-{"from":"motion-graphs","type":"needs","to":"acceleration","why":"The slope of a velocity-time graph is acceleration, so that idea is needed first.","status":"draft","by":"ring3-2026-12"}
-{"from":"motion-graphs","type":"needs","to":"graphs-in-science","why":"Reading a motion graph is a case of reading any experimental graph.","status":"draft","by":"ring3-2026-12"}
-{"from":"motion-graphs","type":"needs","to":"line","why":"Slope and straight sections are the language of motion graphs.","status":"draft","by":"ring3-2026-12"}
-{"from":"friction-drag","type":"needs","to":"newton-laws","why":"Friction and drag are forces, so they are described with Newton's laws.","status":"draft","by":"ring3-2026-12"}
-{"from":"gravity-weight","type":"needs","to":"newton-laws","why":"Weight is a force, and gravity is the force that Newton's laws were first used to describe.","status":"draft","by":"ring3-2026-12"}
-{"from":"projectiles","type":"needs","to":"acceleration","why":"The downward part of the path is steady acceleration from gravity.","status":"draft","by":"ring3-2026-12"}
-{"from":"projectiles","type":"needs","to":"gravity-weight","why":"Gravity is the only force in the ideal version of the problem.","status":"draft","by":"ring3-2026-12"}
-{"from":"projectiles","type":"needs","to":"scalars-vectors","why":"The motion is split into a sideways part and a downward part, which is vector thinking.","status":"draft","by":"ring3-2026-12"}
-{"from":"collisions","type":"needs","to":"momentum","why":"The first rule of any collision is that total momentum stays the same.","status":"draft","by":"ring3-2026-12"}
-{"from":"collisions","type":"needs","to":"conservation-of-energy","why":"Energy is still conserved overall, even when it changes into heat and sound.","status":"draft","by":"ring3-2026-12"}
-{"from":"work-energy","type":"needs","to":"conservation-of-energy","why":"Work is the way energy is moved into or out of an object.","status":"draft","by":"ring3-2026-12"}
-{"from":"work-energy","type":"needs","to":"newton-laws","why":"The link between force, distance and speed change comes straight from Newton's second law.","status":"draft","by":"ring3-2026-12"}
-{"from":"potential-energy","type":"needs","to":"work-energy","why":"Stored energy is the work done to lift or stretch something, so work comes first.","status":"draft","by":"ring3-2026-12"}
-{"from":"potential-energy","type":"needs","to":"gravity-weight","why":"Lifting energy depends on the pull of gravity.","status":"draft","by":"ring3-2026-12"}
-{"from":"power-efficiency","type":"needs","to":"work-energy","why":"Power is work or energy divided by time, so work comes first.","status":"draft","by":"ring3-2026-12"}
-{"from":"circular-motion","type":"needs","to":"acceleration","why":"Turning counts as accelerating even at constant speed, because direction changes.","status":"draft","by":"ring3-2026-12"}
-{"from":"circular-motion","type":"needs","to":"newton-laws","why":"An inward force is needed to bend the path, which is Newton's first and second laws at work.","status":"draft","by":"ring3-2026-12"}
-{"from":"circular-motion","type":"needs","to":"scalars-vectors","why":"The inward direction changes all the time, so vector thinking is needed.","status":"draft","by":"ring3-2026-12"}
-{"from":"oscillations","type":"needs","to":"newton-laws","why":"A restoring force gives the acceleration that makes the swing, which is Newton's second law.","status":"draft","by":"ring3-2026-12"}
-{"from":"oscillations","type":"needs","to":"potential-energy","why":"Energy trades between stored form and motion on every swing.","status":"draft","by":"ring3-2026-12"}
-{"from":"resonance","type":"needs","to":"oscillations","why":"Resonance is what happens when a driving push matches an oscillator's own rhythm.","status":"draft","by":"ring3-2026-12"}
-{"from":"rotation-torque","type":"needs","to":"newton-laws","why":"Torque is the turning version of force, and the spinning version of the second law follows the same pattern.","status":"draft","by":"ring3-2026-12"}
-{"from":"rotation-torque","type":"needs","to":"circular-motion","why":"Rotation builds on how every part of a spinning object goes round a circle.","status":"draft","by":"ring3-2026-12"}
-{"from":"gravity-orbits","type":"needs","to":"circular-motion","why":"An orbit is a circular or oval path held in by an inward force.","status":"draft","by":"ring3-2026-12"}
-{"from":"gravity-orbits","type":"needs","to":"gravity-weight","why":"Gravity supplies that inward force.","status":"draft","by":"ring3-2026-12"}
-{"from":"gravity-orbits","type":"needs","to":"projectiles","why":"An orbit is a projectile that is thrown so fast the ground curves away beneath it.","status":"draft","by":"ring3-2026-12"}
-{"from":"particle-model","type":"needs","to":"atoms-structure","why":"The particles are atoms and molecules, so their make-up comes first.","status":"draft","by":"ring3-2026-12"}
-{"from":"particle-model","type":"needs","to":"heat-and-temperature","why":"How hot something is shows how fast its particles move.","status":"draft","by":"ring3-2026-12"}
-{"from":"specific-heat","type":"needs","to":"heat-and-temperature","why":"The idea measures how much energy changes a temperature, so heat and temperature come first.","status":"draft","by":"ring3-2026-12"}
-{"from":"specific-heat","type":"needs","to":"particle-model","why":"Capacity depends on how many ways the particles can store energy.","status":"draft","by":"ring3-2026-12"}
-{"from":"state-changes","type":"needs","to":"particle-model","why":"The energy goes into freeing particles from each other, so the particle picture is needed.","status":"draft","by":"ring3-2026-12"}
-{"from":"state-changes","type":"needs","to":"heat-and-temperature","why":"The odd part is that heat is added while temperature stays put.","status":"draft","by":"ring3-2026-12"}
-{"from":"gas-laws","type":"needs","to":"particle-model","why":"Pressure comes from particles hitting walls, so the particle picture is needed.","status":"draft","by":"ring3-2026-12"}
-{"from":"gas-laws","type":"needs","to":"heat-and-temperature","why":"Temperature is one of the three linked quantities.","status":"draft","by":"ring3-2026-12"}
-{"from":"kinetic-theory","type":"needs","to":"gas-laws","why":"The theory explains why the gas laws hold.","status":"draft","by":"ring3-2026-12"}
-{"from":"kinetic-theory","type":"needs","to":"momentum","why":"Pressure comes from the momentum the molecules hand to a wall.","status":"draft","by":"ring3-2026-12"}
-{"from":"kinetic-theory","type":"needs","to":"average","why":"The tidy gas laws come from averaging over huge numbers of molecules.","status":"draft","by":"ring3-2026-12"}
-{"from":"first-law","type":"needs","to":"conservation-of-energy","why":"This law is the conservation of energy written for heat as well as work.","status":"draft","by":"ring3-2026-12"}
-{"from":"first-law","type":"needs","to":"heat-and-temperature","why":"Heat is one of the two ways energy enters the account.","status":"draft","by":"ring3-2026-12"}
-{"from":"first-law","type":"needs","to":"work-energy","why":"Work is the other way energy enters the account.","status":"draft","by":"ring3-2026-12"}
-{"from":"heat-engines","type":"needs","to":"first-law","why":"An engine is an energy account where heat in equals work out plus heat rejected.","status":"draft","by":"ring3-2026-12"}
-{"from":"heat-engines","type":"needs","to":"power-efficiency","why":"The question of how much of the input becomes useful work is efficiency.","status":"draft","by":"ring3-2026-12"}
-{"from":"second-law","type":"needs","to":"entropy-physics","why":"The law is the statement that entropy does not decrease overall.","status":"draft","by":"ring3-2026-12"}
-{"from":"second-law","type":"needs","to":"first-law","why":"The second law adds a one-way rule to the energy account of the first law.","status":"draft","by":"ring3-2026-12"}
-{"from":"microstates","type":"needs","to":"probability","why":"Counting arrangements and comparing their chances is probability.","status":"draft","by":"ring3-2026-12"}
-{"from":"microstates","type":"needs","to":"particle-model","why":"Each microstate is a specific arrangement of the particles.","status":"draft","by":"ring3-2026-12"}
-{"from":"equilibrium-thermal","type":"needs","to":"heat-and-temperature","why":"The idea is about how temperatures even out, so heat and temperature come first.","status":"draft","by":"ring3-2026-12"}
-{"from":"equilibrium-thermal","type":"needs","to":"heat-transfer","why":"Reaching equilibrium happens through conduction, convection and radiation.","status":"draft","by":"ring3-2026-12"}
-{"from":"partition-function","type":"needs","to":"boltzmann-distribution","why":"Each term in the sum is the Boltzmann weight of one state.","status":"draft","by":"ring3-2026-12"}
-{"from":"partition-function","type":"needs","to":"microstates","why":"The sum runs over all the possible arrangements of the system.","status":"draft","by":"ring3-2026-12"}
-{"from":"nonequilibrium","type":"needs","to":"second-law","why":"These systems only appear to beat the second law because they export disorder into their surroundings.","status":"draft","by":"ring3-2026-12"}
-{"from":"nonequilibrium","type":"needs","to":"equilibrium-thermal","why":"They are best understood against the quiet state of equilibrium that they never reach.","status":"draft","by":"ring3-2026-12"}
-{"from":"third-law","type":"needs","to":"second-law","why":"Each step of cooling needs a colder place to dump heat, which is the second law at work.","status":"draft","by":"ring3-2026-12"}
-{"from":"third-law","type":"needs","to":"microstates","why":"At absolute zero a system has very few arrangements, which is how entropy is understood there.","status":"draft","by":"ring3-2026-12"}
-{"from":"wave-types","type":"needs","to":"waves-frequency","why":"Both kinds of wave share the basic ideas of frequency and wavelength.","status":"draft","by":"ring3-2026-12"}
-{"from":"wave-speed","type":"needs","to":"waves-frequency","why":"The rule links the wave basics of frequency and wavelength.","status":"draft","by":"ring3-2026-12"}
-{"from":"wave-speed","type":"needs","to":"speed-velocity","why":"Wave speed is a speed like any other, distance over time.","status":"draft","by":"ring3-2026-12"}
-{"from":"reflection-refraction","type":"needs","to":"wave-speed","why":"Refraction happens because a wave changes speed when it enters a new material.","status":"draft","by":"ring3-2026-12"}
-{"from":"sound","type":"needs","to":"wave-types","why":"Sound is the main everyday example of a longitudinal wave.","status":"draft","by":"ring3-2026-12"}
-{"from":"sound","type":"needs","to":"wave-speed","why":"Pitch and loudness link to the frequency and strength of the wave.","status":"draft","by":"ring3-2026-12"}
-{"from":"doppler","type":"needs","to":"wave-speed","why":"The shift comes from how wavelength and frequency change when the source moves.","status":"draft","by":"ring3-2026-12"}
-{"from":"doppler","type":"needs","to":"speed-velocity","why":"The size of the shift depends on how fast the source moves.","status":"draft","by":"ring3-2026-12"}
-{"from":"standing-waves","type":"needs","to":"wave-interference","why":"A standing wave is made when waves going each way add together.","status":"draft","by":"ring3-2026-12"}
-{"from":"standing-waves","type":"needs","to":"wave-speed","why":"The notes allowed depend on wave speed and the length of the space.","status":"draft","by":"ring3-2026-12"}
-{"from":"fourier-physics","type":"needs","to":"fourier","why":"This is the Fourier idea from maths, applied to real waves.","status":"draft","by":"ring3-2026-12"}
-{"from":"fourier-physics","type":"needs","to":"standing-waves","why":"Harmonics on a string are the plainest example of a wave built from sine waves.","status":"draft","by":"ring3-2026-12"}
-{"from":"em-spectrum-bands","type":"needs","to":"em-light","why":"All the bands are the same kind of wave as light.","status":"draft","by":"ring3-2026-12"}
-{"from":"em-spectrum-bands","type":"needs","to":"wave-speed","why":"They all travel at the same speed in empty space, so wavelength and frequency set them apart.","status":"draft","by":"ring3-2026-12"}
-{"from":"colour-vision","type":"needs","to":"em-spectrum-bands","why":"Visible colour is one band of the spectrum, with each colour a range of wavelengths.","status":"draft","by":"ring3-2026-12"}
-{"from":"colour-vision","type":"needs","to":"optics-lenses","why":"The eye focuses light onto the retina before the cells sense it.","status":"draft","by":"ring3-2026-12"}
-{"from":"polarisation","type":"needs","to":"wave-types","why":"Polarisation only makes sense for waves that wiggle across their travel, like light.","status":"draft","by":"ring3-2026-12"}
-{"from":"polarisation","type":"needs","to":"em-light","why":"It describes the direction in which the electric field of light wiggles.","status":"draft","by":"ring3-2026-12"}
-{"from":"diffraction-gratings","type":"needs","to":"wave-interference","why":"A grating works by waves from many slits interfering.","status":"draft","by":"ring3-2026-12"}
-{"from":"diffraction-gratings","type":"needs","to":"em-spectrum-bands","why":"The pattern spreads the bands of light into a spectrum.","status":"draft","by":"ring3-2026-12"}
-{"from":"photoelectric","type":"needs","to":"em-spectrum-bands","why":"The effect depends on the colour of the light, which is its frequency.","status":"draft","by":"ring3-2026-12"}
-{"from":"photoelectric","type":"needs","to":"conservation-of-energy","why":"Each light packet gives up its energy to one electron, which must cover what it takes to escape.","status":"draft","by":"ring3-2026-12"}
-{"from":"photoelectric","type":"needs","to":"atoms-structure","why":"The electrons come from atoms in the metal.","status":"draft","by":"ring3-2026-12"}
-{"from":"blackbody","type":"needs","to":"heat-transfer","why":"Glowing is radiation, one of the three ways heat moves.","status":"draft","by":"ring3-2026-12"}
-{"from":"blackbody","type":"needs","to":"em-spectrum-bands","why":"The glow spreads across the bands of the spectrum, peaking at a colour set by temperature.","status":"draft","by":"ring3-2026-12"}
-{"from":"static-charge","type":"needs","to":"atoms-structure","why":"The charge comes from electrons that can be moved off atoms.","status":"draft","by":"ring3-2026-12"}
-{"from":"cooling","type":"uses","to":"specific-heat","why":"Cooling a chip or a data hall depends on how much heat the coolant can carry per degree.","status":"draft","by":"ring3-2026-12"}
-{"from":"energy","type":"uses","to":"power-efficiency","why":"Counting the energy cost of AI means measuring power drawn and how efficiently it is used.","status":"draft","by":"ring3-2026-12"}
-{"from":"datacentres","type":"uses","to":"power-efficiency","why":"A data centre is judged by how much of its power reaches the computers instead of being wasted.","status":"draft","by":"ring3-2026-12"}
-{"from":"energy-models","type":"uses","to":"partition-function","why":"Boltzmann machines define probabilities with the same energy-weighted sum.","status":"draft","by":"ring3-2026-12"}
-{"from":"diffusion","type":"uses","to":"nonequilibrium","why":"Diffusion models took their idea of gradual noising and reversing from non-equilibrium physics.","status":"draft","by":"ring3-2026-12"}
-{"from":"speech","type":"uses","to":"sound","why":"Speech systems work on sound waves turned into frequency patterns.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-speed","type":"same-idea","to":"speed-velocity","why":"Both are about how fast something moves, and school speed leads straight into velocity.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-displacement","type":"same-idea","to":"speed-velocity","why":"Displacement over time gives velocity, the direction-aware version of speed.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-acceleration","type":"same-idea","to":"acceleration","why":"The school topic and this idea are both about how velocity changes.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-spectrum","type":"same-idea","to":"em-spectrum-bands","why":"Both cover the bands from radio waves to gamma rays and how they differ.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-particles","type":"same-idea","to":"particle-model","why":"The school topic teaches solids, liquids and gases as moving particles.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-entropy","type":"same-idea","to":"second-law","why":"School entropy and thermodynamics build to the rule that disorder overall does not fall.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-waves","type":"works-like","to":"wave-speed","why":"School waves teach the link between speed, frequency and wavelength.","status":"draft","by":"ring3-2026-12"}
-{"from":"ma-estimation","type":"works-like","to":"orders-of-magnitude","why":"Rounding and estimating is the same habit as checking an answer to the nearest power of ten.","status":"draft","by":"ring3-2026-12"}
-{"from":"mu-pitch","type":"same-idea","to":"sound","why":"Pitch and loudness are properties of the sound wave.","status":"draft","by":"ring3-2026-12"}
-{"from":"ar-colour","type":"works-like","to":"colour-vision","why":"Mixing colours in art matches how three kinds of cell in the eye sense colour.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-uncertainty","type":"works-like","to":"graphs-in-science","why":"Plotting measurements with error bars is the school way to show how well results fit.","status":"draft","by":"ring3-2026-12"}
-{"from":"resistance-ohm","type":"needs","to":"charge-current","why":"Resistance is defined as voltage divided by current, so you must first know what each of those means.","status":"draft","by":"ring3-2026-12"}
-{"from":"series-parallel","type":"needs","to":"resistance-ohm","why":"Working out the total resistance of a circuit means applying Ohm's law to each branch and each part in the line.","status":"draft","by":"ring3-2026-12"}
-{"from":"electric-fields","type":"needs","to":"static-charge","why":"The field is the way we describe what charges do to each other, so you need to know about charge first.","status":"draft","by":"ring3-2026-12"}
-{"from":"electric-fields","type":"needs","to":"newton-laws","why":"The field is measured by the force it puts on a test charge, which is a Newtonian force.","status":"draft","by":"ring3-2026-12"}
-{"from":"capacitors","type":"needs","to":"electric-fields","why":"The stored energy sits in the electric field between the plates.","status":"draft","by":"ring3-2026-12"}
-{"from":"capacitors","type":"needs","to":"charge-current","why":"Charging a capacitor is a flow of charge onto the plates.","status":"draft","by":"ring3-2026-12"}
-{"from":"induction","type":"needs","to":"magnetism-spin","why":"Induction needs a magnetic field, so you must know what magnets and their fields are.","status":"draft","by":"ring3-2026-12"}
-{"from":"induction","type":"needs","to":"charge-current","why":"The thing induced is a voltage that drives a current in a loop of wire.","status":"draft","by":"ring3-2026-12"}
-{"from":"motors-generators","type":"needs","to":"induction","why":"A generator is induction in action, and a motor is the same arrangement driven the other way.","status":"draft","by":"ring3-2026-12"}
-{"from":"motors-generators","type":"needs","to":"conservation-of-energy","why":"The energy in must equal the energy out plus losses, which limits how efficient a motor can be.","status":"draft","by":"ring3-2026-12"}
-{"from":"maxwell","type":"needs","to":"electric-fields","why":"Two of the equations describe how electric fields come from charge and from changing magnetism.","status":"draft","by":"ring3-2026-12"}
-{"from":"maxwell","type":"needs","to":"induction","why":"One equation is Faraday's induction law, and another completes it with a changing electric field making magnetism.","status":"draft","by":"ring3-2026-12"}
-{"from":"maxwell","type":"needs","to":"pde-fields","why":"The equations are written as rules for how fields change across space and time.","status":"draft","by":"ring3-2026-12"}
-{"from":"ac-power","type":"needs","to":"induction","why":"A transformer only works on a changing current, which is why the grid uses alternating current.","status":"draft","by":"ring3-2026-12"}
-{"from":"ac-power","type":"needs","to":"electrical-power","why":"The grid exists to move power from where it is made to where it is used, with as little wasted as heat as possible.","status":"draft","by":"ring3-2026-12"}
-{"from":"circuits-analysis","type":"needs","to":"series-parallel","why":"The rules are a general form of what you learn from simple line and branch circuits.","status":"draft","by":"ring3-2026-12"}
-{"from":"diodes-transistors","type":"needs","to":"semiconductor-bands","why":"A diode is made by joining two doped semiconductors, so you need band gaps and doping first.","status":"draft","by":"ring3-2026-12"}
-{"from":"diodes-transistors","type":"needs","to":"resistance-ohm","why":"The switching effect is a change in resistance that a small voltage can control.","status":"draft","by":"ring3-2026-12"}
-{"from":"logic-gates-phys","type":"needs","to":"diodes-transistors","why":"The gates are built from transistors used as fast switches.","status":"draft","by":"ring3-2026-12"}
-{"from":"logic-gates-phys","type":"needs","to":"bits","why":"The two states of a switch stand for the two values of a bit.","status":"draft","by":"ring3-2026-12"}
-{"from":"superconductors","type":"needs","to":"resistance-ohm","why":"A superconductor is defined by resistance falling to exactly zero.","status":"draft","by":"ring3-2026-12"}
-{"from":"superconductors","type":"needs","to":"quantum-materials","why":"The effect comes from electrons pairing up and acting together as a quantum system.","status":"draft","by":"ring3-2026-12"}
-{"from":"superconductors","type":"needs","to":"phase-transitions","why":"Becoming superconducting happens suddenly at a set temperature, like a phase change.","status":"draft","by":"ring3-2026-12"}
-{"from":"batteries","type":"needs","to":"charge-current","why":"A battery drives a current by pushing charge round a circuit.","status":"draft","by":"ring3-2026-12"}
-{"from":"batteries","type":"needs","to":"chemical-bonds","why":"The stored energy is held in chemical bonds that change when the cell discharges.","status":"draft","by":"ring3-2026-12"}
-{"from":"isotopes","type":"needs","to":"atoms-structure","why":"Isotopes differ only in the number of neutrons in the nucleus, so you need the structure of the atom first.","status":"draft","by":"ring3-2026-12"}
-{"from":"atomic-models","type":"needs","to":"atoms-structure","why":"Each model is a different guess at how the nucleus and electrons are arranged.","status":"draft","by":"ring3-2026-12"}
-{"from":"atomic-models","type":"needs","to":"atomic-energy-levels","why":"The jump to the quantum model came from the fixed energy levels seen in light from atoms.","status":"draft","by":"ring3-2026-12"}
-{"from":"radioactivity","type":"needs","to":"isotopes","why":"Only some isotopes have unstable nuclei, and each has its own half-life.","status":"draft","by":"ring3-2026-12"}
-{"from":"radioactivity","type":"needs","to":"probability","why":"Each nucleus decays by chance, so the half-life is a statement about odds.","status":"draft","by":"ring3-2026-12"}
-{"from":"radioactivity","type":"needs","to":"exp-log","why":"The number left falls by the same fraction in each equal time, which is exponential decay.","status":"draft","by":"ring3-2026-12"}
-{"from":"nuclear-forces","type":"needs","to":"isotopes","why":"The forces act inside nuclei, whose make-up differs from one isotope to the next.","status":"draft","by":"ring3-2026-12"}
-{"from":"nuclear-forces","type":"needs","to":"electric-fields","why":"The strong force has to win against the electric push between protons.","status":"draft","by":"ring3-2026-12"}
-{"from":"fission-fusion","type":"needs","to":"nuclear-forces","why":"The energy comes from how tightly the strong force binds the nuclei before and after.","status":"draft","by":"ring3-2026-12"}
-{"from":"fission-fusion","type":"needs","to":"conservation-of-energy","why":"The energy released is balanced by a small loss of mass in the products.","status":"draft","by":"ring3-2026-12"}
-{"from":"particles-standard","type":"needs","to":"nuclear-forces","why":"The model's forces include the strong and weak forces that act in the nucleus.","status":"draft","by":"ring3-2026-12"}
-{"from":"particles-standard","type":"needs","to":"atoms-structure","why":"It explains protons, neutrons and electrons as made of or alongside smaller particles.","status":"draft","by":"ring3-2026-12"}
-{"from":"antimatter","type":"needs","to":"particles-standard","why":"Antiparticles are part of the list of particles in the Standard Model.","status":"draft","by":"ring3-2026-12"}
-{"from":"antimatter","type":"needs","to":"conservation-of-energy","why":"When matter and antimatter meet, their mass turns into other forms of energy.","status":"draft","by":"ring3-2026-12"}
-{"from":"accelerators","type":"needs","to":"particles-standard","why":"Experiments are designed to test the particles and forces the theory predicts.","status":"draft","by":"ring3-2026-12"}
-{"from":"accelerators","type":"needs","to":"electric-fields","why":"Particles are sped up by electric fields and steered by magnets.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-measurement","type":"needs","to":"quantum-wavefunction","why":"The odds of each result come from the wave function.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-measurement","type":"needs","to":"probability","why":"The result of a single measurement is random and is described only by odds.","status":"draft","by":"ring3-2026-12"}
-{"from":"tunnelling","type":"needs","to":"quantum-wavefunction","why":"The wave function does not stop sharply at a barrier, so there is a small chance of being found beyond it.","status":"draft","by":"ring3-2026-12"}
-{"from":"tunnelling","type":"needs","to":"potential-energy","why":"The barrier is a region of high potential energy that the particle could not climb in classical physics.","status":"draft","by":"ring3-2026-12"}
-{"from":"exclusion","type":"needs","to":"atomic-energy-levels","why":"The principle decides how electrons fill the energy levels one by one.","status":"draft","by":"ring3-2026-12"}
-{"from":"exclusion","type":"needs","to":"spin-quantum","why":"Two electrons can share an energy level only if their spins point opposite ways.","status":"draft","by":"ring3-2026-12"}
-{"from":"spin-quantum","type":"needs","to":"quantum-wavefunction","why":"Spin is one of the quantum properties that a particle's state records.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-superposition-phys","type":"needs","to":"quantum-wavefunction","why":"Wave functions can be added, and this adding is what superposition means.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-superposition-phys","type":"needs","to":"wave-interference","why":"The adding shows up as interference, just like ripples on water but with odds instead of heights.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-entanglement-phys","type":"needs","to":"quantum-superposition-phys","why":"An entangled pair is a superposition of joint states of the two particles.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-entanglement-phys","type":"needs","to":"quantum-measurement","why":"The link shows up when the results of measuring each particle are compared.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-chemistry","type":"needs","to":"quantum-wavefunction","why":"The method finds the wave functions of the electrons in a molecule.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-chemistry","type":"needs","to":"chemical-bonds","why":"Bonds appear as the electrons share the space between nuclei.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-chemistry","type":"needs","to":"exclusion","why":"The way electrons fill orbitals follows the exclusion principle.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-materials","type":"needs","to":"exclusion","why":"Electrons in a solid fill energy states one at a time, which decides whether it conducts.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-materials","type":"needs","to":"crystals-lattices","why":"The regular pattern of atoms shapes the allowed energies of the electrons.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-materials","type":"needs","to":"semiconductor-bands","why":"Band gaps are the standard example of how solids set electron energies.","status":"draft","by":"ring3-2026-12"}
-{"from":"elements-compounds","type":"needs","to":"atoms-structure","why":"An element is defined by its atoms, so you need to know what an atom is.","status":"draft","by":"ring3-2026-12"}
-{"from":"elements-compounds","type":"needs","to":"particle-model","why":"Compounds and mixtures are told apart by whether the particles are bonded or just mingled.","status":"draft","by":"ring3-2026-12"}
-{"from":"periodic-table","type":"needs","to":"elements-compounds","why":"The table is a map of all the elements.","status":"draft","by":"ring3-2026-12"}
-{"from":"periodic-table","type":"needs","to":"electron-shells","why":"The columns match the number of electrons in the outer shell.","status":"draft","by":"ring3-2026-12"}
-{"from":"electron-shells","type":"needs","to":"atoms-structure","why":"The shells surround the nucleus that you meet in the structure of the atom.","status":"draft","by":"ring3-2026-12"}
-{"from":"electron-shells","type":"needs","to":"atomic-energy-levels","why":"Each shell is an energy level that holds a limited number of electrons.","status":"draft","by":"ring3-2026-12"}
-{"from":"ionic-compounds","type":"needs","to":"electron-shells","why":"Atoms gain or lose electrons to reach a full outer shell.","status":"draft","by":"ring3-2026-12"}
-{"from":"ionic-compounds","type":"needs","to":"static-charge","why":"The ions are held together by the pull between opposite charges.","status":"draft","by":"ring3-2026-12"}
-{"from":"molecular-shape","type":"needs","to":"chemical-bonds","why":"The shape comes from where the bonds and spare electron pairs sit around an atom.","status":"draft","by":"ring3-2026-12"}
-{"from":"molecular-shape","type":"needs","to":"electron-shells","why":"How many outer electrons an atom has decides how many pairs push apart.","status":"draft","by":"ring3-2026-12"}
-{"from":"intermolecular","type":"needs","to":"polarity-water","why":"Uneven sharing of electrons gives molecules ends that attract each other.","status":"draft","by":"ring3-2026-12"}
-{"from":"intermolecular","type":"needs","to":"particle-model","why":"Boiling and melting happen when particles gain enough energy to overcome these attractions.","status":"draft","by":"ring3-2026-12"}
-{"from":"polarity-water","type":"needs","to":"molecular-shape","why":"A bent shape with uneven sharing is what leaves one end of the water molecule slightly negative.","status":"draft","by":"ring3-2026-12"}
-{"from":"polarity-water","type":"needs","to":"static-charge","why":"The attraction between the slightly charged ends is an electric pull.","status":"draft","by":"ring3-2026-12"}
-{"from":"metals-alloys","type":"needs","to":"chemical-bonds","why":"Metals have their own kind of bond, where outer electrons are shared across the whole piece.","status":"draft","by":"ring3-2026-12"}
-{"from":"metals-alloys","type":"needs","to":"crystals-lattices","why":"Alloys are stronger because different-sized atoms disturb the regular layers so they slide less easily.","status":"draft","by":"ring3-2026-12"}
-{"from":"metals-alloys","type":"needs","to":"electron-shells","why":"Metal atoms give up their loose outer electrons to the shared sea.","status":"draft","by":"ring3-2026-12"}
-{"from":"carbon-chemistry","type":"needs","to":"chemical-bonds","why":"Carbon can make four bonds, which is what lets it build chains and rings.","status":"draft","by":"ring3-2026-12"}
-{"from":"carbon-chemistry","type":"needs","to":"molecular-shape","why":"The way the four bonds point decides the shape of carbon molecules.","status":"draft","by":"ring3-2026-12"}
-{"from":"polymers","type":"needs","to":"carbon-chemistry","why":"Most polymers are long chains of carbon-based units.","status":"draft","by":"ring3-2026-12"}
-{"from":"moles","type":"needs","to":"atoms-structure","why":"The mole counts particles such as atoms, so you need to know what an atom is.","status":"draft","by":"ring3-2026-12"}
-{"from":"moles","type":"needs","to":"elements-compounds","why":"Amounts are worked out from the masses of elements and compounds.","status":"draft","by":"ring3-2026-12"}
-{"from":"chem-equations","type":"needs","to":"elements-compounds","why":"An equation shows which elements and compounds go in and come out.","status":"draft","by":"ring3-2026-12"}
-{"from":"stoichiometry","type":"needs","to":"moles","why":"Amounts are compared in moles.","status":"draft","by":"ring3-2026-12"}
-{"from":"stoichiometry","type":"needs","to":"chem-equations","why":"The balanced equation gives the ratio in which substances react.","status":"draft","by":"ring3-2026-12"}
-{"from":"analysis-chem","type":"needs","to":"elements-compounds","why":"The tests aim to tell which elements and compounds a sample holds.","status":"draft","by":"ring3-2026-12"}
-{"from":"analysis-chem","type":"needs","to":"atomic-energy-levels","why":"Spectra work because each substance gives out or absorbs light at set energies.","status":"draft","by":"ring3-2026-12"}
-{"from":"separation","type":"needs","to":"elements-compounds","why":"A mixture is not joined together, so its parts can be pulled apart by physical means.","status":"draft","by":"ring3-2026-12"}
-{"from":"separation","type":"needs","to":"state-changes","why":"Distilling and evaporating use differences in boiling points.","status":"draft","by":"ring3-2026-12"}
-{"from":"reaction-types","type":"needs","to":"chem-equations","why":"Each type has a pattern that shows up when its equation is written out.","status":"draft","by":"ring3-2026-12"}
-{"from":"exo-endo","type":"needs","to":"reaction-types","why":"Combustion and neutralisation are common examples of reactions that give out heat.","status":"draft","by":"ring3-2026-12"}
-{"from":"exo-endo","type":"needs","to":"chemical-bonds","why":"Energy is taken in to break bonds and given out when new ones form.","status":"draft","by":"ring3-2026-12"}
-{"from":"exo-endo","type":"needs","to":"conservation-of-energy","why":"The heat given out or taken in is the energy balance of the reaction.","status":"draft","by":"ring3-2026-12"}
-{"from":"activation-energy","type":"needs","to":"exo-endo","why":"The hump sits on top of the overall energy change of the reaction.","status":"draft","by":"ring3-2026-12"}
-{"from":"activation-energy","type":"needs","to":"energy-landscapes","why":"The barrier is a hill on the landscape between the starting molecules and the products.","status":"draft","by":"ring3-2026-12"}
-{"from":"reaction-rates","type":"needs","to":"activation-energy","why":"Only collisions with enough energy to pass the barrier lead to a reaction.","status":"draft","by":"ring3-2026-12"}
-{"from":"reaction-rates","type":"needs","to":"kinetic-theory","why":"Heat and crowding change how often and how hard particles collide.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-circuits","type":"same-idea","to":"series-parallel","why":"Electricity and circuits lessons teach how components share current and voltage in line and on branches.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-magnetism","type":"same-idea","to":"induction","why":"Magnetism and electromagnetism lessons cover how a changing field makes a voltage in a coil.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-radioactivity","type":"same-idea","to":"radioactivity","why":"Both teach unstable nuclei, random decay and the half-life.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-particles","type":"same-idea","to":"particles-standard","why":"Particles at the school level lead into the full set of particles in the Standard Model.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-elements","type":"same-idea","to":"elements-compounds","why":"Both teach what elements, compounds and mixtures are.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-periodic-table","type":"same-idea","to":"periodic-table","why":"Both teach how the table groups elements by similar behaviour.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-bonding","type":"same-idea","to":"ionic-compounds","why":"The bonding lesson covers how ions form and stack into salts.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-mixtures","type":"same-idea","to":"separation","why":"Both teach filtering, evaporating and distilling to split mixtures.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-reactions","type":"same-idea","to":"chem-equations","why":"Both teach writing and balancing equations for chemical reactions.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-rates","type":"same-idea","to":"reaction-rates","why":"Both teach how heat, concentration and catalysts change reaction speed.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-analysis","type":"same-idea","to":"analysis-chem","why":"Both teach tests, chromatography and spectra for finding what a sample holds.","status":"draft","by":"ring3-2026-12"}
-{"from":"superposition","type":"uses","to":"quantum-superposition-phys","why":"Quantum computing uses the physical fact that quantum states can be added.","status":"draft","by":"ring3-2026-12"}
-{"from":"entanglement","type":"uses","to":"quantum-entanglement-phys","why":"Entangled qubits rely on the physics of linked particles.","status":"draft","by":"ring3-2026-12"}
-{"from":"measurement-q","type":"uses","to":"quantum-measurement","why":"Reading a qubit is an application of quantum measurement with random results.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-simulation","type":"uses","to":"quantum-chemistry","why":"Simulating molecules on a quantum computer targets the electron problem of quantum chemistry.","status":"draft","by":"ring3-2026-12"}
-{"from":"qubit-hardware","type":"uses","to":"superconductors","why":"Some qubits are built from superconducting circuits.","status":"draft","by":"ring3-2026-12"}
-{"from":"chip-design","type":"uses","to":"diodes-transistors","why":"Chip design is the art of arranging billions of transistors.","status":"draft","by":"ring3-2026-12"}
-{"from":"quantum-annealing","type":"uses","to":"tunnelling","why":"Quantum annealing uses tunnelling to pass through energy barriers.","status":"draft","by":"ring3-2026-12"}
-{"from":"catalysts","type":"needs","to":"activation-energy","why":"A catalyst works by offering a route with a lower activation energy.","status":"draft","by":"ring3-2026-12"}
-{"from":"catalysts","type":"needs","to":"reaction-rates","why":"Its whole job is to change how fast a reaction goes.","status":"draft","by":"ring3-2026-12"}
-{"from":"equilibrium-chem","type":"needs","to":"reaction-rates","why":"Equilibrium is reached when the forward and backward rates become equal.","status":"draft","by":"ring3-2026-12"}
-{"from":"equilibrium-chem","type":"needs","to":"reaction-types","why":"You need to know that some reactions can run in both directions.","status":"draft","by":"ring3-2026-12"}
-{"from":"le-chatelier","type":"needs","to":"equilibrium-chem","why":"The principle describes how an existing equilibrium responds to a change.","status":"draft","by":"ring3-2026-12"}
-{"from":"acids-bases","type":"needs","to":"polarity-water","why":"Acids and bases act by passing hydrogen ions through water.","status":"draft","by":"ring3-2026-12"}
-{"from":"acids-bases","type":"needs","to":"ionic-compounds","why":"Many acids and alkalis form ions when they dissolve.","status":"draft","by":"ring3-2026-12"}
-{"from":"redox","type":"needs","to":"electron-shells","why":"Redox is about electrons leaving one atom and joining another.","status":"draft","by":"ring3-2026-12"}
-{"from":"redox","type":"needs","to":"reaction-types","why":"It is one of the main kinds of chemical reaction.","status":"draft","by":"ring3-2026-12"}
-{"from":"electrolysis","type":"needs","to":"redox","why":"At each electrode, electrons are gained or lost in a redox reaction.","status":"draft","by":"ring3-2026-12"}
-{"from":"electrolysis","type":"needs","to":"ionic-compounds","why":"The compound must be melted or dissolved so its ions can move.","status":"draft","by":"ring3-2026-12"}
-{"from":"electrolysis","type":"needs","to":"charge-current","why":"The current is the flow of charge that drives the change.","status":"draft","by":"ring3-2026-12"}
-{"from":"enthalpy","type":"needs","to":"exo-endo","why":"Enthalpy is the measure of heat given out or taken in by a reaction.","status":"draft","by":"ring3-2026-12"}
-{"from":"enthalpy","type":"needs","to":"conservation-of-energy","why":"Hess's law holds because energy is conserved whatever route is taken.","status":"draft","by":"ring3-2026-12"}
-{"from":"kinetics-maths","type":"needs","to":"reaction-rates","why":"A rate equation is a precise statement of how rate behaves.","status":"draft","by":"ring3-2026-12"}
-{"from":"kinetics-maths","type":"needs","to":"differential-equations","why":"The rate is a rate of change, so the equation is a simple differential equation.","status":"draft","by":"ring3-2026-12"}
-{"from":"fuels-combustion","type":"needs","to":"exo-endo","why":"Burning is a strongly exothermic reaction.","status":"draft","by":"ring3-2026-12"}
-{"from":"fuels-combustion","type":"needs","to":"chem-equations","why":"Burning is described by balancing the equation for fuel plus oxygen.","status":"draft","by":"ring3-2026-12"}
-{"from":"computational-chem","type":"needs","to":"chemical-bonds","why":"The simulation must model how atoms hold together and break apart.","status":"draft","by":"ring3-2026-12"}
-{"from":"computational-chem","type":"needs","to":"numerical-methods","why":"It steps the equations of motion forward on a computer in small pieces.","status":"draft","by":"ring3-2026-12"}
-{"from":"materials-science","type":"needs","to":"chemical-bonds","why":"Properties depend on the kind of bonds between atoms.","status":"draft","by":"ring3-2026-12"}
-{"from":"materials-science","type":"needs","to":"crystals-lattices","why":"The arrangement of atoms in a lattice shapes strength and conduction.","status":"draft","by":"ring3-2026-12"}
-{"from":"materials-science","type":"needs","to":"metals-alloys","why":"Metals and alloys are a main example of linking structure to properties.","status":"draft","by":"ring3-2026-12"}
-{"from":"earth-structure","type":"needs","to":"seismic-waves","why":"The layers were discovered from how earthquake waves bend and speed up or stop.","status":"draft","by":"ring3-2026-12"}
-{"from":"plate-tectonics","type":"needs","to":"earth-structure","why":"Plates are pieces of the crust and upper mantle that move over the layers below.","status":"draft","by":"ring3-2026-12"}
-{"from":"plate-tectonics","type":"needs","to":"heat-transfer","why":"Slow heat movement in the mantle is thought to help drive the motion.","status":"draft","by":"ring3-2026-12"}
-{"from":"seismic-waves","type":"needs","to":"wave-types","why":"Earthquakes make both sideways and push-pull waves that travel differently.","status":"draft","by":"ring3-2026-12"}
-{"from":"seismic-waves","type":"needs","to":"wave-speed","why":"Locating a quake uses the speed of waves and the time they take to arrive.","status":"draft","by":"ring3-2026-12"}
-{"from":"rock-cycle","type":"needs","to":"plate-tectonics","why":"Burial, uplift and melting are driven by moving plates.","status":"draft","by":"ring3-2026-12"}
-{"from":"rock-cycle","type":"needs","to":"state-changes","why":"Rock melts and freezes again as magma and lava.","status":"draft","by":"ring3-2026-12"}
-{"from":"deep-time","type":"needs","to":"rock-cycle","why":"Layers of rock laid down over time are the record that is read.","status":"draft","by":"ring3-2026-12"}
-{"from":"deep-time","type":"needs","to":"radioactivity","why":"Ages are measured from the steady decay of radioactive atoms.","status":"draft","by":"ring3-2026-12"}
-{"from":"atmosphere","type":"needs","to":"gas-laws","why":"Air pressure and temperature follow the gas laws.","status":"draft","by":"ring3-2026-12"}
-{"from":"atmosphere","type":"needs","to":"gravity-weight","why":"Gravity holds the air to the planet and makes it thinner with height.","status":"draft","by":"ring3-2026-12"}
-{"from":"weather","type":"needs","to":"atmosphere","why":"Weather happens in the lowest layer of the atmosphere.","status":"draft","by":"ring3-2026-12"}
-{"from":"weather","type":"needs","to":"heat-transfer","why":"Uneven heating of air and ground drives winds and clouds.","status":"draft","by":"ring3-2026-12"}
-{"from":"water-cycle","type":"needs","to":"state-changes","why":"Water cycles between liquid, vapour and ice.","status":"draft","by":"ring3-2026-12"}
-{"from":"water-cycle","type":"needs","to":"atmosphere","why":"Vapour rises, cools and condenses into clouds in the atmosphere.","status":"draft","by":"ring3-2026-12"}
-{"from":"oceans-currents","type":"needs","to":"heat-transfer","why":"Currents are a large-scale way of moving heat.","status":"draft","by":"ring3-2026-12"}
-{"from":"oceans-currents","type":"needs","to":"fluid-flow","why":"They follow the laws of flowing fluids on a spinning planet.","status":"draft","by":"ring3-2026-12"}
-{"from":"greenhouse","type":"needs","to":"atmosphere","why":"The gases that matter are small parts of the atmosphere.","status":"draft","by":"ring3-2026-12"}
-{"from":"greenhouse","type":"needs","to":"blackbody","why":"Earth gives out heat as infrared radiation, as every warm body does.","status":"draft","by":"ring3-2026-12"}
-{"from":"greenhouse","type":"needs","to":"em-spectrum-bands","why":"The gases absorb infrared but let visible sunlight through.","status":"draft","by":"ring3-2026-12"}
-{"from":"carbon-cycle","type":"needs","to":"atmosphere","why":"Carbon dioxide in the air is one of the main stores.","status":"draft","by":"ring3-2026-12"}
-{"from":"carbon-cycle","type":"needs","to":"fuels-combustion","why":"Burning fuels moves carbon from underground stores into the air.","status":"draft","by":"ring3-2026-12"}
-{"from":"energy-balance","type":"needs","to":"blackbody","why":"A planet loses heat as radiation that depends on its temperature.","status":"draft","by":"ring3-2026-12"}
-{"from":"energy-balance","type":"needs","to":"conservation-of-energy","why":"The balance is a bookkeeping of energy in and energy out.","status":"draft","by":"ring3-2026-12"}
-{"from":"energy-balance","type":"needs","to":"greenhouse","why":"Gases in the air change how much heat escapes.","status":"draft","by":"ring3-2026-12"}
-{"from":"climate-change","type":"needs","to":"carbon-cycle","why":"Added carbon dioxide from burning fuels is the main cause.","status":"draft","by":"ring3-2026-12"}
-{"from":"climate-change","type":"needs","to":"energy-balance","why":"Warming is a shift in the planet's energy balance.","status":"draft","by":"ring3-2026-12"}
-{"from":"earth-resources","type":"needs","to":"rock-cycle","why":"Metals, stone and fuels are made by slow rock processes.","status":"draft","by":"ring3-2026-12"}
-{"from":"earth-resources","type":"needs","to":"fuels-combustion","why":"Fuels are a main resource that is used up when burnt.","status":"draft","by":"ring3-2026-12"}
-{"from":"solar-system","type":"needs","to":"gravity-orbits","why":"The Sun's gravity holds every planet in orbit.","status":"draft","by":"ring3-2026-12"}
-{"from":"earth-moon-sun","type":"needs","to":"solar-system","why":"These three bodies are the nearest part of the Solar System.","status":"draft","by":"ring3-2026-12"}
-{"from":"light-years","type":"needs","to":"orders-of-magnitude","why":"Space distances need numbers of very different sizes.","status":"draft","by":"ring3-2026-12"}
-{"from":"light-years","type":"needs","to":"em-light","why":"Light travels at a fixed speed and sets the unit.","status":"draft","by":"ring3-2026-12"}
-{"from":"stellar-life","type":"needs","to":"stars-galaxies","why":"A star's life is the story of how it balances gravity and fusion.","status":"draft","by":"ring3-2026-12"}
-{"from":"stellar-life","type":"needs","to":"fission-fusion","why":"Its fuel is the fusing of lighter atoms.","status":"draft","by":"ring3-2026-12"}
-{"from":"stars-galaxies","type":"needs","to":"fission-fusion","why":"Stars shine by fusing light atoms into heavier ones.","status":"draft","by":"ring3-2026-12"}
-{"from":"stars-galaxies","type":"needs","to":"gravity-orbits","why":"Gravity holds stars together and holds galaxies together.","status":"draft","by":"ring3-2026-12"}
-{"from":"stars-galaxies","type":"needs","to":"light-years","why":"Their scale is given in light-years.","status":"draft","by":"ring3-2026-12"}
-{"from":"telescopes","type":"needs","to":"em-spectrum-bands","why":"Different wavelengths show different things.","status":"draft","by":"ring3-2026-12"}
-{"from":"telescopes","type":"needs","to":"reflection-refraction","why":"Mirrors and lenses gather and focus the light.","status":"draft","by":"ring3-2026-12"}
-{"from":"exoplanets","type":"needs","to":"solar-system","why":"Other planetary systems are compared with our own.","status":"draft","by":"ring3-2026-12"}
-{"from":"exoplanets","type":"needs","to":"telescopes","why":"Detections come from long, careful observations.","status":"draft","by":"ring3-2026-12"}
-{"from":"exoplanets","type":"needs","to":"doppler","why":"One method detects the tiny wobble in a star's light as a planet tugs on it.","status":"draft","by":"ring3-2026-12"}
-{"from":"special-relativity","type":"needs","to":"em-light","why":"The theory starts from the fact that light has the same speed for everyone.","status":"draft","by":"ring3-2026-12"}
-{"from":"special-relativity","type":"needs","to":"speed-velocity","why":"It changes how speeds and times are compared between moving observers.","status":"draft","by":"ring3-2026-12"}
-{"from":"general-relativity","type":"needs","to":"special-relativity","why":"It extends relativity to include gravity and acceleration.","status":"draft","by":"ring3-2026-12"}
-{"from":"general-relativity","type":"needs","to":"gravity-weight","why":"It gives a new picture of what gravity is.","status":"draft","by":"ring3-2026-12"}
-{"from":"black-holes","type":"needs","to":"general-relativity","why":"They are solutions of the equations of general relativity.","status":"draft","by":"ring3-2026-12"}
-{"from":"black-holes","type":"needs","to":"stellar-life","why":"Many form when a massive star collapses.","status":"draft","by":"ring3-2026-12"}
-{"from":"gravitational-waves","type":"needs","to":"general-relativity","why":"Their existence follows from the theory of curved spacetime.","status":"draft","by":"ring3-2026-12"}
-{"from":"gravitational-waves","type":"needs","to":"wave-speed","why":"They travel as waves at the speed of light.","status":"draft","by":"ring3-2026-12"}
-{"from":"gravitational-waves","type":"needs","to":"black-holes","why":"The strongest ones we can detect come from merging black holes.","status":"draft","by":"ring3-2026-12"}
-{"from":"expanding-universe","type":"needs","to":"doppler","why":"The stretching of light from galaxies is read like a Doppler shift.","status":"draft","by":"ring3-2026-12"}
-{"from":"expanding-universe","type":"needs","to":"stars-galaxies","why":"The galaxies are the markers whose motion is tracked.","status":"draft","by":"ring3-2026-12"}
-{"from":"expanding-universe","type":"needs","to":"light-years","why":"Their distances must be known to see the pattern.","status":"draft","by":"ring3-2026-12"}
-{"from":"cosmic-background","type":"needs","to":"expanding-universe","why":"The glow cooled as the universe stretched.","status":"draft","by":"ring3-2026-12"}
-{"from":"cosmic-background","type":"needs","to":"blackbody","why":"Its spectrum is almost exactly that of a warm body at a very low temperature.","status":"draft","by":"ring3-2026-12"}
-{"from":"dark-matter-energy","type":"needs","to":"expanding-universe","why":"Dark energy is the name for what seems to speed up the expansion.","status":"draft","by":"ring3-2026-12"}
-{"from":"dark-matter-energy","type":"needs","to":"gravity-orbits","why":"Dark matter is inferred from orbits that are too fast for visible mass.","status":"draft","by":"ring3-2026-12"}
-{"from":"dark-matter-energy","type":"needs","to":"stars-galaxies","why":"The evidence comes from the motion of stars and galaxies.","status":"draft","by":"ring3-2026-12"}
-{"from":"cosmic-structure","type":"needs","to":"cosmic-background","why":"The early differences in density are seen in the background glow.","status":"draft","by":"ring3-2026-12"}
-{"from":"cosmic-structure","type":"needs","to":"dark-matter-energy","why":"Dark matter is thought to provide most of the pull that grows the structure.","status":"draft","by":"ring3-2026-12"}
-{"from":"numerical-methods","type":"needs","to":"differential-equations","why":"The equations being solved describe how things change.","status":"draft","by":"ring3-2026-12"}
-{"from":"numerical-methods","type":"needs","to":"algorithm","why":"The method is a step-by-step recipe a computer can follow.","status":"draft","by":"ring3-2026-12"}
-{"from":"linear-systems","type":"needs","to":"function","why":"The ideas depend on how an output changes with an input.","status":"draft","by":"ring3-2026-12"}
-{"from":"linear-systems","type":"needs","to":"oscillations","why":"A spring is the standard simple linear system.","status":"draft","by":"ring3-2026-12"}
-{"from":"bifurcations","type":"needs","to":"dynamical-attractors","why":"A bifurcation is when the stable states of a system change.","status":"draft","by":"ring3-2026-12"}
-{"from":"bifurcations","type":"needs","to":"linear-systems","why":"It is a sign of nonlinear behaviour.","status":"draft","by":"ring3-2026-12"}
-{"from":"networks-physics","type":"needs","to":"graphs","why":"A network is a graph of nodes and links.","status":"draft","by":"ring3-2026-12"}
-{"from":"networks-physics","type":"needs","to":"small-world","why":"A few long links can make spreading much faster.","status":"draft","by":"ring3-2026-12"}
-{"from":"fractals","type":"needs","to":"power-laws","why":"Fractal size and detail follow scaling laws.","status":"draft","by":"ring3-2026-12"}
-{"from":"fractals","type":"needs","to":"exp-log","why":"Fractal dimension is found with logarithms.","status":"draft","by":"ring3-2026-12"}
-{"from":"renormalisation","type":"needs","to":"phase-transitions","why":"It explains the behaviour of systems near a transition.","status":"draft","by":"ring3-2026-12"}
-{"from":"renormalisation","type":"needs","to":"power-laws","why":"Near a transition, quantities follow power laws.","status":"draft","by":"ring3-2026-12"}
-{"from":"renormalisation","type":"needs","to":"ising-model","why":"The Ising model is the standard test case.","status":"draft","by":"ring3-2026-12"}
-{"from":"weather-ai","type":"uses","to":"weather","why":"Learned forecast models are trained on past weather and predict the same air movements that forecasters study.","status":"draft","by":"ring3-2026-12"}
-{"from":"materials-discovery","type":"uses","to":"materials-science","why":"Searching for new materials depends on knowing how structure sets properties.","status":"draft","by":"ring3-2026-12"}
-{"from":"materials-discovery","type":"uses","to":"computational-chem","why":"Learned and simulated chemistry is used to screen candidate materials before they are made.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-rates","type":"same-idea","to":"catalysts","why":"Rates of reaction and catalysts covers how catalysts speed up reactions.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-equilibrium","type":"same-idea","to":"equilibrium-chem","why":"The school topic teaches reversible reactions and equilibrium.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-ph","type":"same-idea","to":"acids-bases","why":"The school topic is acids, alkalis and the pH scale.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-fuels","type":"same-idea","to":"fuels-combustion","why":"Fuels and the atmosphere covers burning fuels and the gases released.","status":"draft","by":"ring3-2026-12"}
-{"from":"ch-materials","type":"same-idea","to":"materials-science","why":"The school topic links the properties of materials to their structure.","status":"draft","by":"ring3-2026-12"}
-{"from":"gg-weather","type":"same-idea","to":"weather","why":"The geography topic on weather covers pressure, fronts and rainfall.","status":"draft","by":"ring3-2026-12"}
-{"from":"es-sustainability","type":"same-idea","to":"earth-resources","why":"Sustainability and resources teaches how resources are used up or replaced.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-space","type":"same-idea","to":"solar-system","why":"Earth and space covers the Sun, planets and their orbits.","status":"draft","by":"ring3-2026-12"}
-{"from":"ph-space","type":"same-idea","to":"earth-moon-sun","why":"Earth and space covers seasons, phases and eclipses.","status":"draft","by":"ring3-2026-12"}
-{"from":"ma-transformations","type":"same-idea","to":"symmetry-conservation","why":"A symmetry is a change that leaves something looking the same; physics ties each such symmetry to a quantity that never changes.","status":"draft","by":"ring3-2026-12"}
+{"from": "scalars-vectors", "type": "needs", "to": "vector", "why": "A physical vector is the maths idea of an arrow with length and direction, applied to forces and motion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dimensional-analysis", "type": "needs", "to": "units-si", "why": "You can only compare the dimensions of two sides of an equation once the units are agreed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "orders-of-magnitude", "type": "needs", "to": "units-si", "why": "A power-of-ten estimate needs quantities written in a clear, agreed unit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "orders-of-magnitude", "type": "needs", "to": "exp-log", "why": "Powers of ten are the idea of logarithms in everyday form.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "graphs-in-science", "type": "needs", "to": "line", "why": "The simplest fit is a straight line, so slope and intercept come first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "graphs-in-science", "type": "needs", "to": "measurement-error", "why": "A fit is only believable when each point comes with an honest error bar.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "models-in-physics", "type": "needs", "to": "scientific-method", "why": "Models are the testable guesses that the scientific method sets against measurements.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speed-velocity", "type": "needs", "to": "scalars-vectors", "why": "Velocity is the vector version of speed, so the idea of direction comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speed-velocity", "type": "needs", "to": "units-si", "why": "Speed is a distance divided by a time, so it needs agreed units of both.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "acceleration", "type": "needs", "to": "speed-velocity", "why": "Acceleration is the rate at which velocity changes, so velocity has to be clear first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "motion-graphs", "type": "needs", "to": "acceleration", "why": "The slope of a velocity-time graph is acceleration, so that idea is needed first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "motion-graphs", "type": "needs", "to": "graphs-in-science", "why": "Reading a motion graph is a case of reading any experimental graph.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "motion-graphs", "type": "needs", "to": "line", "why": "Slope and straight sections are the language of motion graphs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "friction-drag", "type": "needs", "to": "newton-laws", "why": "Friction and drag are forces, so they are described with Newton's laws.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gravity-weight", "type": "needs", "to": "newton-laws", "why": "Weight is a force, and gravity is the force that Newton's laws were first used to describe.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "projectiles", "type": "needs", "to": "acceleration", "why": "The downward part of the path is steady acceleration from gravity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "projectiles", "type": "needs", "to": "gravity-weight", "why": "Gravity is the only force in the ideal version of the problem.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "projectiles", "type": "needs", "to": "scalars-vectors", "why": "The motion is split into a sideways part and a downward part, which is vector thinking.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "collisions", "type": "needs", "to": "momentum", "why": "The first rule of any collision is that total momentum stays the same.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "collisions", "type": "needs", "to": "conservation-of-energy", "why": "Energy is still conserved overall, even when it changes into heat and sound.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "work-energy", "type": "needs", "to": "conservation-of-energy", "why": "Work is the way energy is moved into or out of an object.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "work-energy", "type": "needs", "to": "newton-laws", "why": "The link between force, distance and speed change comes straight from Newton's second law.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "potential-energy", "type": "needs", "to": "work-energy", "why": "Stored energy is the work done to lift or stretch something, so work comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "potential-energy", "type": "needs", "to": "gravity-weight", "why": "Lifting energy depends on the pull of gravity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "power-efficiency", "type": "needs", "to": "work-energy", "why": "Power is work or energy divided by time, so work comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circular-motion", "type": "needs", "to": "acceleration", "why": "Turning counts as accelerating even at constant speed, because direction changes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circular-motion", "type": "needs", "to": "newton-laws", "why": "An inward force is needed to bend the path, which is Newton's first and second laws at work.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circular-motion", "type": "needs", "to": "scalars-vectors", "why": "The inward direction changes all the time, so vector thinking is needed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oscillations", "type": "needs", "to": "newton-laws", "why": "A restoring force gives the acceleration that makes the swing, which is Newton's second law.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oscillations", "type": "needs", "to": "potential-energy", "why": "Energy trades between stored form and motion on every swing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "resonance", "type": "needs", "to": "oscillations", "why": "Resonance is what happens when a driving push matches an oscillator's own rhythm.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rotation-torque", "type": "needs", "to": "newton-laws", "why": "Torque is the turning version of force, and the spinning version of the second law follows the same pattern.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rotation-torque", "type": "needs", "to": "circular-motion", "why": "Rotation builds on how every part of a spinning object goes round a circle.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gravity-orbits", "type": "needs", "to": "circular-motion", "why": "An orbit is a circular or oval path held in by an inward force.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gravity-orbits", "type": "needs", "to": "gravity-weight", "why": "Gravity supplies that inward force.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gravity-orbits", "type": "needs", "to": "projectiles", "why": "An orbit is a projectile that is thrown so fast the ground curves away beneath it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "particle-model", "type": "needs", "to": "atoms-structure", "why": "The particles are atoms and molecules, so their make-up comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "particle-model", "type": "needs", "to": "heat-and-temperature", "why": "How hot something is shows how fast its particles move.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "specific-heat", "type": "needs", "to": "heat-and-temperature", "why": "The idea measures how much energy changes a temperature, so heat and temperature come first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "specific-heat", "type": "needs", "to": "particle-model", "why": "Capacity depends on how many ways the particles can store energy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "state-changes", "type": "needs", "to": "particle-model", "why": "The energy goes into freeing particles from each other, so the particle picture is needed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "state-changes", "type": "needs", "to": "heat-and-temperature", "why": "The odd part is that heat is added while temperature stays put.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gas-laws", "type": "needs", "to": "particle-model", "why": "Pressure comes from particles hitting walls, so the particle picture is needed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gas-laws", "type": "needs", "to": "heat-and-temperature", "why": "Temperature is one of the three linked quantities.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kinetic-theory", "type": "needs", "to": "gas-laws", "why": "The theory explains why the gas laws hold.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kinetic-theory", "type": "needs", "to": "momentum", "why": "Pressure comes from the momentum the molecules hand to a wall.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kinetic-theory", "type": "needs", "to": "average", "why": "The tidy gas laws come from averaging over huge numbers of molecules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "first-law", "type": "needs", "to": "conservation-of-energy", "why": "This law is the conservation of energy written for heat as well as work.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "first-law", "type": "needs", "to": "heat-and-temperature", "why": "Heat is one of the two ways energy enters the account.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "first-law", "type": "needs", "to": "work-energy", "why": "Work is the other way energy enters the account.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "heat-engines", "type": "needs", "to": "first-law", "why": "An engine is an energy account where heat in equals work out plus heat rejected.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "heat-engines", "type": "needs", "to": "power-efficiency", "why": "The question of how much of the input becomes useful work is efficiency.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "second-law", "type": "needs", "to": "entropy-physics", "why": "The law is the statement that entropy does not decrease overall.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "second-law", "type": "needs", "to": "first-law", "why": "The second law adds a one-way rule to the energy account of the first law.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "microstates", "type": "needs", "to": "probability", "why": "Counting arrangements and comparing their chances is probability.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "microstates", "type": "needs", "to": "particle-model", "why": "Each microstate is a specific arrangement of the particles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "equilibrium-thermal", "type": "needs", "to": "heat-and-temperature", "why": "The idea is about how temperatures even out, so heat and temperature come first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "equilibrium-thermal", "type": "needs", "to": "heat-transfer", "why": "Reaching equilibrium happens through conduction, convection and radiation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "partition-function", "type": "needs", "to": "boltzmann-distribution", "why": "Each term in the sum is the Boltzmann weight of one state.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "partition-function", "type": "needs", "to": "microstates", "why": "The sum runs over all the possible arrangements of the system.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "nonequilibrium", "type": "needs", "to": "second-law", "why": "These systems only appear to beat the second law because they export disorder into their surroundings.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "nonequilibrium", "type": "needs", "to": "equilibrium-thermal", "why": "They are best understood against the quiet state of equilibrium that they never reach.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "third-law", "type": "needs", "to": "second-law", "why": "Each step of cooling needs a colder place to dump heat, which is the second law at work.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "third-law", "type": "needs", "to": "microstates", "why": "At absolute zero a system has very few arrangements, which is how entropy is understood there.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "wave-types", "type": "needs", "to": "waves-frequency", "why": "Both kinds of wave share the basic ideas of frequency and wavelength.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "wave-speed", "type": "needs", "to": "waves-frequency", "why": "The rule links the wave basics of frequency and wavelength.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "wave-speed", "type": "needs", "to": "speed-velocity", "why": "Wave speed is a speed like any other, distance over time.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reflection-refraction", "type": "needs", "to": "wave-speed", "why": "Refraction happens because a wave changes speed when it enters a new material.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sound", "type": "needs", "to": "wave-types", "why": "Sound is the main everyday example of a longitudinal wave.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sound", "type": "needs", "to": "wave-speed", "why": "Pitch and loudness link to the frequency and strength of the wave.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "doppler", "type": "needs", "to": "wave-speed", "why": "The shift comes from how wavelength and frequency change when the source moves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "doppler", "type": "needs", "to": "speed-velocity", "why": "The size of the shift depends on how fast the source moves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "standing-waves", "type": "needs", "to": "wave-interference", "why": "A standing wave is made when waves going each way add together.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "standing-waves", "type": "needs", "to": "wave-speed", "why": "The notes allowed depend on wave speed and the length of the space.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fourier-physics", "type": "needs", "to": "fourier", "why": "This is the Fourier idea from maths, applied to real waves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fourier-physics", "type": "needs", "to": "standing-waves", "why": "Harmonics on a string are the plainest example of a wave built from sine waves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "em-spectrum-bands", "type": "needs", "to": "em-light", "why": "All the bands are the same kind of wave as light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "em-spectrum-bands", "type": "needs", "to": "wave-speed", "why": "They all travel at the same speed in empty space, so wavelength and frequency set them apart.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "colour-vision", "type": "needs", "to": "em-spectrum-bands", "why": "Visible colour is one band of the spectrum, with each colour a range of wavelengths.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "colour-vision", "type": "needs", "to": "optics-lenses", "why": "The eye focuses light onto the retina before the cells sense it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polarisation", "type": "needs", "to": "wave-types", "why": "Polarisation only makes sense for waves that wiggle across their travel, like light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polarisation", "type": "needs", "to": "em-light", "why": "It describes the direction in which the electric field of light wiggles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "diffraction-gratings", "type": "needs", "to": "wave-interference", "why": "A grating works by waves from many slits interfering.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "diffraction-gratings", "type": "needs", "to": "em-spectrum-bands", "why": "The pattern spreads the bands of light into a spectrum.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "photoelectric", "type": "needs", "to": "em-spectrum-bands", "why": "The effect depends on the colour of the light, which is its frequency.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "photoelectric", "type": "needs", "to": "conservation-of-energy", "why": "Each light packet gives up its energy to one electron, which must cover what it takes to escape.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "photoelectric", "type": "needs", "to": "atoms-structure", "why": "The electrons come from atoms in the metal.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "blackbody", "type": "needs", "to": "heat-transfer", "why": "Glowing is radiation, one of the three ways heat moves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "blackbody", "type": "needs", "to": "em-spectrum-bands", "why": "The glow spreads across the bands of the spectrum, peaking at a colour set by temperature.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "static-charge", "type": "needs", "to": "atoms-structure", "why": "The charge comes from electrons that can be moved off atoms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cooling", "type": "uses", "to": "specific-heat", "why": "Cooling a chip or a data hall depends on how much heat the coolant can carry per degree.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "energy", "type": "uses", "to": "power-efficiency", "why": "Counting the energy cost of AI means measuring power drawn and how efficiently it is used.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "datacentres", "type": "uses", "to": "power-efficiency", "why": "A data centre is judged by how much of its power reaches the computers instead of being wasted.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "energy-models", "type": "uses", "to": "partition-function", "why": "Boltzmann machines define probabilities with the same energy-weighted sum.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "diffusion", "type": "uses", "to": "nonequilibrium", "why": "Diffusion models took their idea of gradual noising and reversing from non-equilibrium physics.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speech", "type": "uses", "to": "sound", "why": "Speech systems work on sound waves turned into frequency patterns.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-speed", "type": "same-idea", "to": "speed-velocity", "why": "Both are about how fast something moves, and school speed leads straight into velocity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-displacement", "type": "same-idea", "to": "speed-velocity", "why": "Displacement over time gives velocity, the direction-aware version of speed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-acceleration", "type": "same-idea", "to": "acceleration", "why": "The school topic and this idea are both about how velocity changes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-spectrum", "type": "same-idea", "to": "em-spectrum-bands", "why": "Both cover the bands from radio waves to gamma rays and how they differ.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-particles", "type": "same-idea", "to": "particle-model", "why": "The school topic teaches solids, liquids and gases as moving particles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-entropy", "type": "same-idea", "to": "second-law", "why": "School entropy and thermodynamics build to the rule that disorder overall does not fall.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-waves", "type": "works-like", "to": "wave-speed", "why": "School waves teach the link between speed, frequency and wavelength.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ma-estimation", "type": "works-like", "to": "orders-of-magnitude", "why": "Rounding and estimating is the same habit as checking an answer to the nearest power of ten.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mu-pitch", "type": "same-idea", "to": "sound", "why": "Pitch and loudness are properties of the sound wave.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ar-colour", "type": "works-like", "to": "colour-vision", "why": "Mixing colours in art matches how three kinds of cell in the eye sense colour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-uncertainty", "type": "works-like", "to": "graphs-in-science", "why": "Plotting measurements with error bars is the school way to show how well results fit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "resistance-ohm", "type": "needs", "to": "charge-current", "why": "Resistance is defined as voltage divided by current, so you must first know what each of those means.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "series-parallel", "type": "needs", "to": "resistance-ohm", "why": "Working out the total resistance of a circuit means applying Ohm's law to each branch and each part in the line.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "electric-fields", "type": "needs", "to": "static-charge", "why": "The field is the way we describe what charges do to each other, so you need to know about charge first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "electric-fields", "type": "needs", "to": "newton-laws", "why": "The field is measured by the force it puts on a test charge, which is a Newtonian force.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "capacitors", "type": "needs", "to": "electric-fields", "why": "The stored energy sits in the electric field between the plates.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "capacitors", "type": "needs", "to": "charge-current", "why": "Charging a capacitor is a flow of charge onto the plates.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "induction", "type": "needs", "to": "magnetism-spin", "why": "Induction needs a magnetic field, so you must know what magnets and their fields are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "induction", "type": "needs", "to": "charge-current", "why": "The thing induced is a voltage that drives a current in a loop of wire.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "motors-generators", "type": "needs", "to": "induction", "why": "A generator is induction in action, and a motor is the same arrangement driven the other way.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "motors-generators", "type": "needs", "to": "conservation-of-energy", "why": "The energy in must equal the energy out plus losses, which limits how efficient a motor can be.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "maxwell", "type": "needs", "to": "electric-fields", "why": "Two of the equations describe how electric fields come from charge and from changing magnetism.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "maxwell", "type": "needs", "to": "induction", "why": "One equation is Faraday's induction law, and another completes it with a changing electric field making magnetism.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "maxwell", "type": "needs", "to": "pde-fields", "why": "The equations are written as rules for how fields change across space and time.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ac-power", "type": "needs", "to": "induction", "why": "A transformer only works on a changing current, which is why the grid uses alternating current.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ac-power", "type": "needs", "to": "electrical-power", "why": "The grid exists to move power from where it is made to where it is used, with as little wasted as heat as possible.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circuits-analysis", "type": "needs", "to": "series-parallel", "why": "The rules are a general form of what you learn from simple line and branch circuits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "diodes-transistors", "type": "needs", "to": "semiconductor-bands", "why": "A diode is made by joining two doped semiconductors, so you need band gaps and doping first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "diodes-transistors", "type": "needs", "to": "resistance-ohm", "why": "The switching effect is a change in resistance that a small voltage can control.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "logic-gates-phys", "type": "needs", "to": "diodes-transistors", "why": "The gates are built from transistors used as fast switches.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "logic-gates-phys", "type": "needs", "to": "bits", "why": "The two states of a switch stand for the two values of a bit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "superconductors", "type": "needs", "to": "resistance-ohm", "why": "A superconductor is defined by resistance falling to exactly zero.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "superconductors", "type": "needs", "to": "quantum-materials", "why": "The effect comes from electrons pairing up and acting together as a quantum system.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "superconductors", "type": "needs", "to": "phase-transitions", "why": "Becoming superconducting happens suddenly at a set temperature, like a phase change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "batteries", "type": "needs", "to": "charge-current", "why": "A battery drives a current by pushing charge round a circuit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "batteries", "type": "needs", "to": "chemical-bonds", "why": "The stored energy is held in chemical bonds that change when the cell discharges.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "isotopes", "type": "needs", "to": "atoms-structure", "why": "Isotopes differ only in the number of neutrons in the nucleus, so you need the structure of the atom first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "atomic-models", "type": "needs", "to": "atoms-structure", "why": "Each model is a different guess at how the nucleus and electrons are arranged.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "atomic-models", "type": "needs", "to": "atomic-energy-levels", "why": "The jump to the quantum model came from the fixed energy levels seen in light from atoms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "radioactivity", "type": "needs", "to": "isotopes", "why": "Only some isotopes have unstable nuclei, and each has its own half-life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "radioactivity", "type": "needs", "to": "probability", "why": "Each nucleus decays by chance, so the half-life is a statement about odds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "radioactivity", "type": "needs", "to": "exp-log", "why": "The number left falls by the same fraction in each equal time, which is exponential decay.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "nuclear-forces", "type": "needs", "to": "isotopes", "why": "The forces act inside nuclei, whose make-up differs from one isotope to the next.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "nuclear-forces", "type": "needs", "to": "electric-fields", "why": "The strong force has to win against the electric push between protons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fission-fusion", "type": "needs", "to": "nuclear-forces", "why": "The energy comes from how tightly the strong force binds the nuclei before and after.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fission-fusion", "type": "needs", "to": "conservation-of-energy", "why": "The energy released is balanced by a small loss of mass in the products.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "particles-standard", "type": "needs", "to": "nuclear-forces", "why": "The model's forces include the strong and weak forces that act in the nucleus.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "particles-standard", "type": "needs", "to": "atoms-structure", "why": "It explains protons, neutrons and electrons as made of or alongside smaller particles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "antimatter", "type": "needs", "to": "particles-standard", "why": "Antiparticles are part of the list of particles in the Standard Model.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "antimatter", "type": "needs", "to": "conservation-of-energy", "why": "When matter and antimatter meet, their mass turns into other forms of energy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "accelerators", "type": "needs", "to": "particles-standard", "why": "Experiments are designed to test the particles and forces the theory predicts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "accelerators", "type": "needs", "to": "electric-fields", "why": "Particles are sped up by electric fields and steered by magnets.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-measurement", "type": "needs", "to": "quantum-wavefunction", "why": "The odds of each result come from the wave function.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-measurement", "type": "needs", "to": "probability", "why": "The result of a single measurement is random and is described only by odds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tunnelling", "type": "needs", "to": "quantum-wavefunction", "why": "The wave function does not stop sharply at a barrier, so there is a small chance of being found beyond it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tunnelling", "type": "needs", "to": "potential-energy", "why": "The barrier is a region of high potential energy that the particle could not climb in classical physics.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exclusion", "type": "needs", "to": "atomic-energy-levels", "why": "The principle decides how electrons fill the energy levels one by one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exclusion", "type": "needs", "to": "spin-quantum", "why": "Two electrons can share an energy level only if their spins point opposite ways.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "spin-quantum", "type": "needs", "to": "quantum-wavefunction", "why": "Spin is one of the quantum properties that a particle's state records.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-superposition-phys", "type": "needs", "to": "quantum-wavefunction", "why": "Wave functions can be added, and this adding is what superposition means.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-superposition-phys", "type": "needs", "to": "wave-interference", "why": "The adding shows up as interference, just like ripples on water but with odds instead of heights.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-entanglement-phys", "type": "needs", "to": "quantum-superposition-phys", "why": "An entangled pair is a superposition of joint states of the two particles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-entanglement-phys", "type": "needs", "to": "quantum-measurement", "why": "The link shows up when the results of measuring each particle are compared.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-chemistry", "type": "needs", "to": "quantum-wavefunction", "why": "The method finds the wave functions of the electrons in a molecule.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-chemistry", "type": "needs", "to": "chemical-bonds", "why": "Bonds appear as the electrons share the space between nuclei.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-chemistry", "type": "needs", "to": "exclusion", "why": "The way electrons fill orbitals follows the exclusion principle.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-materials", "type": "needs", "to": "exclusion", "why": "Electrons in a solid fill energy states one at a time, which decides whether it conducts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-materials", "type": "needs", "to": "crystals-lattices", "why": "The regular pattern of atoms shapes the allowed energies of the electrons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-materials", "type": "needs", "to": "semiconductor-bands", "why": "Band gaps are the standard example of how solids set electron energies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "elements-compounds", "type": "needs", "to": "atoms-structure", "why": "An element is defined by its atoms, so you need to know what an atom is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "elements-compounds", "type": "needs", "to": "particle-model", "why": "Compounds and mixtures are told apart by whether the particles are bonded or just mingled.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "periodic-table", "type": "needs", "to": "elements-compounds", "why": "The table is a map of all the elements.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "periodic-table", "type": "needs", "to": "electron-shells", "why": "The columns match the number of electrons in the outer shell.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "electron-shells", "type": "needs", "to": "atoms-structure", "why": "The shells surround the nucleus that you meet in the structure of the atom.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "electron-shells", "type": "needs", "to": "atomic-energy-levels", "why": "Each shell is an energy level that holds a limited number of electrons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ionic-compounds", "type": "needs", "to": "electron-shells", "why": "Atoms gain or lose electrons to reach a full outer shell.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ionic-compounds", "type": "needs", "to": "static-charge", "why": "The ions are held together by the pull between opposite charges.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "molecular-shape", "type": "needs", "to": "chemical-bonds", "why": "The shape comes from where the bonds and spare electron pairs sit around an atom.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "molecular-shape", "type": "needs", "to": "electron-shells", "why": "How many outer electrons an atom has decides how many pairs push apart.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intermolecular", "type": "needs", "to": "polarity-water", "why": "Uneven sharing of electrons gives molecules ends that attract each other.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intermolecular", "type": "needs", "to": "particle-model", "why": "Boiling and melting happen when particles gain enough energy to overcome these attractions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polarity-water", "type": "needs", "to": "molecular-shape", "why": "A bent shape with uneven sharing is what leaves one end of the water molecule slightly negative.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polarity-water", "type": "needs", "to": "static-charge", "why": "The attraction between the slightly charged ends is an electric pull.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "metals-alloys", "type": "needs", "to": "chemical-bonds", "why": "Metals have their own kind of bond, where outer electrons are shared across the whole piece.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "metals-alloys", "type": "needs", "to": "crystals-lattices", "why": "Alloys are stronger because different-sized atoms disturb the regular layers so they slide less easily.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "metals-alloys", "type": "needs", "to": "electron-shells", "why": "Metal atoms give up their loose outer electrons to the shared sea.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "carbon-chemistry", "type": "needs", "to": "chemical-bonds", "why": "Carbon can make four bonds, which is what lets it build chains and rings.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "carbon-chemistry", "type": "needs", "to": "molecular-shape", "why": "The way the four bonds point decides the shape of carbon molecules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polymers", "type": "needs", "to": "carbon-chemistry", "why": "Most polymers are long chains of carbon-based units.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moles", "type": "needs", "to": "atoms-structure", "why": "The mole counts particles such as atoms, so you need to know what an atom is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moles", "type": "needs", "to": "elements-compounds", "why": "Amounts are worked out from the masses of elements and compounds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "chem-equations", "type": "needs", "to": "elements-compounds", "why": "An equation shows which elements and compounds go in and come out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stoichiometry", "type": "needs", "to": "moles", "why": "Amounts are compared in moles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stoichiometry", "type": "needs", "to": "chem-equations", "why": "The balanced equation gives the ratio in which substances react.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "analysis-chem", "type": "needs", "to": "elements-compounds", "why": "The tests aim to tell which elements and compounds a sample holds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "analysis-chem", "type": "needs", "to": "atomic-energy-levels", "why": "Spectra work because each substance gives out or absorbs light at set energies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "separation", "type": "needs", "to": "elements-compounds", "why": "A mixture is not joined together, so its parts can be pulled apart by physical means.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "separation", "type": "needs", "to": "state-changes", "why": "Distilling and evaporating use differences in boiling points.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reaction-types", "type": "needs", "to": "chem-equations", "why": "Each type has a pattern that shows up when its equation is written out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exo-endo", "type": "needs", "to": "reaction-types", "why": "Combustion and neutralisation are common examples of reactions that give out heat.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exo-endo", "type": "needs", "to": "chemical-bonds", "why": "Energy is taken in to break bonds and given out when new ones form.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exo-endo", "type": "needs", "to": "conservation-of-energy", "why": "The heat given out or taken in is the energy balance of the reaction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "activation-energy", "type": "needs", "to": "exo-endo", "why": "The hump sits on top of the overall energy change of the reaction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "activation-energy", "type": "needs", "to": "energy-landscapes", "why": "The barrier is a hill on the landscape between the starting molecules and the products.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reaction-rates", "type": "needs", "to": "activation-energy", "why": "Only collisions with enough energy to pass the barrier lead to a reaction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reaction-rates", "type": "needs", "to": "kinetic-theory", "why": "Heat and crowding change how often and how hard particles collide.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-circuits", "type": "same-idea", "to": "series-parallel", "why": "Electricity and circuits lessons teach how components share current and voltage in line and on branches.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-magnetism", "type": "same-idea", "to": "induction", "why": "Magnetism and electromagnetism lessons cover how a changing field makes a voltage in a coil.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-radioactivity", "type": "same-idea", "to": "radioactivity", "why": "Both teach unstable nuclei, random decay and the half-life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-particles", "type": "same-idea", "to": "particles-standard", "why": "Particles at the school level lead into the full set of particles in the Standard Model.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-elements", "type": "same-idea", "to": "elements-compounds", "why": "Both teach what elements, compounds and mixtures are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-periodic-table", "type": "same-idea", "to": "periodic-table", "why": "Both teach how the table groups elements by similar behaviour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-bonding", "type": "same-idea", "to": "ionic-compounds", "why": "The bonding lesson covers how ions form and stack into salts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-mixtures", "type": "same-idea", "to": "separation", "why": "Both teach filtering, evaporating and distilling to split mixtures.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-reactions", "type": "same-idea", "to": "chem-equations", "why": "Both teach writing and balancing equations for chemical reactions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-rates", "type": "same-idea", "to": "reaction-rates", "why": "Both teach how heat, concentration and catalysts change reaction speed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-analysis", "type": "same-idea", "to": "analysis-chem", "why": "Both teach tests, chromatography and spectra for finding what a sample holds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "superposition", "type": "uses", "to": "quantum-superposition-phys", "why": "Quantum computing uses the physical fact that quantum states can be added.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "entanglement", "type": "uses", "to": "quantum-entanglement-phys", "why": "Entangled qubits rely on the physics of linked particles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measurement-q", "type": "uses", "to": "quantum-measurement", "why": "Reading a qubit is an application of quantum measurement with random results.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-simulation", "type": "uses", "to": "quantum-chemistry", "why": "Simulating molecules on a quantum computer targets the electron problem of quantum chemistry.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "qubit-hardware", "type": "uses", "to": "superconductors", "why": "Some qubits are built from superconducting circuits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "chip-design", "type": "uses", "to": "diodes-transistors", "why": "Chip design is the art of arranging billions of transistors.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "quantum-annealing", "type": "uses", "to": "tunnelling", "why": "Quantum annealing uses tunnelling to pass through energy barriers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "catalysts", "type": "needs", "to": "activation-energy", "why": "A catalyst works by offering a route with a lower activation energy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "catalysts", "type": "needs", "to": "reaction-rates", "why": "Its whole job is to change how fast a reaction goes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "equilibrium-chem", "type": "needs", "to": "reaction-rates", "why": "Equilibrium is reached when the forward and backward rates become equal.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "equilibrium-chem", "type": "needs", "to": "reaction-types", "why": "You need to know that some reactions can run in both directions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "le-chatelier", "type": "needs", "to": "equilibrium-chem", "why": "The principle describes how an existing equilibrium responds to a change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "acids-bases", "type": "needs", "to": "polarity-water", "why": "Acids and bases act by passing hydrogen ions through water.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "acids-bases", "type": "needs", "to": "ionic-compounds", "why": "Many acids and alkalis form ions when they dissolve.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "redox", "type": "needs", "to": "electron-shells", "why": "Redox is about electrons leaving one atom and joining another.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "redox", "type": "needs", "to": "reaction-types", "why": "It is one of the main kinds of chemical reaction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "electrolysis", "type": "needs", "to": "redox", "why": "At each electrode, electrons are gained or lost in a redox reaction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "electrolysis", "type": "needs", "to": "ionic-compounds", "why": "The compound must be melted or dissolved so its ions can move.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "electrolysis", "type": "needs", "to": "charge-current", "why": "The current is the flow of charge that drives the change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "enthalpy", "type": "needs", "to": "exo-endo", "why": "Enthalpy is the measure of heat given out or taken in by a reaction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "enthalpy", "type": "needs", "to": "conservation-of-energy", "why": "Hess's law holds because energy is conserved whatever route is taken.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kinetics-maths", "type": "needs", "to": "reaction-rates", "why": "A rate equation is a precise statement of how rate behaves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kinetics-maths", "type": "needs", "to": "differential-equations", "why": "The rate is a rate of change, so the equation is a simple differential equation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fuels-combustion", "type": "needs", "to": "exo-endo", "why": "Burning is a strongly exothermic reaction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fuels-combustion", "type": "needs", "to": "chem-equations", "why": "Burning is described by balancing the equation for fuel plus oxygen.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "computational-chem", "type": "needs", "to": "chemical-bonds", "why": "The simulation must model how atoms hold together and break apart.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "computational-chem", "type": "needs", "to": "numerical-methods", "why": "It steps the equations of motion forward on a computer in small pieces.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "materials-science", "type": "needs", "to": "chemical-bonds", "why": "Properties depend on the kind of bonds between atoms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "materials-science", "type": "needs", "to": "crystals-lattices", "why": "The arrangement of atoms in a lattice shapes strength and conduction.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "materials-science", "type": "needs", "to": "metals-alloys", "why": "Metals and alloys are a main example of linking structure to properties.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "earth-structure", "type": "needs", "to": "seismic-waves", "why": "The layers were discovered from how earthquake waves bend and speed up or stop.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "plate-tectonics", "type": "needs", "to": "earth-structure", "why": "Plates are pieces of the crust and upper mantle that move over the layers below.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "plate-tectonics", "type": "needs", "to": "heat-transfer", "why": "Slow heat movement in the mantle is thought to help drive the motion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "seismic-waves", "type": "needs", "to": "wave-types", "why": "Earthquakes make both sideways and push-pull waves that travel differently.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "seismic-waves", "type": "needs", "to": "wave-speed", "why": "Locating a quake uses the speed of waves and the time they take to arrive.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rock-cycle", "type": "needs", "to": "plate-tectonics", "why": "Burial, uplift and melting are driven by moving plates.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rock-cycle", "type": "needs", "to": "state-changes", "why": "Rock melts and freezes again as magma and lava.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "deep-time", "type": "needs", "to": "rock-cycle", "why": "Layers of rock laid down over time are the record that is read.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "deep-time", "type": "needs", "to": "radioactivity", "why": "Ages are measured from the steady decay of radioactive atoms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "atmosphere", "type": "needs", "to": "gas-laws", "why": "Air pressure and temperature follow the gas laws.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "atmosphere", "type": "needs", "to": "gravity-weight", "why": "Gravity holds the air to the planet and makes it thinner with height.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "weather", "type": "needs", "to": "atmosphere", "why": "Weather happens in the lowest layer of the atmosphere.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "weather", "type": "needs", "to": "heat-transfer", "why": "Uneven heating of air and ground drives winds and clouds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "water-cycle", "type": "needs", "to": "state-changes", "why": "Water cycles between liquid, vapour and ice.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "water-cycle", "type": "needs", "to": "atmosphere", "why": "Vapour rises, cools and condenses into clouds in the atmosphere.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oceans-currents", "type": "needs", "to": "heat-transfer", "why": "Currents are a large-scale way of moving heat.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "oceans-currents", "type": "needs", "to": "fluid-flow", "why": "They follow the laws of flowing fluids on a spinning planet.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "greenhouse", "type": "needs", "to": "atmosphere", "why": "The gases that matter are small parts of the atmosphere.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "greenhouse", "type": "needs", "to": "blackbody", "why": "Earth gives out heat as infrared radiation, as every warm body does.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "greenhouse", "type": "needs", "to": "em-spectrum-bands", "why": "The gases absorb infrared but let visible sunlight through.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "carbon-cycle", "type": "needs", "to": "atmosphere", "why": "Carbon dioxide in the air is one of the main stores.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "carbon-cycle", "type": "needs", "to": "fuels-combustion", "why": "Burning fuels moves carbon from underground stores into the air.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "energy-balance", "type": "needs", "to": "blackbody", "why": "A planet loses heat as radiation that depends on its temperature.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "energy-balance", "type": "needs", "to": "conservation-of-energy", "why": "The balance is a bookkeeping of energy in and energy out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "energy-balance", "type": "needs", "to": "greenhouse", "why": "Gases in the air change how much heat escapes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "climate-change", "type": "needs", "to": "carbon-cycle", "why": "Added carbon dioxide from burning fuels is the main cause.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "climate-change", "type": "needs", "to": "energy-balance", "why": "Warming is a shift in the planet's energy balance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "earth-resources", "type": "needs", "to": "rock-cycle", "why": "Metals, stone and fuels are made by slow rock processes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "earth-resources", "type": "needs", "to": "fuels-combustion", "why": "Fuels are a main resource that is used up when burnt.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "solar-system", "type": "needs", "to": "gravity-orbits", "why": "The Sun's gravity holds every planet in orbit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "earth-moon-sun", "type": "needs", "to": "solar-system", "why": "These three bodies are the nearest part of the Solar System.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "light-years", "type": "needs", "to": "orders-of-magnitude", "why": "Space distances need numbers of very different sizes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "light-years", "type": "needs", "to": "em-light", "why": "Light travels at a fixed speed and sets the unit.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stellar-life", "type": "needs", "to": "stars-galaxies", "why": "A star's life is the story of how it balances gravity and fusion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stellar-life", "type": "needs", "to": "fission-fusion", "why": "Its fuel is the fusing of lighter atoms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stars-galaxies", "type": "needs", "to": "fission-fusion", "why": "Stars shine by fusing light atoms into heavier ones.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stars-galaxies", "type": "needs", "to": "gravity-orbits", "why": "Gravity holds stars together and holds galaxies together.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stars-galaxies", "type": "needs", "to": "light-years", "why": "Their scale is given in light-years.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "telescopes", "type": "needs", "to": "em-spectrum-bands", "why": "Different wavelengths show different things.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "telescopes", "type": "needs", "to": "reflection-refraction", "why": "Mirrors and lenses gather and focus the light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exoplanets", "type": "needs", "to": "solar-system", "why": "Other planetary systems are compared with our own.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exoplanets", "type": "needs", "to": "telescopes", "why": "Detections come from long, careful observations.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "exoplanets", "type": "needs", "to": "doppler", "why": "One method detects the tiny wobble in a star's light as a planet tugs on it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "special-relativity", "type": "needs", "to": "em-light", "why": "The theory starts from the fact that light has the same speed for everyone.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "special-relativity", "type": "needs", "to": "speed-velocity", "why": "It changes how speeds and times are compared between moving observers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "general-relativity", "type": "needs", "to": "special-relativity", "why": "It extends relativity to include gravity and acceleration.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "general-relativity", "type": "needs", "to": "gravity-weight", "why": "It gives a new picture of what gravity is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "black-holes", "type": "needs", "to": "general-relativity", "why": "They are solutions of the equations of general relativity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "black-holes", "type": "needs", "to": "stellar-life", "why": "Many form when a massive star collapses.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gravitational-waves", "type": "needs", "to": "general-relativity", "why": "Their existence follows from the theory of curved spacetime.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gravitational-waves", "type": "needs", "to": "wave-speed", "why": "They travel as waves at the speed of light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gravitational-waves", "type": "needs", "to": "black-holes", "why": "The strongest ones we can detect come from merging black holes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expanding-universe", "type": "needs", "to": "doppler", "why": "The stretching of light from galaxies is read like a Doppler shift.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expanding-universe", "type": "needs", "to": "stars-galaxies", "why": "The galaxies are the markers whose motion is tracked.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expanding-universe", "type": "needs", "to": "light-years", "why": "Their distances must be known to see the pattern.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cosmic-background", "type": "needs", "to": "expanding-universe", "why": "The glow cooled as the universe stretched.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cosmic-background", "type": "needs", "to": "blackbody", "why": "Its spectrum is almost exactly that of a warm body at a very low temperature.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dark-matter-energy", "type": "needs", "to": "expanding-universe", "why": "Dark energy is the name for what seems to speed up the expansion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dark-matter-energy", "type": "needs", "to": "gravity-orbits", "why": "Dark matter is inferred from orbits that are too fast for visible mass.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dark-matter-energy", "type": "needs", "to": "stars-galaxies", "why": "The evidence comes from the motion of stars and galaxies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cosmic-structure", "type": "needs", "to": "cosmic-background", "why": "The early differences in density are seen in the background glow.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cosmic-structure", "type": "needs", "to": "dark-matter-energy", "why": "Dark matter is thought to provide most of the pull that grows the structure.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "numerical-methods", "type": "needs", "to": "differential-equations", "why": "The equations being solved describe how things change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "numerical-methods", "type": "needs", "to": "algorithm", "why": "The method is a step-by-step recipe a computer can follow.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "linear-systems", "type": "needs", "to": "function", "why": "The ideas depend on how an output changes with an input.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "linear-systems", "type": "needs", "to": "oscillations", "why": "A spring is the standard simple linear system.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bifurcations", "type": "needs", "to": "dynamical-attractors", "why": "A bifurcation is when the stable states of a system change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bifurcations", "type": "needs", "to": "linear-systems", "why": "It is a sign of nonlinear behaviour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "networks-physics", "type": "needs", "to": "graphs", "why": "A network is a graph of nodes and links.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "networks-physics", "type": "needs", "to": "small-world", "why": "A few long links can make spreading much faster.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fractals", "type": "needs", "to": "power-laws", "why": "Fractal size and detail follow scaling laws.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fractals", "type": "needs", "to": "exp-log", "why": "Fractal dimension is found with logarithms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "renormalisation", "type": "needs", "to": "phase-transitions", "why": "It explains the behaviour of systems near a transition.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "renormalisation", "type": "needs", "to": "power-laws", "why": "Near a transition, quantities follow power laws.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "renormalisation", "type": "needs", "to": "ising-model", "why": "The Ising model is the standard test case.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "weather-ai", "type": "uses", "to": "weather", "why": "Learned forecast models are trained on past weather and predict the same air movements that forecasters study.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "materials-discovery", "type": "uses", "to": "materials-science", "why": "Searching for new materials depends on knowing how structure sets properties.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "materials-discovery", "type": "uses", "to": "computational-chem", "why": "Learned and simulated chemistry is used to screen candidate materials before they are made.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-rates", "type": "same-idea", "to": "catalysts", "why": "Rates of reaction and catalysts covers how catalysts speed up reactions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-equilibrium", "type": "same-idea", "to": "equilibrium-chem", "why": "The school topic teaches reversible reactions and equilibrium.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-ph", "type": "same-idea", "to": "acids-bases", "why": "The school topic is acids, alkalis and the pH scale.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-fuels", "type": "same-idea", "to": "fuels-combustion", "why": "Fuels and the atmosphere covers burning fuels and the gases released.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-materials", "type": "same-idea", "to": "materials-science", "why": "The school topic links the properties of materials to their structure.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gg-weather", "type": "same-idea", "to": "weather", "why": "The geography topic on weather covers pressure, fronts and rainfall.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "es-sustainability", "type": "same-idea", "to": "earth-resources", "why": "Sustainability and resources teaches how resources are used up or replaced.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-space", "type": "same-idea", "to": "solar-system", "why": "Earth and space covers the Sun, planets and their orbits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-space", "type": "same-idea", "to": "earth-moon-sun", "why": "Earth and space covers seasons, phases and eclipses.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ma-transformations", "type": "same-idea", "to": "symmetry-conservation", "why": "A symmetry is a change that leaves something looking the same; physics ties each such symmetry to a quantity that never changes.", "status": "draft", "by": "ring3-2026-12"}

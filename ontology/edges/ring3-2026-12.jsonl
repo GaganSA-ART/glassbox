@@ -1,0 +1,530 @@
+{"from": "cells", "type": "needs", "to": "life-features", "why": "A cell is the smallest unit that meets the checklist of life, so you need that checklist first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "microscopes", "type": "needs", "to": "cells", "why": "Microscopes matter because cells are too small to see, so you need to know what is being looked for.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "microscopes", "type": "needs", "to": "optics-lenses", "why": "Light microscopes use lenses to bend light and magnify, the same optics as in cameras and the eye.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "prokaryote-eukaryote", "type": "needs", "to": "cells", "why": "Comparing two kinds of cell only makes sense once you know what a cell is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "organelles", "type": "needs", "to": "cells", "why": "Organelles are the working parts inside a cell, so the cell comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cell-membrane", "type": "needs", "to": "cells", "why": "The membrane is the boundary of the cell, so you need the idea of a cell to see why a boundary matters.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cell-membrane", "type": "needs", "to": "biomolecules", "why": "Membranes are built mostly from fats and proteins, two of the molecule families of life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "transport", "type": "needs", "to": "cell-membrane", "why": "Transport is about what crosses the membrane, so the membrane's structure comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "transport", "type": "needs", "to": "brownian-motion", "why": "Diffusion is the result of molecules jostling at random, which is what Brownian motion describes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cell-division", "type": "needs", "to": "cells", "why": "Division is how one cell becomes two, so you need to know what a cell holds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cell-division", "type": "needs", "to": "chromosomes", "why": "Each new cell must receive a full set of chromosomes, which is the heart of division.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cell-division", "type": "needs", "to": "dna-replication", "why": "A cell copies its DNA before it splits, so copying has to be understood first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stem-cells", "type": "needs", "to": "cell-division", "why": "Stem cells make new cells by dividing, so division comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stem-cells", "type": "needs", "to": "gene-regulation", "why": "Cells become different types because different genes are switched on, which is gene regulation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tissues-organs", "type": "needs", "to": "cells", "why": "Tissues are groups of cells working together, so cells come first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "tissues-organs", "type": "needs", "to": "stem-cells", "why": "Tissues contain specialised cells that grew from stem cells, so specialisation helps explain them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "viruses", "type": "needs", "to": "cells", "why": "A virus only copies itself inside a host cell, so you must know what a cell offers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "viruses", "type": "needs", "to": "dna-structure", "why": "A virus carries its genes as DNA or RNA, so you need to know how genetic material stores a code.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "biomolecules", "type": "needs", "to": "chemical-bonds", "why": "Carbohydrates, fats and proteins are held together by chemical bonds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "water-life", "type": "needs", "to": "chemical-bonds", "why": "The special behaviour of water comes from the bonds between its molecules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "water-life", "type": "needs", "to": "heat-and-temperature", "why": "Water's high heat capacity is part of why it steadies temperatures in living things.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "atp", "type": "needs", "to": "biomolecules", "why": "ATP is a small molecule built from the same kinds of parts as other biomolecules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "atp", "type": "needs", "to": "conservation-of-energy", "why": "ATP stores energy that is released rather than created, which follows from conservation of energy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "photosynthesis", "type": "needs", "to": "atp", "why": "Light is first used to make ATP, which then powers sugar production.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "photosynthesis", "type": "needs", "to": "organelles", "why": "Photosynthesis takes place in chloroplasts, so you need to know what organelles are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "photosynthesis", "type": "needs", "to": "em-light", "why": "Photosynthesis runs on light, so knowing light as a wave with energy helps.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "respiration", "type": "needs", "to": "atp", "why": "The point of respiration is to make ATP, so ATP is the target to understand first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "respiration", "type": "needs", "to": "organelles", "why": "Most respiration happens in mitochondria, one of the organelles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fermentation", "type": "needs", "to": "respiration", "why": "Fermentation is the no-oxygen alternative to respiration, so respiration is the reference point.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "metabolism", "type": "needs", "to": "enzymes", "why": "Each step of metabolism is sped up by an enzyme.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "metabolism", "type": "needs", "to": "atp", "why": "Metabolism is a balance of reactions that make and use ATP.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "digestion", "type": "needs", "to": "biomolecules", "why": "Digestion breaks food into the building blocks of the main biomolecules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "digestion", "type": "needs", "to": "enzymes", "why": "Digestive enzymes cut large molecules into small ones the body can absorb.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "digestion", "type": "needs", "to": "tissues-organs", "why": "The gut is a system of organs, so organ organisation comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "breathing-circulation", "type": "needs", "to": "respiration", "why": "Oxygen is carried round the body because cells need it for respiration.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "breathing-circulation", "type": "needs", "to": "tissues-organs", "why": "Lungs, heart and vessels are organs working as a system.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "breathing-circulation", "type": "needs", "to": "transport", "why": "Gas exchange in the lungs happens by diffusion across thin surfaces.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "chromosomes", "type": "needs", "to": "dna-structure", "why": "A chromosome is one long DNA molecule wrapped with proteins, so DNA's structure comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "chromosomes", "type": "needs", "to": "cells", "why": "Chromosomes sit inside the nucleus of a cell, so the cell comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dna-replication", "type": "needs", "to": "dna-structure", "why": "Each strand of the double helix serves as a template, so the structure explains the copying.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "transcription", "type": "needs", "to": "dna-structure", "why": "Transcription reads one DNA strand as a template, so you need to know how DNA stores letters.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "translation", "type": "needs", "to": "transcription", "why": "The message read by ribosomes is the RNA made in transcription.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "translation", "type": "needs", "to": "genetic-code", "why": "Ribosomes use the genetic code to turn three-letter codons into amino acids.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "translation", "type": "needs", "to": "organelles", "why": "Translation takes place on ribosomes, which are small structures in the cell.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rna-roles", "type": "needs", "to": "transcription", "why": "All RNA is made by copying DNA, so transcription comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "rna-roles", "type": "needs", "to": "translation", "why": "Messenger, transfer and ribosomal RNA each play a part in building proteins.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "protein-roles", "type": "needs", "to": "protein-structure", "why": "A protein's job depends on its folded shape.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "epigenetics", "type": "needs", "to": "gene-regulation", "why": "Epigenetic tags are one way a cell turns genes up or down.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "epigenetics", "type": "needs", "to": "chromosomes", "why": "Many marks are placed on the DNA and the proteins that package it in chromosomes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sequencing", "type": "needs", "to": "dna-structure", "why": "Sequencing reads the order of the four DNA letters, so you need to know DNA is a letter code.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genomics", "type": "needs", "to": "sequencing", "why": "Genomes can only be compared once they have been read by sequencing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genomics", "type": "needs", "to": "chromosomes", "why": "A genome is the full set of chromosomes, so how they are organised comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dominance", "type": "needs", "to": "inheritance", "why": "Dominance describes how two alleles combine, so alleles and inheritance come first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "punnett", "type": "needs", "to": "dominance", "why": "A Punnett square needs to know which allele wins when two meet.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "punnett", "type": "needs", "to": "probability", "why": "Each cell in the square is a chance, so the square uses basic probability.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "meiosis", "type": "needs", "to": "cell-division", "why": "Meiosis is a special version of cell division.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "meiosis", "type": "needs", "to": "chromosomes", "why": "Meiosis halves the chromosome number and swaps pieces, so you need to know what chromosomes are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sex-linkage", "type": "needs", "to": "meiosis", "why": "Sex chromosomes are shared out into eggs and sperm during meiosis.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sex-linkage", "type": "needs", "to": "inheritance", "why": "Linked traits follow the same alleles-and-parents rules, only on the sex chromosomes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polygenic", "type": "needs", "to": "inheritance", "why": "Many-gene traits build on the idea that each gene has versions passed down from parents.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "polygenic", "type": "needs", "to": "genetic-variation", "why": "Each gene adds a small effect through the differences between people at that gene.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "heritability", "type": "needs", "to": "polygenic", "why": "Heritability is mostly asked about traits shaped by many small gene effects and surroundings.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genetic-disease", "type": "needs", "to": "mutation", "why": "Inherited disorders start from a change in DNA, so mutation comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genetic-disease", "type": "needs", "to": "inheritance", "why": "How a disorder passes through families follows the rules of inheritance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gene-editing", "type": "needs", "to": "dna-structure", "why": "Editing means changing particular DNA letters, so you need to know how DNA is laid out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gene-editing", "type": "needs", "to": "enzymes", "why": "CRISPR uses an enzyme that cuts DNA at a chosen place.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genetic-modification", "type": "needs", "to": "genetic-code", "why": "A gene moved between species still works because the genetic code is shared across life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genetic-modification", "type": "needs", "to": "dna-structure", "why": "Moving genes means cutting and joining DNA, so DNA's structure comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cloning", "type": "needs", "to": "cell-division", "why": "A clone grows by repeated cell division from one starting cell.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cloning", "type": "needs", "to": "gene-regulation", "why": "Cloning works only because a specialised cell can be reset so its genes switch on again.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speciation", "type": "needs", "to": "natural-selection", "why": "Groups drift apart in part because selection favours different traits in different places.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "speciation", "type": "needs", "to": "genetic-drift", "why": "Chance changes in small separated groups also push them apart.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "adaptation", "type": "needs", "to": "natural-selection", "why": "An adaptation is a trait that spread because selection favoured it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sexual-selection", "type": "needs", "to": "natural-selection", "why": "Sexual selection is a special case of selection, where success in finding mates drives change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "convergent-evolution", "type": "needs", "to": "adaptation", "why": "Unrelated species end up alike when similar problems produce similar adaptations.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "convergent-evolution", "type": "needs", "to": "phylogeny", "why": "To call a likeness convergent you must show the species are not close relatives, which needs the family tree.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "antibiotic-resistance", "type": "needs", "to": "natural-selection", "why": "Resistant germs survive the drug and multiply, which is selection in action.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "antibiotic-resistance", "type": "needs", "to": "mutation", "why": "Resistance starts when a random change in a germ's DNA lets it survive a drug.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "extinction", "type": "needs", "to": "fossils", "why": "Most of what we know about past mass extinctions comes from the fossil record.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "extinction", "type": "needs", "to": "habitats", "why": "Species mostly die out when their habitat is lost or changed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "human-evolution", "type": "needs", "to": "fossils", "why": "Bones and tools of early humans are the main direct evidence for our history.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "human-evolution", "type": "needs", "to": "phylogeny", "why": "Placing humans among the apes uses the same family-tree reasoning as for other species.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "molecular-clock", "type": "needs", "to": "mutation", "why": "The clock counts DNA changes that build up at a roughly regular rate.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "molecular-clock", "type": "needs", "to": "phylogeny", "why": "The clock dates the branch points on a family tree of species.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "molecular-clock", "type": "needs", "to": "genomics", "why": "Dating splits needs the DNA of the species being compared.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "origin-of-life", "type": "needs", "to": "biomolecules", "why": "Any account of how life began must explain how the first biomolecules formed.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "origin-of-life", "type": "needs", "to": "water-life", "why": "Most theories place the first chemistry of life in water.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "habitats", "type": "needs", "to": "life-features", "why": "Habitats are the places living things occupy, so you need to know what counts as a living thing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "food-webs", "type": "needs", "to": "habitats", "why": "A food web describes feeding links among the species living in one habitat.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "food-webs", "type": "needs", "to": "photosynthesis", "why": "Producers start every food chain by turning sunlight into food.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "energy-flow", "type": "needs", "to": "food-webs", "why": "Energy passes along the feeding links of a food web.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "energy-flow", "type": "needs", "to": "conservation-of-energy", "why": "The energy lost at each step goes out as heat, which follows from energy being conserved.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "nutrient-cycles", "type": "needs", "to": "food-webs", "why": "Atoms move between living things along the food web and back through decomposers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "population-growth", "type": "needs", "to": "habitats", "why": "Limits to growth come from the food and space in a population's habitat.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "population-growth", "type": "needs", "to": "exp-log", "why": "Fast early growth is exponential, so exponentials help describe it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "competition-symbiosis", "type": "needs", "to": "habitats", "why": "Species meet and compete or cooperate because they share a habitat.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-cells", "type": "same-idea", "to": "cells", "why": "The school topic Cells and microscopes teaches cells and cell theory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-cells", "type": "same-idea", "to": "microscopes", "why": "The school topic Cells and microscopes teaches seeing the very small.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-dna", "type": "same-idea", "to": "chromosomes", "why": "The school topic DNA and genes teaches chromosomes and the genome.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-proteins", "type": "same-idea", "to": "protein-roles", "why": "The school topic Proteins and enzymes teaches what proteins do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-evolution", "type": "same-idea", "to": "adaptation", "why": "The school topic Evolution and natural selection teaches adaptation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-evolution", "type": "same-idea", "to": "speciation", "why": "The school topic Evolution and natural selection teaches how new species form.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-gm", "type": "same-idea", "to": "genetic-modification", "why": "The school topic Genetic modification teaches making genetically modified organisms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-food-webs", "type": "same-idea", "to": "food-webs", "why": "The school topic Food chains and webs teaches producers, consumers and decomposers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ch-diffusion", "type": "works-like", "to": "transport", "why": "The school topic Diffusion teaches moving things in and out of cells.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "es-modelling", "type": "works-like", "to": "population-growth", "why": "The school topic Modelling populations and climate teaches population growth and limits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "biodiversity", "type": "needs", "to": "habitats", "why": "Variety of life is counted within and across habitats, so you need to know what a habitat is.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "biodiversity", "type": "needs", "to": "food-webs", "why": "Food webs show how losing one species ripples through the others, which is why variety matters.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "succession", "type": "needs", "to": "habitats", "why": "Each stage of succession is a different community in the same place, so habitats come first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "succession", "type": "needs", "to": "competition-symbiosis", "why": "Pioneer species give way to later ones through competition and helpful partnerships.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "climate-life", "type": "needs", "to": "habitats", "why": "Species respond to warming by losing or gaining suitable habitat.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "climate-life", "type": "needs", "to": "nutrient-cycles", "why": "Warming alters the carbon and nitrogen cycles that living things depend on.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sampling-habitats", "type": "needs", "to": "habitats", "why": "You sample a habitat, so you need to know what one is and what lives in it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sampling-habitats", "type": "needs", "to": "sampling-stats", "why": "Scaling a small sample up to a whole area is the idea of estimating a population from a sample.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hormones", "type": "needs", "to": "homeostasis", "why": "Hormones are the body's way of sending corrective signals in feedback loops.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hormones", "type": "needs", "to": "breathing-circulation", "why": "Blood carries hormones from glands to their target organs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "blood-sugar", "type": "needs", "to": "hormones", "why": "Insulin and glucagon are the hormones that do the work.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "blood-sugar", "type": "needs", "to": "homeostasis", "why": "Blood sugar control is a standard example of negative feedback.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "blood-sugar", "type": "needs", "to": "digestion", "why": "The sugar in the blood comes from digested food.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "temperature-control", "type": "needs", "to": "homeostasis", "why": "Holding temperature steady is a feedback loop of sensing and correcting.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "temperature-control", "type": "needs", "to": "heat-and-temperature", "why": "Sweating and shivering make sense once you know what heat and temperature are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kidneys", "type": "needs", "to": "homeostasis", "why": "Kidneys keep water and salt balanced, which is feedback control of the body.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kidneys", "type": "needs", "to": "transport", "why": "Kidneys move water and salts across membranes in both directions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "kidneys", "type": "needs", "to": "breathing-circulation", "why": "Kidneys filter the blood, which is supplied by the circulation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "allergy-autoimmunity", "type": "needs", "to": "innate-adaptive", "why": "Allergy and autoimmunity are the immune system working against the wrong target.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "allergy-autoimmunity", "type": "needs", "to": "antibodies", "why": "Antibodies are the molecules that wrongly bind pollen or the body's own cells.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inflammation", "type": "needs", "to": "innate-adaptive", "why": "Inflammation is a fast general response of the innate immune system.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inflammation", "type": "needs", "to": "pathogens", "why": "Infection by germs is a main trigger for inflammation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "microbiome", "type": "needs", "to": "prokaryote-eukaryote", "why": "Gut microbes are mostly bacteria, so you need to know what simple cells are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "microbiome", "type": "needs", "to": "digestion", "why": "Many gut microbes help break down food that the body cannot digest alone.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reproduction-development", "type": "needs", "to": "cell-division", "why": "Growth of the embryo is repeated cell division.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reproduction-development", "type": "needs", "to": "stem-cells", "why": "Cells in the embryo specialise as they divide, as in stem cells.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reproduction-development", "type": "needs", "to": "meiosis", "why": "Sex cells made by meiosis join to start a new life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ageing", "type": "needs", "to": "cell-division", "why": "Tissues age as cell division becomes less reliable over time.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ageing", "type": "needs", "to": "mutation", "why": "Collected DNA damage and copying errors are part of why cells age.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "action-potential", "type": "needs", "to": "ion-channels", "why": "The pulse is made by ion channels opening and closing in turn.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "action-potential", "type": "needs", "to": "living-neuron", "why": "The pulse travels along the fibre of a neuron.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ion-channels", "type": "needs", "to": "cell-membrane", "why": "Channels are proteins set into the cell membrane.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ion-channels", "type": "needs", "to": "charge-current", "why": "Ions are moving charges, so the signal is an electric current.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "synapse", "type": "needs", "to": "action-potential", "why": "A synapse starts when a nerve impulse reaches the end of the fibre.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "synapse", "type": "needs", "to": "living-neuron", "why": "A synapse is the meeting point between two neurons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neurotransmitters", "type": "needs", "to": "synapse", "why": "Neurotransmitters are the messengers that cross the synapse.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "glia", "type": "needs", "to": "living-neuron", "why": "Glia sit alongside neurons and support them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "glia", "type": "needs", "to": "tissues-organs", "why": "Glia are a kind of tissue that forms part of the nervous system.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neural-circuits", "type": "needs", "to": "synapse", "why": "Circuits are built from linked synapses.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neural-circuits", "type": "needs", "to": "living-neuron", "why": "Circuits are made of neurons that pass signals along.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neural-development", "type": "needs", "to": "stem-cells", "why": "New neurons come from dividing stem cells.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neural-development", "type": "needs", "to": "neural-circuits", "why": "Development is the process that builds the circuits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "spinal-reflex", "type": "needs", "to": "neural-circuits", "why": "A reflex is a very short circuit of sensory, spinal and motor neurons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neuro-methods", "type": "needs", "to": "action-potential", "why": "EEG and electrodes pick up the electrical activity of neurons firing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neuro-methods", "type": "needs", "to": "noise-signal", "why": "Brain signals are tiny and mixed with other signals, so separating signal from noise is key.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neural-coding-rates", "type": "needs", "to": "action-potential", "why": "Pulses are the signals that carry the code.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neural-coding-rates", "type": "needs", "to": "information", "why": "A code is a way of carrying information, which needs the idea of information.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "brainstem-cerebellum", "type": "needs", "to": "neural-circuits", "why": "These areas run reflex-like loops for breathing and balance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "brainstem-cerebellum", "type": "needs", "to": "brain-regions", "why": "They are two of the main brain regions with their own jobs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "thalamus-hubs", "type": "needs", "to": "brain-regions", "why": "The thalamus is one of the brain regions, with a special relay role.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "thalamus-hubs", "type": "needs", "to": "cortex-layers", "why": "It passes signals up to and back from the layers of the cortex.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "eye", "type": "needs", "to": "optics-lenses", "why": "Focusing light with lenses is the core of how the eye works.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "eye", "type": "needs", "to": "tissues-organs", "why": "The eye is an organ made of several tissues.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "retina", "type": "needs", "to": "eye", "why": "The retina is the light-sensitive layer at the back of the eye.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "retina", "type": "needs", "to": "living-neuron", "why": "Retinal cells are neurons that begin processing the image.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "colour-depth", "type": "needs", "to": "retina", "why": "Cone cells in the retina carry the colour signals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "colour-depth", "type": "needs", "to": "em-light", "why": "Colour depends on the wavelength of light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "touch-pain", "type": "needs", "to": "living-neuron", "why": "Touch and pain signals travel along sensory neurons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "touch-pain", "type": "needs", "to": "tissues-organs", "why": "The skin is an organ with several tissues and sensors.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "smell-taste", "type": "needs", "to": "living-neuron", "why": "Smell and taste signals are carried by sensory neurons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "smell-taste", "type": "needs", "to": "protein-roles", "why": "Receptors are proteins that bind specific molecules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "movement-control", "type": "needs", "to": "neural-circuits", "why": "Motor commands pass through neural circuits to muscles.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "movement-control", "type": "needs", "to": "brain-regions", "why": "Planning movement involves several brain regions working together.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "movement-control", "type": "needs", "to": "spinal-reflex", "why": "Reflexes are the simplest form of the same control.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "forgetting", "type": "needs", "to": "long-term-memory", "why": "Forgetting is a loss in lasting memory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "forgetting", "type": "needs", "to": "synaptic-plasticity", "why": "Forgetting follows weakening or competing connections between neurons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sleep-stages", "type": "needs", "to": "circadian", "why": "The body clock sets when sleep comes and cycles through the night.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sleep-stages", "type": "needs", "to": "brain-regions", "why": "Different sleep stages involve different brain regions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circadian", "type": "needs", "to": "homeostasis", "why": "The body clock is another example of the body keeping a steady rhythm through control.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "circadian", "type": "needs", "to": "brain-regions", "why": "A clock in a small brain region sets the daily rhythm.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dreaming", "type": "needs", "to": "sleep-stages", "why": "Vivid dreams occur in particular sleep stages.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dreaming", "type": "needs", "to": "memory-consolidation", "why": "One idea is that dreams link to the sorting of memories during sleep.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "learning-brain", "type": "needs", "to": "synaptic-plasticity", "why": "Practice works by changing synapses.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "learning-brain", "type": "needs", "to": "long-term-memory", "why": "What is learned must be kept in lasting memory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "emotion", "type": "needs", "to": "brain-regions", "why": "The amygdala and its links are specific brain regions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "emotion", "type": "needs", "to": "neural-circuits", "why": "Emotions arise from connected circuits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-areas", "type": "needs", "to": "brain-regions", "why": "Language relies on several brain regions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-areas", "type": "needs", "to": "language-acquisition", "why": "Learning a first language shows what the language network has to achieve.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "plasticity-recovery", "type": "needs", "to": "synaptic-plasticity", "why": "Recovery relies on connections changing strength.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "plasticity-recovery", "type": "needs", "to": "neural-development", "why": "Rewiring after injury echoes how the brain wired itself in early life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "critical-periods", "type": "needs", "to": "neural-development", "why": "Sensitive periods come from how the developing brain wires itself.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "critical-periods", "type": "needs", "to": "synaptic-plasticity", "why": "Windows open and close as synapse changes become harder to make.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "health-disease", "type": "needs", "to": "homeostasis", "why": "Illness is often a failure of the body's balance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "health-disease", "type": "needs", "to": "cells", "why": "Disease starts with problems in the cells.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "pathogens", "type": "needs", "to": "prokaryote-eukaryote", "why": "Bacteria are simple cells, and germs differ from body cells in important ways.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "pathogens", "type": "needs", "to": "viruses", "why": "Viruses are a main group of germs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "antibiotics-antivirals", "type": "needs", "to": "pathogens", "why": "The drugs only make sense once you know which germs they target.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "antibiotics-antivirals", "type": "needs", "to": "enzymes", "why": "Many antibiotics work by blocking an enzyme that the germ needs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vaccines-programmes", "type": "needs", "to": "immune-memory", "why": "Vaccines rely on the immune system remembering a germ.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vaccines-programmes", "type": "needs", "to": "epidemic-models", "why": "The spread of infection through a group follows epidemic models.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "public-health", "type": "needs", "to": "pathogens", "why": "Prevention works by breaking the ways that germs spread.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "public-health", "type": "needs", "to": "epidemic-models", "why": "Outbreak models show where a measure will help most.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "diagnosis-tests", "type": "needs", "to": "health-disease", "why": "Doctors look for signs that the body has departed from health.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "medical-imaging", "type": "needs", "to": "em-light", "why": "X-rays and CT use electromagnetic radiation to see through the body.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "medical-imaging", "type": "needs", "to": "waves-frequency", "why": "Ultrasound uses sound waves reflected from tissue boundaries.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dose-response", "type": "needs", "to": "drug-action", "why": "The size of the effect follows how a drug binds its target.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "dose-response", "type": "needs", "to": "kidneys", "why": "The kidneys clear many drugs, which changes how long a dose lasts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "side-effects", "type": "needs", "to": "drug-action", "why": "Side effects come from a drug binding unintended targets.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "side-effects", "type": "needs", "to": "clinical-trial", "why": "Trials are how safety is measured before a drug is approved.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cancer", "type": "needs", "to": "cell-division", "why": "Cancer is cell division that has lost its controls.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cancer", "type": "needs", "to": "mutation", "why": "Damaging changes to genes start the process.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "personalised-medicine", "type": "needs", "to": "genomics", "why": "Reading a person's genome shows which treatments are likely to work.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "personalised-medicine", "type": "needs", "to": "drug-action", "why": "Genetic differences change how a drug binds or is cleared.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "medical-ethics", "type": "needs", "to": "health-disease", "why": "Ethics begins with what harms or helps a patient's health.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "medical-ethics", "type": "needs", "to": "rights", "why": "Consent rests on the right to decide about your own body.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-neurons", "type": "same-idea", "to": "action-potential", "why": "The school topic on neurons teaches how a nerve cell fires its pulse.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-neurons", "type": "same-idea", "to": "synapse", "why": "Neurons and synapses are taught together, with the gap between cells as the key idea.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-neurons", "type": "same-idea", "to": "neurotransmitters", "why": "The topic covers chemical messengers crossing the synapse.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-nervous", "type": "same-idea", "to": "neural-circuits", "why": "The nervous system topic shows signals running through linked neurons.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-nervous", "type": "same-idea", "to": "spinal-reflex", "why": "Reflex arcs are the standard example in the nervous system topic.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-nervous", "type": "same-idea", "to": "brainstem-cerebellum", "why": "The topic names the brain parts that control breathing and balance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-eye", "type": "same-idea", "to": "eye", "why": "The eye and vision topic teaches how the lens focuses light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-eye", "type": "same-idea", "to": "retina", "why": "The topic covers rods and cones in the retina.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-eye", "type": "same-idea", "to": "colour-depth", "why": "The topic explains how cone types and two eyes give colour and depth.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-light", "type": "works-like", "to": "eye", "why": "The eye is the lens-and-screen example in the physics of light.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-homeostasis", "type": "same-idea", "to": "temperature-control", "why": "Body temperature is the standard feedback example in the topic.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-homeostasis", "type": "same-idea", "to": "blood-sugar", "why": "Insulin and glucagon are the other standard feedback example.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-homeostasis", "type": "same-idea", "to": "kidneys", "why": "Water balance by the kidneys is taught as control by feedback.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-immune", "type": "same-idea", "to": "inflammation", "why": "The immune topic describes the swelling and heat after injury or infection.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-immune", "type": "same-idea", "to": "allergy-autoimmunity", "why": "The immune topic covers what happens when defences react wrongly.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-health", "type": "same-idea", "to": "health-disease", "why": "The topic sorts illness by its causes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-health", "type": "same-idea", "to": "pathogens", "why": "The topic names the kinds of germs that cause infection.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-health", "type": "same-idea", "to": "public-health", "why": "The topic covers prevention at the level of whole populations.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-health", "type": "same-idea", "to": "cancer", "why": "Cancer is a named non-infectious disease in the topic.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-sampling", "type": "same-idea", "to": "sampling-habitats", "why": "The sampling topic teaches quadrats and transects.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "gg-fieldwork", "type": "works-like", "to": "sampling-habitats", "why": "Geography fieldwork uses the same sampling lines and squares.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-sleep", "type": "same-idea", "to": "sleep-stages", "why": "The sleep topic teaches the cycle of sleep stages.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-sleep", "type": "same-idea", "to": "dreaming", "why": "The topic covers REM sleep and theories of dreams.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-brain", "type": "same-idea", "to": "neuro-methods", "why": "The topic introduces scans and recordings used in neuropsychology.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-brain", "type": "same-idea", "to": "emotion", "why": "The topic links brain areas such as the amygdala to emotion.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-memory", "type": "same-idea", "to": "forgetting", "why": "The memory topic includes why memories fade.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-perception", "type": "same-idea", "to": "colour-depth", "why": "The perception topic includes depth cues and colour vision.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-development", "type": "same-idea", "to": "critical-periods", "why": "The development topic covers sensitive periods in early life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-language", "type": "same-idea", "to": "language-areas", "why": "The topic links language to specific brain areas.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "pe-practice", "type": "same-idea", "to": "learning-brain", "why": "Training topics teach spaced practice and feedback.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "pe-biomechanics", "type": "works-like", "to": "movement-control", "why": "Moving the body is a matter of brain commands and body feedback.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neuron", "type": "confused-with", "to": "action-potential", "why": "An artificial neuron is only loosely like a real one, which sends pulses, so the two are often mixed up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "segmentation", "type": "uses", "to": "medical-imaging", "why": "Pixel labelling is used to outline organs and tumours in scans.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mind-brain", "type": "needs", "to": "brain-regions", "why": "Linking mind to brain starts with knowing that different brain regions handle different jobs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mind-brain", "type": "needs", "to": "what-is-psychology", "why": "You need to know what psychology sets out to explain before asking how the brain relates to it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "history-schools", "type": "needs", "to": "what-is-psychology", "why": "The schools are rival answers to what psychology should study, so you first need the field itself.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "variables-operationalising", "type": "needs", "to": "scientific-method", "why": "Turning a question into a testable claim is what forces a researcher to say exactly what will be counted.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "experiments-design", "type": "needs", "to": "scientific-method", "why": "An experiment is the scientific method's way of testing a cause against a rival explanation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "experiments-design", "type": "needs", "to": "variables-operationalising", "why": "You cannot change one thing and measure another until both are defined in countable terms.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "observation-case-studies", "type": "needs", "to": "scientific-method", "why": "Careful observation is a way of gathering evidence, and it needs the logic of testing claims to be useful.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "surveys-sampling", "type": "needs", "to": "sampling-stats", "why": "A survey only speaks for a population if the sample drawn from it is chosen fairly.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "surveys-sampling", "type": "needs", "to": "variables-operationalising", "why": "Each survey question must turn an idea such as satisfaction into something people can answer and you can count.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "descriptive-stats-psych", "type": "needs", "to": "average", "why": "Summarising a group of scores starts with the average and how far scores spread around it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inference-significance", "type": "needs", "to": "hypothesis-tests", "why": "Significance comes from a hypothesis test that asks how surprising the result would be if there were no real effect.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inference-significance", "type": "needs", "to": "descriptive-stats-psych", "why": "Effect size compares the difference between groups with how much people vary, so you must first describe both.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "replication-crisis", "type": "needs", "to": "experiments-design", "why": "Replication means running a well-designed experiment again with new people to see if the result returns.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "replication-crisis", "type": "needs", "to": "inference-significance", "why": "Many failed repeats came from small samples and loose use of significance, which made false positives common.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "replication-crisis", "type": "needs", "to": "power", "why": "Small studies with low power find real effects rarely and exaggerate the ones they do find, a main cause of non-replication.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ethics-research", "type": "needs", "to": "what-is-psychology", "why": "Ethics rules exist because psychology studies living people, which sets it apart from studying rocks.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ethics-research", "type": "needs", "to": "experiments-design", "why": "Ethics decides which experiments may be run, such as when people can be misled or placed in a control group.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bias-in-samples", "type": "needs", "to": "surveys-sampling", "why": "Who gets studied is a sampling question: a convenient sample of students is not a fair sample of humanity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "senses-transduction", "type": "needs", "to": "living-neuron", "why": "Receptors pass on their signals as nerve impulses, so you need to know how a neuron fires.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "thresholds-signal-detection", "type": "needs", "to": "senses-transduction", "why": "Detection is about whether the nervous system's signal rises above the noise it also carries.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "thresholds-signal-detection", "type": "needs", "to": "noise-signal", "why": "The theory treats a faint stimulus as a signal that has to be told apart from random background noise.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vision-basics", "type": "needs", "to": "senses-transduction", "why": "Vision is one sense, and it starts when photoreceptors turn light into nerve signals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vision-basics", "type": "needs", "to": "optics-lenses", "why": "The eye focuses light on the retina with a lens, just as a camera does.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "depth-motion", "type": "needs", "to": "vision-basics", "why": "Depth cues are worked out from the flat images on the two retinas and how they change.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "object-recognition", "type": "needs", "to": "vision-basics", "why": "Recognition starts from the edges and shapes that early stages of vision pull out of the image.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "object-recognition", "type": "needs", "to": "visual-hierarchy", "why": "The brain recognises objects by passing signals up a series of visual areas that detect ever richer features.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "perceptual-constancy", "type": "needs", "to": "vision-basics", "why": "Constancy corrects the raw retinal image, so you need to know what the eye first delivers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "perceptual-constancy", "type": "needs", "to": "depth-motion", "why": "Size constancy works because the brain uses distance cues to correct apparent size.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hearing-speech-perception", "type": "needs", "to": "senses-transduction", "why": "Hearing begins when hair cells in the ear turn vibration into nerve signals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hearing-speech-perception", "type": "needs", "to": "waves-frequency", "why": "Sound is a wave, and pitch and loudness come from its frequency and size.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hearing-speech-perception", "type": "needs", "to": "phonemes", "why": "Listeners pick out words by hearing the small sound units, phonemes, that a language uses.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "touch-pain-body", "type": "needs", "to": "senses-transduction", "why": "Skin and body receptors are sensors that turn pressure, heat and damage into nerve signals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "multisensory", "type": "needs", "to": "vision-basics", "why": "Sight is one of the inputs the brain merges, and its detail often wins when senses disagree.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "multisensory", "type": "needs", "to": "hearing-speech-perception", "why": "Famous cases such as the McGurk effect show sight changing what we hear in speech.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "top-down-bottom-up", "type": "needs", "to": "vision-basics", "why": "The idea is easiest to see in vision, where the same image can be read differently with different expectations.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "top-down-bottom-up", "type": "needs", "to": "senses-transduction", "why": "Bottom-up processing is the signal coming from the senses, which expectation then shapes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "divided-attention", "type": "needs", "to": "attention-mind", "why": "Multitasking costs follow from attention being a limited, selective resource.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "divided-attention", "type": "needs", "to": "working-memory", "why": "Two tasks compete partly because both need the small workspace of working memory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "change-inattentional-blindness", "type": "needs", "to": "attention-mind", "why": "We miss things we do not attend to because attention selects what reaches awareness.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "visual-search", "type": "needs", "to": "attention-mind", "why": "Search speed shows how attention picks out a target among rivals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "visual-search", "type": "needs", "to": "vision-basics", "why": "Pop-out depends on features such as colour and orientation that early vision picks up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-control", "type": "needs", "to": "working-memory", "why": "Holding a goal while ignoring distractions uses the working memory workspace.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-control", "type": "needs", "to": "attention-mind", "why": "Control directs attention to what matters and away from what tempts us.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "automaticity", "type": "needs", "to": "cognitive-control", "why": "Automatic processes are defined by how little of this controlled effort they need.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sleep-dreams", "type": "needs", "to": "homeostasis", "why": "Sleep pressure builds the longer we are awake, a feedback process like other body balances.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sleep-dreams", "type": "needs", "to": "mind-brain", "why": "Sleep stages are defined by brain activity, which connects them to experience and dreams.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "flow-fatigue", "type": "needs", "to": "cognitive-control", "why": "Mental fatigue is about the cost of keeping up controlled effort, and flow is a state where control feels easy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "flow-fatigue", "type": "needs", "to": "goal-setting", "why": "Flow happens when a clear goal matches skill, so goals and feedback shape it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "memory-stages", "type": "needs", "to": "working-memory", "why": "Information enters through the short-term workspace before it can be stored for later.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "memory-stages", "type": "needs", "to": "long-term-memory", "why": "Storage and retrieval refer to long-term memory, where information is kept and found again.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sensory-memory", "type": "needs", "to": "senses-transduction", "why": "The brief trace is a lingering sensory signal from the receptors.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sensory-memory", "type": "needs", "to": "memory-stages", "why": "It is the first stage in the chain from sensing something to storing it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "chunking-capacity", "type": "needs", "to": "working-memory", "why": "Chunking is the way we stretch the small capacity of working memory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "procedural-memory", "type": "needs", "to": "long-term-memory", "why": "Skills are one kind of long-term memory, kept apart from memory for events.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "procedural-memory", "type": "needs", "to": "automaticity", "why": "Practised skills become automatic, which is what stored procedures let us do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "levels-processing", "type": "needs", "to": "memory-stages", "why": "The theory is about how well information is encoded, the first step in remembering.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "forgetting-interference", "type": "needs", "to": "memory-stages", "why": "Forgetting is a failure at storage or retrieval, so you need the stages to say where it went wrong.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "forgetting-interference", "type": "needs", "to": "long-term-memory", "why": "Interference happens when similar items in long-term memory compete during recall.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "retrieval-cues", "type": "needs", "to": "memory-stages", "why": "Cues matter at the retrieval step, where a stored memory must be found.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "spacing-testing", "type": "needs", "to": "memory-stages", "why": "Both spacing and self-testing improve how well retrieval strengthens a memory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "spacing-testing", "type": "needs", "to": "forgetting-interference", "why": "Spacing works partly because each review comes just as forgetting would otherwise set in.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "amnesia-hippocampus", "type": "needs", "to": "memory-consolidation", "why": "The cases showed that without the hippocampus new memories fail to settle into lasting form.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "amnesia-hippocampus", "type": "needs", "to": "brain-regions", "why": "The case studies were key evidence that particular brain regions have particular memory jobs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "amnesia-hippocampus", "type": "needs", "to": "memory-stages", "why": "Patients with this damage can hold information briefly but cannot store it for later retrieval.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "eyewitness-memory", "type": "needs", "to": "reconstructive-memory", "why": "Witness errors come from memory being rebuilt each time, with later information mixed in.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "eyewitness-memory", "type": "needs", "to": "memory-stages", "why": "Errors can enter at encoding under stress, in storage, or at retrieval when questions suggest answers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "autobiographical", "type": "needs", "to": "episodic-semantic", "why": "A life story is built from memories of events, with general knowledge about oneself filling gaps.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "autobiographical", "type": "needs", "to": "reconstructive-memory", "why": "Life memories are rebuilt when recalled, so the story shifts with time and telling.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mnemonics-expertise", "type": "needs", "to": "chunking-capacity", "why": "Experts and memory athletes stretch capacity by packing material into large meaningful chunks.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mnemonics-expertise", "type": "needs", "to": "levels-processing", "why": "Mnemonics work by linking new items to meaning and places, a deeper way of encoding.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "habituation", "type": "needs", "to": "synaptic-plasticity", "why": "Habituation is among the simplest learning, caused by a change in how strongly a synapse responds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "habituation", "type": "needs", "to": "senses-transduction", "why": "What fades is the response to a steady signal from the sensory receptors.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "extinction-generalisation", "type": "needs", "to": "classical-conditioning", "why": "Extinction and generalisation describe what happens to a conditioned link after the pairing stops or when signals look similar.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "punishment-avoidance", "type": "needs", "to": "operant-conditioning", "why": "Punishment and avoidance are the consequence side of learning from the results of actions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "punishment-avoidance", "type": "needs", "to": "extinction-generalisation", "why": "Avoidance keeps fear alive because the person never meets the safe outcome that would extinguish it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "replicating-results", "type": "confused-with", "to": "replication-crisis", "why": "Both are called replication, but one is about rerunning code to get the same numbers and the other about whether a psychology finding holds in new people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "roc-auc", "type": "uses", "to": "thresholds-signal-detection", "why": "ROC curves were borrowed from signal detection theory, which first plotted hits against false alarms as the response cut-off moves.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "thresholds", "type": "uses", "to": "thresholds-signal-detection", "why": "Choosing a threshold for a classifier is the same trade-off between misses and false alarms that signal detection theory describes in people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "chunking", "type": "confused-with", "to": "chunking-capacity", "why": "Splitting documents into chunks for retrieval shares a name with grouping items into chunks in human memory, but the two ideas are different.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "generalisation", "type": "confused-with", "to": "extinction-generalisation", "why": "In conditioning, generalisation means responding to similar signals, while in machine learning it means working on new data.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bi-eye", "type": "same-idea", "to": "vision-basics", "why": "The school topic on the eye and vision teaches the same chain from light through the retina to the brain.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-methods", "type": "same-idea", "to": "experiments-design", "why": "The research methods topic teaches control groups and variables as the way to test causes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-methods", "type": "same-idea", "to": "surveys-sampling", "why": "Research methods lessons cover how surveys pick people and how wording affects answers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-methods", "type": "same-idea", "to": "observation-case-studies", "why": "Research methods lessons compare observation and case studies with experiments.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-memory", "type": "same-idea", "to": "memory-stages", "why": "The memory topic starts from taking in, storing and retrieving information.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-attention", "type": "same-idea", "to": "divided-attention", "why": "The attention topic covers the limits on doing two things at once.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-attention", "type": "same-idea", "to": "change-inattentional-blindness", "why": "The attention topic covers missing things you are not attending to, such as the invisible gorilla.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-perception", "type": "same-idea", "to": "top-down-bottom-up", "why": "The perception and illusions topic shows how expectation and input combine to give what we see.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-sleep", "type": "same-idea", "to": "sleep-dreams", "why": "The sleep and dreaming topic teaches the same sleep stages and the debate about what dreams do.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-conditioning", "type": "same-idea", "to": "extinction-generalisation", "why": "The conditioning topic includes extinction of a learned response and its spread to similar signals.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ma-averages", "type": "same-maths", "to": "descriptive-stats-psych", "why": "Averages and range are the first tools used to summarise a group of scores in a study.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ma-spread", "type": "same-maths", "to": "descriptive-stats-psych", "why": "Standard deviation shows how far people differed from the average in a study.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ar-perspective", "type": "works-like", "to": "depth-motion", "why": "Perspective drawing recreates the size and overlap cues the brain uses to see depth.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ph-light", "type": "works-like", "to": "vision-basics", "why": "The lens and retina in the eye work much like a camera lens and sensor, the first stage of vision.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "shaping-chaining", "type": "needs", "to": "operant-conditioning", "why": "Shaping works by rewarding behaviour that is followed by a reward, so it is a direct use of learning from consequences.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "shaping-chaining", "type": "needs", "to": "punishment-avoidance", "why": "Trainers need to know what weaker or unwanted consequences do to behaviour so they can steer it without harm.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-maps", "type": "needs", "to": "mental-models", "why": "A cognitive map is a mental model of a place that can be used to plan routes never taken before.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-maps", "type": "needs", "to": "long-term-memory", "why": "The map has to be stored and recalled later, so it rests on lasting memory of what the animal has explored.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "learned-helplessness", "type": "needs", "to": "operant-conditioning", "why": "The effect concerns what happens when behaviour has no link to its consequences, which is the heart of learning from consequences.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "learned-helplessness", "type": "needs", "to": "punishment-avoidance", "why": "The first experiments used unavoidable shocks, so they build on how animals learn to avoid harm.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "skill-acquisition", "type": "needs", "to": "procedural-memory", "why": "Practised skills are stored as procedures that run without thinking, which is where skill ends up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "skill-acquisition", "type": "needs", "to": "working-memory", "why": "Beginners lean heavily on limited working memory, and practice frees it up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "transfer-of-learning", "type": "needs", "to": "skill-acquisition", "why": "Transfer asks what a practised skill is good for beyond the practice task.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "transfer-of-learning", "type": "needs", "to": "analogy", "why": "Transfer happens when a learner spots the shared structure between an old problem and a new one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "behaviour-change", "type": "needs", "to": "habit-goal-control", "why": "Habit change means shifting behaviour from deliberate goals to cue-driven routines.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "behaviour-change", "type": "needs", "to": "reward-schedules", "why": "How and when rewards arrive affects whether a new routine persists once the rewards slow down.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "problem-solving", "type": "needs", "to": "working-memory", "why": "Holding goals and partial results in mind while searching is limited by working memory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "problem-solving", "type": "needs", "to": "mental-models", "why": "People solve problems by building a picture of the situation and trying changes on it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "analogy", "type": "needs", "to": "concepts-categories", "why": "Seeing two things as alike needs a store of concepts and a sense of which features matter.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "analogy", "type": "needs", "to": "long-term-memory", "why": "The old situation has to be recalled from memory before it can be compared with the new one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inductive-causal-reasoning", "type": "needs", "to": "correlation", "why": "People often see a link between things and must decide whether it shows cause.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "inductive-causal-reasoning", "type": "needs", "to": "causation-meaning", "why": "Judging cause rests on what we mean by one thing making another happen.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "anchoring-framing", "type": "needs", "to": "heuristics-biases", "why": "Anchoring and framing are among the classic shortcuts and biases found in human judgement.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "anchoring-framing", "type": "needs", "to": "prospect-theory", "why": "Framing effects are often explained by people judging outcomes as gains or losses from a reference point.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "overconfidence-hindsight", "type": "needs", "to": "metacognition", "why": "Overconfidence is a gap between what we know and what we think we know.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "overconfidence-hindsight", "type": "needs", "to": "heuristics-biases", "why": "It is one of the best known biases in judgement.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "overconfidence-hindsight", "type": "needs", "to": "reconstructive-memory", "why": "Hindsight is helped by memory rebuilding what we thought before using what we now know.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-time-choice", "type": "needs", "to": "prospect-theory", "why": "Choices with risk follow a pattern of valuing gains and losses unevenly.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "risk-time-choice", "type": "needs", "to": "probability", "why": "Weighing chances needs a sense of how likely things are, which people judge imperfectly.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expertise", "type": "needs", "to": "chunking-capacity", "why": "Experts hold far more in mind because they see large familiar chunks rather than single items.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expertise", "type": "needs", "to": "long-term-memory", "why": "Expert patterns are stored in lasting memory built up through years of experience.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expertise", "type": "needs", "to": "skill-acquisition", "why": "Expertise is where long practice leads.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "creativity", "type": "needs", "to": "analogy", "why": "Many new ideas come from carrying a structure over from one area to another.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "creativity", "type": "needs", "to": "long-term-memory", "why": "Creative work draws on a deep store of knowledge to combine in fresh ways.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "judgement-forecasting", "type": "needs", "to": "probability", "why": "Good forecasts are stated as probabilities and scored against what happened.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "judgement-forecasting", "type": "needs", "to": "overconfidence-hindsight", "why": "Forecasters improve by recording their predictions and facing how often they are overconfident.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "judgement-forecasting", "type": "needs", "to": "wisdom-crowds", "why": "Averaging many forecasts often beats picking a single one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intuition-expert", "type": "needs", "to": "dual-process", "why": "Intuition is the fast mode of thinking that sits beside slower deliberate reasoning.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "intuition-expert", "type": "needs", "to": "expertise", "why": "Reliable intuition is built from the pattern knowledge of experts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-structure", "type": "needs", "to": "phonemes", "why": "The lowest layer is a small set of sounds that can be combined.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-structure", "type": "needs", "to": "morphology", "why": "Sounds form meaningful word parts, which are built into words.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-structure", "type": "needs", "to": "syntax", "why": "Words are arranged into sentences by grammar rules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "critical-period-language", "type": "needs", "to": "language-acquisition", "why": "The question is about the way children learn their first language and when that works best.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "critical-period-language", "type": "needs", "to": "synaptic-plasticity", "why": "One explanation is that the brain is more changeable earlier in life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bilingualism", "type": "needs", "to": "language-acquisition", "why": "Bilingualism begins with how children and adults learn languages.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bilingualism", "type": "needs", "to": "cognitive-control", "why": "Switching between languages needs the mind to select one and hold back the other.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-recognition", "type": "needs", "to": "phonemes", "why": "Reading maps written symbols onto speech sounds.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-recognition", "type": "needs", "to": "writing-systems", "why": "How a script marks sounds or meanings affects how reading works.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "word-recognition", "type": "needs", "to": "long-term-memory", "why": "Fast reading relies on a large store of known words.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-comprehension", "type": "needs", "to": "syntax", "why": "Listeners use grammar to group words into phrases as they arrive.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-comprehension", "type": "needs", "to": "working-memory", "why": "Long or twisted sentences are hard because they hold material in working memory.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-comprehension", "type": "needs", "to": "predictive-processing", "why": "Guessing ahead is an example of the mind predicting input and correcting errors.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-thought", "type": "needs", "to": "concepts-categories", "why": "The question is whether words change how we sort the world into categories.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "language-thought", "type": "needs", "to": "semantics", "why": "Languages differ in how they divide meanings among words.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "conversation", "type": "needs", "to": "pragmatics", "why": "Conversation is meaning in context, including what is implied rather than said.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "conversation", "type": "needs", "to": "theory-of-mind", "why": "Speakers keep track of what the other person knows and wants.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "conversation", "type": "needs", "to": "language-comprehension", "why": "Turn-taking depends on understanding and predicting speech as it arrives.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "animal-communication", "type": "needs", "to": "syntax", "why": "The question is whether animals combine signals by rules the way human grammar does.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "animal-communication", "type": "needs", "to": "natural-selection", "why": "Signals such as alarm calls and songs are shaped by their effect on survival and mating.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "infant-perception", "type": "needs", "to": "prenatal-infancy", "why": "Newborn perception starts from what the baby brings at birth.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "infant-perception", "type": "needs", "to": "senses-transduction", "why": "Babies perceive through senses that turn light and sound into signals for the brain.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "infant-perception", "type": "needs", "to": "statistical-learning", "why": "Babies sharpen perception by picking up patterns in what they see and hear.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "piaget-stages", "type": "needs", "to": "mental-models", "why": "Piaget described children as building and changing their internal models of the world.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "piaget-stages", "type": "needs", "to": "intuitive-physics", "why": "Later studies of infant knowledge about objects led to revision of his stages.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vygotsky-scaffolding", "type": "needs", "to": "social-learning", "why": "Scaffolding is a form of learning from other people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "vygotsky-scaffolding", "type": "needs", "to": "language-acquisition", "why": "Language is the main tool through which adults guide children.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "attachment", "type": "needs", "to": "prenatal-infancy", "why": "Attachment forms during the first year of life.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "attachment", "type": "needs", "to": "emotion-expression", "why": "Babies and caregivers signal comfort and distress through emotional expressions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "executive-function-dev", "type": "needs", "to": "working-memory", "why": "Holding a plan in mind is one of the core skills that grow.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "executive-function-dev", "type": "needs", "to": "cognitive-control", "why": "Stopping an urge and switching tasks are the core control skills that develop.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "play", "type": "needs", "to": "curiosity-intrinsic", "why": "Free play is driven by curiosity and enjoyment rather than outside rewards.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "play", "type": "needs", "to": "social-learning", "why": "Pretend and group play let children copy and try out how others behave.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-development", "type": "needs", "to": "moral-judgement", "why": "Development describes how the adult capacity for judging right and wrong grows.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-development", "type": "needs", "to": "theory-of-mind", "why": "Weighing intentions needs the ability to understand what others think and mean.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "moral-development", "type": "needs", "to": "piaget-stages", "why": "Early models of moral growth were built on Piaget's stages of thinking.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "adolescence", "type": "needs", "to": "executive-function-dev", "why": "Teenage behaviour reflects control skills that are still developing.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "adolescence", "type": "needs", "to": "dopamine-reward", "why": "Reward systems in the brain are thought to be especially active in this period.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ageing-cognition", "type": "needs", "to": "fluid-crystallised", "why": "Ageing hits fluid reasoning sooner than crystallised knowledge.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ageing-cognition", "type": "needs", "to": "working-memory", "why": "Working memory capacity is one of the clearest things to change with age.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "education-learning", "type": "needs", "to": "spacing-testing", "why": "Spaced practice and self-testing are among the best supported study methods.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "education-learning", "type": "needs", "to": "transfer-of-learning", "why": "Teachers hope that what is learned will carry to new problems.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "education-learning", "type": "needs", "to": "working-memory", "why": "Teaching must respect the small amount a learner can hold in mind at once.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "appraisal", "type": "needs", "to": "goal-setting", "why": "Events matter when they help or block what we are aiming for.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "emotion-regulation", "type": "needs", "to": "appraisal", "why": "Reframing changes the judgement of a situation, and so the feeling.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "emotion-regulation", "type": "needs", "to": "cognitive-control", "why": "Holding back a response and shifting attention needs control over thoughts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stress-coping", "type": "needs", "to": "appraisal", "why": "Whether a demand is stressful depends on whether we judge we can meet it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stress-coping", "type": "needs", "to": "homeostasis", "why": "The stress response is the body working to restore balance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fear-anxiety", "type": "needs", "to": "classical-conditioning", "why": "Many fears are learned by linking a signal with something harmful.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fear-anxiety", "type": "needs", "to": "extinction-generalisation", "why": "Fears spread to similar cues and can be reduced by repeated safe exposure.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "fear-anxiety", "type": "needs", "to": "stress-coping", "why": "Anxiety grows when the demands of life seem too hard to meet.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "drives-needs", "type": "needs", "to": "homeostasis", "why": "Many drives are the body pushing back towards balance.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "drives-needs", "type": "needs", "to": "natural-selection", "why": "Drives such as hunger and mating exist because they helped ancestors survive and reproduce.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reinforcement", "type": "uses", "to": "shaping-chaining", "why": "Reward shaping in reinforcement learning borrows the animal trainer's way of rewarding small steps towards a goal.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "transfer", "type": "confused-with", "to": "transfer-of-learning", "why": "Transfer learning reuses a trained model on a new task, while transfer of learning asks whether a person's skill carries over, and the two are easily mixed up.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "heuristics", "type": "confused-with", "to": "problem-solving", "why": "AI heuristics are scoring rules that guide a search, whereas human rules of thumb in problem solving are shortcuts people use, sometimes with errors.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "expert-systems", "type": "uses", "to": "expertise", "why": "Expert systems tried to capture the pattern knowledge that human experts build up and write it down as rules.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-language", "type": "same-idea", "to": "language-thought", "why": "Both ask how the language we speak is linked to the way we think.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-biases", "type": "same-idea", "to": "anchoring-framing", "why": "Anchoring and framing are classic examples of the thinking shortcuts and biases this topic covers.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "extrinsic-intrinsic", "type": "needs", "to": "curiosity-intrinsic", "why": "Intrinsic motivation is the drive to explore for its own sake, which is what outside rewards are said to crowd out.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "extrinsic-intrinsic", "type": "needs", "to": "incentives", "why": "Extrinsic motivation is about incentives, and the question is when rewards help and when they backfire.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "self-efficacy", "type": "needs", "to": "goal-setting", "why": "Belief in your ability affects the goals you choose and how hard you pursue them.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "self-efficacy", "type": "needs", "to": "social-learning", "why": "Watching others succeed is one main source of belief in your own ability.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "self-concept", "type": "needs", "to": "mental-models", "why": "The self is a model we build and keep updating about who we are.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "personality-traits", "type": "needs", "to": "correlation", "why": "Traits come from finding which descriptions and answers go together across many people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "self-control", "type": "needs", "to": "habit-goal-control", "why": "Holding back depends on how goal-driven choices compete with automatic habits.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "self-control", "type": "needs", "to": "goal-setting", "why": "Waiting for a bigger reward means keeping a goal in view against a tempting nearer one.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "wellbeing", "type": "needs", "to": "emotion-expression", "why": "Wellbeing includes how good and bad feelings are experienced and reported.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "wellbeing", "type": "needs", "to": "surveys-sampling", "why": "Wellbeing is measured mostly by asking samples of people, so survey design matters.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "positive-psychology", "type": "needs", "to": "wellbeing", "why": "The field aims to raise wellbeing, so it rests on how wellbeing is defined and measured.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "positive-psychology", "type": "needs", "to": "self-efficacy", "why": "Many of its exercises, such as building strengths, work through belief in one's own capability.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mental-health-basics", "type": "needs", "to": "emotion-expression", "why": "Many conditions are described in terms of persistent changes in feeling and mood.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "mental-health-basics", "type": "needs", "to": "stress-coping", "why": "Stress and how people cope with it are part of how conditions develop and are described.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "therapy-basics", "type": "needs", "to": "mental-health-basics", "why": "Treatments are aimed at conditions, so you need to know how conditions are described first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "therapy-basics", "type": "needs", "to": "clinical-trial", "why": "Comparing treatments fairly needs controlled trials with comparison groups.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "therapy-basics", "type": "needs", "to": "operant-conditioning", "why": "Some talking therapies draw on how behaviour changes with its consequences.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measuring-intelligence", "type": "needs", "to": "intelligence-g", "why": "Intelligence tests are built to capture the shared ability that scores on different tasks reflect.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measuring-intelligence", "type": "needs", "to": "reliability-validity", "why": "A test is only useful if it gives repeatable scores that measure what it claims.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "measuring-intelligence", "type": "needs", "to": "normal-distribution-psych", "why": "Scores are set against a norm group with a bell-shaped spread.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "multiple-intelligences", "type": "needs", "to": "intelligence-g", "why": "The theory is a challenge to the idea of one general ability, so that idea comes first.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "multiple-intelligences", "type": "needs", "to": "fluid-crystallised", "why": "Fluid and crystallised ability is a different way to split intelligence into parts that has more support.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "iq-heritability", "type": "needs", "to": "genes-behaviour", "why": "Heritability estimates are about how genetic differences link to differences in behaviour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "iq-heritability", "type": "needs", "to": "measuring-intelligence", "why": "You need a measure of ability before asking how much of its variation is inherited.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "flynn-effect", "type": "needs", "to": "measuring-intelligence", "why": "The effect was found by comparing test scores across generations on standardised tests.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "flynn-effect", "type": "needs", "to": "iq-heritability", "why": "Fast gains over a few decades are used as evidence that environment shapes scores.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "test-bias-fairness", "type": "needs", "to": "reliability-validity", "why": "A fair test must measure the same thing equally well for each group, which is a question of validity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "test-bias-fairness", "type": "needs", "to": "bias-in-samples", "why": "Norms built on unrepresentative groups can make a test less fair for others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "aptitude-achievement", "type": "needs", "to": "measuring-intelligence", "why": "Aptitude tests grew from ability tests and try to predict later learning.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "aptitude-achievement", "type": "needs", "to": "reliability-validity", "why": "Whether a test predicts later results is a question of predictive validity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "giftedness-disability", "type": "needs", "to": "measuring-intelligence", "why": "Giftedness and learning difficulties are usually identified using ability and attainment tests.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "giftedness-disability", "type": "needs", "to": "normal-distribution-psych", "why": "Both are described as the tails of a spread of scores around an average.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neurodiversity", "type": "needs", "to": "brain-regions", "why": "Differences in how people think are linked to differences in how brain areas develop and connect.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neurodiversity", "type": "needs", "to": "genes-behaviour", "why": "Conditions such as autism and dyslexia run in families, which points to many small genetic influences.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "personality-measurement", "type": "needs", "to": "personality-traits", "why": "The questionnaires are built to place people on trait scales.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "personality-measurement", "type": "needs", "to": "reliability-validity", "why": "A personality score is only useful if it is steady and measures the trait it names.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "normal-distribution-psych", "type": "needs", "to": "gaussian", "why": "The bell curve in psychology is the Gaussian shape applied to test scores.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "normal-distribution-psych", "type": "needs", "to": "average", "why": "Scores are described by their distance from the average.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neurotransmitters", "type": "needs", "to": "living-neuron", "why": "Messengers are released by one neuron and picked up by the next, so you need to know how neurons signal.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "neurotransmitters", "type": "needs", "to": "drug-action", "why": "Many medicines and drugs work by acting on the receptors that messengers bind to.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "plasticity", "type": "needs", "to": "synaptic-plasticity", "why": "Brain-wide change is built from changes in the strength of many individual connections.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "plasticity", "type": "needs", "to": "brain-regions", "why": "Plasticity shows up as changes in which areas handle which tasks.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "brain-imaging", "type": "needs", "to": "brain-regions", "why": "Scans are read by asking which brain areas are active during a task.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "brain-imaging", "type": "needs", "to": "noise-signal", "why": "Scan data are noisy, so finding real activity means separating signal from noise.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "lesion-studies", "type": "needs", "to": "brain-regions", "why": "Lesion studies link damage in one area to the loss of a particular skill.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hormones-behaviour", "type": "needs", "to": "homeostasis", "why": "Many hormones keep the body in balance and respond to stress through feedback.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hormones-behaviour", "type": "needs", "to": "neurotransmitters", "why": "Hormones and neurotransmitters are both chemical signals, and some chemicals act as both.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "evolution-psychology", "type": "needs", "to": "natural-selection", "why": "The argument is that traits of mind were shaped by selection, as bodily traits were.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genes-behaviour", "type": "needs", "to": "genetic-variation", "why": "Genetic differences between people are what behavioural genetics tries to link to behaviour.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "genes-behaviour", "type": "needs", "to": "gene-regulation", "why": "Genes act through being switched on and off, often in response to the environment.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reward-circuit", "type": "needs", "to": "dopamine-reward", "why": "Dopamine learning signals are one part of the wider circuit for wanting and liking.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "reward-circuit", "type": "needs", "to": "brain-regions", "why": "The circuit is a set of linked areas, so you need to know how regions share jobs.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sleep-brain", "type": "needs", "to": "brain-regions", "why": "Sleep stages involve changing activity in different brain areas.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sleep-brain", "type": "needs", "to": "memory-consolidation", "why": "Replay during sleep is one way new memories are stored for the long term.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "sleep-brain", "type": "needs", "to": "sleep-dreams", "why": "The brain side of sleep builds on what we know about sleep and dreaming from experience and studies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-neuroscience", "type": "needs", "to": "brain-imaging", "why": "Scans are one main method of linking tasks to brain activity.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-neuroscience", "type": "needs", "to": "lesion-studies", "why": "Damage studies show which regions are needed for a mental process.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-neuroscience", "type": "needs", "to": "mind-brain", "why": "The field rests on the idea that mental processes depend on the brain.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "computational-models-mind", "type": "needs", "to": "algorithm", "why": "A model of mind is a step-by-step procedure that produces the behaviour to be explained.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "computational-models-mind", "type": "needs", "to": "mental-models", "why": "Models test theories about the internal representations people use.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-cognition", "type": "needs", "to": "theory-of-mind", "why": "Judging people includes guessing what they think and want.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-cognition", "type": "needs", "to": "heuristics-biases", "why": "Quick judgements of people use the same mental shortcuts, with the same slants.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "attribution", "type": "needs", "to": "social-cognition", "why": "Explaining behaviour is one main task within making sense of people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stereotypes-prejudice", "type": "needs", "to": "concepts-categories", "why": "A stereotype is a category of people with traits assigned to it.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stereotypes-prejudice", "type": "needs", "to": "social-cognition", "why": "Stereotypes act as quick shortcuts for judging people.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "stereotypes-prejudice", "type": "needs", "to": "heuristics-biases", "why": "Stereotyping is an example of a mental shortcut that is quick but sometimes unfair.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "attitudes", "type": "needs", "to": "social-cognition", "why": "Attitudes are formed from how we perceive and judge people and things.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "attitudes", "type": "needs", "to": "social-learning", "why": "We pick up many attitudes by watching and copying others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "persuasion", "type": "needs", "to": "attitudes", "why": "Persuasion is an attempt to change attitudes.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "persuasion", "type": "needs", "to": "dual-process", "why": "Whether a message works depends on quick or careful processing, as in fast and slow thinking.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-dissonance", "type": "needs", "to": "attitudes", "why": "Dissonance arises when an attitude clashes with another attitude or an action.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cognitive-dissonance", "type": "needs", "to": "confirmation-bias", "why": "Both help us hold on to what we already believe, one by what we seek and the other by how we explain.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "obedience", "type": "needs", "to": "conformity", "why": "Obedience is a form of social influence, here from an authority rather than a group.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "group-dynamics", "type": "needs", "to": "conformity", "why": "Pressure to agree is a main reason groups hide doubts and decide badly.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "group-dynamics", "type": "needs", "to": "wisdom-crowds", "why": "Groups can beat individuals when people judge independently, which is the contrast to groupthink.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "group-polarisation", "type": "needs", "to": "group-dynamics", "why": "Polarisation is one way group discussion can shift decisions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "group-polarisation", "type": "needs", "to": "confirmation-bias", "why": "People in a like-minded group mostly hear and recall arguments for the side they already hold.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "bystander-effect", "type": "needs", "to": "group-dynamics", "why": "The effect arises from how responsibility is shared when people are in a group.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cooperation-trust", "type": "needs", "to": "prisoners-dilemma", "why": "The prisoner's dilemma shows why selfish choices can beat cooperation, which people often defy.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cooperation-trust", "type": "needs", "to": "repeated-games", "why": "Trust grows when people expect to meet again and build a reputation.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "cooperation-trust", "type": "needs", "to": "cooperation-evolution", "why": "Evolutionary accounts give reasons why a tendency to cooperate could spread.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "close-relationships", "type": "needs", "to": "attachment", "why": "Early bonds with carers shape how people form close ties later.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "close-relationships", "type": "needs", "to": "cooperation-trust", "why": "Close relationships depend on trust and giving and taking over time.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "culture-psychology", "type": "needs", "to": "social-learning", "why": "Cultural habits are passed on by watching and copying others.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "culture-psychology", "type": "needs", "to": "bias-in-samples", "why": "Results from narrow samples may not apply to other cultures, which is the core worry here.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-networks-media", "type": "needs", "to": "small-world", "why": "Online networks have short paths between people and clusters of close contacts.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-networks-media", "type": "needs", "to": "network-effects", "why": "Platforms grow more valuable as more people join, which drives how they spread.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "social-networks-media", "type": "needs", "to": "social-cognition", "why": "People judge what they see in feeds using the same quick social judgements as in person.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "perceptron", "type": "kind-of", "to": "computational-models-mind", "why": "The perceptron began as a simple model of how a brain cell might learn to classify.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "interpretability", "type": "uses", "to": "lesion-studies", "why": "Switching off parts of a network to see what breaks borrows the logic of studying brain damage.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-sleep", "type": "same-idea", "to": "sleep-brain", "why": "The school topic on sleep covers sleep stages and why the brain needs sleep.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-brain", "type": "same-idea", "to": "lesion-studies", "why": "Neuropsychology in school is mostly learned from cases of brain damage.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-brain", "type": "same-idea", "to": "brain-imaging", "why": "School work on the brain includes how scans show active regions.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "ps-social", "type": "same-idea", "to": "obedience", "why": "Social influence topics in school include obedience studies.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "hi-propaganda", "type": "same-idea", "to": "persuasion", "why": "Propaganda is persuasion used on large groups through the media.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "translation", "type": "needs", "to": "semantics", "why": "A translator has to keep meaning, not just words.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "translation", "type": "needs", "to": "bilingualism", "why": "Translators need deep knowledge of both languages and cultures.", "status": "draft", "by": "ring3-2026-12"}
+{"from": "seq2seq", "type": "uses", "to": "translation", "why": "Encoder-decoder models were first built to turn a sentence in one language into a sentence in another.", "status": "draft", "by": "ring3-2026-12"}

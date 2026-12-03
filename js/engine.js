@@ -65,7 +65,7 @@ function create(graph){
   });
   const landmarks = graph.landmarks || [];
   const title = id => N.has(id) ? N.get(id).title : id;
-  const degree = id => out[id].length + inn[id].length;
+  const degree = id => (out[id] || []).length + (inn[id] || []).length;
 
   /* Prerequisites only: the "needs" relation, which is guaranteed to have no loops. */
   const needs = id => out[id].filter(e => e.type === 'needs').map(e => e.to);
