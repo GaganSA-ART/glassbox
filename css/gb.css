@@ -978,7 +978,15 @@ pre.code{background:var(--ink2);border:1px solid var(--line);border-radius:14px;
 .ntbtns .btn{height:42px;padding:0 18px;font-size:14.5px}
 
 /* ---------- Home: one line, one live route, three ideas ---------- */
-.hhero{padding:92px 0 28px}
+.hhero{padding:92px 0 28px;position:relative;overflow:hidden}
+.hhero .hgrid{position:relative;z-index:1}
+/* The living sculpture (js/sculpture.js): it sits behind the live route card and shows through its glass. */
+.sculpt{position:absolute;z-index:0;top:0;bottom:-80px;left:36%;right:-14%;pointer-events:none;opacity:0;transition:opacity 1.6s var(--ease);
+  -webkit-mask-image:linear-gradient(90deg,transparent 12%,#000 30%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent 12%,#000 30%,#000 88%,transparent)}
+.sculpt.on{opacity:1}
+.sculpt-cv{display:block;width:100%;height:100%}
+.hhero .route{background:color-mix(in srgb,var(--ink2) 52%,transparent);-webkit-backdrop-filter:blur(3px) saturate(1.1);backdrop-filter:blur(3px) saturate(1.1)}
+@media (max-width:960px){ .sculpt{top:-30px;left:34%;right:-46%;bottom:auto;height:min(460px,62vh);-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)} .sculpt.on{opacity:.5} }
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(760px,calc(100vh - 40px))}
 .hlead h1{font:600 clamp(40px,5.6vw,74px)/1.02 var(--serif);letter-spacing:-.025em;margin:14px 0 18px;max-width:12ch}
 .hlead .lead{color:var(--tx2);max-width:30em;margin:0 0 28px;font-size:clamp(16px,1.5vw,18.5px)}

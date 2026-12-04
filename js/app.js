@@ -346,12 +346,19 @@ function mountWho(root){
   });
   show(pick, false);
 }
+/* The living sculpture behind the hero: every idea a point of light, strung in reading order. */
+let sculptStop = null;
+const sculptColour = id => { const c = C[id], st = c && c.st && O.stageById[c.st]; return (st && st.color) || (c && O.BASES[c.b] && O.BASES[c.b].color) || '#7B828C'; };
+function mountSculpture(host){
+  if (sculptStop){ sculptStop(); sculptStop = null; }
+  if (host && window.GBSculpture) sculptStop = window.GBSculpture.mount(host, {ids: G.journey, colour: sculptColour});
+}
 function renderHome(){
   const v = views.home, s = S(), last = s.last && C[s.last] ? s.last : null;
   const first = G.journey[0];
   const topics = WL ? WL.concepts.length : 0, subjects = WL ? WL.SUBJECTS.length : 0;
   v.innerHTML = `
-  <section class="hhero"><div class="wrap hgrid">
+  <section class="hhero"><div class="sculpt" aria-hidden="true"></div><div class="wrap hgrid">
     <div class="hlead">
       <div class="eyebrow">Free and open · the genome of AI</div>
       <h1 class="hookh" aria-label="The maths you’re learning runs ChatGPT. So does the rest of what you learn.">The <span class="rw" id="rwA">maths</span> you’re learning runs <span class="rw" id="rwB">ChatGPT.</span></h1>
@@ -400,6 +407,7 @@ function renderHome(){
 
   <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">For builders: API and MCP</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths. Every page is an AI-assisted draft until an expert has checked it. No adverts, no tracking.</span></div></footer>`;
   startHook();
+  mountSculpture($('.sculpt', v));
   mountWho($('.who', v));
   mountRoutes($('.route', v));
   const cores = $('.cores', v);
