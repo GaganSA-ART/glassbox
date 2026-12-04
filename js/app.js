@@ -238,6 +238,7 @@ function playRoute(card, i, fresh){
   const body = $('.rbody', card), {hold, html} = routeHtml(R[i]);
   const put = () => {
     body.innerHTML = html; body.classList.remove('out');
+    if (sculpt) sculpt.light(R[i].path, routeTimes(R[i].path.length));
     const ol = $('.rline', body), dots = $$('.rs', ol);
     /* The spark travels from the first dot to the last, so it needs the real distance. */
     requestAnimationFrame(() => { const a = dots[0].getBoundingClientRect(), b = dots[dots.length - 1].getBoundingClientRect(); ol.style.setProperty('--h', `${Math.round(b.top - a.top)}px`); ol.classList.add('play'); });
@@ -253,6 +254,9 @@ function mountRoutes(card){
   /* The progress bar under the current dot is the clock: when it fills, the next route plays.
      It pauses while you point at, focus, or scroll away from the card, and never runs with
      reduced motion, so nothing moves on its own for people who have asked it not to. */
+  /* Point at a row and its idea is ringed on the sculpture behind the card. */
+  card.addEventListener('pointerover', e => { const a = e.target.closest('.rbody a[href^="#idea/"]'); if (sculpt) sculpt.focus(a ? a.getAttribute('href').slice(6) : null); });
+  card.addEventListener('pointerleave', () => { if (sculpt) sculpt.focus(null); });
   card.addEventListener('animationend', e => { if (e.animationName === 'rprog' && document.body.dataset.view === 'home') playRoute(card, +card.dataset.i + 1); });
   if (homeIO) homeIO.disconnect();
   if ('IntersectionObserver' in window){ homeIO = new IntersectionObserver(([en]) => card.classList.toggle('off', !en.isIntersecting), {threshold: .25}); homeIO.observe(card); }
@@ -346,12 +350,31 @@ function mountWho(root){
   });
   show(pick, false);
 }
+/* The living sculpture behind the hero: every idea a point of light, strung in reading order. */
+let sculpt = null;   /* window.GBHero.sculpt, for the checks */
+/* AI ideas take their turn's colour; ideas from maths, computing and the other fields keep their own. */
+const sculptStage = id => { const c = C[id], B = O.BASES[c.b]; return B && B.backbone ? null : O.stageById[c.st]; };
+const sculptColour = id => { const st = sculptStage(id); return (st && st.color) || (O.BASES[C[id].b] || {}).color || '#7B828C'; };
+const sculptLabel = id => { const st = sculptStage(id); return `<b>${esc(C[id].t)}</b><small>${st ? `Turn ${st.n} · ${esc(st.title)}` : esc(baseOf(id).name)}</small>`; };
+function mountSculpture(host){
+  if (sculpt){ sculpt.stop(); sculpt = null; }
+  if (host && window.GBSculpture) window.GBHero = {sculpt: sculpt = window.GBSculpture.mount(host, {ids: G.journey, colour: sculptColour, label: sculptLabel, open: id => { location.hash = '#idea/' + id; },
+    /* The open space beside the card, in the sculpture's own pixels: each route's destination is turned to sit there. */
+    aim: (W, H) => {
+      const card = $('.hhero .route'), hr = host.getBoundingClientRect(), top = Math.max(0, 70 - hr.top), bottom = Math.min(H, innerHeight - hr.top) - 40;
+      if (!card || innerWidth <= 960) return {x: W * 0.62, y0: top + 20, y1: Math.min(bottom, H * 0.6)};
+      const right = card.getBoundingClientRect().right - hr.left, edge = Math.min(hr.right, innerWidth) - hr.left;
+      return {x: (right + edge) / 2, y0: top + 40, y1: bottom - 40};
+    }})};
+}
+/* The route card and the sculpture light the same ideas at the same moments (see routeHtml's timings). */
+const routeTimes = n => Array.from({length: n}, (_, i) => i === 0 ? .1 : 1.05 + (i - 1) * .2);
 function renderHome(){
   const v = views.home, s = S(), last = s.last && C[s.last] ? s.last : null;
   const first = G.journey[0];
   const topics = WL ? WL.concepts.length : 0, subjects = WL ? WL.SUBJECTS.length : 0;
   v.innerHTML = `
-  <section class="hhero"><div class="wrap hgrid">
+  <section class="hhero"><div class="sculpt" aria-hidden="true"></div><p class="sculpt-hint" aria-hidden="true">Every dot is one of ${G.ids.length.toLocaleString('en-GB')} ideas · point at one</p><div class="wrap hgrid">
     <div class="hlead">
       <div class="eyebrow">Free and open · the genome of AI</div>
       <h1 class="hookh" aria-label="The maths you’re learning runs ChatGPT. So does the rest of what you learn.">The <span class="rw" id="rwA">maths</span> you’re learning runs <span class="rw" id="rwB">ChatGPT.</span></h1>
@@ -400,6 +423,7 @@ function renderHome(){
 
   <footer class="foot"><div class="wrap"><span>glassbox · open source · writing CC BY-SA 4.0, code MIT · <a href="#open">For builders: API and MCP</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Written in the open: ${written.length} of ${G.ids.length} ideas complete at all five depths. Every page is an AI-assisted draft until an expert has checked it. No adverts, no tracking.</span></div></footer>`;
   startHook();
+  mountSculpture($('.sculpt', v));
   mountWho($('.who', v));
   mountRoutes($('.route', v));
   const cores = $('.cores', v);
