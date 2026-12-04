@@ -28,5 +28,17 @@
   "name": "Full genome, December 2026",
   "role": "seed",
   "note": "Ideas completing each field's own genome, added in December 2026 with AI assistance. Not yet reviewed by a teacher or subject expert."
+ },
+ {
+  "id": "auto-2026-12",
+  "name": "AI and applied-AI additions, December 2026",
+  "role": "seed",
+  "note": "Added in December 2026 by an automated, AI-assisted run after a search audit found these ideas missing. Not yet reviewed by a teacher or subject expert."
+ },
+ {
+  "id": "pqc-2026-12",
+  "name": "Post-quantum cryptography, December 2026",
+  "role": "seed",
+  "note": "Added in December 2026 by an AI-assisted run that mapped the PQC 101 guide onto glassbox. Not yet reviewed by a teacher or subject expert."
  }
 ]

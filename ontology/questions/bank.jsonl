@@ -84,12 +84,42 @@
 {"id": "q-crash-1b", "who": "Year 9 pupil", "q": "business", "expect": {"ok": true, "focus": "ec-start-business"}}
 {"id": "q-ring3-3", "who": "Student", "q": "What is the trolley problem?", "expect": {"ok": true}}
 {"id": "q-ring3-4", "who": "Year 11 pupil", "q": "What is inflation?", "expect": {"ok": true, "mentions": ["inflation"]}}
-{"id": "q-compound-1", "who": "Banker", "q": "Transaction foundation model", "expect": {"ok": true, "intent": "closest", "mentions": ["pretraining"]}}
-{"id": "q-compound-2", "who": "Student", "q": "foundation model", "expect": {"ok": true, "focus": "pretraining"}}
+{"id": "q-compound-1", "who": "Banker", "q": "Transaction foundation model", "expect": {"ok": true, "intent": "fit", "focus": "transaction-models"}}
+{"id": "q-compound-2", "who": "Student", "q": "foundation model", "expect": {"ok": true, "focus": "foundation-models"}}
 {"id": "q-compound-3", "who": "Analyst", "q": "fraud detection", "expect": {"ok": true, "focus": "anomaly"}}
-{"id": "q-compound-4", "who": "Student", "q": "what are foundation models", "expect": {"ok": true, "intent": "what", "focus": "pretraining"}}
+{"id": "q-compound-4", "who": "Student", "q": "what are foundation models", "expect": {"ok": true, "intent": "what", "focus": "foundation-models"}}
 {"id": "q-compound-5", "who": "Student", "q": "neural network loss function", "expect": {"ok": true, "intent": "fit", "focus": "loss"}}
 {"id": "q-compound-6", "who": "Student", "q": "transactions and models", "expect": {"ok": true, "intent": "connect"}}
 {"id": "q-compound-7", "who": "Developer", "q": "database transactions", "expect": {"ok": true, "intent": "fit", "focus": "transactions"}}
 {"id":"q-meaning-1","who":"Student","q":"A test is 99% accurate and says you have a rare illness. How worried should you be?","expect":{"ok":true,"intent":"meaning"}}
 {"id":"q-meaning-2","who":"Student","q":"How could a list of three numbers describe a colour, or a person, or a word?","expect":{"ok":true,"intent":"meaning","mentions":["vector"]}}
+{"id": "q-ai-1", "who": "Banker", "q": "how do banks score credit", "expect": {"ok": true, "focus": "credit-scoring"}}
+{"id": "q-ai-2", "who": "Student", "q": "what is AGI", "expect": {"ok": true, "intent": "what", "focus": "agi"}}
+{"id": "q-ai-3", "who": "Compliance analyst", "q": "AML", "expect": {"ok": true, "focus": "financial-crime"}}
+{"id": "q-ai-4", "who": "Banker", "q": "transaction monitoring", "expect": {"ok": true, "focus": "financial-crime"}}
+{"id": "q-ai-5", "who": "Compliance analyst", "q": "KYC", "expect": {"ok": true, "focus": "financial-crime"}}
+{"id": "q-ai-6", "who": "Developer", "q": "base model", "expect": {"ok": true, "focus": "foundation-models"}}
+{"id": "q-ai-7", "who": "Engineer", "q": "AI platform", "expect": {"ok": true, "focus": "ai-platforms"}}
+{"id": "q-ai-8", "who": "Year 11 pupil", "q": "superintelligence", "expect": {"ok": true, "focus": "agi"}}
+{"id": "q-ai-9", "who": "Year 10 pupil", "q": "how do banks check for money laundering", "expect": {"ok": true, "focus": "financial-crime"}}
+{"id": "q-ai-10", "who": "Student", "q": "what is pretraining", "expect": {"ok": true, "intent": "what", "focus": "pretraining"}}
+{"id": "q-ai-11", "who": "Researcher", "q": "BLEU score", "expect": {"ok": true, "focus": "text-metrics"}}
+{"id": "q-ai-12", "who": "Developer", "q": "NeRF", "expect": {"ok": true, "focus": "neural-3d"}}
+{"id": "q-ai-13", "who": "Risk analyst", "q": "credit risk model", "expect": {"ok": true, "focus": "credit-scoring"}}
+{"id": "q-ai-14", "who": "Student", "q": "what is scikit-learn", "expect": {"ok": true, "intent": "what", "focus": "ml-libraries"}}
+{"id": "q-ai-15", "who": "Doctor", "q": "AI in healthcare", "expect": {"ok": true, "focus": "ai-healthcare"}}
+{"id": "q-ai-16", "who": "Student", "q": "what is a foundation model", "expect": {"ok": true, "intent": "what", "focus": "foundation-models"}}
+{"id": "q-pqc-1", "who": "Student", "q": "will quantum computers break encryption", "expect": {"ok": true, "focus": "q-day"}}
+{"id": "q-pqc-2", "who": "Security engineer", "q": "harvest now decrypt later", "expect": {"ok": true, "focus": "q-day"}}
+{"id": "q-pqc-3", "who": "Developer", "q": "ML-KEM", "expect": {"ok": true, "focus": "pqc-standards"}}
+{"id": "q-pqc-4", "who": "Student", "q": "what is RSA", "expect": {"ok": true, "intent": "what", "focus": "public-key"}}
+{"id": "q-pqc-5", "who": "Researcher", "q": "learning with errors", "expect": {"ok": true, "focus": "lattice-crypto"}}
+{"id": "q-pqc-6", "who": "Student", "q": "what is the difference between PQC and QKD", "expect": {"ok": true, "intent": "connect", "mentions": ["pqc", "qkd"]}}
+{"id": "q-pqc-7", "who": "Bitcoin holder", "q": "could a quantum computer steal bitcoin", "expect": {"ok": true, "focus": "quantum-blockchain"}}
+{"id": "q-pqc-8", "who": "Engineering lead", "q": "crypto-agility", "expect": {"ok": true, "focus": "crypto-agility"}}
+{"id": "q-pqc-9", "who": "Developer", "q": "X25519MLKEM768", "expect": {"ok": true, "focus": "hybrid-kex"}}
+{"id": "q-pqc-10", "who": "Student", "q": "digital signature", "expect": {"ok": true, "focus": "digital-signatures"}}
+{"id": "q-pqc-11", "who": "Student", "q": "galactic algorithm", "expect": {"ok": true, "focus": "galactic-algorithms"}}
+{"id": "q-pqc-12", "who": "Year 10 pupil", "q": "Mosca's inequality", "expect": {"ok": true, "focus": "q-day"}}
+{"id": "q-pqc-13", "who": "Student", "q": "what is post-quantum cryptography", "expect": {"ok": true, "intent": "what", "focus": "pqc"}}
+{"id": "q-pqc-14", "who": "Year 9 pupil", "q": "what is a lattice in cryptography", "expect": {"ok": true, "intent": "what", "focus": "lattice-crypto"}}
