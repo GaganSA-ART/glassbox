@@ -21,3 +21,4 @@
 {"id":"src-long-context-paper","kind":"paper","title":"Liu and colleagues (2023), on getting lost in the middle","year":2018,"note":"Named on the From memory to attention trail"}
 {"id":"src-flash-attention-paper","kind":"paper","title":"Dao and colleagues (2022); Kwon and colleagues (2023)","year":2022,"note":"Named on the From memory to attention trail"}
 {"id":"src-memory-paper","kind":"paper","title":"Lewis and colleagues (2020); Tulving (1972)","year":2020,"note":"Named on the From memory to attention trail"}
+{"id": "src-pqc101", "kind": "web", "title": "Post-Quantum Cryptography, Explained (PQC 101)", "publisher": "Alvaro Cintas", "year": 2026, "url": "https://pqc101.com/", "note": "A one-page guide to post-quantum cryptography. Every concept it teaches is mapped to glassbox ideas in ontology/maps/pqc101.json; glassbox paraphrases and does not copy it."}

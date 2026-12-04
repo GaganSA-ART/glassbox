@@ -109,3 +109,17 @@
 {"id": "q-ai-14", "who": "Student", "q": "what is scikit-learn", "expect": {"ok": true, "intent": "what", "focus": "ml-libraries"}}
 {"id": "q-ai-15", "who": "Doctor", "q": "AI in healthcare", "expect": {"ok": true, "focus": "ai-healthcare"}}
 {"id": "q-ai-16", "who": "Student", "q": "what is a foundation model", "expect": {"ok": true, "intent": "what", "focus": "foundation-models"}}
+{"id": "q-pqc-1", "who": "Student", "q": "will quantum computers break encryption", "expect": {"ok": true, "focus": "q-day"}}
+{"id": "q-pqc-2", "who": "Security engineer", "q": "harvest now decrypt later", "expect": {"ok": true, "focus": "q-day"}}
+{"id": "q-pqc-3", "who": "Developer", "q": "ML-KEM", "expect": {"ok": true, "focus": "pqc-standards"}}
+{"id": "q-pqc-4", "who": "Student", "q": "what is RSA", "expect": {"ok": true, "intent": "what", "focus": "public-key"}}
+{"id": "q-pqc-5", "who": "Researcher", "q": "learning with errors", "expect": {"ok": true, "focus": "lattice-crypto"}}
+{"id": "q-pqc-6", "who": "Student", "q": "what is the difference between PQC and QKD", "expect": {"ok": true, "intent": "connect", "mentions": ["pqc", "qkd"]}}
+{"id": "q-pqc-7", "who": "Bitcoin holder", "q": "could a quantum computer steal bitcoin", "expect": {"ok": true, "focus": "quantum-blockchain"}}
+{"id": "q-pqc-8", "who": "Engineering lead", "q": "crypto-agility", "expect": {"ok": true, "focus": "crypto-agility"}}
+{"id": "q-pqc-9", "who": "Developer", "q": "X25519MLKEM768", "expect": {"ok": true, "focus": "hybrid-kex"}}
+{"id": "q-pqc-10", "who": "Student", "q": "digital signature", "expect": {"ok": true, "focus": "digital-signatures"}}
+{"id": "q-pqc-11", "who": "Student", "q": "galactic algorithm", "expect": {"ok": true, "focus": "galactic-algorithms"}}
+{"id": "q-pqc-12", "who": "Year 10 pupil", "q": "Mosca's inequality", "expect": {"ok": true, "focus": "q-day"}}
+{"id": "q-pqc-13", "who": "Student", "q": "what is post-quantum cryptography", "expect": {"ok": true, "intent": "what", "focus": "pqc"}}
+{"id": "q-pqc-14", "who": "Year 9 pupil", "q": "what is a lattice in cryptography", "expect": {"ok": true, "intent": "what", "focus": "lattice-crypto"}}

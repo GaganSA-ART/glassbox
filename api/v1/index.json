@@ -8,14 +8,14 @@
  },
  "homepage": "https://glassbox.page",
  "counts": {
-  "ideas": 1587,
+  "ideas": 1598,
   "topics": 281,
   "subjects": 15,
-  "links": 4403,
-  "derivedMentions": 10794,
-  "sources": 23,
+  "links": 4437,
+  "derivedMentions": 10838,
+  "sources": 24,
   "byStatus": {
-   "draft": 4403
+   "draft": 4437
   }
  },
  "endpoints": {

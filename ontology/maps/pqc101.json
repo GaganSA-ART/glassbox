@@ -1,0 +1,698 @@
+{
+ "source": "src-pqc101",
+ "title": "Post-Quantum Cryptography, Explained (PQC 101)",
+ "url": "https://pqc101.com/",
+ "checked": "2026-12-04",
+ "note": "Every concept the guide teaches, section by section, and the glassbox idea that teaches it. tools/eval-map.mjs checks that each idea exists and that searching for each concept (unless search is false) lands on it.",
+ "sections": [
+  {
+   "anchor": "basics",
+   "title": "Locks, keys and one-way maths",
+   "concepts": [
+    {
+     "term": "cryptography",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "encryption",
+     "ids": [
+      "crypto",
+      "cs-security"
+     ]
+    },
+    {
+     "term": "confidentiality",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "data integrity",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "symmetric encryption",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "AES",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "AES-256",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "hash function",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "SHA-256",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "MAC",
+     "ids": [
+      "crypto"
+     ]
+    },
+    {
+     "term": "public-key cryptography",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "asymmetric encryption",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "public and private keys",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "RSA",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "RSA-2048",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "elliptic curve cryptography",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "Diffie-Hellman",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "ECDH",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "X25519",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "key exchange",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "digital signature",
+     "ids": [
+      "digital-signatures"
+     ]
+    },
+    {
+     "term": "ECDSA",
+     "ids": [
+      "digital-signatures"
+     ]
+    },
+    {
+     "term": "Ed25519",
+     "ids": [
+      "digital-signatures"
+     ]
+    },
+    {
+     "term": "one-way function",
+     "ids": [
+      "one-way-functions"
+     ]
+    },
+    {
+     "term": "trapdoor function",
+     "ids": [
+      "one-way-functions"
+     ]
+    },
+    {
+     "term": "integer factorisation",
+     "ids": [
+      "one-way-functions"
+     ]
+    },
+    {
+     "term": "discrete logarithm",
+     "ids": [
+      "one-way-functions"
+     ]
+    },
+    {
+     "term": "prime numbers",
+     "ids": [
+      "ma-number-properties"
+     ]
+    },
+    {
+     "term": "TLS",
+     "ids": [
+      "dns-tls"
+     ]
+    },
+    {
+     "term": "HTTPS",
+     "ids": [
+      "dns-tls"
+     ]
+    }
+   ]
+  },
+  {
+   "anchor": "quantum",
+   "title": "The quantum problem",
+   "concepts": [
+    {
+     "term": "qubit",
+     "ids": [
+      "qubit"
+     ]
+    },
+    {
+     "term": "superposition",
+     "ids": [
+      "superposition"
+     ]
+    },
+    {
+     "term": "interference",
+     "ids": [
+      "interference"
+     ]
+    },
+    {
+     "term": "entanglement",
+     "ids": [
+      "entanglement"
+     ]
+    },
+    {
+     "term": "quantum computing",
+     "ids": [
+      "bqp"
+     ]
+    },
+    {
+     "term": "Shor's algorithm",
+     "ids": [
+      "shor"
+     ]
+    },
+    {
+     "term": "period finding",
+     "ids": [
+      "shor"
+     ]
+    },
+    {
+     "term": "Grover's algorithm",
+     "ids": [
+      "grover"
+     ]
+    },
+    {
+     "term": "quantum search",
+     "ids": [
+      "grover"
+     ]
+    },
+    {
+     "term": "CRQC",
+     "ids": [
+      "q-day"
+     ]
+    },
+    {
+     "term": "cryptographically relevant quantum computer",
+     "ids": [
+      "q-day"
+     ]
+    },
+    {
+     "term": "Q-Day",
+     "ids": [
+      "q-day"
+     ]
+    },
+    {
+     "term": "physical vs logical qubits",
+     "ids": [
+      "logical-qubits"
+     ]
+    },
+    {
+     "term": "logical qubits",
+     "ids": [
+      "logical-qubits"
+     ]
+    },
+    {
+     "term": "quantum error correction",
+     "ids": [
+      "qec"
+     ]
+    },
+    {
+     "term": "how many qubits to break RSA",
+     "ids": [
+      "q-day"
+     ]
+    },
+    {
+     "term": "harvest now decrypt later",
+     "ids": [
+      "q-day"
+     ]
+    },
+    {
+     "term": "Mosca's inequality",
+     "ids": [
+      "q-day"
+     ]
+    }
+   ]
+  },
+  {
+   "anchor": "new",
+   "title": "The replacements",
+   "concepts": [
+    {
+     "term": "post-quantum cryptography",
+     "ids": [
+      "pqc"
+     ]
+    },
+    {
+     "term": "PQC",
+     "ids": [
+      "pqc"
+     ]
+    },
+    {
+     "term": "quantum-safe cryptography",
+     "ids": [
+      "pqc"
+     ]
+    },
+    {
+     "term": "quantum key distribution",
+     "ids": [
+      "qkd"
+     ]
+    },
+    {
+     "term": "QKD",
+     "ids": [
+      "qkd"
+     ]
+    },
+    {
+     "term": "quantum cryptography",
+     "ids": [
+      "qkd"
+     ]
+    },
+    {
+     "term": "NIST post-quantum standards",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "ML-KEM",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "Kyber",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "FIPS 203",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "ML-DSA",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "Dilithium",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "FIPS 204",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "SLH-DSA",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "SPHINCS+",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "FIPS 205",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "FN-DSA",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "FIPS 206",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "HQC",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "key encapsulation mechanism",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "KEM",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "FrodoKEM",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "Classic McEliece",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "code-based cryptography",
+     "ids": [
+      "pqc-standards"
+     ]
+    },
+    {
+     "term": "hash-based signatures",
+     "ids": [
+      "digital-signatures"
+     ]
+    },
+    {
+     "term": "lattice cryptography",
+     "ids": [
+      "lattice-crypto"
+     ]
+    },
+    {
+     "term": "lattice problems",
+     "ids": [
+      "lattice-crypto"
+     ]
+    },
+    {
+     "term": "learning with errors",
+     "ids": [
+      "lattice-crypto"
+     ]
+    },
+    {
+     "term": "LWE",
+     "ids": [
+      "lattice-crypto"
+     ]
+    },
+    {
+     "term": "Module-LWE",
+     "ids": [
+      "lattice-crypto"
+     ]
+    },
+    {
+     "term": "structured lattices",
+     "ids": [
+      "lattice-crypto"
+     ]
+    },
+    {
+     "term": "closest vector problem",
+     "ids": [
+      "lattice-crypto"
+     ]
+    }
+   ]
+  },
+  {
+   "anchor": "timeline",
+   "title": "How we got here",
+   "concepts": [
+    {
+     "term": "RSA (Rivest, Shamir and Adleman, 1977)",
+     "ids": [
+      "public-key"
+     ],
+     "search": false
+    },
+    {
+     "term": "elliptic curves (Koblitz and Miller, 1985)",
+     "ids": [
+      "public-key"
+     ],
+     "search": false
+    },
+    {
+     "term": "Shor's algorithm (1994)",
+     "ids": [
+      "shor"
+     ],
+     "search": false
+    },
+    {
+     "term": "learning with errors (Regev, 2005)",
+     "ids": [
+      "lattice-crypto"
+     ],
+     "search": false
+    },
+    {
+     "term": "NIST competition (2016)",
+     "ids": [
+      "pqc-standards"
+     ],
+     "search": false
+    },
+    {
+     "term": "SIKE broken (2022)",
+     "ids": [
+      "pqc-standards"
+     ],
+     "search": false
+    },
+    {
+     "term": "FIPS 203, 204 and 205 (August 2024)",
+     "ids": [
+      "pqc-standards"
+     ],
+     "search": false
+    },
+    {
+     "term": "HQC chosen (March 2025)",
+     "ids": [
+      "pqc-standards"
+     ],
+     "search": false
+    },
+    {
+     "term": "NIST IR 8547: RSA and elliptic curves deprecated after 2030, disallowed after 2035",
+     "ids": [
+      "crypto-agility"
+     ],
+     "search": false
+    },
+    {
+     "term": "Anthropic's structured-lattice quantum algorithm (November 2026)",
+     "ids": [
+      "galactic-algorithms"
+     ],
+     "search": false
+    }
+   ]
+  },
+  {
+   "anchor": "news",
+   "title": "A 'galactic' attack, decoded",
+   "concepts": [
+    {
+     "term": "galactic algorithm",
+     "ids": [
+      "galactic-algorithms"
+     ]
+    },
+    {
+     "term": "hybrid key exchange",
+     "ids": [
+      "hybrid-kex"
+     ]
+    },
+    {
+     "term": "X25519MLKEM768",
+     "ids": [
+      "hybrid-kex"
+     ]
+    },
+    {
+     "term": "post-quantum TLS",
+     "ids": [
+      "hybrid-kex"
+     ]
+    }
+   ]
+  },
+  {
+   "anchor": "bitcoin",
+   "title": "Bitcoin and crypto",
+   "concepts": [
+    {
+     "term": "is bitcoin quantum safe",
+     "ids": [
+      "quantum-blockchain"
+     ]
+    },
+    {
+     "term": "quantum bitcoin",
+     "ids": [
+      "quantum-blockchain"
+     ]
+    },
+    {
+     "term": "BIP-360",
+     "ids": [
+      "quantum-blockchain"
+     ]
+    },
+    {
+     "term": "Schnorr signatures",
+     "ids": [
+      "digital-signatures"
+     ]
+    },
+    {
+     "term": "secp256k1",
+     "ids": [
+      "public-key"
+     ]
+    },
+    {
+     "term": "blockchain",
+     "ids": [
+      "cs-emerging-tech"
+     ]
+    },
+    {
+     "term": "bitcoin",
+     "ids": [
+      "cs-emerging-tech"
+     ]
+    }
+   ]
+  },
+  {
+   "anchor": "action",
+   "title": "What to do",
+   "concepts": [
+    {
+     "term": "crypto-agility",
+     "ids": [
+      "crypto-agility"
+     ]
+    },
+    {
+     "term": "crypto inventory",
+     "ids": [
+      "crypto-agility"
+     ]
+    },
+    {
+     "term": "CBOM",
+     "ids": [
+      "crypto-agility"
+     ]
+    },
+    {
+     "term": "post-quantum migration",
+     "ids": [
+      "crypto-agility"
+     ]
+    },
+    {
+     "term": "PQC migration",
+     "ids": [
+      "crypto-agility"
+     ]
+    }
+   ]
+  }
+ ]
+}
