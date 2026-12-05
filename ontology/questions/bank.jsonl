@@ -93,3 +93,8 @@
 {"id": "q-compound-7", "who": "Developer", "q": "database transactions", "expect": {"ok": true, "intent": "fit", "focus": "transactions"}}
 {"id":"q-meaning-1","who":"Student","q":"A test is 99% accurate and says you have a rare illness. How worried should you be?","expect":{"ok":true,"intent":"meaning"}}
 {"id":"q-meaning-2","who":"Student","q":"How could a list of three numbers describe a colour, or a person, or a word?","expect":{"ok":true,"intent":"meaning","mentions":["vector"]}}
+{"id": "w1205a", "who": "Year 12 pupil", "q": "What do I need before logical qubits?", "expect": {"intent": "before", "focus": "logical-qubits", "mentions": ["qubit"]}}
+{"id": "w1205b", "who": "Year 10 pupil", "q": "how is game theory connected to playing games", "expect": {"intent": "connect", "path": ["ec-games", "game-search"], "max_steps": 1}}
+{"id": "w1205c", "who": "Engineer", "q": "Is latency the same as throughput?", "expect": {"intent": "connect", "mentions": ["latency", "throughput"], "edge_types": ["confused-with"]}}
+{"id": "w1205d", "who": "Engineer", "q": "What do I need to know before multi-head attention?", "expect": {"intent": "before", "focus": "multi-head", "mentions": ["qkv"]}}
+{"id": "w1205e", "who": "Year 11 pupil", "q": "how are conductors and insulators connected to GPUs", "expect": {"intent": "connect", "path": ["ph-conductors", "gpu"], "max_steps": 1}}
