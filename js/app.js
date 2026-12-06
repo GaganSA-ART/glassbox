@@ -568,9 +568,14 @@ function renderIdea(id, depthArg){
       <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#genome/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
     </nav>
     <article class="cmain">
-      <div class="ctop">${baseOf(id).field ? `<span class="st" style="color:${baseOf(id).color}">From another field</span>` : `<a class="st" href="#genome/${rs}" style="text-decoration:none;color:${st.color}">Turn ${st.n} · ${esc(st.title)}</a>`}<span class="dot"></span><span class="locus" style="--bc:${colorOf(id)}">${badge(id)}${esc(baseOf(id).name)}${baseOf(id).field ? '' : G.backbone(id) ? ', just in time' : ''}</span>${c.gate ? '<span class="dot"></span><span class="gatel">◆ Gateway idea</span>' : ''}</div>
-      <h1 class="ctitle">${esc(c.t)}</h1>
-      ${c.q ? `<p class="chook">${esc(c.q)}</p>` : `<p class="chook">${esc(baseOf(id).q)}</p>`}
+      <header class="chero" style="--hc:${colorOf(id)}">
+        ${heroField(id)}
+        <div class="htags">${baseOf(id).field ? `<span class="htag k">From another field</span>` : `<a class="htag k" href="#genome/${rs}" aria-label="Turn ${st.n}: ${esc(st.title)}" title="${esc(st.title)}">Turn ${st.n}</a>`}<span class="htag"><i></i>${esc(baseOf(id).name)}${baseOf(id).field ? '' : G.backbone(id) ? ', just in time' : ''}</span>${c.gate ? '<span class="htag">◆ Gateway</span>' : ''}<span class="hstep" aria-label="Idea ${G.step[id]} of ${G.journey.length} in reading order">${G.step[id]} / ${G.journey.length.toLocaleString('en-GB')}</span></div>
+        <h1 class="ctitle htitle" style="--lw:${Math.max(8, ...c.t.split(/\s+/).map(w => w.length))}">${esc(c.t)}</h1>
+        <p class="hsay">${esc(c.s)}</p>
+        <p class="hdraft"><span>AI-assisted draft</span>until a teacher checks it</p>
+        <div class="hq"><span class="k">Hold this question</span><p class="chook">${esc(c.q || baseOf(id).q)}</p></div>
+      </header>
       ${c.written ? lensHTML(depth) : ''}
       <div class="depth" id="depth"></div>
       ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
@@ -597,6 +602,11 @@ function renderIdea(id, depthArg){
       <div class="nbh"><header>Neighbourhood</header>${neighbourhood(id)}<footer><a href="#dive/${id}">Fly to it on the map →</a></footer></div>
     </aside>
   </div>`;
+
+  const hero = $('.chero', v);
+  fitTitle($('.htitle', v));
+  if (heroIO) heroIO.disconnect();
+  if (hero && 'IntersectionObserver' in window){ heroIO = new IntersectionObserver(([e]) => hero.classList.toggle('off', !e.isIntersecting)); heroIO.observe(hero); }
 
   const paint = (n, animate) => {
     depth = n;
@@ -670,6 +680,31 @@ function wireCheck(box, key, q){
   };
   if (prev !== undefined) reveal(prev, false);
   $$('.opt', el).forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; S().checks[key] = i; store.save(); reveal(i, true); }));
+}
+
+/* The idea hero's frosted field: the idea's own neighbourhood, what it builds on (left) and what it
+   leads to (right), drawn large and blurred behind the title so the page arrives with a presence
+   rather than an animation. Same data as the Neighbourhood map, no extra files. */
+let heroIO = null;
+/* The title is sized from its longest word; a word of wide letters (Momentum, Unemployment) can
+   still overrun, so measure and shrink just enough. Again once the web font arrives, and on resize. */
+function fitTitle(h){
+  if (!h || !h.isConnected) return;
+  h.style.fontSize = '';
+  const w = h.clientWidth;
+  if (h.scrollWidth > w + 1) h.style.fontSize = Math.max(26, Math.floor(parseFloat(getComputedStyle(h).fontSize) * w / h.scrollWidth) - 1) + 'px';
+}
+addEventListener('resize', () => fitTitle($('.view.on .htitle')), {passive: true});
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitTitle($('.view.on .htitle')));
+function heroField(id){
+  const L = G.req(id).slice(0, 6), R = G.leadsTo(id).slice(0, 6), cy = 270;
+  const at = (list, x) => list.map((n, i) => ({n, x, y: cy + (i - (list.length - 1) / 2) * 60}));
+  const pts = [...at(L, 60), ...at(R, 360)];
+  const path = p => p.x < 200 ? `M60 ${p.y} C 150 ${p.y}, 150 ${cy}, 225 ${cy}` : `M245 ${cy} C 300 ${cy}, 300 ${p.y}, 360 ${p.y}`;
+  return `<svg class="hfield" aria-hidden="true" focusable="false" viewBox="0 0 390 560" preserveAspectRatio="xMidYMid slice">
+    <g fill="none" stroke-width="5" stroke-linecap="round">${pts.map(p => `<path d="${path(p)}" stroke="${colorOf(p.n)}"/>`).join('')}</g>
+    <circle cx="235" cy="${cy}" r="96" fill="${colorOf(id)}" opacity=".32"/><circle class="hcore" cx="235" cy="${cy}" r="50" fill="#2B2453" style="fill:color-mix(in srgb,${colorOf(id)} 35%,#15181D)"/>
+    ${pts.map(p => `<circle class="hn" cx="${p.x}" cy="${p.y}" r="11" fill="${colorOf(p.n)}"/>`).join('')}</svg>`;
 }
 
 /* Neighbourhood: what this idea rests on, and what rests on it */
