@@ -274,8 +274,15 @@ main{min-height:100vh}
 .nbh{border:1px solid var(--line);border-radius:var(--r);background:var(--ink2);overflow:hidden}
 .nbh header{padding:14px 16px 0;font:600 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--tx3)}
 .nbh svg{display:block;width:100%;height:auto}
+.nbh svg text{font:400 12px var(--sans);fill:var(--tx2)}
+.nbh svg text.nbk{font:600 9.5px var(--mono);letter-spacing:.1em;fill:var(--tx3)}
+.nbh svg text.nbq{font-size:11.5px;fill:var(--tx3)}
+.nbh svg .nbhit{fill:transparent}
 .nbh svg a text{transition:fill .2s}
-.nbh svg a:hover text{fill:#fff}
+.nbh svg a:hover text,.nbh svg a:focus-visible text{fill:var(--tx)}
+/* On phones the side column is hidden, so the map sits inside "Where it sits" */
+.nbh-m{display:none;margin:4px 0 22px}
+@media (max-width:900px){ .nbh-m{display:block} }
 .nbh footer{padding:0 16px 14px;font-size:12.5px;color:var(--tx3)}
 .nbh footer a{color:var(--tx2)}
 .minimap{margin-top:14px;font-size:12.5px;color:var(--tx3);display:flex;gap:8px;align-items:center}

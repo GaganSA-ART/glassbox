@@ -225,7 +225,7 @@ function findAll(q){
 
 /* ---------- Where does this fit? One idea, its neighbours and its climb to AI ---------- */
 function shortestUp(a, b){
-  const allowed = G.ancestors(b); allowed.add(b);
+  const allowed = new Set(G.ancestors(b)); allowed.add(b);   // a copy: G.ancestors is cached and shared
   const prev = new Map([[a, null]]), q = [a];
   while (q.length){ const x = q.shift(); if (x === b) break; G.leadsTo(x).forEach(y => { if (allowed.has(y) && !prev.has(y)){ prev.set(y, x); q.push(y); } }); }
   if (!prev.has(b)) return null;
@@ -800,6 +800,7 @@ function renderIdea(id, depthArg){
       <a class="divein sm" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Fly to it on the map</b>See what it stands on and what it opens, across the whole field</span><span class="ar">→</span></a>
       </section>
       <section class="conn"><h3>Where it sits</h3>
+        <div class="nbh nbh-m" aria-label="Neighbourhood">${neighbourhood(id, 44)}</div>
         ${opens.length ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(x => pill(x, whyOf(x, id))).join('')}</div></div>` : ''}
         ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...xs].map(([x, w]) => pill(x, w)).join('')}</div></div>`).join('')}
       </section>
@@ -889,23 +890,25 @@ function wireCheck(box, key, q){
 }
 
 /* Neighbourhood: what this idea rests on, and what rests on it */
-function neighbourhood(id){
+function neighbourhood(id, rowH = 34){
+  /* rowH 44 on phones, so every name is a full-size tap target */
   const L = G.req(id).slice(0, 6), R = G.leadsTo(id).slice(0, 6);
-  const W = 340, rowH = 34, H = Math.max(150, Math.max(L.length, R.length) * rowH + 50), cy = H / 2;
+  const W = 340, top = 26, H = top + Math.max(150, Math.max(L.length, R.length) * rowH + 40), cy = top + (H - top) / 2;
   const col = (list, x, anchor) => list.map((n, i) => {
     const y = cy + (i - (list.length - 1) / 2) * rowH;
     const t = C[n].t.length > 16 ? C[n].t.slice(0, 15).trim() + '…' : C[n].t;
-    const cx = anchor === 'end' ? x + 8 : x - 8;
-    return {n, y, svg: `<a href="#idea/${n}" data-ref="${n}"><circle cx="${cx}" cy="${y}" r="4.5" fill="${colorOf(n)}" opacity="${C[n].written ? 1 : .45}"/><text x="${anchor === 'end' ? x - 2 : x + 2}" y="${y + 4}" text-anchor="${anchor}" font-size="12" font-family="Inter" fill="#a9bcc5">${esc(t)}</text></a>`, cx};
+    const cx = anchor === 'end' ? x + 8 : x - 8, hx = anchor === 'end' ? 0 : x - 14;
+    return {n, y, svg: `<a href="#idea/${n}" data-ref="${n}"><title>${esc(C[n].t)}</title><rect class="nbhit" x="${hx}" y="${y - rowH / 2}" width="${anchor === 'end' ? x + 14 : W - hx}" height="${rowH}"/><circle cx="${cx}" cy="${y}" r="4.5" fill="${colorOf(n)}" opacity="${C[n].written ? 1 : .45}"/><text x="${anchor === 'end' ? x - 2 : x + 2}" y="${y + 4}" text-anchor="${anchor}" font-size="12">${esc(t)}</text></a>`, cx};
   });
   const lc = col(L, 112, 'end'), rc = col(R, 228, 'start');
   const curve = (x1, y1, x2, y2, c) => `<path d="M${x1} ${y1} C ${(x1 + x2) / 2} ${y1}, ${(x1 + x2) / 2} ${y2}, ${x2} ${y2}" fill="none" stroke="${c}" stroke-opacity=".45" stroke-width="1.3"/>`;
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Ideas this builds on, and ideas it leads to">
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Ideas ${esc(C[id].t)} builds on, and ideas it leads to">
+    <text class="nbk" x="112" y="${top}" text-anchor="end">BUILDS ON</text><text class="nbk" x="228" y="${top}">LEADS TO</text>
     ${lc.map(p => curve(p.cx, p.y, W / 2 - 10, cy, colorOf(p.n))).join('')}${rc.map(p => curve(W / 2 + 10, cy, p.cx, p.y, colorOf(id))).join('')}
     <circle cx="${W / 2}" cy="${cy}" r="18" fill="${colorOf(id)}" opacity=".16"/><circle cx="${W / 2}" cy="${cy}" r="8" fill="${colorOf(id)}"/>
     ${lc.map(p => p.svg).join('')}${rc.map(p => p.svg).join('')}
-    ${!L.length ? `<text x="78" y="${cy + 4}" text-anchor="middle" font-size="11.5" fill="#71878f" font-family="Inter">a starting point</text>` : ''}
-    ${!R.length ? `<text x="262" y="${cy + 4}" text-anchor="middle" font-size="11.5" fill="#71878f" font-family="Inter">the summit</text>` : ''}
+    ${!L.length ? `<text class="nbq" x="78" y="${cy + 4}" text-anchor="middle">a starting point</text>` : ''}
+    ${!R.length ? `<text class="nbq" x="262" y="${cy + 4}" text-anchor="middle">the summit</text>` : ''}
   </svg>`;
 }
 
