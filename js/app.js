@@ -796,6 +796,21 @@ function sitsHTML(id){
     ${req.length > L.length ? `<span class="smore l">and ${req.length - L.length} more</span>` : ''}${opens.length > R.length ? `<span class="smore r">and ${opens.length - R.length} more</span>` : ''}
   </div>`;
 }
+/* A big title never breaks inside a word: if its longest word is wider than the space, the
+   title shrinks just enough. Measured again once the web font arrives and when the window changes. */
+let fitCanvas = null;
+function fitTitle(h){
+  if (!h || !h.isConnected) return;
+  h.style.fontSize = '';
+  const cs = getComputedStyle(h), size = parseFloat(cs.fontSize), ls = parseFloat(cs.letterSpacing) || 0;
+  const c = (fitCanvas = fitCanvas || document.createElement('canvas').getContext('2d'));
+  c.font = `${cs.fontWeight} ${size}px ${cs.fontFamily}`;
+  const widest = Math.max(...h.textContent.split(/\s+/).filter(Boolean).map(w => c.measureText(w).width + ls * w.length));
+  const room = h.clientWidth;
+  if (widest > room && room > 0) h.style.fontSize = Math.floor(size * room / widest * 0.97) + 'px';
+}
+addEventListener('resize', () => fitTitle($('#v-idea .ftitle')));
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitTitle($('#v-idea .ftitle')));
 function renderIdea(id, depthArg){
   const c = C[id], st = stageOf(id), s = S();
   let depth = depthArg >= 1 && depthArg <= 5 ? depthArg : s.depth;
@@ -860,6 +875,7 @@ function renderIdea(id, depthArg){
           : `<a class="fnext" href="#genome"><span class="k">The last idea in the reading order</span><b>The whole field</b><span class="s">See every idea on one page.</span></a>`}
   </div>`;
 
+  fitTitle($('.ftitle', v));
   /* The figure plays only while you can see it. */
   if (renderIdea.io) renderIdea.io.disconnect();
   renderIdea.io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting)), {threshold: 0.15}) : null;
