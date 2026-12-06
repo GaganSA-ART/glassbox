@@ -39,7 +39,7 @@ The ontology lives in `ontology/` as plain text; everything else is generated fr
 ## The engine under the glass
 
 ```
- GLASS     the site: Atlas · Ask · Your DNA · idea pages        any AI assistant, through MCP
+ GLASS     the site: Fly · Subjects · Genome · idea pages       any AI assistant, through MCP
              │                                                    │
  SERVE     static API  api/v1/graph.json, graph.jsonld (SKOS), nodes/<id>.json
            MCP server  mcp/server.mjs (local) · worker/ (hosted: /mcp, /api/ask)
@@ -57,17 +57,16 @@ The ontology lives in `ontology/` as plain text; everything else is generated fr
  STORE     ontology/: ideas, school topics, typed links, sources, questions. In git.
              ▲
  GROW      tools/discover (a syllabus in, proposals out) · tools/learn (anonymous, opt-in
-           signals show where readers get stuck) · tools/discover/review.mjs (a person decides)
+           signals, collected before December 2026) · tools/discover/review.mjs (a person decides)
 ```
 
 The rest of the site:
 
 ```
 content/*.md      the writing, one block per idea, five depths each → tools/build-content.py → data/w*.js
-data/trails.js    trails: one thread followed across turns in the order it was discovered
 data/reading.js   chapter pointers into the reference shelf
 js/graph.js       depth levels, the journey order, goal paths, the adaptive "find my place" check
-js/app.js         the experience: start page, Ask, journey, turns, trails, idea pages, map, Your DNA, the open graph
+js/app.js         the experience: one map with three ways of seeing it (Fly, the home page; Subjects; Genome) and a page for every idea
 js/atlas.js       the Atlas: school subjects by year around the helix; traces an answer's route
 js/map3d.js       the 3D map (three.js)
 js/toys.js        hands-on pieces
@@ -78,10 +77,7 @@ js/md.js          renderer for the writing format (KaTeX for maths)
 
 **Deploying.** `npm run build:site` writes `dist/`: the static site plus `dist/_worker.js`, the engine bundled for Cloudflare Pages' advanced mode. Upload `dist/` (or its zip) to the Pages project by drag and drop, and the same deployment serves the site, `/api/v1/*`, `/api/ask`, `/api/signal` and the hosted MCP server at `/mcp`. `dist/_routes.json` limits the worker to those four routes, so every page and static file is served straight from Cloudflare's edge without counting against the worker's request allowance. The repository has `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets, so the `deploy` job in `.github/workflows/glassbox.yml` publishes every change to `main` to glassbox.page after the checks pass. Drag and drop is no longer needed. Learning signals are stored only if a D1 database is bound to the project as `DB` (schema in `worker/schema.sql`); without it they are accepted and dropped. Signals are best effort: if the database refuses a write, the reader still gets the same quiet reply.
 
-**Accounts.** Readers can sign in with Google or Apple to keep their progress on every device (`worker/src/accounts.mjs`). Progress always lives on the device first; signing in adds a copy that is merged across devices, so nothing done offline or on another device is lost. Only the provider's id for the person, a first name and the progress record are stored: no email address is requested or kept, the session token is stored only as a hash, and "Delete my account" removes everything. Learners whose school blocks Google and Apple can use a **save code** instead: a private 16-character code (80 random bits, no look-alike characters) made in one tap and typed on any other device. Only a hash of it is stored, so it cannot be recovered; losing it leaves progress on the device but stops it moving. Save codes need no setup. Google and Apple each switch on when their settings exist in the Pages project:
-- Google: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` (an OAuth web client with redirect URI `https://glassbox.page/auth/google/callback`).
-- Apple: `APPLE_CLIENT_ID` (a Services ID), `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (the .p8 key), with return URL `https://glassbox.page/auth/apple/callback`.
-`npm run test:accounts` runs the whole sign-in, sync and delete flow against a real SQLite database. Model rewording for young readers is off unless an `ANTHROPIC_API_KEY` secret is set, and even then a rewording is only shown if it names nothing the graph did not and adds no numbers. `worker/wrangler.toml` deploys the same engine as a standalone Worker instead, if you prefer.
+**Accounts.** The site no longer offers sign-in. `worker/src/accounts.mjs` still serves accounts made before December 2026, so that anyone still signed in sees a note with a button that deletes their account and saved progress (`DELETE /api/me`). Only the provider's id for the person, a first name and the progress record were ever stored: no email address, and the session token only as a hash. `npm run test:accounts` still runs the sign-in, sync and delete flow against a real SQLite database. Model rewording for young readers is off unless an `ANTHROPIC_API_KEY` secret is set, and even then a rewording is only shown if it names nothing the graph did not and adds no numbers. `worker/wrangler.toml` deploys the same engine as a standalone Worker instead, if you prefer.
 
 **Using it from an AI assistant.** Hosted: add `https://glassbox.page/mcp` as a remote MCP server. Local: `{"mcpServers": {"glassbox": {"command": "node", "args": ["/path/to/glassbox/mcp/server.mjs"]}}}`. Tools: `ask`, `find`, `get`, `connect`, `school_topics`.
 
@@ -89,17 +85,17 @@ js/md.js          renderer for the writing format (KaTeX for maths)
 
 **Links.** Prerequisites ("builds on") form a directed acyclic graph; the build fails on a cycle. Other typed links: part of, a kind of, uses, often confused with, protects against. Every `[[id]]` in the writing also becomes a "mentions" link, so the map grows as the writing does.
 
-**Your DNA.** The learner's own genome. An idea's clarity is the share of everything beneath it (all its prerequisites, transitively) that the learner understands. Understood ideas glow, ideas whose prerequisites are all understood pulse as within reach, and the rest brighten with clarity. Marking an idea understood shows its ripple: what came within reach, what grew clearer, and which frame of thought (base) it strengthens. A replay scrubs through the journey to show the helix lighting up.
+**The site.** One map with three ways of seeing it, switched from the bar on every page. **Fly** is the home page: pick something from school or an idea from AI and the 3D map flies you to it, shows what it stands on and what it opens, and lets you read it at any of the five depths. **Subjects** lays out every school subject year by year around the genome. **Genome** puts every idea in one table, turns down the side and the eight bases across the top. Every idea also has its own page, with the five depths, check questions, its figure and where it sits. Old links to pages that have gone (the start page, Learn, Your DNA, Ask, Down to the roots and others) land on the nearest page that remains.
 
 **The Atlas and the world layer.** `data/world.js` maps what pupils learn at school to the genome. Version one follows the pathway at The British International School Abu Dhabi: the English National Curriculum (Years 1 to 9), Cambridge and Edexcel IGCSEs (Years 10 and 11) and the IB Diploma (Years 12 and 13). Fifteen subjects, grouped by the OECD fields of research, hold 169 topics, each with the years it is taught. Every topic has at least one bridge into the genome, and every bridge is one of seven honest kinds: same idea, same maths, works like, where it came from, built from, AI at work here, and false friend (same word, different meaning). Cross-subject links join topics directly (displacement in physics is a vector in maths). The Atlas draws each subject as a lane from Year 1 to Year 13 around the helix; touching a topic, a subject or a point on the helix lights its bridges, and the lens below explains them. Setting your school year lights what school has already given you. The world layer lives in `ontology/nodes/topics.jsonl` and `ontology/edges/school.jsonl`.
 
-**Ask.** One box, on the home page and the Atlas: "Where does the periodic table fit?", "How is displacement connected to gradient descent?", "Is attention in psychology the same as attention in AI?", "What do I need before backprop?". The engine works out what is being asked and about what, answers only from the graph, lights the route on the Atlas, and says how far to trust each link. When the graph has no answer it says so. Two things with the same name are told apart (attention in Psychology, attention in AI), and the climb to AI people know (ChatGPT, YouTube recommendations, face unlock, agents) goes onto each landmark's spine by the shortest route, then up it.
+**Ask.** The engine answers questions such as "Where does the periodic table fit?" or "What do I need before backprop?" only from the graph, through `/api/ask` and the MCP server. It works out what is being asked and about what, says how far to trust each link, and says so when the graph has no answer. Two things with the same name are told apart (attention in Psychology, attention in AI), and the climb to AI people know (ChatGPT, YouTube recommendations, face unlock, agents) goes onto each landmark's spine by the shortest route, then up it.
 
-**The open graph.** `#open` on the site shows how many links are drafts, checked or certified, how a link earns trust, and how to use the API and the MCP server. Readers can switch on anonymous learning signals there: which idea, and whether it was understood, got stuck on or asked about. Nothing else.
+**Trust.** Every link is a draft, checked or certified, and says why it holds. The API and the MCP server report the status of every link they use.
 
 **The engineer's toolkit.** The systems strand was checked against SWEBOK v4's knowledge areas, DORA's delivery metrics and descriptions of the forward deployed engineer role. It now includes code hosting and merge requests (GitHub, GitLab), branching, code review, integration tests, linters and type checks, builds, releases, feature flags, schema migrations, event streams, system design and design documents, requirements and estimation, on-call and postmortems, delivery metrics, common web attacks and threat modelling, replication and consensus, coding with AI, customer discovery, scoping a pilot, prototypes, integration with existing systems, interfaces for AI products, adoption, CPUs, GPU sharing and chip design.
 
-**Find my place.** Knowledge Space Theory: knowing an idea implies knowing what it rests on. Answers are scored with slip and guess rates, evidence spreads up and down the graph, and each next question is the one expected to remove the most uncertainty. In simulation it places learners within about one idea in 7–10 questions.
+**Find my place.** `js/graph.js` still holds an adaptive placement check based on Knowledge Space Theory (knowing an idea implies knowing what it rests on, scored with slip and guess rates). The site no longer shows it.
 
 ## Writing a new idea
 

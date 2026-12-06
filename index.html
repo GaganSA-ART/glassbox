@@ -17,43 +17,28 @@
 <link rel="stylesheet" href="vendor/katex/katex.min.css">
 <link rel="stylesheet" href="css/gb.css">
 <link rel="stylesheet" href="css/across.css">
-<link rel="stylesheet" href="css/roots.css">
 <link rel="stylesheet" href="css/figs-light.css">
 <link rel="modulepreload" href="vendor/three.module.min.js">
 </head>
 <body>
 <a class="vh" href="#main">Skip to content</a>
 <header class="bar">
-  <a class="brand" href="#"><i aria-hidden="true"></i><span>glassbox</span></a>
-  <button class="sbtn" data-find="" aria-label="Find an idea or a school topic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Find</span></button>
-  <nav class="nav" aria-label="Main">
-    <a href="#journey" data-v="learn">Learn</a>
-    <a href="#dive" data-v="map">Map</a>
+  <a class="brand" href="#" aria-label="glassbox, home"><i aria-hidden="true"></i><span>glassbox</span></a>
+  <nav class="tabs" aria-label="Ways to see the map">
+    <a href="#" data-v="dive" title="Fly to any idea and see what it stands on">Fly</a>
+    <a href="#atlas" data-v="atlas" title="Start from a school subject">Subjects</a>
+    <a href="#genome" data-v="genome" title="Every idea in one table">Genome</a>
   </nav>
-  <a class="acct" id="acct" href="#dna" data-v="you" aria-label="You: your progress and account"></a>
 </header>
 <main id="main">
-  <div class="view" id="v-home"></div>
-  <div class="view" id="v-journey"></div>
-  <div class="view" id="v-turn"></div>
-  <div class="view" id="v-trail"></div>
-  <div class="view" id="v-dna"></div>
-  <div class="view" id="v-fit"></div>
-  <div class="view" id="v-atlas"></div>
-  <div class="view" id="v-ask"></div>
-  <div class="view" id="v-open"></div>
-  <div class="view" id="v-idea"></div>
-  <div class="view" id="v-genome"></div>
-  <div class="view" id="v-across"></div>
-  <div class="view" id="v-roots"></div>
-  <div class="view" id="v-map"></div>
-  <div class="view" id="v-check"></div>
   <div class="view" id="v-dive"></div>
+  <div class="view" id="v-atlas"></div>
+  <div class="view" id="v-genome"></div>
+  <div class="view" id="v-idea"></div>
 </main>
 <noscript><p style="padding:100px 24px;max-width:600px;margin:auto">glassbox needs JavaScript to draw the map and switch between depths. The writing itself lives in the content folder of the source code.</p></noscript>
 <script src="vendor/katex/katex.min.js" defer></script>
 <script src="data/core.js" defer></script>
-<script src="data/trails.js" defer></script>
 <script src="data/written.js" defer></script>
 <script src="data/school.js" defer></script>
 <script src="data/world.js" defer></script>
@@ -64,7 +49,6 @@
 <script src="js/toys.js" defer></script>
 <script src="js/atlas.js" defer></script>
 <script src="js/engine.js" defer></script>
-<script src="js/sculpture.js" defer></script>
 <script src="js/app.js" defer></script>
 </body>
 </html>
