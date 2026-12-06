@@ -105,11 +105,17 @@ const pill = (id, why) => `<a class="pill" href="#idea/${id}" data-ref="${id}"${
 /* Why a link holds: whyOf('backprop', 'chain-rule') reads the reason on "backprop builds on chain rule". */
 const whyOf = (from, to, legacy = 'req') => (C[from] && C[from].w && C[from].w[legacy] && C[from].w[legacy][to]) || '';
 const md = src => MD.render(src, ref);
-/* Figures are loaded once, only when a page first needs one. */
-let figsP = null;
+/* Figures come in parts of twenty ideas in reading order (data/figs/p<N>.json), fetched only when a
+   page needs one; the next idea's figure has usually arrived with the current one. If a part ever
+   lacks the figure it should hold, map.json says where it really is. */
+const figPartP = {};
+let figMapP = null;
+const figPart = n => figPartP[n] || (figPartP[n] = fetch(`data/figs/p${n}.json`).then(r => r.ok ? r.json() : {})
+  .then(P => { T.IDEAFIGS = Object.assign(T.IDEAFIGS || {}, P); }).catch(() => { delete figPartP[n]; }));
+const loadFig = id => figPart(G.figPart(id)).then(() => (T.IDEAFIGS && T.IDEAFIGS[id]) ? null
+  : (figMapP || (figMapP = fetch('data/figs/map.json').then(r => r.ok ? r.json() : {}).catch(() => ({})))).then(M => M[id] >= 0 && M[id] !== G.figPart(id) ? figPart(M[id]) : null));
 let meaningP = null;
 const loadMeaning = E => meaningP || (meaningP = fetch('data/meaning.json').then(r => r.ok ? r.json() : null).then(M => !!(M && E.useMeaning(M))).catch(() => false));
-const loadFigs = () => figsP || (figsP = new Promise(res => { const sc = document.createElement('script'); sc.src = 'data/figs.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); }));
 const badge = id => { const b = C[id].b, B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}" title="${esc(B.name)}">${B.glyph || b}</span>`; };
 const pairsOf = id => [...(G.out[id].pair || []), ...(G.inc[id].pair || [])];
 
@@ -679,8 +685,9 @@ const roots = {};
 function rootsWalk(id, R, i){
   const v = views.roots, x = R.order[i], c = C[x], n = R.order.length;
   const next = R.order.slice(i + 1).find(y => G.req(y).includes(x)), why = next ? whyOf(next, x) : '';
-  if (!T.FIGS_READY){ loadFigs().then(() => { if (T.FIGS_READY && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); }); }
   const fig = (T.IDEAFIGS && T.IDEAFIGS[x]) || (c.fig && T.FIGS[c.fig]);
+  roots.at = x;
+  if (!fig) loadFig(x).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[x] && roots.at === x && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); });   // only the part that holds this step's figure
   const lay = R.levels.length - 1 - R.levels.indexOf(G.level[x]);
   const doors = ((WL && WL.toGenome[x]) || []).slice(0, 2).map(d => { const t = WL.byId[d.w]; return `${t.t} (${WL.subjectById[t.s].name})`; });
   v.innerHTML = `<div class="rwalkv" style="--c:${colorOf(x)}">
@@ -816,7 +823,7 @@ function renderIdea(id, depthArg){
     }
     const d = c.d[n], D = O.DEPTHS[n - 1];
     const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), fig = fig0 && n <= 3 ? fig0 : null;
-    if (!T.FIGS_READY && n <= 3) loadFigs().then(() => { if (T.FIGS_READY && location.hash.startsWith('#idea/' + id) && depth === n) paint(n); });
+    if (!fig0 && n <= 3) loadFig(id).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[id] && location.hash.startsWith('#idea/' + id) && depth === n) paint(n); });
     box.innerHTML = `<div class="prose d${n}">${md(d.body)}</div>
       ${fig ? `<figure class="figbox lightfig" style="margin:6px 0 26px"><header><b>${esc(fig.title)}</b></header>${fig.svg}</figure>` : ''}
       ${toy ? `<div class="toybox lightfig"><header><b>${esc(toy.title)}</b><span>Hands on</span></header><div class="toy" id="toy"></div></div>` : ''}
