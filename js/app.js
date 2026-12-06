@@ -45,14 +45,14 @@ const stretch = st => G.journey.filter(id => homeStage(id) === st && !O.BASES[C[
 /* ---------- Shell ----------
    glassbox is one map with three ways of seeing it, plus a page for every idea:
    Fly (the home page), Subjects and Genome. */
-const views = {dive: $('#v-dive'), atlas: $('#v-atlas'), genome: $('#v-genome'), idea: $('#v-idea')};
+const views = {dive: $('#v-dive'), atlas: $('#v-atlas'), genome: $('#v-genome'), idea: $('#v-idea'), roots: $('#v-roots')};
 const bar = $('.bar');
 addEventListener('scroll', () => { bar.classList.toggle('solid', scrollY > 8); const lens = $('.lens'); if (lens) lens.classList.toggle('stuck', lens.getBoundingClientRect().top <= 57); }, {passive: true});
 
 /* Pages that have gone. Old links still land somewhere sensible instead of a dead end. */
 function legacy(name, a, b){
   if (name === 'fit' && C[a]) return `#atlas/${a}${b ? '/' + encodeURIComponent(b) : ''}`;
-  if ((name === 'roots' || name === 'helix' || name === 'map' || name === 'dna') && C[a]) return name === 'roots' ? `#idea/${a}` : `#dive/${a}`;
+  if ((name === 'helix' || name === 'map' || name === 'dna') && C[a]) return `#dive/${a}`;
   if (name === 'turn' && O.stageById[a]) return `#genome/${a}`;
   if (name === 'journey') return '#genome';
   if (name === 'ask') return '#atlas';
@@ -66,6 +66,7 @@ function route(){
   hidePeek();
   if (!name || name === 'dive') return show('dive', () => renderDive(a || null));
   if (name === 'idea' && C[a]) return show('idea', () => withFull(a, () => renderIdea(a, b ? +b : null), views.idea));
+  if (name === 'roots' && C[a]) return show('roots', () => renderRoots(a, b));
   if (name === 'atlas') return show('atlas', () => renderAtlas(a || null, b || null));
   if (name === 'genome') return show('genome', () => renderGenome(a && O.stageById[a] ? a : null));
   location.replace(legacy(name, a, b) || '#');
@@ -217,7 +218,7 @@ function findAll(q){
 
 /* ---------- Where does this fit? One idea, its neighbours and its climb to AI ---------- */
 function shortestUp(a, b){
-  const allowed = G.ancestors(b); allowed.add(b);
+  const allowed = new Set(G.ancestors(b)); allowed.add(b);   // a copy: G.ancestors is cached and shared
   const prev = new Map([[a, null]]), q = [a];
   while (q.length){ const x = q.shift(); if (x === b) break; G.leadsTo(x).forEach(y => { if (allowed.has(y) && !prev.has(y)){ prev.set(y, x); q.push(y); } }); }
   if (!prev.has(b)) return null;
@@ -581,9 +582,11 @@ function renderIdea(id, depthArg){
       ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(r => pill(r, whyOf(id, r))).join('')}</div>
         ${req.some(r => whyOf(id, r)) ? `<details class="whys"><summary>Why ${req.length === 1 ? 'this comes' : 'these come'} first</summary><ul>${req.filter(r => whyOf(id, r)).map(r => `<li style="--pc:${colorOf(r)}"><a href="#idea/${r}" data-ref="${r}">${esc(C[r].t)}</a><span>${esc(whyOf(id, r))}</span></li>`).join('')}</ul></details>` : ''}` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
       ${G.backbone(id) && G.firstUse[id] ? `<div class="crests" style="margin-top:-18px"><span>You need it for</span>${pill(G.firstUse[id])}</div>` : ''}
+      ${G.ancestors(id).size > 2 ? `<a class="divein sm roots-in" href="#roots/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Down to the roots</b>All ${G.ancestors(id).size} ideas it rests on, layer by layer</span><span class="ar">→</span></a>` : ''}
       <a class="divein sm" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Fly to it on the map</b>See what it stands on and what it opens, across the whole field</span><span class="ar">→</span></a>
       </section>
       <section class="conn"><h3>Where it sits</h3>
+        <div class="nbh nbh-m" aria-label="Neighbourhood">${neighbourhood(id, 44)}</div>
         ${opens.length ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(x => pill(x, whyOf(x, id))).join('')}</div></div>` : ''}
         ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...xs].map(([x, w]) => pill(x, w)).join('')}</div></div>`).join('')}
       </section>
@@ -672,24 +675,155 @@ function wireCheck(box, key, q){
   $$('.opt', el).forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; S().checks[key] = i; store.save(); reveal(i, true); }));
 }
 
+/* ---------- Down to the roots: everything an idea rests on, layer by layer, then a walk back up ---------- */
+const rootsWords = (t, d = 0) => esc(t).split(/(\s+)/).map((w, i) => /\s/.test(w) ? w : `<span class="rwd" style="--i:${d + i / 2}">${w}</span>`).join('');
+function rootsOf(id){
+  const anc = [...G.ancestors(id)], all = [id, ...anc], by = {};
+  all.forEach(x => (by[G.level[x]] = by[G.level[x]] || []).push(x));
+  const levels = Object.keys(by).map(Number).sort((a, b) => b - a);
+  levels.forEach(l => by[l].sort((a, b) => G.step[a] - G.step[b]));
+  const school = new Map();
+  all.forEach(x => ((WL && WL.toGenome[x]) || []).forEach(d => { if (!school.has(d.w)) school.set(d.w, {w: d.w, to: x, why: d.why}); }));
+  const order = [...anc].sort((a, b) => G.level[a] - G.level[b] || G.step[a] - G.step[b]).concat(id);
+  return {anc, all, by, levels, school: [...school.values()], order};
+}
+function renderRoots(id, mode){
+  const v = views.roots;
+  if (!C[id]){ v.innerHTML = '<div class="wrap"><p>Pick an idea first.</p></div>'; return; }
+  const R = rootsOf(id), c = C[id];
+  if (mode === 'walk') return rootsWalk(id, R, 0);
+  const bases = {}; R.all.forEach(x => { const b = baseOf(x).name; bases[b] = (bases[b] || 0) + 1; });
+  const subs = [...new Set(R.school.map(s => WL.subjectById[WL.byId[s.w].s].name))];
+  const node = x => `<button class="rn${x === id ? ' top' : ''}" data-rn="${x}" style="--c:${colorOf(x)}"><i></i><b>${esc(C[x].t)}</b><span>${esc(C[x].s)}</span></button>`;
+  const doors = R.school.slice(0, 14).map(s => { const t = WL.byId[s.w], sj = WL.subjectById[t.s];
+    return `<a class="rsch" href="#atlas/${s.w}" data-rto="${s.to}" style="--c:${WL.FIELDS[sj.field].color}"><small>${esc(sj.name)}</small>${esc(t.t)}</a>`; }).join('');
+  v.innerHTML = `<div class="roots">
+    <header class="rhead">
+      <a class="rback" href="#idea/${id}">← ${esc(c.t)}</a>
+      <h1>${rootsWords(c.t)}</h1>
+      <p class="rlede">${rootsWords(R.anc.length ? `rests on ${R.anc.length} ideas, ${R.levels.length - 1} layers deep${subs.length ? `, and starts in ${subs.length} school subject${subs.length === 1 ? '' : 's'}` : ''}.` : 'is a starting point. Nothing else in glassbox comes before it.', 3)}</p>
+      <div class="rbases">${Object.entries(bases).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span>${esc(k)} <b>${n}</b></span>`).join('')}</div>
+      ${R.anc.length ? `<a class="rwalk" href="#roots/${id}/walk"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Walk it up from the bottom</b>${R.order.length} steps, one idea at a time</span><span class="ar">→</span></a>` : ''}
+    </header>
+    <div class="rtrench" id="rTrench">
+      <svg class="rlines" id="rLines" aria-hidden="true"></svg>
+      ${R.levels.map((l, k) => `<section class="rlayer" style="--k:${k}"><div class="rlabel">${k === 0 ? 'The idea' : `Layer ${k}`}<small>${k === 0 ? '' : k === R.levels.length - 1 ? 'the bottom' : ''}</small></div><div class="rrw">${R.by[l].map(node).join('')}</div></section>`).join('')}
+      ${doors ? `<section class="rlayer school"><div class="rlabel">At school<small>where you first met it</small></div><div class="rrw">${doors}</div></section>` : ''}
+    </div>
+    <aside class="rsheet" id="rSheet" hidden></aside>
+  </div>`;
+  document.title = `Down to the roots: ${c.t} · glassbox`;
+  const trench = $('#rTrench', v), svg = $('#rLines', v);
+  const draw = () => {
+    const box = trench.getBoundingClientRect(); let out = '';
+    svg.setAttribute('viewBox', `0 0 ${box.width} ${box.height}`); svg.style.height = box.height + 'px';
+    R.all.forEach(x => G.req(x).forEach(r => {
+      const a = $(`[data-rn="${x}"]`, trench), b = $(`[data-rn="${r}"]`, trench); if (!a || !b) return;
+      const p = a.getBoundingClientRect(), q = b.getBoundingClientRect();
+      const x1 = p.left + p.width / 2 - box.left, y1 = p.bottom - box.top, x2 = q.left + q.width / 2 - box.left, y2 = q.top - box.top, m = (y1 + y2) / 2;
+      out += `<path data-a="${x}" data-b="${r}" style="--c:${colorOf(r)}" d="M${x1.toFixed(1)} ${y1.toFixed(1)} C ${x1.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}" pathLength="1"/>`;
+    }));
+    $$('.rsch', trench).forEach(s => { const a = $(`[data-rn="${s.dataset.rto}"]`, trench); if (!a) return;
+      const p = a.getBoundingClientRect(), q = s.getBoundingClientRect();
+      const x1 = p.left + p.width / 2 - box.left, y1 = p.bottom - box.top, x2 = q.left + q.width / 2 - box.left, y2 = q.top - box.top, m = (y1 + y2) / 2;
+      out += `<path class="sch" data-a="${s.dataset.rto}" style="--c:${getComputedStyle(s).getPropertyValue('--c')}" d="M${x1.toFixed(1)} ${y1.toFixed(1)} C ${x1.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${m.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}" pathLength="1"/>`; });
+    svg.innerHTML = out;
+  };
+  requestAnimationFrame(() => { draw(); trench.classList.add('drawn'); });
+  if (roots.ro) roots.ro.disconnect();
+  roots.ro = new ResizeObserver(() => draw()); roots.ro.observe(trench);
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('seen'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -12% 0px'});
+  $$('.rlayer', trench).forEach(l => io.observe(l));
+  const focus = x => {
+    const up = new Set([x, ...G.ancestors(x)]);
+    trench.classList.toggle('focusing', !!x);
+    $$('.rn', trench).forEach(n => n.classList.toggle('lit', !!x && up.has(n.dataset.rn)));
+    $$('path', svg).forEach(p => p.classList.toggle('lit', !!x && up.has(p.dataset.a) && (!p.dataset.b || up.has(p.dataset.b))));
+    $$('.rsch', trench).forEach(s => s.classList.toggle('lit', !!x && up.has(s.dataset.rto)));
+  };
+  const sheet = $('#rSheet', v);
+  const open = x => {
+    focus(x);
+    const needers = G.leadsTo(x).filter(y => R.all.includes(y)), why = needers.map(y => [y, whyOf(y, x)]).filter(p => p[1]);
+    sheet.hidden = false; sheet.style.setProperty('--c', colorOf(x));
+    sheet.innerHTML = `<button class="rclose" aria-label="Close">×</button>
+      <div class="rkk">${x === id ? 'The idea' : `Layer ${R.levels.indexOf(G.level[x])}`} · ${esc(baseOf(x).name)}</div>
+      <h2>${rootsWords(C[x].t)}</h2><p>${rootsWords(C[x].s, 2)}</p>
+      ${why.length ? `<div class="rwhy">${why.slice(0, 2).map(([y, w]) => `<p><b>Why ${esc(C[y].t)} needs it.</b> ${esc(w)}</p>`).join('')}</div>` : ''}
+      <div class="ract"><a class="btn p" href="#idea/${x}">Read it <span class="ar">→</span></a>${x !== id && G.req(x).length ? `<a class="btn s" href="#roots/${x}">Dig from here</a>` : ''}</div>`;
+  };
+  v.onclick = e => {
+    const n = e.target.closest('[data-rn]'); if (n){ open(n.dataset.rn); return; }
+    if (e.target.closest('.rclose')){ sheet.hidden = true; focus(null); }
+  };
+}
+
+/* A small live map of the trench for each step of the walk: rows are layers, the current idea glows,
+   what it stands on is lit, and the lines up to it draw themselves. */
+function rootsMini(id, R, i){
+  const x = R.order[i], W = innerWidth < 640 ? 360 : 640, rows = R.levels.length, H = 40 + rows * 34, pos = {};
+  R.levels.forEach((l, k) => { const xs = R.by[l], y = 24 + k * 34; xs.forEach((n, j) => pos[n] = [W / 2 + (j - (xs.length - 1) / 2) * Math.min(92, (W - 80) / Math.max(1, xs.length)), y]); });
+  const under = G.ancestors(x), done = new Set(R.order.slice(0, i));
+  let lines = '', dots = '';
+  R.all.forEach(a => G.req(a).forEach(b => { if (!pos[a] || !pos[b]) return;
+    const lit = a === x || (under.has(a) && under.has(b)), [x1, y1] = pos[a], [x2, y2] = pos[b];
+    lines += `<path class="${lit ? 'lit' : ''}${a === x ? ' now' : ''}" d="M${x1} ${y1}C${x1} ${(y1 + y2) / 2} ${x2} ${(y1 + y2) / 2} ${x2} ${y2}" pathLength="1" style="--c:${colorOf(b)}"/>`; }));
+  R.all.forEach(n => { const [cx, cy] = pos[n], cls = n === x ? 'now' : under.has(n) ? 'lit' : done.has(n) ? 'done' : '';
+    dots += `<circle class="${cls}" cx="${cx}" cy="${cy}" r="${n === x ? 7 : n === id ? 6 : 4.5}" style="--c:${colorOf(n)}"/>`;
+    if (n === x || n === id) dots += `<text x="${cx + 12}" y="${cy + 4}">${esc(C[n].t)}</text>`; });
+  return `<figure class="rmini" aria-label="Where ${esc(C[x].t)} sits in the trench under ${esc(C[id].t)}"><svg viewBox="0 0 ${W} ${H}">${lines}${dots}</svg><figcaption>${under.size ? `Lit: the ${under.size} idea${under.size === 1 ? '' : 's'} ${esc(C[x].t)} stands on` : `${esc(C[x].t)} is at the very bottom`}</figcaption></figure>`;
+}
+const roots = {};
+function rootsWalk(id, R, i){
+  const v = views.roots, x = R.order[i], c = C[x], n = R.order.length;
+  const next = R.order.slice(i + 1).find(y => G.req(y).includes(x)), why = next ? whyOf(next, x) : '';
+  if (!T.FIGS_READY){ loadFigs().then(() => { if (T.FIGS_READY && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); }); }
+  const fig = (T.IDEAFIGS && T.IDEAFIGS[x]) || (c.fig && T.FIGS[c.fig]);
+  const lay = R.levels.length - 1 - R.levels.indexOf(G.level[x]);
+  const doors = ((WL && WL.toGenome[x]) || []).slice(0, 2).map(d => { const t = WL.byId[d.w]; return `${t.t} (${WL.subjectById[t.s].name})`; });
+  v.innerHTML = `<div class="rwalkv" style="--c:${colorOf(x)}">
+    <header><a class="rback" href="#roots/${id}">× Leave the walk</a><span>${i + 1} of ${n}</span></header>
+    <div class="rstrp" aria-hidden="true">${R.order.map((y, k) => `<i class="${k < i ? 'past' : k === i ? 'now' : ''}" style="--c:${colorOf(y)}"></i>`).join('')}</div>
+    <main class="rstep" key="${i}"><div class="rtext">
+      <div class="rkk">${x === id ? `The top · ${esc(baseOf(x).name)}` : `${lay === 0 ? 'The bottom' : `Climbing · layer ${lay} of ${R.levels.length - 1}`} · ${esc(baseOf(x).name)}`}</div>
+      <h1>${rootsWords(c.t)}</h1>
+      <p class="rsay">${rootsWords(c.s, 3)}</p>
+      ${doors.length ? `<p class="rmet"><b>You met this at school:</b> ${esc(doors.join('; '))}.</p>` : ''}
+      ${why && next ? `<p class="rnext"><b>Why ${esc(C[next].t)} needs it.</b> ${rootsWords(why, 6)}</p>` : x === id ? `<p class="rnext">${rootsWords(`That is the whole trench: ${n - 1} ideas, and now ${c.t} stands on all of them.`, 6)}</p>` : ''}
+      </div><div class="rvis">${fig ? `<figure class="rfig lightfig">${fig.svg}</figure>` : ''}${rootsMini(id, R, i)}</div>
+    </main>
+    <footer><button class="btn s" data-w="${i - 1}" ${i ? '' : 'disabled'}>← Back</button><a class="rread" href="#idea/${x}">Read it in full</a><button class="btn p" data-w="${i + 1}" ${i < n - 1 ? '' : 'disabled'}>${i < n - 1 ? 'Next' : 'Done'} →</button></footer>
+  </div>`;
+  scrollTo({top: 0, behavior: 'instant'});
+  document.title = `${c.t} · walking up to ${C[id].t} · glassbox`;
+  const go = k => { if (k >= 0 && k < n) rootsWalk(id, R, k); };
+  v.onclick = e => { const b = e.target.closest('[data-w]'); if (b && !b.disabled) go(+b.dataset.w); };
+  roots.key && removeEventListener('keydown', roots.key);
+  roots.key = e => { if (document.body.dataset.view !== 'roots' || !$('.rwalkv')) return; if (e.key === 'ArrowRight') go(i + 1); if (e.key === 'ArrowLeft') go(i - 1); };
+  addEventListener('keydown', roots.key);
+  let sx = null; v.ontouchstart = e => { sx = e.touches[0].clientX; }; v.ontouchend = e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 60) go(i + (dx < 0 ? 1 : -1)); sx = null; };
+}
+
 /* Neighbourhood: what this idea rests on, and what rests on it */
-function neighbourhood(id){
+function neighbourhood(id, rowH = 34){
+  /* rowH 44 on phones, so every name is a full-size tap target */
   const L = G.req(id).slice(0, 6), R = G.leadsTo(id).slice(0, 6);
-  const W = 340, rowH = 34, H = Math.max(150, Math.max(L.length, R.length) * rowH + 50), cy = H / 2;
+  const W = 340, top = 26, H = top + Math.max(150, Math.max(L.length, R.length) * rowH + 40), cy = top + (H - top) / 2;
   const col = (list, x, anchor) => list.map((n, i) => {
     const y = cy + (i - (list.length - 1) / 2) * rowH;
     const t = C[n].t.length > 16 ? C[n].t.slice(0, 15).trim() + '…' : C[n].t;
-    const cx = anchor === 'end' ? x + 8 : x - 8;
-    return {n, y, svg: `<a href="#idea/${n}" data-ref="${n}"><circle cx="${cx}" cy="${y}" r="4.5" fill="${colorOf(n)}" opacity="${C[n].written ? 1 : .45}"/><text x="${anchor === 'end' ? x - 2 : x + 2}" y="${y + 4}" text-anchor="${anchor}" font-size="12" font-family="Inter" fill="#a9bcc5">${esc(t)}</text></a>`, cx};
+    const cx = anchor === 'end' ? x + 8 : x - 8, hx = anchor === 'end' ? 0 : x - 14;
+    return {n, y, svg: `<a href="#idea/${n}" data-ref="${n}"><title>${esc(C[n].t)}</title><rect class="nbhit" x="${hx}" y="${y - rowH / 2}" width="${anchor === 'end' ? x + 14 : W - hx}" height="${rowH}"/><circle cx="${cx}" cy="${y}" r="4.5" fill="${colorOf(n)}" opacity="${C[n].written ? 1 : .45}"/><text x="${anchor === 'end' ? x - 2 : x + 2}" y="${y + 4}" text-anchor="${anchor}" font-size="12">${esc(t)}</text></a>`, cx};
   });
   const lc = col(L, 112, 'end'), rc = col(R, 228, 'start');
   const curve = (x1, y1, x2, y2, c) => `<path d="M${x1} ${y1} C ${(x1 + x2) / 2} ${y1}, ${(x1 + x2) / 2} ${y2}, ${x2} ${y2}" fill="none" stroke="${c}" stroke-opacity=".45" stroke-width="1.3"/>`;
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Ideas this builds on, and ideas it leads to">
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Ideas ${esc(C[id].t)} builds on, and ideas it leads to">
+    <text class="nbk" x="112" y="${top}" text-anchor="end">BUILDS ON</text><text class="nbk" x="228" y="${top}">LEADS TO</text>
     ${lc.map(p => curve(p.cx, p.y, W / 2 - 10, cy, colorOf(p.n))).join('')}${rc.map(p => curve(W / 2 + 10, cy, p.cx, p.y, colorOf(id))).join('')}
     <circle cx="${W / 2}" cy="${cy}" r="18" fill="${colorOf(id)}" opacity=".16"/><circle cx="${W / 2}" cy="${cy}" r="8" fill="${colorOf(id)}"/>
     ${lc.map(p => p.svg).join('')}${rc.map(p => p.svg).join('')}
-    ${!L.length ? `<text x="78" y="${cy + 4}" text-anchor="middle" font-size="11.5" fill="#71878f" font-family="Inter">a starting point</text>` : ''}
-    ${!R.length ? `<text x="262" y="${cy + 4}" text-anchor="middle" font-size="11.5" fill="#71878f" font-family="Inter">the summit</text>` : ''}
+    ${!L.length ? `<text class="nbq" x="78" y="${cy + 4}" text-anchor="middle">a starting point</text>` : ''}
+    ${!R.length ? `<text class="nbq" x="262" y="${cy + 4}" text-anchor="middle">the summit</text>` : ''}
   </svg>`;
 }
 
