@@ -1558,6 +1558,7 @@ body.flying .bar{display:none}
   .fread{grid-area:pills;align-self:end}
 }
 @media (prefers-reduced-motion:reduce){ .ffield{animation:none} }
+.fhero.paused .ffield{animation-play-state:paused}
 
 /* Reading: the depth bar takes the top of the screen, and the site bar steps aside */
 .bar{transition:background .3s,transform .35s var(--ease)}

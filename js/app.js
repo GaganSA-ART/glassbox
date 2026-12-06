@@ -876,6 +876,11 @@ function renderIdea(id, depthArg){
   </div>`;
 
   fitTitle($('.ftitle', v));
+  /* The field drifts only while the opening screen is in view. */
+  if (renderIdea.ho) renderIdea.ho.disconnect();
+  const hero = $('.fhero', v);
+  renderIdea.ho = hero && 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting))) : null;
+  if (renderIdea.ho) renderIdea.ho.observe(hero);
   /* The figure plays only while you can see it. */
   if (renderIdea.io) renderIdea.io.disconnect();
   renderIdea.io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting)), {threshold: 0.15}) : null;
