@@ -1,0 +1,117 @@
+/* Down to the roots: a trench you scroll down, then a walk back up. */
+.roots{max-width:1180px;margin:0 auto;padding:84px 22px 120px}
+.rback{display:inline-flex;align-items:center;min-height:44px;color:var(--tx2);text-decoration:none;font-size:.92rem}
+.rback:hover{color:var(--tx)}
+.rhead{max-width:760px;margin:0 auto 34px;text-align:center}
+.rhead h1{font:600 clamp(2.4rem,6vw,4.2rem)/1.04 var(--serif);margin:10px 0 12px;letter-spacing:-.01em}
+.rlede{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--tx2);margin:0 0 18px;line-height:1.5}
+.rbases{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:22px}
+.rbases span{font-size:.8rem;color:var(--tx2);border:1px solid var(--line2);border-radius:999px;padding:6px 12px}
+.rbases b{color:var(--tx);font-weight:600;margin-left:3px}
+.rwalk{display:inline-flex;align-items:center;gap:14px;padding:12px 20px 12px 14px;border-radius:999px;border:1px solid var(--line2);color:var(--tx);text-decoration:none;text-align:left;background:var(--ink2);transition:border-color .25s,transform .25s var(--ease)}
+.rwalk:hover{border-color:var(--c);transform:translateY(-1px)}
+.rwalk b{display:block;font-weight:600}
+.rwalk span span,.rwalk > span:nth-child(2){font-size:.86rem;color:var(--tx2)}
+
+/* Words arrive one after another */
+.rwd{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(4px);animation:rword .6s var(--ease) forwards;animation-delay:calc(var(--i) * 55ms)}
+@keyframes rword{to{opacity:1;transform:none;filter:none}}
+
+/* The trench */
+.rtrench{position:relative;display:flex;flex-direction:column;gap:46px;padding:8px 0 20px}
+.rlines{position:absolute;left:0;top:0;width:100%;pointer-events:none;overflow:visible;z-index:0}
+.rlines path{fill:none;stroke:var(--c);stroke-width:1.4;opacity:.38;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease),opacity .3s,stroke-width .3s}
+.rlines path.sch{stroke-dasharray:.012 .012;stroke-dashoffset:0;opacity:.28}
+.rtrench.drawn .rlines path{stroke-dashoffset:0}
+.rtrench.focusing .rlines path{opacity:.07}
+.rtrench.focusing .rlines path.lit{opacity:.95;stroke-width:2.2}
+.rlayer{position:relative;z-index:1;opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rlayer.seen{opacity:1;transform:none}
+.rlabel{text-align:center;font:500 .7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin-bottom:12px}
+.rlabel small{display:block;font:400 .72rem var(--sans);letter-spacing:0;text-transform:none;margin-top:2px}
+.rrw{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.rn{position:relative;width:220px;min-height:44px;text-align:left;padding:14px 16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));background:color-mix(in srgb,var(--c) 6%,var(--ink));color:var(--tx);font:inherit;cursor:pointer;transition:border-color .25s,transform .25s var(--ease),opacity .3s,box-shadow .3s}
+.rn:hover{border-color:var(--c);transform:translateY(-2px)}
+.rn i{position:absolute;top:16px;right:14px;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+.rn b{display:block;font:600 1rem/1.25 var(--serif);margin:0 16px 6px 0}
+.rn span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.82rem;line-height:1.45;color:var(--tx2)}
+.rn.top{width:min(420px,100%);padding:20px 22px;border-color:var(--c);box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 8%,transparent),0 20px 60px -20px color-mix(in srgb,var(--c) 45%,transparent)}
+.rn.top b{font-size:1.4rem}
+.rn.top span{-webkit-line-clamp:4;font-size:.92rem}
+.rtrench.focusing .rn,.rtrench.focusing .rsch{opacity:.32}
+.rtrench.focusing .rn.lit,.rtrench.focusing .rsch.lit{opacity:1}
+.rtrench.focusing .rn.lit{border-color:var(--c)}
+.rsch{display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:10px 14px;border-radius:12px;border:1px dashed color-mix(in srgb,var(--c) 45%,transparent);color:var(--tx);text-decoration:none;font-size:.88rem;transition:opacity .3s,border-color .25s}
+.rsch small{font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--c);font-weight:600}
+.rsch:hover{border-style:solid}
+
+/* The sheet that opens when you tap an idea */
+.rsheet{position:fixed;z-index:30;right:24px;bottom:24px;width:min(400px,calc(100% - 32px));padding:22px 22px 18px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 45%,var(--line2));background:color-mix(in srgb,var(--ink2) 92%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 80px -30px #000;animation:rsheet .45s var(--ease)}
+@keyframes rsheet{from{opacity:0;transform:translateY(16px)}}
+.rsheet h2{font:600 1.6rem/1.15 var(--serif);margin:6px 0 8px}
+.rsheet > p{color:var(--tx2);line-height:1.55;margin:0 0 12px}
+.rkk{font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.rwhy p{font-size:.9rem;line-height:1.5;color:var(--tx2);margin:0 0 10px;padding-left:12px;border-left:2px solid var(--c)}
+.rwhy b{color:var(--tx);font-weight:600}
+.ract{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.rclose{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;color:var(--tx2);font-size:1.5rem;cursor:pointer}
+.roots-in .dvring{--c:#ffb86b}
+
+/* The walk */
+.rwalkv{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;max-width:860px;margin:0 auto;padding:18px 22px 22px;background:radial-gradient(ellipse 70% 40% at 50% 0%,color-mix(in srgb,var(--c) 14%,transparent),transparent)}
+.rwalkv header{display:flex;justify-content:space-between;align-items:center;color:var(--tx3);font-size:.85rem}
+.rstrp{display:flex;gap:4px;margin:6px 0 0}
+.rstrp i{flex:1;height:3px;border-radius:3px;background:var(--line2);transition:background .4s}
+.rstrp i.past{background:color-mix(in srgb,var(--c) 70%,transparent)}
+.rstrp i.now{background:var(--c);box-shadow:0 0 10px var(--c)}
+.rstep{flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0;animation:rstep .5s var(--ease)}
+@keyframes rstep{from{opacity:0;transform:translateY(24px)}}
+.rstep h1{font:600 clamp(2.6rem,8vw,5rem)/1.02 var(--serif);margin:12px 0 18px;letter-spacing:-.015em}
+.rsay{font-size:clamp(1.15rem,2.8vw,1.5rem);line-height:1.5;color:var(--tx);margin:0 0 22px;max-width:36ch}
+.rfig{margin:0 0 22px;padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--ink2)}
+.rfig svg{width:100%;height:auto;display:block}
+.rmet{color:var(--tx2);font-size:.95rem;margin:0 0 14px}
+.rmet b{color:var(--tx)}
+.rnext{font-size:1.02rem;line-height:1.6;color:var(--tx2);max-width:56ch;margin:0;padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--c) 8%,transparent)}
+.rnext b{color:var(--tx)}
+.rwalkv footer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.rwalkv footer .btn{min-height:48px}
+.rread{color:var(--tx2);font-size:.9rem;min-height:44px;display:inline-flex;align-items:center}
+body[data-view=roots] .rwalkv ~ *{display:none}
+
+@media (max-width:640px){
+  .rtrench{gap:34px}
+  .rn{width:calc(50% - 6px);padding:12px 12px}
+  .rn b{font-size:.92rem}
+  .rn span{-webkit-line-clamp:2;font-size:.78rem}
+  .rn.top{width:100%}
+  .rsheet{right:8px;left:8px;bottom:8px;width:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  .rwd,.rstep,.rsheet{animation:none;opacity:1;transform:none;filter:none}
+  .rlayer{opacity:1;transform:none;transition:none}
+  .rlines path{transition:none}
+}
+.rsch{background:var(--ink)}
+.rwalkv{padding-top:76px}
+.rmini{margin:0 0 20px;padding:12px 14px 10px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--ink2) 70%,transparent)}
+.rmini svg{width:100%;height:auto;display:block;max-height:300px}
+.rmini path{fill:none;stroke:var(--line2);stroke-width:1.2}
+.rmini path.lit{stroke:var(--c);stroke-width:1.6;opacity:.75;stroke-dasharray:1;stroke-dashoffset:1;animation:rdraw 1.4s var(--ease) .25s forwards}
+.rmini path.now{stroke-width:2.2;opacity:1}
+.rmini circle{fill:var(--ink3);stroke:var(--line2)}
+.rmini circle.done{fill:color-mix(in srgb,var(--c) 45%,var(--ink3));stroke:none}
+.rmini circle.lit{fill:var(--c);stroke:none;opacity:.85}
+.rmini circle.now{fill:var(--c);stroke:#fff;stroke-width:1.5;filter:drop-shadow(0 0 8px var(--c));animation:rpulse 2.4s ease-in-out infinite}
+.rmini text{font:600 15px var(--sans);fill:var(--tx);paint-order:stroke;stroke:var(--ink);stroke-width:4px;stroke-linejoin:round}
+.rmini figcaption{font-size:.78rem;color:var(--tx3);margin-top:6px}
+@keyframes rdraw{to{stroke-dashoffset:0}}
+@keyframes rpulse{50%{r:9}}
+@media (prefers-reduced-motion:reduce){.rmini path.lit{animation:none;stroke-dashoffset:0}.rmini circle.now{animation:none}}
+@media (min-width:1000px){
+  .rwalkv{max-width:1240px}
+  .rstep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+  .rstep h1{font-size:clamp(2.6rem,4.6vw,4.4rem)}
+  .rvis .rmini svg{max-height:220px}
+}
+@media (min-width:1000px){ .rwalkv{height:100dvh;min-height:0;padding-bottom:18px} .rstep{padding:12px 0;min-height:0} .rvis{display:grid;gap:14px;max-height:calc(100dvh - 230px)} .rvis .rfig{margin:0} .rvis .rmini{margin:0} .rvis .rmini svg{max-height:170px} }

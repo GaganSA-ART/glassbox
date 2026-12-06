@@ -98,3 +98,8 @@
 {"id": "w1205c", "who": "Engineer", "q": "Is latency the same as throughput?", "expect": {"intent": "connect", "mentions": ["latency", "throughput"], "edge_types": ["confused-with"]}}
 {"id": "w1205d", "who": "Engineer", "q": "What do I need to know before multi-head attention?", "expect": {"intent": "before", "focus": "multi-head", "mentions": ["qkv"]}}
 {"id": "w1205e", "who": "Year 11 pupil", "q": "how are conductors and insulators connected to GPUs", "expect": {"intent": "connect", "path": ["ph-conductors", "gpu"], "max_steps": 1}}
+{"id": "m1206a", "who": "Year 12 pupil", "q": "where do complex numbers fit", "expect": {"intent": "fit", "focus": "complex-numbers", "mentions": ["ma-complex"]}}
+{"id": "m1206b", "who": "Year 13 pupil", "q": "I'm doing Euler's method in maths", "expect": {"intent": "fit", "focus": "ma-differential-equations", "mentions": ["gradient-descent"]}}
+{"id": "m1206c", "who": "Year 5 pupil", "q": "how are fractions connected to reading music", "expect": {"intent": "connect", "path": ["ma-fractions", "mu-notation"], "max_steps": 1}}
+{"id": "m1206d", "who": "Year 13 pupil", "q": "how is integration connected to change of variables", "expect": {"intent": "connect", "path": ["ma-integration", "change-of-variables"], "max_steps": 1}}
+{"id": "m1206e", "who": "Year 12 pupil", "q": "how are matrices connected to eigenvectors", "expect": {"intent": "connect", "path": ["ma-matrices", "eigen"], "max_steps": 1}}

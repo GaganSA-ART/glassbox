@@ -1502,3 +1502,17 @@ body.flying .bar{display:none}
 .oldacct button{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line2);font-size:13.5px;font-weight:600}
 .oldacct button[data-a=del]{background:var(--tx);color:var(--ink);border-color:var(--tx)}
 
+/* Routes in Subjects: the Find row that asks, the question above its answer, example routes */
+.afind li.ask button i{background:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.afind li.ask b{font-weight:600}
+.routewrap .rq{font:500 13.5px var(--sans);color:var(--tx3);margin:6px 0 0;max-width:none}
+.routewrap .answer{margin-top:14px}
+.askex.routes{margin:4px 0 22px}
+.askex.routes a::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:9px;flex:none}
+
+/* Fly: the way down into every layer */
+.dvchip.dvroots{text-decoration:none;background:var(--tx);color:var(--ink);border-color:var(--tx)}
+.dvchip.dvroots:hover{background:#2a2f37}
+.dvchip.dvroots i{background:#fff;box-shadow:none}
+.dvchip.dvroots small{color:rgba(250,250,247,.7)}
+
