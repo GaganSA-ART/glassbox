@@ -64,6 +64,21 @@
 @media (pointer:coarse){
   .rchip,.linkish,.prevlink,.ystep,.mlens a,.ctop .st{min-height:44px;display:inline-flex;align-items:center}
 }
+/* Touch: a tap area of at least 44 × 44 px for every small control, so nothing moves and nothing
+   looks different. Most get an invisible layer that only grows what is short: min(0px, 50% − 22.5px)
+   is zero once a side is long enough. Sliders and links in text get room that gives itself back. */
+@media (pointer:coarse){
+  .brand,.tabs a,.mini,.tchips button,.askbox button,.ystep,.dvbtn,.dvx,.whys summary,.dvfoot a,.ref{position:relative}
+  .brand::after,.tabs a::after,.mini::after,.tchips button::after,.askbox button::after,.ystep::after,.dvbtn::after,.dvx::after,.whys summary::after,.dvfoot a::after{
+    content:'';position:absolute;top:min(0px,calc(50% - 22.5px));bottom:min(0px,calc(50% - 22.5px));left:min(0px,calc(50% - 22.5px));right:min(0px,calc(50% - 22.5px))}
+  /* Links in running text may wrap, so they grow by padding, which follows every line of the link;
+     the underline and the hover tint stay on the text itself. Short words also get a wider layer. */
+  .ref{padding:11px 0 12px;background-origin:content-box;background-position:0 calc(100% + 1px)}   /* the underline sits exactly where padding-bottom:1px put it */
+  .ref:hover{background-size:100% calc(100% + 1px)}
+  .ref::after{content:'';position:absolute;top:0;bottom:0;left:min(0px,calc(50% - 22.5px));right:min(0px,calc(50% - 22.5px))}
+  /* 16px taller, given back by the margins; Chrome aligns a slider by its border box, hence the offsets */
+  .sl input[type=range]{height:44px;margin:-6px 0 -10px;vertical-align:-8px}
+}
 .lroots{display:flex;align-items:center;min-height:44px;padding:0 4px;color:#ffb86b;font:500 .88rem var(--sans);text-decoration:none}
 
 /* Map on paper: a quiet header, and the picker sits on solid paper rather than over the strands */

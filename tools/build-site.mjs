@@ -18,7 +18,7 @@ let n = 0;
 const SKIP = new Set([path.join(ROOT, 'api/v1/nodes')]);
 const walk = (from, to) => { if (SKIP.has(from)) return; const st = fs.statSync(from);
   if (st.isDirectory()){ fs.mkdirSync(to, {recursive: true}); fs.readdirSync(from).forEach(f => walk(path.join(from, f), path.join(to, f))); }
-  else if (!/package\.json$/.test(from) && !/js\/figs-ideas[^/]*\.js$/.test(from)){ fs.copyFileSync(from, to); n++; } };   // figure sources are bundled into data/figs.js
+  else if (!/package\.json$/.test(from) && !/js\/figs-ideas[^/]*\.js$/.test(from)){ fs.copyFileSync(from, to); n++; } };   // figure sources are split into data/figs/p<N>.json by tools/check-figs.mjs
 KEEP.forEach(f => { if (fs.existsSync(path.join(ROOT, f))) walk(path.join(ROOT, f), path.join(DIST, f)); });
 /* Every script and stylesheet the pages load is stamped with a hash of its contents
    (app.js?v=1a2b3c4d). A new deploy changes the address of whatever changed, so a returning
