@@ -685,8 +685,9 @@ const roots = {};
 function rootsWalk(id, R, i){
   const v = views.roots, x = R.order[i], c = C[x], n = R.order.length;
   const next = R.order.slice(i + 1).find(y => G.req(y).includes(x)), why = next ? whyOf(next, x) : '';
-  if (!T.FIGS_READY){ loadFigs().then(() => { if (T.FIGS_READY && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); }); }
   const fig = (T.IDEAFIGS && T.IDEAFIGS[x]) || (c.fig && T.FIGS[c.fig]);
+  roots.at = x;
+  if (!fig) loadFig(x).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[x] && roots.at === x && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); });   // only the part that holds this step's figure
   const lay = R.levels.length - 1 - R.levels.indexOf(G.level[x]);
   const doors = ((WL && WL.toGenome[x]) || []).slice(0, 2).map(d => { const t = WL.byId[d.w]; return `${t.t} (${WL.subjectById[t.s].name})`; });
   v.innerHTML = `<div class="rwalkv" style="--c:${colorOf(x)}">
