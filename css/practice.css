@@ -1,0 +1,113 @@
+/* glassbox · Practice: the check questions of ideas you have read, back a few at a time.
+   Five boxes on one calm green ramp: the further along, the deeper the colour. */
+:root{--pg:#2E9E6E}
+.pk1{--bc:color-mix(in srgb,var(--pg) 22%,var(--ink))}
+.pk2{--bc:color-mix(in srgb,var(--pg) 36%,var(--ink))}
+.pk3{--bc:color-mix(in srgb,var(--pg) 52%,var(--ink))}
+.pk4{--bc:color-mix(in srgb,var(--pg) 70%,var(--ink))}
+.pk5{--bc:var(--pg)}
+
+/* The tab: a quiet dot when something is due */
+.tabs a[data-v=practice]{position:relative}
+.tabs a[data-v=practice].due::before{content:'';position:absolute;top:5px;right:6px;width:6px;height:6px;border-radius:50%;background:var(--pg);box-shadow:0 0 0 2px var(--ink)}
+.tabs a[data-v=practice].due.on::before{box-shadow:0 0 0 2px var(--tx)}
+
+/* Five small boxes */
+.pglyph{position:relative;display:inline-flex;gap:3px;flex:none}
+.pglyph i{position:relative;width:14px;height:18px;border-radius:4px;box-shadow:inset 0 0 0 1px var(--line2);background:transparent;transition:background .3s,box-shadow .3s}
+.pglyph i.f{background:var(--bc);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--bc) 70%,var(--tx) 10%)}
+.pglyph i em{position:absolute;inset:0;display:grid;place-items:center;font:600 9.5px var(--mono);font-style:normal;color:var(--tx)}
+.pglyph.sm i{width:10px;height:14px;border-radius:3px}
+.pglyph.sm i em{display:none}
+/* After an answer: one dot slides from the box it was in to the box it goes to */
+.pglyph.move::after{content:'';position:absolute;top:50%;left:calc(var(--at,0) * 17px + 7px);width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--tx);transition:left .6s var(--ease)}
+.pglyph.move.down::after{background:#C2410C}
+@media (prefers-reduced-motion:reduce){ .pglyph.move::after{transition:none} }
+
+/* On an idea page, after the reading */
+.prac{margin:22px 0 0}
+.pracbar{display:flex;align-items:center;gap:14px;padding:14px 14px 14px 16px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(110deg,color-mix(in srgb,var(--pg) 7%,transparent),transparent 70%)}
+.pracbar .pt{flex:1;min-width:0;font-size:14px;line-height:1.4;color:var(--tx2)}
+.pracbar .pt b{display:block;color:var(--tx);font-size:15px;font-weight:600;margin-bottom:1px}
+.pacts{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.pbtn{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--tx);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap;transition:transform .2s var(--ease)}
+.pbtn:hover{transform:translateY(-1px)}
+.pbtn.s{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 1px var(--line2)}
+.plink{display:inline-flex;align-items:center;min-height:40px;padding:0 8px;font-size:13.5px;color:var(--tx3);text-decoration:none}
+.plink:hover{color:var(--tx)}
+.pracbar.added{animation:padded .7s var(--ease)}
+@keyframes padded{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pg) 35%,transparent)}100%{box-shadow:0 0 0 12px color-mix(in srgb,var(--pg) 0%,transparent)}}
+@media (max-width:560px){
+  .pracbar{flex-wrap:wrap;gap:12px}
+  .pracbar:not(.on) .pglyph{display:none}
+  .pracbar .pt{flex:1 1 180px}
+  .pacts{flex:1 1 100%;justify-content:flex-start}
+}
+@media (pointer:coarse){ .pbtn,.plink{min-height:44px} }
+
+/* The Practice view */
+.pwrap{max-width:680px;margin:0 auto;padding:110px 22px 90px}
+.phead h1,.psum h1{font:600 clamp(32px,5vw,46px)/1.08 var(--serif);letter-spacing:-.02em;margin:10px 0 14px}
+.pwrap .sub{color:var(--tx2);margin:0 0 28px;font-size:17px;line-height:1.55}
+.pstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 26px}
+.pstats div{padding:16px 16px 14px;border-radius:16px;border:1px solid var(--line);background:rgba(20,24,31,.025)}
+.pstats b{display:block;font:600 30px/1.1 var(--serif);letter-spacing:-.01em}
+.pstats b small{font:500 14px var(--sans);color:var(--tx3)}
+.pstats span{font-size:13px;color:var(--tx3)}
+.pgo{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 10px}
+.pgo small{color:var(--tx3);font-size:14px}
+.pdone{padding:18px 20px;border-radius:16px;background:color-mix(in srgb,var(--pg) 9%,transparent);border:1px solid color-mix(in srgb,var(--pg) 25%,transparent);color:var(--tx2);font-size:15.5px}
+.pdone b{color:var(--tx)}
+.pempty p{font:400 18px/1.55 var(--serif);color:var(--tx2);margin:0 0 22px}
+.pempty .cta,.psum .cta{display:flex;gap:12px;flex-wrap:wrap}
+.psec{margin:48px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.psec h2{font:600 21px/1.2 var(--serif);margin:0 0 16px}
+.psec h2 small{font:500 13px var(--mono);color:var(--tx3);margin-left:6px}
+.pboxes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.pboxes li{display:flex;flex-direction:column;gap:4px}
+.pbar{height:84px;border-radius:10px;background:rgba(20,24,31,.04);display:flex;align-items:flex-end;overflow:hidden}
+.pbar i{display:block;width:100%;min-height:0;background:var(--bc);border-radius:10px 10px 0 0;transform-origin:bottom;animation:rise2 .7s var(--ease) both}
+.pboxes li:nth-child(2) .pbar i{animation-delay:.05s} .pboxes li:nth-child(3) .pbar i{animation-delay:.1s} .pboxes li:nth-child(4) .pbar i{animation-delay:.15s} .pboxes li:nth-child(5) .pbar i{animation-delay:.2s}
+@media (prefers-reduced-motion:reduce){ .pbar i{animation:none} }
+.pboxes b{font:600 18px var(--serif);margin-top:4px}
+.pboxes small{font-size:12px;line-height:1.3;color:var(--tx3)}
+.pnote{font-size:14px;color:var(--tx3);margin:16px 0 0}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+.plist li>a{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:12px 0;text-decoration:none}
+.plist li>a i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--pc)}
+.plist li>a span{min-width:0}
+.plist b{display:block;font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.plist small{font-size:13px;color:var(--tx3)}
+.prm{flex:none;width:44px;height:44px;border-radius:50%;font-size:20px;color:var(--tx3)}
+.prm:hover{color:var(--tx);background:rgba(20,24,31,.05)}
+.pfoot{margin:40px 0 0;font-size:13px;color:var(--tx3)}
+
+/* Answering */
+.psess{padding-top:84px}
+.ptop{display:flex;justify-content:space-between;align-items:center;margin:0 0 8px}
+.ptop .plink{padding-left:0}
+.pcount{font:500 13px var(--mono);color:var(--tx3)}
+.pprog{height:3px;border-radius:2px;background:rgba(20,24,31,.08);overflow:hidden;margin:0 0 26px}
+.pprog i{display:block;height:100%;background:var(--tx);border-radius:2px;transition:width .5s var(--ease)}
+.pqcard.swap{animation:swap .45s var(--ease)}
+.pfrom{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;font-size:13.5px;color:var(--tx3)}
+.pfrom a{display:inline-flex;align-items:center;gap:8px;color:var(--tx);font-weight:600;text-decoration:none}
+.pfrom a i{width:8px;height:8px;border-radius:50%;background:var(--pc)}
+.check.pq{margin-top:12px}
+.check.pq .q{font-size:20px;margin-top:0}
+.pmove{display:flex;align-items:center;gap:12px;margin:16px 2px 0;font-size:14.5px;color:var(--tx2);animation:in .4s var(--ease)}
+.pmove[hidden]{display:none}
+.pnext{margin-top:22px}
+.pnext[hidden]{display:none}
+.psum .pstats{margin-top:8px}
+@media (max-width:560px){
+  .pwrap{padding-top:92px}
+  .pstats{gap:8px}
+  .pstats div{padding:12px 12px 10px}
+  .pstats b{font-size:25px}
+  .pboxes{gap:6px}
+  .pbar{height:64px}
+  .pboxes small{font-size:11px}
+  .check.pq .q{font-size:18.5px}
+}

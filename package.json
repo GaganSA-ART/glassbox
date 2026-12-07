@@ -19,7 +19,8 @@
     "review": "node tools/discover/review.mjs",
     "build:site": "node tools/build-site.mjs",
     "test:mcp": "node mcp/selftest.mjs",
-    "test:accounts": "node --no-warnings worker/test/accounts.test.mjs"
+    "test:accounts": "node --no-warnings worker/test/accounts.test.mjs && node --no-warnings worker/test/practice-sync.test.mjs",
+    "test:practice": "node tools/test/practice.test.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
