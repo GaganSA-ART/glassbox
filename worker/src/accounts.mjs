@@ -3,8 +3,11 @@
    What is stored, and nothing more:
      users     an opaque id, which provider, the provider's own id for the person, and a first name
      sessions  a hash of the session token (the token itself only ever lives in the browser cookie)
-     progress  the same small progress record the site already keeps on the device
+     progress  the same small progress record the site already keeps on the device,
+               including the Practice cards (which questions, which box, when due)
    No email address is asked for or kept. "Delete my account" removes all three rows. */
+
+import GBP from '../../js/practice.js';
 
 const enc = new TextEncoder();
 const b64url = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -38,7 +41,8 @@ const ensure = DB => { if (!ready.has(DB)) ready.set(DB, DB.batch(ACCOUNT_SCHEMA
    Two devices can both be used before either syncs, so the server never simply overwrites.
    Understood ideas: the latest of "marked" (done) and "unmarked" (gone) wins for each idea.
    Check answers: kept from both, with the newer record winning a clash.
-   Single settings (depth, year, last idea read, signals): from the newer record. */
+   Single settings (depth, year, last idea read, signals): from the newer record.
+   Practice cards: card by card, the newer edit wins and removals hold (js/practice.js merge). */
 const SCALARS = ['depth', 'year', 'last', 'share'];
 export function mergeProgress(server, incoming){
   const a = server && typeof server === 'object' ? server : {}, b = incoming && typeof incoming === 'object' ? incoming : {};
@@ -53,6 +57,7 @@ export function mergeProgress(server, incoming){
     else if (unmarked) out.gone[id] = unmarked;
   }
   for (const k of SCALARS) if (newer[k] !== undefined) out[k] = newer[k]; else if (older[k] !== undefined) out[k] = older[k];
+  if (a.practice !== undefined || b.practice !== undefined) out.practice = GBP.merge(a.practice, b.practice);
   return out;
 }
 

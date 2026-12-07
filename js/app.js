@@ -44,8 +44,8 @@ const stretch = st => G.journey.filter(id => homeStage(id) === st && !O.BASES[C[
 
 /* ---------- Shell ----------
    glassbox is one map with three ways of seeing it, plus a page for every idea:
-   Fly (the home page), Subjects and Genome. */
-const views = {dive: $('#v-dive'), atlas: $('#v-atlas'), genome: $('#v-genome'), idea: $('#v-idea'), roots: $('#v-roots')};
+   Fly (the home page), Subjects and Genome. Practice brings back the check questions of ideas you have read. */
+const views = {dive: $('#v-dive'), atlas: $('#v-atlas'), genome: $('#v-genome'), idea: $('#v-idea'), roots: $('#v-roots'), practice: $('#v-practice')};
 const bar = $('.bar');
 addEventListener('scroll', () => { bar.classList.toggle('solid', scrollY > 8); const lens = $('.lens'); if (lens) lens.classList.toggle('stuck', lens.getBoundingClientRect().top <= 57); }, {passive: true});
 
@@ -69,6 +69,7 @@ function route(){
   if (name === 'atlas') return show('atlas', () => renderAtlas(a || null, b || null));
   if (name === 'genome') return show('genome', () => renderGenome(a && O.stageById[a] ? a : null));
   if (name === 'roots' && C[a]) return show('roots', () => renderRoots(a, b));
+  if (name === 'practice') return show('practice', () => renderPractice());
   location.replace(legacy(name, a, b) || '#');
 }
 let current = null;
@@ -79,6 +80,7 @@ function show(name, fn){
   $$('.tabs a').forEach(a => { const on = a.dataset.v === tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   document.body.dataset.view = name;
   document.body.classList.remove('flying');
+  pracDot();
   const same = current === name + location.hash;
   fn();
   if (!same){ scrollTo({top: 0, behavior: 'instant'}); bar.classList.remove('solid'); }
@@ -793,6 +795,7 @@ function renderIdea(id, depthArg){
       </header>
       ${c.written ? lensHTML(depth) : ''}
       <div class="depth" id="depth"></div>
+      <div class="prac" id="prac"></div>
       ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
       ${c.written ? `<div class="cards2"><div class="note"><div class="k">In one sentence</div><p>${MD.inline(c.say, ref)}</p></div>${c.mixup ? `<div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div>` : ''}</div>` : ''}
       ${WL ? reachLine(id) : ''}
@@ -843,6 +846,7 @@ function renderIdea(id, depthArg){
               : `<div class="deeper" style="border-style:solid;cursor:default"><span><small>Depth 5 of 5</small><b>This is the frontier. The open questions here are still being worked on.</b></span></div>`}`;
     if (toy) toy.fn($('#toy'));
     wireCheck(box, id + ':' + n, d.check);
+    paintPrac($('#prac', v), id, n);
     $('.deeper[data-go]', box)?.addEventListener('click', () => setDepth(n + 1, true));
     $$('.lstep').forEach(b => { const on = +b.dataset.d === n; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
     const th = $('.lthumb'); if (th) th.style.transform = `translateX(${(n - 1) * 100}%)`;
@@ -898,6 +902,167 @@ function wireCheck(box, key, q){
   if (prev !== undefined) reveal(prev, false);
   $$('.opt', el).forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; S().checks[key] = i; store.save(); reveal(i, true); }));
 }
+
+/* ---------- Practice: the check questions of ideas you have read, back a few at a time ----------
+   The schedule lives in js/practice.js (window.GBP): five boxes, right moves a card up and further
+   out, wrong sends it back to box 1 for tomorrow. Kept in this browser with the other settings. */
+const P = window.GBP;
+/* Cards for an idea that is no longer in the genome cannot be shown, so they are left out (and dropped at the next save). */
+const prac = () => { const p = P.clean(S().practice); Object.keys(p.cards).forEach(k => { if (!C[P.ideaOf(k)]) delete p.cards[k]; }); return p; };
+const pracSave = p => { S().practice = p; store.save(); pracDot(); };
+const pday = () => P.dayOf();
+const WEEKDAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const whenDay = day => { const d = day - pday(); return d <= 0 ? 'today' : d === 1 ? 'tomorrow' : d < 7 ? 'on ' + WEEKDAY[P.dateOf(day).wd] : `in ${d} days`; };
+const BOXNAME = ['', 'Every day', 'Every 2 days', 'Every 4 days', 'Every 8 days', 'Learned'];
+/* Five small boxes, with a dot for each card in them. */
+const boxGlyph = (boxes, cls = '') => `<span class="pglyph ${cls}" aria-hidden="true">${boxes.map((n, i) => `<i class="pk${i + 1}${n ? ' f' : ''}">${n > 1 ? `<em>${n}</em>` : ''}</i>`).join('')}</span>`;
+const ideaBoxes = (p, id) => { const b = [0, 0, 0, 0, 0]; P.keysOf(p, id).forEach(k => b[p.cards[k][0] - 1]++); return b; };
+/* The questions an idea brings: depth 1 up to the depth being read, where a question exists. */
+const pracKeys = (id, upto) => { const c = C[id]; return [1, 2, 3, 4, 5].filter(n => n <= upto && (!c.d || (c.d[n] && c.d[n].check))).map(n => `${id}:${n}`); };
+function paintPrac(box, id, depth){
+  if (!box || !P) return;
+  const p = prac(), have = P.keysOf(p, id), want = pracKeys(id, depth), missing = want.filter(k => !have.includes(k));
+  if (!have.length){
+    const k = want.length;
+    box.innerHTML = `<div class="pracbar">${boxGlyph([0, 0, 0, 0, 0])}<span class="pt"><b>Practise this idea</b>${k === 1 ? 'Its check question comes' : `Its ${k} check questions, depth 1 to ${depth}, come`} back to you a few at a time, spaced out until they stick.</span><button class="pbtn" data-p="add">Practise</button></div>`;
+  } else {
+    const cs = have.map(k => p.cards[k]), dueN = cs.filter(c => c[1] <= pday()).length, learned = cs.filter(c => c[0] === P.BOXES).length;
+    const next = Math.min(...cs.map(c => c[1]));
+    box.innerHTML = `<div class="pracbar on">${boxGlyph(ideaBoxes(p, id))}<span class="pt"><b>In your practice</b>${have.length} question${have.length === 1 ? '' : 's'}${learned ? ` · ${learned} learned` : ''} · ${dueN ? `${dueN} due today` : `back ${whenDay(next)}`}</span>
+      <span class="pacts">${missing.length ? `<button class="pbtn s" data-p="add">Add depth ${missing.length === 1 ? P.depthOf(missing[0]) : `${P.depthOf(missing[0])} to ${depth}`}</button>` : ''}<a class="pbtn" href="#practice">Open Practice</a><button class="plink" data-p="remove" aria-label="Remove ${esc(C[id].t)} from your practice">Remove</button></span></div>`;
+  }
+  box.onclick = e => {
+    const b = e.target.closest('[data-p]'); if (!b) return;
+    const now = Date.now();
+    if (b.dataset.p === 'add') pracSave(P.add(prac(), pracKeys(id, depth), pday(), now));
+    else pracSave(P.remove(prac(), P.keysOf(prac(), id), now));
+    paintPrac(box, id, depth);
+    const bar = $('.pracbar', box); if (bar && b.dataset.p === 'add'){ bar.classList.add('added'); const f = $('[data-p],a.pbtn', bar); if (f) f.focus({preventScroll: true}); }
+  };
+}
+/* A quiet dot on the Practice tab when something is due. */
+function pracDot(){
+  const a = $('.tabs a[data-v="practice"]'); if (!a || !P) return;
+  const n = P.due(prac(), pday()).length;
+  a.classList.toggle('due', n > 0);
+  a.setAttribute('aria-label', n ? `Practice, ${n} due` : 'Practice');
+}
+
+let pses = null;   // the set being answered: {keys, i, right, picked}
+function renderPractice(){
+  document.title = 'Practice · glassbox';
+  const v = views.practice;
+  if (!P){ v.innerHTML = '<div class="wrap"><p class="loadingw">Practice could not load.</p></div>'; return; }
+  if (pses && pses.i < pses.keys.length) return paintSession();
+  pses = null;
+  const p = prac(), today = pday(), st = P.stats(p, today), q = P.queue(p, today);
+  const ideas = P.ideas(p).filter(id => C[id]).map(id => ({id, keys: P.keysOf(p, id)}))
+    .map(x => ({...x, next: Math.min(...x.keys.map(k => p.cards[k][1])), boxes: ideaBoxes(p, x.id)}))
+    .sort((a, b) => a.next - b.next || G.step[a.id] - G.step[b.id]);
+  const maxB = Math.max(1, ...st.boxes);
+  const head = !st.total
+    ? `<div class="pempty"><p>Nothing to practise yet. On any idea, after you have read it, press <b>Practise</b>. Its check questions will come back here, a few each day.</p><div class="cta"><a class="btn p" href="#idea/${G.journey[0]}">Start with the first idea <span class="ar">→</span></a><a class="btn s" href="#genome">Pick from the Genome</a></div></div>`
+    : q.length
+      ? `<div class="pgo"><a class="btn p" href="#practice" data-go>Start today’s ${q.length} <span class="ar">→</span></a>${st.due > q.length ? `<small>${st.due} are due. They come ${P.DAILY} at a time.</small>` : `<small>${st.today ? `${st.today} answered today already.` : 'About two minutes.'}</small>`}</div>`
+      : `<div class="pdone"><b>${st.today ? 'Done for today.' : 'Nothing due today.'}</b> ${st.next ? `The next questions come back ${whenDay(st.next)}.` : ''}</div>`;
+  v.innerHTML = `<div class="pwrap">
+    <header class="phead"><div class="eyebrow">Practice</div>
+      <h1>A few questions a day, until they stick.</h1>
+      <p class="sub">Add any idea you have read. Its check questions come back here. A right answer moves a question into the next box, and it waits longer before it returns. A wrong answer sends it back to the first box, for tomorrow.</p></header>
+    ${st.total ? `<div class="pstats">
+      <div><b>${st.due}</b><span>due today</span></div>
+      <div><b>${st.learned}<small> of ${st.total}</small></b><span>learned</span></div>
+      <div><b>${st.streak}</b><span>day${st.streak === 1 ? '' : 's'} in a row</span></div>
+    </div>` : ''}
+    ${head}
+    ${st.total ? `<section class="psec"><h2>The five boxes</h2>
+      <ol class="pboxes">${st.boxes.map((n, i) => `<li class="pk${i + 1}"><span class="pbar"><i style="height:${Math.round(100 * n / maxB)}%"></i></span><b>${n}</b><small>${i === 4 ? 'Box 5 · learned' : `Box ${i + 1} · ${BOXNAME[i + 1].toLowerCase()}`}</small></li>`).join('')}</ol>
+      <p class="pnote">A question counts as learned once it reaches box 5: four right answers in a row, the last after a wait of eight days. It still comes back every 16 days.</p></section>
+    <section class="psec"><h2>Your ideas <small>${ideas.length}</small></h2>
+      <ul class="plist">${ideas.map(x => `<li style="--pc:${colorOf(x.id)}"><a href="#idea/${x.id}" data-ref="${x.id}"><i></i><span><b>${esc(C[x.id].t)}</b><small>${x.keys.length} question${x.keys.length === 1 ? '' : 's'} · ${x.next <= today ? 'due today' : 'back ' + whenDay(x.next)}</small></span></a>${boxGlyph(x.boxes, 'sm')}<button class="prm" data-rm="${x.id}" aria-label="Remove ${esc(C[x.id].t)} from your practice">×</button></li>`).join('')}</ul></section>` : ''}
+    <p class="pfoot">Saved in this browser only, like your other answers. Clearing this site’s data in your browser clears it too.</p>
+  </div>`;
+  const go = $('[data-go]', v); if (go) go.addEventListener('click', e => { e.preventDefault(); startSession(); });
+  $$('[data-rm]', v).forEach(b => b.addEventListener('click', () => { pracSave(P.remove(prac(), P.keysOf(prac(), b.dataset.rm), Date.now())); renderPractice(); }));
+}
+async function startSession(){
+  const keys = P.queue(prac(), pday());
+  const v = views.practice; v.innerHTML = '<div class="pwrap"><p class="loadingw" aria-live="polite">Getting your questions…</p></div>';
+  await Promise.all([...new Set(keys.map(P.ideaOf))].filter(id => C[id]).map(id => needFull(id)));
+  const usable = keys.filter(k => { const c = C[P.ideaOf(k)], n = P.depthOf(k); return c && c.d && c.d[n] && c.d[n].check; });
+  pses = {keys: usable, i: 0, right: 0, picked: null, skipped: keys.length - usable.length};
+  if (document.body.dataset.view !== 'practice') return;
+  if (!usable.length){ pses = null; v.innerHTML = '<div class="pwrap"><p class="loadingw">These questions could not be loaded just now. Check your connection and try again.</p><a class="btn s" href="#practice">Back to Practice</a></div>'; return; }
+  paintSession();
+}
+function paintSession(){
+  const v = views.practice, s = pses;
+  if (s.i >= s.keys.length) return paintSummary();
+  const key = s.keys[s.i], id = P.ideaOf(key), n = P.depthOf(key), q = C[id].d[n].check, card = prac().cards[key];
+  if (!card){ s.i++; return paintSession(); }
+  const ord = P.order(q.o.length, key, card[2]);
+  s.picked = null;
+  v.innerHTML = `<div class="pwrap psess">
+    <div class="ptop"><a class="plink" href="#practice" data-stop>← Stop</a><span class="pcount">${s.i + 1} of ${s.keys.length}</span></div>
+    <div class="pprog" aria-hidden="true"><i style="width:${100 * s.i / s.keys.length}%"></i></div>
+    <article class="pqcard" style="--pc:${colorOf(id)}">
+      <div class="pfrom"><a href="#idea/${id}/${n}" data-ref="${id}"><i></i>${esc(C[id].t)}</a><span>Depth ${n} · ${esc(O.DEPTHS[n - 1].name)}</span></div>
+      <div class="check pq"><div class="q">${MD.inline(q.q, ref)}</div>
+        <div class="opts">${ord.map((o, i) => `<button class="opt" data-o="${o}"><span class="l">${'ABCD'[i]}</span><span>${MD.inline(q.o[o], ref)}</span></button>`).join('')}</div>
+        <div class="why-a" aria-live="polite"></div></div>
+      <div class="pmove" hidden>${boxGlyph([0, 0, 0, 0, 0], 'move')}<span></span></div>
+      <button class="btn p pnext" hidden>${s.i + 1 < s.keys.length ? 'Next question' : 'See how it went'} <span class="ar">→</span></button>
+    </article></div>`;
+  $('[data-stop]', v).addEventListener('click', e => { e.preventDefault(); pses = null; renderPractice(); });
+  $$('.opt', v).forEach(b => b.addEventListener('click', () => pickOption(+b.dataset.o)));
+  $('.pnext', v).addEventListener('click', () => { s.i++; paintSession(); scrollTo({top: 0, behavior: 'instant'}); });
+  if (s.i){ const c = $('.pqcard', v); if (!reduce()){ c.classList.add('swap'); } }
+  requestAnimationFrame(() => { const f = $('.opt', v); if (f && !isTouch) f.focus({preventScroll: true}); });
+}
+function pickOption(o){
+  const v = views.practice, s = pses; if (!s || s.picked !== null) return;
+  const key = s.keys[s.i], id = P.ideaOf(key), n = P.depthOf(key), q = C[id].d[n].check, right = o === q.a;
+  const before = prac().cards[key][0];
+  s.picked = o; if (right) s.right++;
+  const after = P.answer(prac(), key, right, pday(), Date.now());
+  pracSave(after);
+  const c = after.cards[key];
+  $$('.opt', v).forEach(b => { const j = +b.dataset.o; b.disabled = true; if (j === q.a) b.classList.add('good'); else if (j === o) b.classList.add('bad'); });
+  const w = $('.why-a', v); w.innerHTML = `<b>${right ? 'Yes.' : 'Not quite.'}</b> ${MD.inline(q.why, ref)}`; w.classList.add('on');
+  const m = $('.pmove', v); m.hidden = false;
+  const g = $('.pglyph', m); g.style.setProperty('--at', before - 1); g.classList.add(right ? 'up' : 'down');
+  $('span:last-child', m).innerHTML = c[0] === before ? `Stays in box ${c[0]}. Back ${whenDay(c[1])}.` : `${right ? 'Up' : 'Back'} to box ${c[0]}${c[0] === P.BOXES ? ', learned' : ''}. Back ${whenDay(c[1])}.`;
+  requestAnimationFrame(() => requestAnimationFrame(() => g.style.setProperty('--at', c[0] - 1)));
+  const nx = $('.pnext', v); nx.hidden = false; nx.focus({preventScroll: true});
+  $('.pprog i', v).style.width = `${100 * (s.i + 1) / s.keys.length}%`;
+}
+function paintSummary(){
+  const v = views.practice, s = pses, p = prac(), st = P.stats(p, pday()), more = P.queue(p, pday()).length;
+  pses = null;
+  v.innerHTML = `<div class="pwrap psum">
+    <div class="eyebrow">Today’s set</div>
+    <h1>${s.right} of ${s.keys.length} right.</h1>
+    <p class="sub">${s.right === s.keys.length ? 'Every one. Each has moved up a box and will wait longer before it comes back.' : `The ${s.keys.length - s.right === 1 ? 'one you missed is' : `${s.keys.length - s.right} you missed are`} back in box 1 for tomorrow. The rest have moved up a box.`}${s.skipped ? ` ${s.skipped} question${s.skipped === 1 ? '' : 's'} could not be loaded and will wait for next time.` : ''}</p>
+    <div class="pstats"><div><b>${st.streak}</b><span>day${st.streak === 1 ? '' : 's'} in a row</span></div><div><b>${st.learned}<small> of ${st.total}</small></b><span>learned</span></div><div><b>${more || '–'}</b><span>${more ? 'still due' : st.next ? 'next ' + whenDay(st.next) : 'due'}</span></div></div>
+    <div class="cta">${more ? `<a class="btn p" href="#practice" data-go>Another ${more} <span class="ar">→</span></a>` : ''}<a class="btn ${more ? 's' : 'p'}" href="#practice" data-back>Back to Practice</a></div>
+  </div>`;
+  const go = $('[data-go]', v); if (go) go.addEventListener('click', e => { e.preventDefault(); startSession(); });
+  $('[data-back]', v).addEventListener('click', e => { e.preventDefault(); renderPractice(); });
+}
+/* Keys while answering: 1 to 4 or A to D picks an option; Enter moves on. */
+addEventListener('keydown', e => {
+  if (document.body.dataset.view !== 'practice' || !pses || e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input,textarea')) return;
+  const k = e.key.toLowerCase(), i = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
+  if (pses.picked === null && i >= 0){ const b = $$('#v-practice .opt')[i]; if (b){ e.preventDefault(); b.click(); } }
+});
+pracDot();
+/* Left open overnight: on coming back, today's questions are counted afresh (never mid-set). */
+let pracSeen = P ? pday() : 0;
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden || !P || pday() === pracSeen) return;
+  pracSeen = pday(); pracDot();
+  if (document.body.dataset.view === 'practice' && !pses) renderPractice();
+});
 
 /* The idea hero's frosted field: the idea's own neighbourhood, what it builds on (left) and what it
    leads to (right), drawn large and blurred behind the title so the page arrives with a presence
