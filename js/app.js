@@ -110,11 +110,17 @@ const pill = (id, why) => `<a class="pill" href="#idea/${id}" data-ref="${id}"${
 /* Why a link holds: whyOf('backprop', 'chain-rule') reads the reason on "backprop builds on chain rule". */
 const whyOf = (from, to, legacy = 'req') => (C[from] && C[from].w && C[from].w[legacy] && C[from].w[legacy][to]) || '';
 const md = src => MD.render(src, ref);
-/* Figures are loaded once, only when a page first needs one. */
-let figsP = null;
+/* Figures come in parts of twenty ideas in reading order (data/figs/p<N>.json), fetched only when a
+   page needs one; the next idea's figure has usually arrived with the current one. If a part ever
+   lacks the figure it should hold, map.json says where it really is. */
+const figPartP = {};
+let figMapP = null;
+const figPart = n => figPartP[n] || (figPartP[n] = fetch(`data/figs/p${n}.json`).then(r => r.ok ? r.json() : {})
+  .then(P => { T.IDEAFIGS = Object.assign(T.IDEAFIGS || {}, P); }).catch(() => { delete figPartP[n]; }));
+const loadFig = id => figPart(G.figPart(id)).then(() => (T.IDEAFIGS && T.IDEAFIGS[id]) ? null
+  : (figMapP || (figMapP = fetch('data/figs/map.json').then(r => r.ok ? r.json() : {}).catch(() => ({})))).then(M => M[id] >= 0 && M[id] !== G.figPart(id) ? figPart(M[id]) : null));
 let meaningP = null;
 const loadMeaning = E => meaningP || (meaningP = fetch('data/meaning.json').then(r => r.ok ? r.json() : null).then(M => !!(M && E.useMeaning(M))).catch(() => false));
-const loadFigs = () => figsP || (figsP = new Promise(res => { const sc = document.createElement('script'); sc.src = 'data/figs.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); }));
 const badge = id => { const b = C[id].b, B = O.BASES[b]; return `<span class="bb" style="--bc:${B.color}" title="${esc(B.name)}">${B.glyph || b}</span>`; };
 const pairsOf = id => [...(G.out[id].pair || []), ...(G.inc[id].pair || [])];
 
@@ -224,7 +230,7 @@ function findAll(q){
 
 /* ---------- Where does this fit? One idea, its neighbours and its climb to AI ---------- */
 function shortestUp(a, b){
-  const allowed = G.ancestors(b); allowed.add(b);
+  const allowed = new Set(G.ancestors(b)); allowed.add(b);   // a copy: G.ancestors is cached and shared
   const prev = new Map([[a, null]]), q = [a];
   while (q.length){ const x = q.shift(); if (x === b) break; G.leadsTo(x).forEach(y => { if (allowed.has(y) && !prev.has(y)){ prev.set(y, x); q.push(y); } }); }
   if (!prev.has(b)) return null;
@@ -684,8 +690,9 @@ const roots = {};
 function rootsWalk(id, R, i){
   const v = views.roots, x = R.order[i], c = C[x], n = R.order.length;
   const next = R.order.slice(i + 1).find(y => G.req(y).includes(x)), why = next ? whyOf(next, x) : '';
-  if (!T.FIGS_READY){ loadFigs().then(() => { if (T.FIGS_READY && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); }); }
   const fig = (T.IDEAFIGS && T.IDEAFIGS[x]) || (c.fig && T.FIGS[c.fig]);
+  roots.at = x;
+  if (!fig) loadFig(x).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[x] && roots.at === x && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); });   // only the part that holds this step's figure
   const lay = R.levels.length - 1 - R.levels.indexOf(G.level[x]);
   const doors = ((WL && WL.toGenome[x]) || []).slice(0, 2).map(d => { const t = WL.byId[d.w]; return `${t.t} (${WL.subjectById[t.s].name})`; });
   v.innerHTML = `<div class="rwalkv" style="--c:${colorOf(x)}">
@@ -765,13 +772,13 @@ const depthPills = (n, where) => `<nav class="fpills" aria-label="Depth">${O.DEP
 /* The field behind an idea's title: what it builds on to the left, what it opens to the right,
    drawn soft and slightly out of focus, so the page opens inside its own neighbourhood. */
 function ideaField(id){
-  const L = G.req(id).slice(0, 5), R = G.leadsTo(id).slice(0, 7), cx = 235, cy = 270;
+  const L = G.req(id).slice(0, 6), R = G.leadsTo(id).slice(0, 6), cx = 235, cy = 270;
   const ys = (n, gap) => Array.from({length: n}, (_, i) => cy + (i - (n - 1) / 2) * gap);
   const ly = ys(L.length, 62), ry = ys(R.length, 58);
   const paths = L.map((x, i) => `<path d="M60 ${ly[i]} C 150 ${ly[i]}, 150 ${cy}, ${cx - 10} ${cy}" stroke="${colorOf(x)}"/>`).join('')
     + R.map((x, i) => `<path d="M${cx + 10} ${cy} C 300 ${cy}, 300 ${ry[i]}, 360 ${ry[i]}" stroke="${colorOf(x)}"/>`).join('');
-  const dots = L.map((x, i) => `<circle cx="60" cy="${ly[i]}" r="11" fill="${colorOf(x)}"/>`).join('') + R.map((x, i) => `<circle cx="360" cy="${ry[i]}" r="11" fill="${colorOf(x)}"/>`).join('');
-  return `<svg class="ffield" aria-hidden="true" viewBox="0 0 390 560" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke-width="5" stroke-linecap="round">${paths}</g>
+  const dots = L.map((x, i) => `<circle class="hn" cx="60" cy="${ly[i]}" r="11" fill="${colorOf(x)}"/>`).join('') + R.map((x, i) => `<circle class="hn" cx="360" cy="${ry[i]}" r="11" fill="${colorOf(x)}"/>`).join('');
+  return `<svg class="ffield hfield" aria-hidden="true" focusable="false" viewBox="0 0 390 560" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke-width="5" stroke-linecap="round">${paths}</g>
     <circle cx="${cx}" cy="${cy}" r="96" fill="${colorOf(id)}" opacity=".32"/><circle cx="${cx}" cy="${cy}" r="50" style="fill:color-mix(in srgb, ${colorOf(id)} 38%, #15181D)"/>${dots}</svg>`;
 }
 /* Where it sits: what it builds on, the idea, and what it leads to, as links you can tap. */
@@ -830,13 +837,13 @@ function renderIdea(id, depthArg){
   const where = B.field ? 'FROM ANOTHER FIELD' : esc(B.name.toUpperCase());
 
   v.innerHTML = `<div class="fpage">
-    <section class="fhero" style="--c:${colorOf(id)};--len:${Math.max(6, c.t.length)}" aria-label="${esc(c.t)}">
+    <section class="fhero chero" style="--c:${colorOf(id)};--len:${Math.max(6, c.t.length)}" aria-label="${esc(c.t)}">
       ${ideaField(id)}
-      <div class="fmeta"><a class="fturn" href="#genome/${rs}">${chip}</a><span class="fbase">${where}${c.gate ? ' · ◆ GATEWAY' : ''}</span><span class="fcount" title="Its place in the reading order">${at} / ${N}</span></div>
+      <div class="fmeta"><a class="fturn htag" href="#genome/${rs}" aria-label="${B.field ? esc(B.name) : `Turn ${rst.n}: ${esc(rst.title)}`}">${chip}</a><span class="fbase">${where}${c.gate ? ' · ◆ GATEWAY' : ''}</span><span class="fcount hstep" title="Its place in the reading order">${at} / ${N}</span></div>
       <h1 class="ftitle">${esc(c.t)}</h1>
-      <p class="fsay">${esc(c.s)}</p>
-      ${SHOW_DRAFT ? `<p class="fdraft"><span>AI-assisted draft</span> until a teacher checks it</p>` : ''}
-      <div class="fq"><div class="k">Hold this question</div><p>${esc(c.q || B.q)}</p></div>
+      <p class="fsay hsay">${esc(c.s)}</p>
+      ${SHOW_DRAFT ? `<p class="fdraft hdraft"><span>AI-assisted draft</span> until a teacher checks it</p>` : ''}
+      <div class="fq"><div class="k">Hold this question</div><p class="chook">${esc(c.q || B.q)}</p></div>
       ${c.written ? depthPills(depth, 'hero') : `<a class="fread" href="#idea/${id}" data-jump>Read on <span class="ar">↓</span></a>`}
     </section>
     <div class="cpage">
@@ -893,7 +900,7 @@ function renderIdea(id, depthArg){
     }
     const d = c.d[n], D = O.DEPTHS[n - 1];
     const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), fig = fig0 && n <= 3 ? fig0 : null;
-    if (!T.FIGS_READY && n <= 3) loadFigs().then(() => { if (T.FIGS_READY && location.hash.startsWith('#idea/' + id) && depth === n) paint(n); });
+    if (!fig0 && n <= 3) loadFig(id).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[id] && location.hash.startsWith('#idea/' + id) && depth === n) paint(n); });
     box.innerHTML = `<div class="prose d${n}">${md(d.body)}</div>
       ${fig ? `<figure class="figbox lightfig"><figcaption><span>${esc(fig.title)}</span><span>Plays while in view</span></figcaption>${fig.svg}</figure>` : ''}
       ${toy ? `<div class="toybox lightfig"><header><b>${esc(toy.title)}</b><span>Hands on</span></header><div class="toy" id="toy"></div></div>` : ''}

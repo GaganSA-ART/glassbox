@@ -122,6 +122,9 @@ const journey = (() => {
 const step = Object.fromEntries(journey.map((id, i) => [id, i + 1]));
 const nextOf = id => journey[step[id]] || null;
 const prevOf = id => journey[step[id] - 2] || null;
+/* Figures are stored in parts of 20 ideas in reading order, so an idea page fetches only its own
+   part, and the next idea's figure usually comes with it. tools/check-figs.mjs writes the parts by this rule. */
+const figPart = id => step[id] ? Math.floor((step[id] - 1) / 20) : -1;
 
 /* Where each maths idea is first used: shown on maths pages ("You need this for…") */
 const firstUse = {};
@@ -210,5 +213,5 @@ class Assessment {
 }
 
 window.GBG = {ids, edges, out, inc, req, leadsTo, level, maxLevel, importance, ancestors, descendants,
-  journey, step, nextOf, prevOf, firstUse, backbone, turnIx, GOALS, path, Assessment, askable, journeyOver};
+  journey, step, nextOf, prevOf, figPart, firstUse, backbone, turnIx, GOALS, path, Assessment, askable, journeyOver};
 })();

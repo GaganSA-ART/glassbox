@@ -274,8 +274,12 @@ main{min-height:100vh}
 .nbh{border:1px solid var(--line);border-radius:var(--r);background:var(--ink2);overflow:hidden}
 .nbh header{padding:14px 16px 0;font:600 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--tx3)}
 .nbh svg{display:block;width:100%;height:auto}
+.nbh svg text{font:400 12px var(--sans);fill:var(--tx2)}
+.nbh svg text.nbk{font:600 9.5px var(--mono);letter-spacing:.1em;fill:var(--tx3)}
+.nbh svg text.nbq{font-size:11.5px;fill:var(--tx3)}
+.nbh svg .nbhit{fill:transparent}
 .nbh svg a text{transition:fill .2s}
-.nbh svg a:hover text{fill:#fff}
+.nbh svg a:hover text,.nbh svg a:focus-visible text{fill:var(--tx)}
 .nbh footer{padding:0 16px 14px;font-size:12.5px;color:var(--tx3)}
 .nbh footer a{color:var(--tx2)}
 .minimap{margin-top:14px;font-size:12.5px;color:var(--tx3);display:flex;gap:8px;align-items:center}
@@ -1521,10 +1525,11 @@ body.flying .bar{display:none}
    It opens on the idea alone: its name set large over a soft field of what it builds on and
    what it opens. Reading starts below, under a bar that holds the five depths. */
 .fhero{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:72px 24px 10px;overflow:hidden}
-.ffield{position:absolute;z-index:-1;left:0;top:36px;width:100%;height:min(560px,66svh);filter:blur(15px);opacity:.75;-webkit-mask-image:linear-gradient(#000 50%,transparent 92%);mask-image:linear-gradient(#000 50%,transparent 92%);animation:fdrift 16s ease-in-out infinite alternate;transform-origin:60% 45%;pointer-events:none}
-@keyframes fdrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-12px,14px,0) scale(1.05)}}
+.ffield{position:absolute;z-index:-1;left:0;top:36px;width:100%;height:min(560px,66svh);filter:blur(15px);opacity:.75;-webkit-mask-image:linear-gradient(#000 50%,transparent 92%);mask-image:linear-gradient(#000 50%,transparent 92%);animation:gb-drift 16s ease-in-out infinite alternate;transform-origin:60% 45%;pointer-events:none}
+@keyframes gb-drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-12px,14px,0) scale(1.05)}}
 .fmeta{display:flex;align-items:center;gap:8px;margin-bottom:14px}
-.fturn{font:500 10px/1.4 var(--mono);letter-spacing:.08em;background:var(--tx);color:var(--ink);padding:3px 6px;text-decoration:none}
+.fturn{position:relative;font:500 10px/1.4 var(--mono);letter-spacing:.08em;background:var(--tx);color:var(--ink);padding:3px 6px;text-decoration:none}
+.fturn::after{content:'';position:absolute;inset:-14px -8px}   /* a 44px tap area, invisibly */
 .fbase{font:500 10px var(--mono);letter-spacing:.08em;color:var(--tx2)}
 .fcount{margin-left:auto;font:400 10px var(--mono);letter-spacing:.06em;color:#6B727C}
 .ftitle{margin:0;font:600 clamp(44px,calc(170vw / var(--len)),20vw)/.92 var(--sans);letter-spacing:-.05em;overflow-wrap:break-word}
