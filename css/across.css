@@ -1,24 +1,24 @@
-.afilt{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;margin:8px 0 6px;scrollbar-width:none;position:sticky;top:56px;z-index:5;background:var(--ink)}
-.afilt::-webkit-scrollbar{display:none}
-.afilt button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:.92rem;cursor:pointer;transition:background .2s,color .2s}
-.afilt button[aria-pressed=true]{background:var(--tx);color:var(--ink);border-color:transparent}
+
+
+
+
 .acr{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:10px 0 90px}
-.acard{border:1px solid color-mix(in srgb,var(--rc) 28%,transparent);border-radius:18px;padding:20px 22px;background:color-mix(in srgb,var(--rc) 5%,transparent);animation:arise .35s ease both}
-.acard header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
-.acard .at{font:600 1.15rem var(--serif);color:inherit;text-decoration:none}
-.acard .at:hover{color:var(--rc)}
-.acard .an{font-size:.75rem;opacity:.55;white-space:nowrap}
-.acard p{margin:0 0 14px;opacity:.8;line-height:1.5}
-.acard ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.acard li a{display:flex;flex-direction:column;min-height:44px;justify-content:center;padding:6px 0;color:inherit;text-decoration:none;border-top:1px solid var(--line)}
-.acard li a b{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--rc);font-weight:600}
-.acard li a span{font-weight:500}
-.acard li em{display:block;font-style:normal;opacity:.62;font-size:.88rem;line-height:1.45;padding:0 0 8px}
-.acard details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:.88rem;opacity:.7;border-top:1px solid var(--line);list-style:none}
-.acard details summary::before{content:"+";margin-right:8px;font-weight:600}
-.acard details[open] summary::before{content:"\2212"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 @keyframes arise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.acard{animation:none}}
+
 
 /* Dive: the readable local map beside the 3D backdrop */
 .dvlocal{position:absolute;right:28px;top:50%;transform:translateY(-50%);z-index:4;width:320px;display:flex;flex-direction:column;gap:14px;pointer-events:auto}
@@ -57,12 +57,12 @@
 
 /* Touch: every tappable thing at least 44px tall */
 @media (pointer:coarse){
-  .crests .pill,.conn .pill,.crail a,.dvchip,.chips button,.ask-ex button,.dvtrail button,.crumb a{min-height:44px;display:inline-flex;align-items:center}
+  .conn .pill,.crail a,.dvchip,.chips button,.dvtrail button{min-height:44px;display:inline-flex;align-items:center}
 }
-.amore{grid-column:1/-1;justify-self:center;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--tx);font:500 .95rem var(--sans);cursor:pointer}
-.acard .at{display:inline-flex;align-items:center;min-height:44px}
+
+
 @media (pointer:coarse){
-  .rchip,.linkish,.prevlink,.ystep,.mlens a,.ctop .st{min-height:44px;display:inline-flex;align-items:center}
+  .rchip,.prevlink,.ystep{min-height:44px;display:inline-flex;align-items:center}
 }
 /* Touch: a tap area of at least 44 × 44 px for every small control, so nothing moves and nothing
    looks different. Most get an invisible layer that only grows what is short: min(0px, 50% − 22.5px)
@@ -79,7 +79,7 @@
   /* 16px taller, given back by the margins; Chrome aligns a slider by its border box, hence the offsets */
   .sl input[type=range]{height:44px;margin:-6px 0 -10px;vertical-align:-8px}
 }
-.lroots{display:flex;align-items:center;min-height:44px;padding:0 4px;color:#ffb86b;font:500 .88rem var(--sans);text-decoration:none}
+
 
 /* Map on paper: a quiet header, and the picker sits on solid paper rather than over the strands */
 .dvtop{pointer-events:none;background:linear-gradient(var(--ink) 55%,transparent)}
@@ -94,30 +94,30 @@
 .dive .dvsearch{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 8px 30px -14px rgba(20,24,31,.25)}
 .dive .dvsearch input{color:var(--tx)!important}
 .dive .dvsearch input::placeholder{color:var(--tx3)}
-.dive .mlens{background:rgba(255,255,255,.9)!important;border:1px solid var(--line2)}
-.dive .mlens a{color:var(--tx2)}
-.dive .mlens a.on{background:var(--tx);color:#fff}
+
+
+
 .dive .dvtrail button{background:rgba(255,255,255,.9);border:1px solid var(--line)}
 
 /* Home: four promises under the hero */
-.hooks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 10px}
+
 .hook{position:relative;display:block;padding:14px 34px 14px 16px;border-radius:16px;border:1px solid var(--line2);background:#fff;color:inherit;text-decoration:none;box-shadow:0 1px 2px rgba(20,24,31,.03);transition:border-color .2s,transform .25s var(--ease),box-shadow .25s;animation:arise .5s var(--ease) both;animation-delay:calc(.15s + var(--i) * 70ms)}
 .hook:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 30px -18px rgba(62,98,214,.45)}
 .hook b{display:block;font:600 1rem/1.3 var(--serif);margin-bottom:4px}
 .hook span{display:block;font-size:.84rem;line-height:1.45;color:var(--tx2)}
 .hook i{position:absolute;right:14px;top:14px;font-style:normal;color:var(--tx3);transition:transform .2s,color .2s}
 .hook:hover i{transform:translateX(3px);color:var(--accent)}
-.proof{margin:12px 0 0;font:500 .74rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--tx3)}
-@media (max-width:640px){ .hooks{grid-template-columns:1fr} .hook{padding:14px 40px 14px 16px} }
+
+@media (max-width:640px){  .hook{padding:14px 40px 14px 16px} }
 
 /* Three distances: direct, one step, in its roots */
-.alevel{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px}
-.alevel button{min-height:56px;padding:10px 14px;border-radius:14px;border:1px solid var(--line2);background:#fff;color:var(--tx);font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
-.alevel button b{display:block;font-weight:600}
-.alevel button span{display:block;font-size:.78rem;color:var(--tx3)}
-.alevel button[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,#fff)}
-.acard li.lv-near a b{opacity:.85}.acard li.lv-roots a b{opacity:.65}
-.acard li i{font-style:normal;color:var(--tx3);font-size:.82rem}
+
+
+
+
+
+
+
 .reach{margin:28px 0;padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:#fff}
 .reach h3{font:600 1.1rem var(--serif);margin:0 0 10px}
 .rrow2{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:start;padding:8px 0;border-top:1px solid var(--line)}
@@ -128,7 +128,7 @@
 .rch.lv-near{background:color-mix(in srgb,var(--c) 6%,#fff)}
 .rch.lv-roots{border-style:dashed;color:var(--tx2)}
 @media (pointer:coarse){.rch{min-height:44px}}
-@media (max-width:640px){.rrow2{grid-template-columns:1fr}.alevel button{padding:8px 10px}}
+@media (max-width:640px){.rrow2{grid-template-columns:1fr}}
 
 /* The map's idea sheet: one clear place for an idea's relationships, each with its reason */
 .dvlocal{width:360px;max-height:calc(100dvh - 150px);overflow-y:auto;scrollbar-width:thin;padding:2px}
