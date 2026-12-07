@@ -53,6 +53,8 @@ function create(graph){
   const V = graph.vocab || {};
   const LT = {}; (V.linkTypes || []).forEach(t => { LT[t.id] = t; });
   const SUBJ = {}; (V.subjects || []).forEach(s => { SUBJ[s.id] = s; });
+  /* Words that only say where to look ("in physics", "in AI"), not what: they do not count when judging how much of a search a name covers. */
+  const WHERE = new Set([...Object.values(SUBJ).flatMap(s => [s.name, s.short]), ...Object.values(SUBJECT_WORDS).flat(), ...AI_WORDS].filter(Boolean).flatMap(w => norm(w).split(' ')));
   const TURN = {}; (V.turns || []).forEach(t => { TURN[t.id] = t; });
   const BASE = V.bases || {};
   const N = new Map(), out = {}, inn = {};
@@ -104,6 +106,7 @@ function create(graph){
   /* ---------- Find: what the search box uses ---------- */
   function find(q, opts = {}){
     const k = norm(q), limit = opts.limit || 9; if (!k) return [];
+    const kContent = k.split(' ').filter(w => !STOP.has(w) && !WHERE.has(w)).join(' ');
     const best = new Map();
     const add = (id, score, term) => { const cur = best.get(id); if (!cur || cur.score < score) best.set(id, {id, score, term}); };
     for (const [phrase, list] of alias){
@@ -112,7 +115,8 @@ function create(graph){
       else if (phrase.startsWith(k + ' ') || (k.length > 2 && phrase.startsWith(k))) sc = 80;
       else if ((' ' + phrase + ' ').includes(' ' + k + ' ')) sc = 70;
       else if (k.length > 3 && phrase.includes(k)) sc = 54;
-      else if (k.length > 4 && phrase.length > 3 && (' ' + k + ' ').includes(' ' + phrase + ' ')) sc = 50;
+      /* A name inside a longer question counts only when it is most of what was asked: "unity" alone is not "roots of unity". */
+      else if (k.length > 4 && phrase.length > 3 && (' ' + k + ' ').includes(' ' + phrase + ' ') && phrase.length * 2 > kContent.length) sc = 50;
       else if (k.length >= 5 && !k.includes(' ') && !phrase.includes(' ') && lev(k, phrase, k.length >= 8 ? 2 : 1) <= (k.length >= 8 ? 2 : 1)) sc = 42;
       if (sc) list.forEach(x => add(x.id, sc * x.w + Math.min(3, degree(x.id) / 12 || 0), x.term));
     }
@@ -402,7 +406,7 @@ function create(graph){
   }
   function unknownWords(tokens, items){
     const covered = new Set(); items.forEach(it => { for (let i = it.start; i < it.start + it.len; i++) covered.add(i); });
-    return [...new Set(tokens.filter((t, i) => !covered.has(i) && t.length >= 5 && !STOP.has(t) && !QWORDS.has(t) && !/^\d/.test(t) && !alias.has(t)))];
+    return [...new Set(tokens.filter((t, i) => !covered.has(i) && t.length >= 4 && !STOP.has(t) && !QWORDS.has(t) && !/^\d/.test(t) && !alias.has(t)))];
   }
   function ask(q){
     const text = String(q || '').trim(), qn = plain(text);
