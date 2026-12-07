@@ -212,13 +212,18 @@ function findAll(q){
   q = norm(q); if (!q) return [];
   const out = new Map();
   const add = (key, score, r) => { const cur = out.get(key); if (!cur || cur.score < score) out.set(key, {...r, score}); };
-  const score = (t, q) => t === q ? 100 : t.startsWith(q) ? 82 : (' ' + t).includes(' ' + q) ? 70 : t.includes(q) ? 55 : (q.length > 4 && t.length > 3 && q.includes(t)) ? 50 : 0;
+  /* A name inside a longer search counts only when it is most of what was typed: "unity" alone is not
+     "roots of unity". Small words and words that only say where to look ("in physics") do not count. */
+  const where = findAll.where || (findAll.where = new Set(['a', 'an', 'the', 'of', 'in', 'on', 'for', 'and', 'to', 'with', 'at', 'by', 'from', 'about', 'ai', 'school', ...(WL ? WL.SUBJECTS.flatMap(s => norm(s.name + ' ' + (s.short || '')).split(' ')) : [])]));
+  const qc = q.split(' ').filter(w => !where.has(w)).join(' ');
+  const score = (t, q) => t === q ? 100 : t.startsWith(q) ? 82 : (' ' + t).includes(' ' + q) ? 70 : t.includes(q) ? 55 : (q.length > 4 && t.length > 3 && (' ' + q + ' ').includes(' ' + t + ' ') && t.length * 2 > qc.length) ? 50 : 0;
   if (WL) WL.concepts.forEach(c => {
     let best = score(norm(c.t), q), term = null;
     c.aka.forEach(a => { const sc = score(norm(a), q) - 2; if (sc > best){ best = sc; term = a; } });
     if (best) add(c.id, best + 4, {kind: 'w', id: c.id, term});
   });
-  if (WL) WL.SUBJECTS.forEach(sj => { const sc = Math.max(score(norm(sj.name), q), score(norm(sj.short), q)); if (sc) add('subject-' + sj.id, sc + 6, {kind: 's', id: sj.id}); });
+  /* A subject's name only wins when the search is mostly that name: "energy in physics" is about energy. */
+  if (WL) WL.SUBJECTS.forEach(sj => { const sc = Math.max(...[norm(sj.name), norm(sj.short)].map(t => t === q || t.startsWith(q) || (' ' + t).includes(' ' + q) || t.length * 2 > q.length ? score(t, q) : 0)); if (sc) add('subject-' + sj.id, sc + 6, {kind: 's', id: sj.id}); });
   G.ids.forEach(id => { const c = C[id], t = norm(c.t); const sc = t === q || norm(id) === q ? 96 : t.startsWith(q) ? 76 : (' ' + t).includes(' ' + q) ? 66 : t.includes(q) ? 50 : q.length > 3 && norm(c.s).includes(q) ? 22 : 0; if (sc) add(id, sc + (c.written ? 3 : 0), {kind: 'g', id}); });
   return [...out.values()].sort((a, b) => b.score - a.score).slice(0, 9);
 }
@@ -356,8 +361,10 @@ function wireAtlasFind(v){
   let res = [], rq = null;
   const paint = () => {
     const q = inp.value.trim(); rq = routeQuestion(q); res = q ? findAll(q).slice(0, rq ? 4 : 6) : [];
+    /* Nothing by title: ask the engine, which also knows every other name an idea goes by. */
+    if (q && !res.length){ const E = eng(); if (E) res = E.find(q, {limit: rq ? 4 : 6}).filter(x => x.type === 'idea' || x.type === 'topic').map(x => ({kind: x.type === 'topic' ? 'w' : 'g', id: x.id})); }
     const ask = rq ? `<li role="option" aria-selected="true" class="ask"><button type="button" data-q=""><i></i><span><b>${rq === q ? 'Ask' : 'Show the route'}: ${esc(rq)}</b><small>An answer from the graph, with the route drawn on the map</small></span></button></li>` : '';
-    ul.innerHTML = !q ? '' : ask + (res.length ? res.map((r, i) => { const [t, sub, col] = label(r); return `<li role="option" aria-selected="${!rq && i === 0}"><button type="button" data-i="${i}" style="--fc:${col}"><i></i><span><b>${esc(t)}</b><small>${esc(sub)}</small></span></button></li>`; }).join('')
+    ul.innerHTML = !q ? '' : ask + (res.length ? res.map((r, i) => { const [t, sub, col] = label(r); return `<li role="option" aria-selected="${!rq && i === 0}"><button type="button" data-i="${i}" data-id="${r.kind === 's' ? 'subject-' + r.id : r.id}" style="--fc:${col}"><i></i><span><b>${esc(t)}</b><small>${esc(sub)}</small></span></button></li>`; }).join('')
       : rq ? '' : `<li class="none">Nothing found for “${esc(q)}”. Try one word, two things such as <i>vectors and attention</i>, or <a href="#dive">fly the map</a>.</li>`);
   };
   const route = q => { inp.value = ''; ul.innerHTML = ''; inp.blur(); location.hash = '#atlas/route/' + encodeURIComponent(q); };

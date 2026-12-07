@@ -106,3 +106,6 @@
 {"id": "m1206f", "who": "Year 13 pupil", "q": "roots of unity", "expect": {"focus": "ma-complex"}}
 {"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "ma-trigonometry"}}
 {"id": "m1206h", "who": "Year 10 pupil", "q": "laws of indices", "expect": {"focus": "ma-exponentials"}}
+{"id": "s1207a", "who": "Year 13 pupil", "q": "power of a test", "expect": {"focus": "power"}}
+{"id": "s1207b", "who": "Year 12 pupil", "q": "law of large numbers", "expect": {"focus": "sampling-stats"}}
+{"id": "s1207c", "who": "Year 9 pupil", "q": "cell phone", "expect": {"says": "Treat it as a hint"}}
