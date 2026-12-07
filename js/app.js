@@ -47,7 +47,12 @@ const stretch = st => G.journey.filter(id => homeStage(id) === st && !O.BASES[C[
    Fly (the home page), Subjects and Genome. */
 const views = {dive: $('#v-dive'), atlas: $('#v-atlas'), genome: $('#v-genome'), idea: $('#v-idea'), roots: $('#v-roots')};
 const bar = $('.bar');
-addEventListener('scroll', () => { bar.classList.toggle('solid', scrollY > 8); const lens = $('.lens'); if (lens) lens.classList.toggle('stuck', lens.getBoundingClientRect().top <= 57); }, {passive: true});
+addEventListener('scroll', () => {
+  bar.classList.toggle('solid', scrollY > 8);
+  /* On an idea page the reading bar takes the top of the screen once you reach the text. */
+  const rh = document.body.dataset.view === 'idea' && $('#rdhead');
+  document.body.classList.toggle('rdstuck', !!rh && rh.getBoundingClientRect().top <= 1);
+}, {passive: true});
 
 /* Pages that have gone. Old links still land somewhere sensible instead of a dead end. */
 function legacy(name, a, b){
@@ -78,7 +83,7 @@ function show(name, fn){
   const tab = name === 'roots' ? 'dive' : name;
   $$('.tabs a').forEach(a => { const on = a.dataset.v === tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   document.body.dataset.view = name;
-  document.body.classList.remove('flying');
+  document.body.classList.remove('flying', 'rdstuck');
   const same = current === name + location.hash;
   fn();
   if (!same){ scrollTo({top: 0, behavior: 'instant'}); bar.classList.remove('solid'); }
@@ -760,71 +765,132 @@ function renderGenome(turn){
 }
 
 /* ---------- One idea ---------- */
+/* Show the AI-assisted draft label on idea pages. One switch: set to false to hide it everywhere. */
+const SHOW_DRAFT = true;
+const DEPTH_SHORT = ['Picture', 'Plainly', 'How', 'Deeper', 'Frontier'];
+const depthPills = (n, where) => `<nav class="fpills" aria-label="Depth">${O.DEPTHS.map(d => `<button type="button" data-d="${d.n}" data-at="${where}" aria-pressed="${d.n === n}" title="${esc(d.name)}: ${esc(d.who)}">${DEPTH_SHORT[d.n - 1]}</button>`).join('')}</nav>`;
+/* The field behind an idea's title: what it builds on to the left, what it opens to the right,
+   drawn soft and slightly out of focus, so the page opens inside its own neighbourhood. */
+function ideaField(id){
+  const L = G.req(id).slice(0, 6), R = G.leadsTo(id).slice(0, 6), cx = 235, cy = 270;
+  const ys = (n, gap) => Array.from({length: n}, (_, i) => cy + (i - (n - 1) / 2) * gap);
+  const ly = ys(L.length, 62), ry = ys(R.length, 58);
+  const paths = L.map((x, i) => `<path d="M60 ${ly[i]} C 150 ${ly[i]}, 150 ${cy}, ${cx - 10} ${cy}" stroke="${colorOf(x)}"/>`).join('')
+    + R.map((x, i) => `<path d="M${cx + 10} ${cy} C 300 ${cy}, 300 ${ry[i]}, 360 ${ry[i]}" stroke="${colorOf(x)}"/>`).join('');
+  const dots = L.map((x, i) => `<circle class="hn" cx="60" cy="${ly[i]}" r="11" fill="${colorOf(x)}"/>`).join('') + R.map((x, i) => `<circle class="hn" cx="360" cy="${ry[i]}" r="11" fill="${colorOf(x)}"/>`).join('');
+  return `<svg class="ffield hfield" aria-hidden="true" focusable="false" viewBox="0 0 390 560" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke-width="5" stroke-linecap="round">${paths}</g>
+    <circle cx="${cx}" cy="${cy}" r="96" fill="${colorOf(id)}" opacity=".32"/><circle cx="${cx}" cy="${cy}" r="50" style="fill:color-mix(in srgb, ${colorOf(id)} 38%, #15181D)"/>${dots}</svg>`;
+}
+/* Where it sits: what it builds on, the idea, and what it leads to, as links you can tap. */
+function sitsHTML(id){
+  const req = G.req(id), opens = G.leadsTo(id), L = req.slice(0, 5), R = opens.slice(0, 6);
+  const rows = Math.max(L.length, R.length, 1), H = rows * 48, cy = H / 2;
+  const ys = n => Array.from({length: n}, (_, i) => cy + (i - (n - 1) / 2) * 48);
+  const ly = ys(L.length), ry = ys(R.length);
+  const link = (x, y, side) => `<a class="sl ${side}" href="#idea/${x}" data-ref="${x}" style="top:${y - 22}px">${esc(C[x].t)}</a>`;
+  return `<div class="sdia" style="height:${H + 34}px">
+    <span class="sh l">Builds on</span><span class="sh r">Leads to</span>
+    <div class="sbody" style="height:${H}px">
+      <svg viewBox="0 0 72 ${H}" width="72" height="${H}" aria-hidden="true"><g fill="none" stroke-width="1.4" stroke-linecap="round">
+        ${L.map((x, i) => `<path d="M4 ${ly[i]} C 22 ${ly[i]}, 18 ${cy}, 33 ${cy}" stroke="${colorOf(x)}" stroke-opacity=".6"/>`).join('')}
+        ${R.map((x, i) => `<path d="M39 ${cy} C 54 ${cy}, 50 ${ry[i]}, 68 ${ry[i]}" stroke="${colorOf(x)}" stroke-opacity=".6"/>`).join('')}</g>
+        <circle cx="36" cy="${cy}" r="20" fill="${colorOf(id)}" opacity=".16"/><circle cx="36" cy="${cy}" r="8" style="fill:color-mix(in srgb, ${colorOf(id)} 38%, #15181D)"/>
+        ${L.map((x, i) => `<circle cx="4" cy="${ly[i]}" r="4" fill="${colorOf(x)}"/>`).join('')}${R.map((x, i) => `<circle cx="68" cy="${ry[i]}" r="4" fill="${colorOf(x)}"/>`).join('')}
+      </svg>
+      ${L.length ? L.map((x, i) => link(x, ly[i], 'l')).join('') : `<span class="sl l none" style="top:${cy - 22}px">A starting point</span>`}
+      ${R.length ? R.map((x, i) => link(x, ry[i], 'r')).join('') : `<span class="sl r none" style="top:${cy - 22}px">Near the top</span>`}
+    </div>
+    ${req.length > L.length ? `<span class="smore l">and ${req.length - L.length} more</span>` : ''}${opens.length > R.length ? `<span class="smore r">and ${opens.length - R.length} more</span>` : ''}
+  </div>`;
+}
+/* A big title never breaks inside a word: if its longest word is wider than the space, the
+   title shrinks just enough. Measured again once the web font arrives and when the window changes. */
+let fitCanvas = null;
+function fitTitle(h){
+  if (!h || !h.isConnected) return;
+  h.style.fontSize = '';
+  const cs = getComputedStyle(h), size = parseFloat(cs.fontSize), ls = parseFloat(cs.letterSpacing) || 0;
+  const c = (fitCanvas = fitCanvas || document.createElement('canvas').getContext('2d'));
+  c.font = `${cs.fontWeight} ${size}px ${cs.fontFamily}`;
+  const widest = Math.max(...h.textContent.split(/\s+/).filter(Boolean).map(w => c.measureText(w).width + ls * w.length));
+  const room = h.clientWidth;
+  if (widest > room && room > 0) h.style.fontSize = Math.floor(size * room / widest * 0.97) + 'px';
+}
+addEventListener('resize', () => fitTitle($('#v-idea .ftitle')));
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitTitle($('#v-idea .ftitle')));
 function renderIdea(id, depthArg){
   const c = C[id], st = stageOf(id), s = S();
   let depth = depthArg >= 1 && depthArg <= 5 ? depthArg : s.depth;
   document.title = `${c.t} · glassbox`;
   const v = views.idea;
   v.style.setProperty('--c', st.color);
-  const rs = homeStage(id), rail = stretch(rs), rst = O.stageById[rs];
+  const rs = homeStage(id), rail = stretch(rs), rst = O.stageById[rs], B = baseOf(id);
   const req = G.req(id), opens = G.leadsTo(id);
   const typed = Object.keys(O.LINKS).filter(t => t !== 'req').flatMap(t => [
     ...(G.out[id][t] || []).map(x => ({t, x, label: O.LINKS[t].label, why: whyOf(id, x, t)})),
     ...(G.inc[id][t] || []).map(x => ({t, x, label: O.LINKS[t].inverse, why: whyOf(x, id, t)}))]);
   const groups = {};
   typed.forEach(e => { const g = groups[e.label] = groups[e.label] || new Map(); if (!g.has(e.x)) g.set(e.x, e.why); });
-  const nxt = G.nextOf(id);
-  const prv = G.prevOf(id);
+  const nxt = G.nextOf(id), prv = G.prevOf(id), N = G.journey.length.toLocaleString('en-GB'), at = (G.step[id] || 0).toLocaleString('en-GB');
+  const anc = G.ancestors(id).size;
+  const chip = B.field ? esc((B.short || B.name).toUpperCase()) : `TURN ${rst.n}`;
+  const where = B.field ? 'FROM ANOTHER FIELD' : esc(B.name.toUpperCase());
 
-  v.innerHTML = `<div class="cpage">
-    <nav class="crail" aria-label="This stage" style="--c:${rst.color}">
-      <span class="k">TURN ${rst.n}</span><h4>${esc(rst.title)}</h4>
-      ${rail.map(x => `<a href="#idea/${x}" class="${x === id ? 'on' : ''}"${x === id ? ' aria-current="page"' : ''} style="--c:${colorOf(x)}"><i></i>${esc(C[x].t)}</a>`).join('')}
-      <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#genome/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
-    </nav>
-    <article class="cmain">
-      <header class="chero" style="--hc:${colorOf(id)}">
-        ${heroField(id)}
-        <div class="htags">${baseOf(id).field ? `<span class="htag k">From another field</span>` : `<a class="htag k" href="#genome/${rs}" aria-label="Turn ${st.n}: ${esc(st.title)}" title="${esc(st.title)}">Turn ${st.n}</a>`}<span class="htag"><i></i>${esc(baseOf(id).name)}${baseOf(id).field ? '' : G.backbone(id) ? ', just in time' : ''}</span>${c.gate ? '<span class="htag">◆ Gateway</span>' : ''}<span class="hstep" aria-label="Idea ${G.step[id]} of ${G.journey.length} in reading order">${G.step[id]} / ${G.journey.length.toLocaleString('en-GB')}</span></div>
-        <h1 class="ctitle htitle" style="--lw:${Math.max(8, ...c.t.split(/\s+/).map(w => w.length))}">${esc(c.t)}</h1>
-        <p class="hsay">${esc(c.s)}</p>
-        <p class="hdraft"><span>AI-assisted draft</span>until a teacher checks it</p>
-        <div class="hq"><span class="k">Hold this question</span><p class="chook">${esc(c.q || baseOf(id).q)}</p></div>
-      </header>
-      ${c.written ? lensHTML(depth) : ''}
-      <div class="depth" id="depth"></div>
-      ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
-      ${c.written ? `<div class="cards2"><div class="note"><div class="k">In one sentence</div><p>${MD.inline(c.say, ref)}</p></div>${c.mixup ? `<div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div>` : ''}</div>` : ''}
-      ${WL ? reachLine(id) : ''}
-      <section class="cplace">
-      ${nowPanel(id)}
-      ${req.length ? `<div class="crests"><span>Builds on</span>${req.map(r => pill(r, whyOf(id, r))).join('')}</div>
-        ${req.some(r => whyOf(id, r)) ? `<details class="whys"><summary>Why ${req.length === 1 ? 'this comes' : 'these come'} first</summary><ul>${req.filter(r => whyOf(id, r)).map(r => `<li style="--pc:${colorOf(r)}"><a href="#idea/${r}" data-ref="${r}">${esc(C[r].t)}</a><span>${esc(whyOf(id, r))}</span></li>`).join('')}</ul></details>` : ''}` : `<div class="crests"><span>A starting point: this idea needs nothing before it.</span></div>`}
-      ${G.backbone(id) && G.firstUse[id] ? `<div class="crests" style="margin-top:-18px"><span>You need it for</span>${pill(G.firstUse[id])}</div>` : ''}
-      ${G.ancestors(id).size > 2 ? `<a class="divein sm roots-in" href="#roots/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Down to the roots</b>All ${G.ancestors(id).size} ideas it rests on, ${G.level[id]} layers deep, with a walk back up</span><span class="ar">→</span></a>` : ''}
-      <a class="divein sm" href="#dive/${id}"><span class="dvring" aria-hidden="true"><i></i></span><span><b>Fly to it on the map</b>See what it stands on and what it opens, across the whole field</span><span class="ar">→</span></a>
-      </section>
-      <section class="conn"><h3>Where it sits</h3>
-        <div class="nbh nbh-m" aria-label="Neighbourhood">${neighbourhood(id, 44)}</div>
-        ${opens.length ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(x => pill(x, whyOf(x, id))).join('')}</div></div>` : ''}
-        ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...xs].map(([x, w]) => pill(x, w)).join('')}</div></div>`).join('')}
-      </section>
-      ${(O.READING && O.READING.byIdea[id]) ? `<section class="conn further"><h3>Go further</h3><div class="books">${O.READING.byIdea[id].map(r => { const B = O.READING.BOOKS[r.book];
-        return `<a class="book" href="${B.url}" target="_blank" rel="noopener"><b>${esc(B.short)}</b><span>Chapter ${r.ch} · ${esc(r.title)}</span><small>${esc(B.by)}${B.free ? ` · <em>${B.free === true ? 'free online' : esc(B.free)}</em>` : ''}</small></a>`; }).join('')}</div></section>` : ''}
-      ${nxt ? `<a class="next" href="#idea/${nxt}" style="--nc:${colorOf(nxt)}"><span><small>Next idea · ${G.step[nxt]} of ${G.journey.length}</small><b>${esc(C[nxt].t)}</b><span>${esc(C[nxt].q || C[nxt].s)}</span></span><span class="ar">→</span></a>` : `<a class="next" href="#genome" style="--nc:${st.color}"><span><small>The last idea in the reading order</small><b>See the whole field on one page.</b></span><span class="ar">→</span></a>`}
-      ${prv ? `<a class="prevlink" href="#idea/${prv}">← ${esc(C[prv].t)}</a>` : ''}
-      <div class="cend"></div>
-    </article>
-    <aside class="cside">
-      <div class="nbh"><header>Neighbourhood</header>${neighbourhood(id)}<footer><a href="#dive/${id}">Fly to it on the map →</a></footer></div>
-    </aside>
+  v.innerHTML = `<div class="fpage">
+    <section class="fhero chero" style="--c:${colorOf(id)};--len:${Math.max(6, c.t.length)}" aria-label="${esc(c.t)}">
+      ${ideaField(id)}
+      <div class="fmeta"><a class="fturn htag" href="#genome/${rs}" aria-label="${B.field ? esc(B.name) : `Turn ${rst.n}: ${esc(rst.title)}`}">${chip}</a><span class="fbase">${where}${c.gate ? ' · ◆ GATEWAY' : ''}</span><span class="fcount hstep" title="Its place in the reading order">${at} / ${N}</span></div>
+      <h1 class="ftitle">${esc(c.t)}</h1>
+      <p class="fsay hsay">${esc(c.s)}</p>
+      ${SHOW_DRAFT ? `<p class="fdraft hdraft"><span>AI-assisted draft</span> until a teacher checks it</p>` : ''}
+      <div class="fq"><div class="k">Hold this question</div><p class="chook">${esc(c.q || B.q)}</p></div>
+      ${c.written ? depthPills(depth, 'hero') : `<a class="fread" href="#idea/${id}" data-jump>Read on <span class="ar">↓</span></a>`}
+    </section>
+    <div class="cpage">
+      <nav class="crail" aria-label="This stage" style="--c:${rst.color}">
+        <span class="k">TURN ${rst.n}</span><h4>${esc(rst.title)}</h4>
+        ${rail.map(x => `<a href="#idea/${x}" class="${x === id ? 'on' : ''}"${x === id ? ' aria-current="page"' : ''} style="--c:${colorOf(x)}"><i></i>${esc(C[x].t)}</a>`).join('')}
+        <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#genome/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
+      </nav>
+      <article class="cmain">
+        <div class="rdhead" id="rdhead"><div class="rdrow"><a class="rdt" href="#idea/${id}" data-top>${esc(c.t)}</a><span class="rdn">${c.written ? `DEPTH ${depth} OF 5` : 'BEING WRITTEN'}</span></div>${c.written ? depthPills(depth, 'read') : ''}</div>
+        <div class="depth" id="depth"></div>
+        ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
+        ${c.written ? `<div class="cards2"><div class="note"><div class="k">In one sentence</div><p>${MD.inline(c.say, ref)}</p></div>${c.mixup ? `<div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div>` : ''}</div>` : ''}
+        ${WL ? reachLine(id) : ''}
+        ${nowPanel(id)}
+        <section class="sits" aria-label="Where ${esc(c.t)} sits">
+          <div class="sk">Where it sits</div>
+          ${sitsHTML(id)}
+          ${req.some(r => whyOf(id, r)) ? `<details class="whys"><summary>Why ${req.length === 1 ? 'this comes' : 'these come'} first</summary><ul>${req.filter(r => whyOf(id, r)).map(r => `<li style="--pc:${colorOf(r)}"><a href="#idea/${r}" data-ref="${r}">${esc(C[r].t)}</a><span>${esc(whyOf(id, r))}</span></li>`).join('')}</ul></details>` : ''}
+          ${G.backbone(id) && G.firstUse[id] ? `<p class="sneed">You need it first for ${ref(G.firstUse[id], C[G.firstUse[id]].t)}.</p>` : ''}
+          <nav class="gof" aria-label="Go further">
+            ${anc > 2 ? `<a href="#roots/${id}"><span><b>Down to the roots</b><small>All ${anc} ideas it rests on, ${G.level[id]} layers deep</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>` : ''}
+            <a href="#dive/${id}"><span><b>Fly to it on the map</b><small>The whole field around it, in 3D</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </nav>
+        </section>
+        ${Object.keys(groups).length || opens.length > 6 ? `<section class="conn"><h3>Every link</h3>
+          ${opens.length > 6 ? `<div class="grp"><small>Opens the way to</small><div>${opens.map(x => pill(x, whyOf(x, id))).join('')}</div></div>` : ''}
+          ${Object.entries(groups).map(([k, xs]) => `<div class="grp"><small>${esc(k)}</small><div>${[...xs].map(([x, w]) => pill(x, w)).join('')}</div></div>`).join('')}
+        </section>` : ''}
+        ${(O.READING && O.READING.byIdea[id]) ? `<section class="conn further"><h3>Read further</h3><div class="books">${O.READING.byIdea[id].map(r => { const Bk = O.READING.BOOKS[r.book];
+          return `<a class="book" href="${Bk.url}" target="_blank" rel="noopener"><b>${esc(Bk.short)}</b><span>Chapter ${r.ch} · ${esc(r.title)}</span><small>${esc(Bk.by)}${Bk.free ? ` · <em>${Bk.free === true ? 'free online' : esc(Bk.free)}</em>` : ''}</small></a>`; }).join('')}</div></section>` : ''}
+        ${prv ? `<a class="prevlink" href="#idea/${prv}">← ${esc(C[prv].t)}</a>` : ''}
+      </article>
+    </div>
+    ${nxt ? `<a class="fnext" href="#idea/${nxt}"><span class="k">Next idea · ${(G.step[nxt] || 0).toLocaleString('en-GB')} of ${N}</span><b>${esc(C[nxt].t)}</b><span class="s">${esc(C[nxt].s)}</span></a>`
+          : `<a class="fnext" href="#genome"><span class="k">The last idea in the reading order</span><b>The whole field</b><span class="s">See every idea on one page.</span></a>`}
   </div>`;
 
-  const hero = $('.chero', v);
-  fitTitle($('.htitle', v));
-  if (heroIO) heroIO.disconnect();
-  if (hero && 'IntersectionObserver' in window){ heroIO = new IntersectionObserver(([e]) => hero.classList.toggle('off', !e.isIntersecting)); heroIO.observe(hero); }
-
+  fitTitle($('.ftitle', v));
+  /* The field drifts only while the opening screen is in view. */
+  if (renderIdea.ho) renderIdea.ho.disconnect();
+  const hero = $('.fhero', v);
+  renderIdea.ho = hero && 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting))) : null;
+  if (renderIdea.ho) renderIdea.ho.observe(hero);
+  /* The figure plays only while you can see it. */
+  if (renderIdea.io) renderIdea.io.disconnect();
+  renderIdea.io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting)), {threshold: 0.15}) : null;
   const paint = (n, animate) => {
     depth = n;
     const box = $('#depth');
@@ -836,7 +902,7 @@ function renderIdea(id, depthArg){
     const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), fig = fig0 && n <= 3 ? fig0 : null;
     if (!fig0 && n <= 3) loadFig(id).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[id] && location.hash.startsWith('#idea/' + id) && depth === n) paint(n); });
     box.innerHTML = `<div class="prose d${n}">${md(d.body)}</div>
-      ${fig ? `<figure class="figbox lightfig" style="margin:6px 0 26px"><header><b>${esc(fig.title)}</b></header>${fig.svg}</figure>` : ''}
+      ${fig ? `<figure class="figbox lightfig"><figcaption><span>${esc(fig.title)}</span><span>Plays while in view</span></figcaption>${fig.svg}</figure>` : ''}
       ${toy ? `<div class="toybox lightfig"><header><b>${esc(toy.title)}</b><span>Hands on</span></header><div class="toy" id="toy"></div></div>` : ''}
       ${d.check ? checkHTML(d.check, id + ':' + n) : ''}
       ${n < 5 ? `<button class="deeper" data-go="${n + 1}"><span><small>Go one level deeper · ${O.DEPTHS[n].who}</small><b>${O.DEPTHS[n].name}</b></span><span class="ar">↓</span></button>`
@@ -844,18 +910,25 @@ function renderIdea(id, depthArg){
     if (toy) toy.fn($('#toy'));
     wireCheck(box, id + ':' + n, d.check);
     $('.deeper[data-go]', box)?.addEventListener('click', () => setDepth(n + 1, true));
-    $$('.lstep').forEach(b => { const on = +b.dataset.d === n; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
-    const th = $('.lthumb'); if (th) th.style.transform = `translateX(${(n - 1) * 100}%)`;
-    const who = $('.lwho'); if (who) who.innerHTML = `<em>${D.who}</em><span>${D.hint}</span>`;
+    $$('.fpills button', v).forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === n)));
+    const rn = $('.rdn', v); if (rn) rn.textContent = `DEPTH ${n} OF 5`;
+    const fb = $('.figbox', box); if (fb && renderIdea.io) renderIdea.io.observe(fb);
     if (animate){ box.classList.remove('swap'); void box.offsetWidth; box.classList.add('swap'); }
   };
   const setDepth = (n, scrollUp) => {
     if (n < 1 || n > 5 || n === depth) return;
     store.set('depth', n); paint(n, true);
     history.replaceState(null, '', `#idea/${id}/${n}`); current = 'idea' + location.hash;
-    if (scrollUp){ const lens = $('.lens'); const y = lens.getBoundingClientRect().top + scrollY - 56; if (scrollY > y) scrollTo({top: y, behavior: reduce() ? 'auto' : 'smooth'}); }
+    if (scrollUp) toReading(false);
   };
-  $$('.lstep').forEach(b => b.addEventListener('click', () => setDepth(+b.dataset.d, true)));
+  /* To the reading: the depth bar meets the top of the screen. From the title, always; from inside the text, only if you are past it. */
+  const toReading = always => { const h = $('#rdhead', v); if (!h) return; const y = h.getBoundingClientRect().top + scrollY; if (always || scrollY > y) scrollTo({top: y, behavior: reduce() ? 'auto' : 'smooth'}); };
+  v.onclick = e => {
+    const b = e.target.closest('.fpills button');
+    if (b){ const n = +b.dataset.d; if (n !== depth) setDepth(n, false); toReading(b.dataset.at === 'hero'); return; }
+    const j = e.target.closest('[data-jump]'); if (j){ e.preventDefault(); toReading(true); return; }
+    if (e.target.closest('[data-top]')){ e.preventDefault(); scrollTo({top: 0, behavior: reduce() ? 'auto' : 'smooth'}); }
+  };
   paint(depth, false);
 
   // Swipe sideways on the text to change depth
@@ -875,13 +948,6 @@ function renderIdea(id, depthArg){
 
 }
 
-function lensHTML(depth){
-  return `<div class="lens"><div class="ltrack" role="tablist" aria-label="Depth">
-    <div class="lthumb" style="transform:translateX(${(depth - 1) * 100}%)"></div>
-    ${O.DEPTHS.map(d => `<button class="lstep${d.n === depth ? ' on' : ''}" role="tab" aria-selected="${d.n === depth}" data-d="${d.n}" title="${d.name}: ${d.hint}"><span class="bar5">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= d.n ? 'f' : ''}"></i>`).join('')}</span><b class="ln">${d.name}</b><b class="ls">${['Picture', 'Plainly', 'How', 'Deeper', 'Frontier'][d.n - 1]}</b></button>`).join('')}
-  </div><div class="lwho"></div></div>`;
-}
-
 /* A check question. Remembered per idea and depth. */
 function checkHTML(q, key){
   return `<div class="check" data-key="${key}"><div class="k">Check yourself</div><div class="q">${MD.inline(q.q, ref)}</div>
@@ -899,53 +965,6 @@ function wireCheck(box, key, q){
   $$('.opt', el).forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; S().checks[key] = i; store.save(); reveal(i, true); }));
 }
 
-/* The idea hero's frosted field: the idea's own neighbourhood, what it builds on (left) and what it
-   leads to (right), drawn large and blurred behind the title so the page arrives with a presence
-   rather than an animation. Same data as the Neighbourhood map, no extra files. */
-let heroIO = null;
-/* The title is sized from its longest word; a word of wide letters (Momentum, Unemployment) can
-   still overrun, so measure and shrink just enough. Again once the web font arrives, and on resize. */
-function fitTitle(h){
-  if (!h || !h.isConnected) return;
-  h.style.fontSize = '';
-  const w = h.clientWidth;
-  if (h.scrollWidth > w + 1) h.style.fontSize = Math.max(26, Math.floor(parseFloat(getComputedStyle(h).fontSize) * w / h.scrollWidth) - 1) + 'px';
-}
-addEventListener('resize', () => fitTitle($('.view.on .htitle')), {passive: true});
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitTitle($('.view.on .htitle')));
-function heroField(id){
-  const L = G.req(id).slice(0, 6), R = G.leadsTo(id).slice(0, 6), cy = 270;
-  const at = (list, x) => list.map((n, i) => ({n, x, y: cy + (i - (list.length - 1) / 2) * 60}));
-  const pts = [...at(L, 60), ...at(R, 360)];
-  const path = p => p.x < 200 ? `M60 ${p.y} C 150 ${p.y}, 150 ${cy}, 225 ${cy}` : `M245 ${cy} C 300 ${cy}, 300 ${p.y}, 360 ${p.y}`;
-  return `<svg class="hfield" aria-hidden="true" focusable="false" viewBox="0 0 390 560" preserveAspectRatio="xMidYMid slice">
-    <g fill="none" stroke-width="5" stroke-linecap="round">${pts.map(p => `<path d="${path(p)}" stroke="${colorOf(p.n)}"/>`).join('')}</g>
-    <circle cx="235" cy="${cy}" r="96" fill="${colorOf(id)}" opacity=".32"/><circle class="hcore" cx="235" cy="${cy}" r="50" fill="#2B2453" style="fill:color-mix(in srgb,${colorOf(id)} 35%,#15181D)"/>
-    ${pts.map(p => `<circle class="hn" cx="${p.x}" cy="${p.y}" r="11" fill="${colorOf(p.n)}"/>`).join('')}</svg>`;
-}
-
-/* Neighbourhood: what this idea rests on, and what rests on it */
-function neighbourhood(id, rowH = 34){
-  /* rowH 44 on phones, so every name is a full-size tap target */
-  const L = G.req(id).slice(0, 6), R = G.leadsTo(id).slice(0, 6);
-  const W = 340, top = 26, H = top + Math.max(150, Math.max(L.length, R.length) * rowH + 40), cy = top + (H - top) / 2;
-  const col = (list, x, anchor) => list.map((n, i) => {
-    const y = cy + (i - (list.length - 1) / 2) * rowH;
-    const t = C[n].t.length > 16 ? C[n].t.slice(0, 15).trim() + '…' : C[n].t;
-    const cx = anchor === 'end' ? x + 8 : x - 8, hx = anchor === 'end' ? 0 : x - 14;
-    return {n, y, svg: `<a href="#idea/${n}" data-ref="${n}"><title>${esc(C[n].t)}</title><rect class="nbhit" x="${hx}" y="${y - rowH / 2}" width="${anchor === 'end' ? x + 14 : W - hx}" height="${rowH}"/><circle cx="${cx}" cy="${y}" r="4.5" fill="${colorOf(n)}" opacity="${C[n].written ? 1 : .45}"/><text x="${anchor === 'end' ? x - 2 : x + 2}" y="${y + 4}" text-anchor="${anchor}" font-size="12">${esc(t)}</text></a>`, cx};
-  });
-  const lc = col(L, 112, 'end'), rc = col(R, 228, 'start');
-  const curve = (x1, y1, x2, y2, c) => `<path d="M${x1} ${y1} C ${(x1 + x2) / 2} ${y1}, ${(x1 + x2) / 2} ${y2}, ${x2} ${y2}" fill="none" stroke="${c}" stroke-opacity=".45" stroke-width="1.3"/>`;
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Ideas ${esc(C[id].t)} builds on, and ideas it leads to">
-    <text class="nbk" x="112" y="${top}" text-anchor="end">BUILDS ON</text><text class="nbk" x="228" y="${top}">LEADS TO</text>
-    ${lc.map(p => curve(p.cx, p.y, W / 2 - 10, cy, colorOf(p.n))).join('')}${rc.map(p => curve(W / 2 + 10, cy, p.cx, p.y, colorOf(id))).join('')}
-    <circle cx="${W / 2}" cy="${cy}" r="18" fill="${colorOf(id)}" opacity=".16"/><circle cx="${W / 2}" cy="${cy}" r="8" fill="${colorOf(id)}"/>
-    ${lc.map(p => p.svg).join('')}${rc.map(p => p.svg).join('')}
-    ${!L.length ? `<text class="nbq" x="78" y="${cy + 4}" text-anchor="middle">a starting point</text>` : ''}
-    ${!R.length ? `<text class="nbq" x="262" y="${cy + 4}" text-anchor="middle">the summit</text>` : ''}
-  </svg>`;
-}
 
 
 /* ---------- Dive: the whole ontology in motion, flying you into one idea ----------

@@ -34,7 +34,8 @@ const base = process.argv[2];
     await p.goto(base + '/#idea/attention'); await p.waitForTimeout(2500);
     t(await p.$('a[href="#roots/attention"]') !== null, `${label} idea page links down to the roots`);
     // 5. the neighbourhood map on the idea page
-    const nb = await p.evaluate(() => { const s = [...document.querySelectorAll('.nbh svg')].find(x => x.checkVisibility()); if (!s) return null; const r = s.getBoundingClientRect(); return {h: Math.round(r.height), w: Math.round(r.width), vis: s.checkVisibility(), links: s.querySelectorAll('a').length}; });
+    // the map now lives in "Where it sits" (.sits .sdia), with its names as links beside the drawing (was .nbh svg with links inside it)
+    const nb = await p.evaluate(() => { const s = [...document.querySelectorAll('.sits .sdia')].find(x => x.checkVisibility()); if (!s) return null; const r = s.getBoundingClientRect(); return {h: Math.round(r.height), w: Math.round(r.width), vis: s.checkVisibility(), links: s.querySelectorAll('a').length}; });
     t(nb && nb.vis && nb.h > 80 && nb.w <= (label === '390' ? 390 : 1440) && nb.links >= 2, `${label} Neighbourhood map shows on the idea page ${JSON.stringify(nb)}`);
     t(await wide() <= 0, `${label} idea page has no sideways scroll`);
     // 5b. reading idea pages must not change how many ideas one rests on (the roots page counts them)
