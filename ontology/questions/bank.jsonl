@@ -106,3 +106,6 @@
 {"id": "m1206f", "who": "Year 13 pupil", "q": "roots of unity", "expect": {"focus": "ma-complex"}}
 {"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "ma-trigonometry"}}
 {"id": "m1206h", "who": "Year 10 pupil", "q": "laws of indices", "expect": {"focus": "ma-exponentials"}}
+{"id": "t1207a", "who": "Year 12 pupil", "q": "voronoi diagrams", "expect": {"focus": "ma-voronoi", "mentions": ["neighbours"]}}
+{"id": "t1207b", "who": "Year 10 pupil", "q": "alpha beta and gamma radiation", "expect": {"focus": "ph-radioactivity"}}
+{"id": "t1207c", "who": "Year 10 pupil", "q": "avogadro", "expect": {"focus": "ch-moles"}}
