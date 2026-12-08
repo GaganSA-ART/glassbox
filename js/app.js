@@ -70,6 +70,7 @@ function route(){
   const [name, a, b] = decodeURIComponent(raw).split('/');
   hidePeek();
   if (!name || name === 'dive') return show('dive', () => renderDive(a || null));
+  if (name === 'from' && (C[a] || (WL && WL.byId[a]))) return show('dive', () => renderDive(null, a));
   if (name === 'idea' && C[a]) return show('idea', () => withFull(a, () => renderIdea(a, b ? +b : null), views.idea));
   if (name === 'atlas') return show('atlas', () => renderAtlas(a || null, b || null));
   if (name === 'genome') return show('genome', () => renderGenome(a && O.stageById[a] ? a : null));
@@ -972,10 +973,6 @@ function wireCheck(box, key, q){
    among the turns, everything it stands on, everything it opens up, where you have met it
    at school, and then the five depths to read it at. Tap any idea on the way to dive again.
    Captions are always on; the voice is off until you turn it on. */
-const DIVE_START = {
-  kids: ['ma-fractions', 'ch-periodic-table', 'mu-notation', 'bi-eye', 'ph-entropy', 'ma-coordinates'],
-  deep: ['backprop', 'transformer', 'embedding', 'rlhf', 'attention', 'gradient-descent']
-};
 const dive = {map: null, id: null, topic: null, beats: [], i: 0, playing: true, trail: [], untick: null, speaking: false, built: false};
 const diveVoiceOn = () => !!S().voice;
 const diveResolve = key => {
@@ -1093,7 +1090,7 @@ function diveShell(v){
 }
 const diveVoiceBtn = () => { const b = $('[data-dvvoice]'); if (b){ b.setAttribute('aria-pressed', String(diveVoiceOn())); b.classList.toggle('on', diveVoiceOn()); b.hidden = !window.speechSynthesis; } };
 
-function renderDive(key){
+function renderDive(key, from){
   const v = views.dive;
   if (!dive.built) diveShell(v);
   diveVoiceBtn();
@@ -1111,7 +1108,7 @@ function renderDive(key){
       dive.untick = m.onTick(diveHud);
     }
     if (!target){ diveHush(); dive.id = null; dive.beats = []; $('#dvCap').innerHTML = ''; $('#dvDoors').innerHTML = ''; $('#dvLocal').innerHTML = ''; delete $('#dvLocal').dataset.id; $('#dvHud').innerHTML = '';
-      if (m){ m.clear(); m.home(); m.spin(true); } return divePicker(); }
+      if (m){ m.clear(); m.home(); m.spin(true); } return divePicker(from); }
     $('#dvPick').hidden = true; $('.dive').classList.remove('picking');
     const fresh = dive.id !== target.id || dive.topic !== target.topic;
     if (fresh){
@@ -1234,33 +1231,256 @@ function diveHud(now){
   }
   svg.innerHTML = out;
 }
-function divePicker(){
-  const pk = $('#dvPick'); pk.hidden = false; document.title = 'glassbox · nothing you learn is wasted'; $('.dive').classList.add('picking');
-  const card = k => { if (C[k]){ const st = stageOf(k); return `<button class="dvpc" data-dive="${k}" style="--c:${colorOf(k)}"><i></i><span><b>${esc(C[k].t)}</b><small>Turn ${st.n} · ${esc(baseOf(k).name)}</small></span></button>`; }
-    const t = WL.byId[k], sj = WL.subjectById[t.s]; return `<button class="dvpc" data-dive="${k}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span><b>${esc(t.t)}</b><small>${esc(sj.name)} · <span class="nw">${yearsOf(t)}</span></small></span></button>`; };
-  pk.onscroll = () => bar.classList.toggle('solid', pk.scrollTop > 8);
-  pk.innerHTML = `<div class="dvpickin">
-    <p class="dveye">A free, open map of AI</p>
-    <h1>Dive into anything you know.</h1>
-    <p>Pick something from school, or an idea from AI. The map will fly you in, show you what it stands on, what it opens, and let you read it as deep as you like.</p>
-    <form class="dvsearch" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="Fractions, backprop, ChatGPT…" aria-label="Dive into"><ul id="dvRes" role="listbox"></ul></form>
-    <div class="dvrow"><small>Start from school</small><div>${DIVE_START.kids.filter(k => WL && WL.byId[k]).map(card).join('')}</div></div>
-    <div class="dvrow"><small>Go straight into the engine</small><div>${DIVE_START.deep.filter(k => C[k]).map(card).join('')}</div></div>
-    <p class="dvfoot">${G.ids.length.toLocaleString('en-GB')} ideas and ${WL ? WL.concepts.length : 0} school topics, joined by links that each say why they hold. Everything here is an AI-assisted draft until a teacher has checked it. Free and <a href="https://github.com/GaganSA-ART/glassbox" target="_blank" rel="noopener">open source</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
-  </div>`;
-  const f = $('form', pk), inp = f.q, ul = $('#dvRes', pk);
-  const hits = () => {
-    const q = inp.value.trim(); if (!q){ ul.innerHTML = ''; return []; }
-    let res = findAll(q).filter(r => r.kind !== 's').map(r => r.kind === 'w' ? r.id : r.id).filter(k => diveResolve(k));
-    if (!res.length){ const E = eng(); const sp = E && E.find ? E.find(q) : []; res = sp.map(x => x.id).filter(k => diveResolve(k)); }
-    ul.innerHTML = res.slice(0, 6).map(k => `<li>${card(k)}</li>`).join('') || `<li class="none">Nothing found for “${esc(q)}”. Try one word.</li>`;
-    return res;
-  };
-  inp.addEventListener('input', hits);
-  f.addEventListener('submit', e => { e.preventDefault(); const r = hits(); if (r[0]) location.hash = '#dive/' + r[0]; });
-  setTimeout(() => { if (!matchMedia('(hover: none)').matches) inp.focus(); }, 60);
+/* ---------- The front door: bring your curiosity ----------
+   Type anything you are learning and its pathways open right here: on into the AI people use,
+   across to the other subjects that share it, and out into the wider world. Every pathway is a
+   chain of links that each say why they hold, so one tap shows the whole route in words. */
+const PW_TRY = ['ma-fractions', 'bi-eye', 'ec-markets', 'bi-evolution', 'en-poetry', 'ch-periodic-table', 'mu-notation', 'backprop', 'shor'];
+const PW_GROUPS = {
+  ai: ['Into AI', 'The AI people use every day, and how this leads there'],
+  subj: ['Across your subjects', 'Where the same idea turns up in other lessons'],
+  world: ['Out into the world', 'Science, the mind, society and ideas, beyond AI']
+};
+const pwSeeds = key => {
+  const t = WL && WL.byId[key];
+  if (!t) return C[key] ? [key] : [];
+  return t.b.filter(b => C[b[0]] && b[1] !== 'false').sort((a, b) => TYPE_ORDER.indexOf(a[1]) - TYPE_ORDER.indexOf(b[1])).map(b => b[0]);
+};
+/* One step between two things on a pathway, read in the direction of travel, with the reason it holds. */
+function pwHop(a, b){
+  const ta = WL && WL.byId[a], tb = WL && WL.byId[b];
+  if (ta && C[b]){ const x = ta.b.find(y => y[0] === b); return x ? {label: WL.TYPES[x[1]].name, why: x[2]} : {label: '', why: ''}; }
+  if (C[a] && tb){ const x = tb.b.find(y => y[0] === a); return x ? {label: WL.TYPES[x[1]].name, why: x[2]} : {label: '', why: ''}; }
+  if (ta && tb){ const x = (WL.cross[a] || []).find(y => y.w === b) || (WL.cross[b] || []).find(y => y.w === a); return x ? {label: WL.TYPES[x.type].name, why: x.why} : {label: '', why: ''}; }
+  for (const t of Object.keys(O.LINKS)){
+    if ((G.out[a][t] || []).includes(b)) return {label: O.LINKS[t].label, why: whyOf(a, b, t)};
+    if ((G.inc[a][t] || []).includes(b)) return {label: O.LINKS[t].inverse, why: whyOf(b, a, t)};
+  }
+  return {label: '', why: ''};
 }
-
+/* Shortest climbs up the genome from several starts at once. A start can carry the steps that led to it;
+   one reached in more steps joins the search later, so every climb found is a shortest one. */
+function pwClimb(starts){
+  const dist = new Map(), prev = new Map(), at = [];
+  starts.forEach(s => { (at[s.pre.length] = at[s.pre.length] || []).push(s); });
+  let front = [];
+  for (let d = 0; d < at.length || front.length; d++){
+    (at[d] || []).forEach(s => { if (!dist.has(s.id)){ dist.set(s.id, d); prev.set(s.id, s.pre); front.push(s.id); } });
+    const next = [];
+    front.forEach(x => G.leadsTo(x).forEach(y => { if (!dist.has(y)){ dist.set(y, d + 1); prev.set(y, x); next.push(y); } }));
+    front = next;
+  }
+  const trace = id => { const out = []; let x = id; for (;;){ out.unshift(x); const p = prev.get(x); if (typeof p !== 'string') return [...p, ...out]; x = p; } };
+  return {dist, trace};
+}
+const pwCache = new Map();
+function pathwaysFrom(key){
+  if (pwCache.has(key)) return pwCache.get(key);
+  const t = WL && WL.byId[key], seeds = pwSeeds(key), head = t ? [key] : [];
+  /* Into AI: the shortest climb to each landmark, from whichever idea this topic leads into. */
+  const landmarksBy = (climb, ai, only) => SCH.LANDMARKS.forEach(l => {
+    if (l.id === key || (only && only.has(l.id))) return;
+    const sp = l.spine || [l.id]; let best = null;
+    /* onto the landmark's spine first, as the climbs elsewhere on the site do, and only straight to it when nothing else reaches */
+    sp.forEach((x, j) => { if (!climb.dist.has(x) || (j === sp.length - 1 && sp.length > 1 && best)) return; const cost = climb.dist.get(x) + sp.length - 1 - j; if (!best || cost < best.cost) best = {cost, x, j}; });
+    if (best) ai.push({to: l.id, name: l.name, p: [...head, ...climb.trace(best.x), ...sp.slice(best.j + 1)]});
+  });
+  const ai = [];
+  landmarksBy(pwClimb(seeds.map(g => ({id: g, pre: []}))), ai);
+  /* Ideas from the sciences, the mind or society rarely sit beneath AI directly, so look a few
+     links out for the nearest ideas that do, and climb from there. */
+  if (ai.length < 4){
+    const prev = new Map(), q = [], starts = [];
+    seeds.forEach(g => { prev.set(g, null); q.push([g, 0]); });
+    while (q.length && starts.length < 24){
+      const [x, d] = q.shift(); if (d >= 3) continue;
+      Object.keys(O.LINKS).forEach(ty => { if (ty === 'ref') return;
+        [...(G.out[x][ty] || []), ...(G.inc[x][ty] || [])].forEach(y => {
+          if (prev.has(y)) return; prev.set(y, x); q.push([y, d + 1]);
+          if (O.BASES[C[y].b].field) return;
+          const pre = []; for (let z = x; z; z = prev.get(z)) pre.unshift(z);
+          starts.push({id: y, pre});
+        }); });
+    }
+    landmarksBy(pwClimb(starts), ai, new Set(ai.map(a => a.to)));
+  }
+  ai.sort((a, b) => a.p.length - b.p.length);
+  /* Across subjects: topics in other subjects that share this one, one per subject. */
+  const subj = [], seenS = new Set(t ? [t.s] : []);
+  const addS = (w, p) => { const o = WL.byId[w]; if (!o || seenS.has(o.s)) return; seenS.add(o.s); subj.push({to: w, p}); };
+  if (WL){
+    if (t){
+      (WL.cross[key] || []).forEach(x => addS(x.w, [key, x.w]));
+      seeds.forEach(g => (WL.toGenome[g] || []).forEach(x => { if (x.w !== key && x.type !== 'false') addS(x.w, [key, g, x.w]); }));
+    } else {
+      (WL.toGenome[key] || []).filter(d => d.type !== 'false').forEach(d => addS(d.w, [key, d.w]));
+      G.req(key).forEach(r => (WL.toGenome[r] || []).filter(d => d.type !== 'false').forEach(d => addS(d.w, [key, r, d.w])));
+      /* then further down its roots, nearest first */
+      const back = new Map([[key, null]]), bq = [key];
+      while (bq.length){ const x = bq.shift();
+        if (x !== key){ const p = []; for (let z = x; z; z = back.get(z)) p.unshift(z); (WL.toGenome[x] || []).filter(d => d.type !== 'false').forEach(d => addS(d.w, [...p.reverse(), d.w])); }
+        G.req(x).forEach(y => { if (!back.has(y)){ back.set(y, x); bq.push(y); } }); }
+    }
+  }
+  /* Out into the world: the nearest ideas in the sciences, the mind, society and knowledge,
+     by any kind of link, at most three steps out; the closest in each field first. */
+  const world = [], prev = new Map(), q = [];
+  seeds.forEach(g => { prev.set(g, null); q.push([g, 0]); });
+  while (q.length){
+    const [x, d] = q.shift(); if (d >= 3) continue;
+    Object.keys(O.LINKS).forEach(ty => { if (ty === 'ref') return;
+      [...(G.out[x][ty] || []), ...(G.inc[x][ty] || [])].forEach(y => {
+        if (prev.has(y)) return; prev.set(y, x); q.push([y, d + 1]);
+        if (O.BASES[C[y].b].field){ const p = [y]; for (let z = x; z; z = prev.get(z)) p.unshift(z); world.push({to: y, p: [...head, ...p]}); }
+      }); });
+  }
+  const seenB = new Set(), wfirst = [], wrest = [];
+  world.forEach(w => { const b = C[w.to].b; (seenB.has(b) ? wrest : wfirst).push(w); seenB.add(b); });
+  const out = {ai, subj, world: [...wfirst, ...wrest.filter(w => w.p.length <= (t ? 3 : 2))]};
+  pwCache.set(key, out);
+  return out;
+}
+const pwTitle = x => x && C[x] ? C[x].t : WL && WL.byId[x] ? WL.byId[x].t : '';
+const pwSay = x => C[x] ? C[x].s : WL && WL.byId[x] ? WL.byId[x].k : '';
+const pwWhere = x => { if (C[x]){ const B = baseOf(x); return B.field ? B.name : `AI · Turn ${stageOf(x).n} · ${B.name}`; } const t = WL.byId[x]; return `${WL.subjectById[t.s].name} · ${yearsOf(t)}`; };
+const pwStepsWord = n => `${n} step${n === 1 ? '' : 's'}`;
+function pwRow(g, r, i){
+  const dest = r.p[r.p.length - 1], n = r.p.length - 1, mid = r.p.slice(1, -1);
+  const title = g === 'ai' ? r.name : pwTitle(dest);
+  const lastHop = n ? pwHop(r.p[n - 1], dest) : {why: ''};
+  const firstHop = n ? pwHop(r.p[0], r.p[1]) : {why: ''};
+  const why = g === 'ai' ? C[dest].s : (g === 'subj' && n === 1 ? firstHop.why : lastHop.why) || firstHop.why;
+  const via = mid.length ? `via ${esc(pwTitle(mid[0]))}${mid.length > 1 ? `${mid.length > 2 ? ` and ${mid.length - 1} more` : ` and ${esc(pwTitle(mid[1]))}`}` : ''}` : '';
+  const sub = g === 'ai' ? `${pwStepsWord(n)} · ${via || 'directly'}` : g === 'subj' ? `${esc(pwWhere(dest))}${mid.length ? ' · ' + via : ''}` : `${esc(pwWhere(dest))} · ${pwStepsWord(n)}`;
+  return `<li class="pwrow" data-g="${g}" data-i="${i}" style="--c:${nodeColor(dest)};--k:${i}">
+    <button type="button" class="pwr" aria-expanded="false"><span class="pwdot" aria-hidden="true"></span><span class="pwt"><b>${esc(title)}</b><small>${sub}</small>${why ? `<em>${esc(why)}</em>` : ''}</span>
+      <span class="pwbeads" aria-label="${pwStepsWord(n)}">${r.p.slice(1).map(x => `<i style="--c:${nodeColor(x)}"></i>`).join('')}</span><span class="pwchev" aria-hidden="true"></span></button>
+    <div class="pwsteps" hidden></div></li>`;
+}
+/* The whole pathway, opened in place: every stop with a line on what it is, and between each pair
+   the link that joins them and why it holds. */
+function pwSteps(r, g){
+  const dest = r.p[r.p.length - 1];
+  const stop = (x, k) => { const idea = !!C[x], href = idea ? `#idea/${x}` : `#from/${x}`;
+    return `<li class="pwstop${k === 0 ? ' first' : ''}${k === r.p.length - 1 ? ' last' : ''}" style="--c:${nodeColor(x)}"><span class="pwsd" aria-hidden="true"></span><div><a href="${href}"${idea ? ` data-ref="${x}"` : ''}>${esc(pwTitle(x))}</a><small>${esc(pwWhere(x))}</small><p>${esc(pwSay(x))}</p></div></li>`; };
+  const link = (a, b) => { const h = pwHop(a, b); return `<li class="pwlink"><span>${esc(h.label ? h.label.charAt(0).toUpperCase() + h.label.slice(1) : 'Leads to')}</span>${h.why ? `<p>${esc(h.why)}</p>` : ''}</li>`; };
+  const acts = C[dest]
+    ? `<a class="btn p" href="#idea/${dest}">Read ${esc(lc(C[dest].t))} <span class="ar">→</span></a><a class="btn s" href="#from/${dest}">Pathways from here</a><a class="btn s" href="#dive/${dest}">Fly there</a>`
+    : `<a class="btn p" href="#from/${dest}">Pathways from ${esc(lc(pwTitle(dest)))} <span class="ar">→</span></a><a class="btn s" href="#atlas/${dest}">See it in Subjects</a>`;
+  return `<ol class="pwol">${r.p.map((x, k) => (k ? link(r.p[k - 1], x) : '') + stop(x, k)).join('')}</ol><div class="pwact">${acts}</div>`;
+}
+const PW_SHOW = 4;
+function pwPanel(key){
+  const P = pathwaysFrom(key), t = WL && WL.byId[key], idea = !!C[key];
+  const col = nodeColor(key);
+  const nAI = P.ai.length, nS = P.subj.length, fields = new Set(P.world.map(w => C[w.to].b)).size;
+  const near = P.ai[0], nFields = Object.values(O.BASES).filter(B => B.field).length;
+  const stat = (c, n, of, label) => `<div style="--sc:${c}"><dt>${n}<small> of ${of}</small></dt><dd>${label}</dd><span class="pwbar" aria-hidden="true"><i style="width:${of ? Math.round(100 * n / of) : 0}%"></i></span></div>`;
+  const group = g => { const L = P[g]; if (!L.length) return '';
+    return `<section class="pwg" data-g="${g}"><header><b>${PW_GROUPS[g][0]}</b><small>${PW_GROUPS[g][1]}</small></header>
+      <ol class="pwlist">${L.slice(0, 10).map((r, i) => pwRow(g, r, i)).join('')}</ol>
+      ${L.length > PW_SHOW ? `<button type="button" class="pwmore" data-more="${g}">${Math.min(10, L.length) - PW_SHOW} more</button>` : ''}</section>`; };
+  return `<article class="pw" style="--c:${col}" aria-label="Pathways from ${esc(pwTitle(key))}">
+    <div class="pwsrc">
+      <span class="pwnode" aria-hidden="true"></span>
+      <small>${esc(pwWhere(key))}</small>
+      <h2 style="--len:${Math.max(9, ...pwTitle(key).split(/\s+/).map(w => w.length))}">${esc(pwTitle(key))}</h2>
+      <p>${esc(pwSay(key))}</p>
+      <dl class="pwstat">
+        ${stat('var(--pw-ai)', nAI, SCH.LANDMARKS.length - (SCH.LANDMARKS.some(l => l.id === key) ? 1 : 0), `kinds of AI it leads to${near ? `, the nearest ${pwStepsWord(near.p.length - 1)} away` : ''}`)}
+        ${stat('var(--pw-subj)', nS, WL ? WL.SUBJECTS.length - (t ? 1 : 0) : 0, t ? 'other subjects it turns up in' : 'school subjects where you meet it')}
+        ${stat('var(--pw-world)', fields, nFields, 'fields of the wider world it touches')}
+      </dl>
+      <div class="pwgo">${idea ? `<a href="#idea/${key}">Read it</a><a href="#dive/${key}">Fly in</a>` : `<a href="#atlas/${key}">See it in Subjects</a><a href="#dive/${key}">Fly in</a>`}</div>
+    </div>
+    <div class="pwbody"><svg class="pwfan" aria-hidden="true"></svg>${['ai', 'subj', 'world'].map(group).join('')}</div>
+  </article>`;
+}
+/* The fan: a curve from the topic to every pathway, drawn after layout so it meets each row exactly. */
+function pwFan(box){
+  const svg = $('.pwfan', box), body = $('.pwbody', box), node = $('.pwnode', box); if (!svg || !body || !node) return;
+  const B = body.getBoundingClientRect(), N = node.getBoundingClientRect();
+  const narrow = innerWidth < 760;
+  const sx = narrow ? 13 : N.left + N.width / 2 - B.left, sy = narrow ? 0 : N.top + N.height / 2 - B.top;
+  svg.setAttribute('width', B.width); svg.setAttribute('height', B.height); svg.setAttribute('viewBox', `0 0 ${B.width} ${B.height}`);
+  let d = '';
+  $$('.pwrow', box).forEach(li => {
+    if (li.offsetParent === null) return;
+    const dot = $('.pwdot', li).getBoundingClientRect(), x = dot.left + dot.width / 2 - B.left, y = dot.top + dot.height / 2 - B.top;
+    const n = $$('.pwbeads i', li).length, w = Math.max(1.1, 3 - n * 0.28).toFixed(2), col = li.style.getPropertyValue('--c');
+    const path = narrow ? `M${sx} ${Math.max(0, sy)} L${sx} ${y - 12} Q${sx} ${y} ${sx + 12} ${y} L${x} ${y}`
+      : `M${sx} ${sy} C${(sx + x) / 2} ${sy}, ${(sx + x) / 2} ${y}, ${x} ${y}`;
+    d += `<path d="${path}" stroke="${col}" stroke-width="${w}" data-for="${li.dataset.g}-${li.dataset.i}" pathLength="1"/>`;
+  });
+  svg.innerHTML = d;
+}
+function pwMount(box, key){
+  box.innerHTML = pwPanel(key);
+  const P = pathwaysFrom(key);
+  box.onclick = e => {
+    const more = e.target.closest('[data-more]');
+    if (more){ more.closest('.pwg').classList.add('all'); more.remove(); pwFan(box); return; }
+    const b = e.target.closest('.pwr'); if (!b) return;
+    const li = b.closest('.pwrow'), st = $('.pwsteps', li), open = b.getAttribute('aria-expanded') === 'true';
+    if (!open && !st.innerHTML) st.innerHTML = pwSteps(P[li.dataset.g][+li.dataset.i], li.dataset.g);
+    b.setAttribute('aria-expanded', String(!open)); st.hidden = open; li.classList.toggle('open', !open);
+    pwFan(box);
+  };
+  box.onmouseover = e => { const li = e.target.closest('.pwrow'); $$('.pwfan path', box).forEach(p => p.classList.toggle('hi', !!li && p.dataset.for === `${li.dataset.g}-${li.dataset.i}`)); };
+  box.onmouseleave = () => $$('.pwfan path.hi', box).forEach(p => p.classList.remove('hi'));
+  box.classList.remove('settled');
+  requestAnimationFrame(() => pwFan(box));
+  clearTimeout(box._st); box._st = setTimeout(() => box.classList.add('settled'), 1400);
+  /* On a wide screen the topic stays in view as you scroll, and the fan follows it. */
+  const pk = box.closest('.dvpick');
+  if (pk && !pk._pwScroll){ let raf = 0; pk._pwScroll = true; pk.addEventListener('scroll', () => { if (raf || innerWidth < 760) return; raf = requestAnimationFrame(() => { raf = 0; const h = $('#pwHost', pk); if (h) pwFan(h); }); }, {passive: true}); }
+  if (window.ResizeObserver){ if (box._ro) box._ro.disconnect(); box._ro = new ResizeObserver(() => pwFan(box)); box._ro.observe($('.pwbody', box)); }
+}
+function divePicker(from){
+  const pk = $('#dvPick'); pk.hidden = false; $('.dive').classList.add('picking');
+  const key = from && (C[from] || (WL && WL.byId[from])) ? from : null;
+  document.title = key ? `${pwTitle(key)}: where it leads · glassbox` : 'glassbox · bring your curiosity';
+  const tries = PW_TRY.filter(k => C[k] || (WL && WL.byId[k]));
+  const chip = k => `<a class="pwtry${k === key ? ' on' : ''}" href="#from/${k}" style="--c:${nodeColor(k)}"><i></i>${esc(pwTitle(k))}</a>`;
+  const card = k => { if (C[k]){ const st = stageOf(k); return `<a class="dvpc" href="#from/${k}" data-k="${k}" style="--c:${colorOf(k)}"><i></i><span><b>${esc(C[k].t)}</b><small>${baseOf(k).field ? esc(baseOf(k).name) : `AI · Turn ${st.n} · ${esc(baseOf(k).name)}`}</small></span></a>`; }
+    const t = WL.byId[k], sj = WL.subjectById[t.s]; return `<a class="dvpc" href="#from/${k}" data-k="${k}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span><b>${esc(t.t)}</b><small>${esc(sj.name)} · <span class="nw">${yearsOf(t)}</span></small></span></a>`; };
+  pk.onscroll = () => bar.classList.toggle('solid', pk.scrollTop > 8);
+  if (!$('.dvpickin', pk)){
+    pk.innerHTML = `<div class="dvpickin">
+      <div class="dvhero">
+        <p class="dveye">A free, open map of how things connect</p>
+        <h1>Bring your curiosity.</h1>
+        <p>Type anything you are learning, from fractions to photosynthesis to supply and demand. See where it leads: across your other subjects, out into the wider world, and on to the AI you use every day.</p>
+        <form class="dvsearch" autocomplete="off" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" type="search" placeholder="What are you learning?" aria-label="What are you learning?" aria-controls="dvRes" aria-autocomplete="list"><ul id="dvRes" role="listbox"></ul></form>
+        <div class="pwtries" aria-label="Or start with one of these"></div>
+      </div>
+      <div class="pwhost" id="pwHost" aria-live="polite"></div>
+      <p class="dvfoot">${G.ids.length.toLocaleString('en-GB')} ideas and ${WL ? WL.concepts.length : 0} school topics, joined by links that each say why they hold. Everything here is an AI-assisted draft until a teacher has checked it. Free and <a href="https://github.com/GaganSA-ART/glassbox" target="_blank" rel="noopener">open source</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    </div>`;
+    const f = $('form', pk), inp = f.q, ul = $('#dvRes', pk);
+    let res = [];
+    const hits = () => {
+      const q = inp.value.trim(); if (!q){ ul.innerHTML = ''; return (res = []); }
+      res = findAll(q).filter(r => r.kind !== 's').map(r => r.id).filter(k => C[k] || WL.byId[k]);
+      if (!res.length){ const E = eng(); const sp = E && E.find ? E.find(q) : []; res = sp.map(x => x.id).filter(k => C[k] || (WL && WL.byId[k])); }
+      ul.innerHTML = res.slice(0, 6).map(k => `<li>${card(k)}</li>`).join('') || `<li class="none">Nothing found for “${esc(q)}”. Try one word.</li>`;
+      return res;
+    };
+    let ht = null; inp.addEventListener('input', () => { clearTimeout(ht); ht = setTimeout(hits, 90); });
+    inp.addEventListener('keydown', e => { if (e.key === 'Escape'){ inp.value = ''; ul.innerHTML = ''; } });
+    f.addEventListener('submit', e => { e.preventDefault(); const r = hits(); if (r[0]){ inp.value = ''; ul.innerHTML = ''; inp.blur(); location.hash = '#from/' + r[0]; } });
+    ul.addEventListener('click', () => { inp.value = ''; setTimeout(() => { ul.innerHTML = ''; }, 0); });
+    document.addEventListener('click', e => { if (!e.target.closest('.dvsearch')) ul.innerHTML = ''; });
+    setTimeout(() => { if (!matchMedia('(hover: none)').matches && !location.hash.startsWith('#from/')) inp.focus(); }, 60);
+  }
+  $('.pwtries', pk).innerHTML = `<small>Or start with</small>${tries.map(chip).join('')}`;
+  /* With nothing asked yet, one example is already open, so the first thing you see is what it does. */
+  const show = key || pk.dataset.example || (pk.dataset.example = tries[Math.floor(Math.random() * 6)]);
+  const host = $('#pwHost', pk);
+  if (host.dataset.key !== show){ host.dataset.key = show; pwMount(host, show); host.classList.toggle('example', !key); }
+  if (!key) $$('.pwtry', pk).forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#from/' + show));
+  if (key) requestAnimationFrame(() => { const r = host.getBoundingClientRect(); if (r.top > 140 || r.top < 0) pk.scrollTo({top: pk.scrollTop + r.top - 72, behavior: reduce() ? 'auto' : 'smooth'}); });
+}
 
 /* ---------- Accounts made before sign-in was retired ----------
    glassbox no longer offers sign-in. Anyone still signed in from before sees one quiet note
