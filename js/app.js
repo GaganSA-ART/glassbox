@@ -105,6 +105,32 @@ const pill = (id, why) => `<a class="pill" href="#idea/${id}" data-ref="${id}"${
 /* Why a link holds: whyOf('backprop', 'chain-rule') reads the reason on "backprop builds on chain rule". */
 const whyOf = (from, to, legacy = 'req') => (C[from] && C[from].w && C[from].w[legacy] && C[from].w[legacy][to]) || '';
 const md = src => MD.render(src, ref);
+
+/* ---------- Review: anyone with the right knowledge can check a page or a link ----------
+   "Review this" opens a GitHub issue form (.github/ISSUE_TEMPLATE/review.yml) already filled in
+   with what is being reviewed and what glassbox says now. Nothing is sent from this page: the
+   reviewer writes and submits the issue on GitHub. An accepted review marks it checked
+   (tools/apply-review.mjs), and the site shows who checked it. */
+const REPO = 'https://github.com/GaganSA-ART/glassbox';
+const SITE = 'https://glassbox.page';
+const clip = (t, n) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + ' …' : t;
+/* GitHub refuses very long addresses, so the text being reviewed is cut to fit, measured as it is sent. */
+const reviewUrl = (target, title, current) => { let cur = clip(current, 1800);
+  while (encodeURIComponent(cur).length > 6000) cur = clip(cur, Math.floor(cur.length * .8));
+  return `${REPO}/issues/new?` + new URLSearchParams({template: 'review.yml', title: 'Review: ' + title, target, current: cur}).toString().replace(/\+/g, '%20'); };
+const STATUS_WORD = {draft: 'AI-assisted draft', checked: 'Checked', certified: 'Certified'};
+const reviewerOf = id => ((O.META && O.META.reviewers) || []).find(r => r.id === id);
+const sourceOf = id => O.META && O.META.sources && O.META.sources[id];
+const pageTrust = id => (O.META && O.META.pages && O.META.pages[id]) || {status: 'draft'};
+const linkTrust = e => (O.META && O.META.edges && O.META.edges[`${e.from}/${e.type}/${e.to}`]) || {status: e.status || 'draft'};
+/* "Checked by Dr Jane Smith against Deep Learning" */
+const creditLine = t => { const r = reviewerOf(t.certified || t.checked), s = sourceOf((t.sources || [])[0]);
+  return `${r ? `by ${esc(r.name)}` : ''}${s ? ` against <i>${esc(s.title)}</i>` : ''}`; };
+const pageReviewText = (id, n) => { const c = C[id], d = c.d && c.d[n];
+  return `The page "${c.t}"${d ? `, depth ${n} of 5` : ''}: ${SITE}/#idea/${id}${d ? '/' + n : ''}\n\nIn one sentence: ${c.s}${d && d.body ? `\n\nDepth ${n}:\n${d.body.trim()}` : ''}`; };
+const linkReviewText = e => { const T = LTY(e.type);
+  return `The link: ${nodeTitle(e.from)} ${T.label} ${nodeTitle(e.to)} (${e.from}/${e.type}/${e.to})\nWhy it holds, as glassbox says it: ${e.why || '(no reason given)'}\nStatus now: ${linkTrust(e).status}`; };
+const linkReviewUrl = e => reviewUrl(`${e.from}/${e.type}/${e.to}`, `${nodeTitle(e.from)} ${LTY(e.type).label} ${nodeTitle(e.to)}`, linkReviewText(e));
 /* Figures come in parts of twenty ideas in reading order (data/figs/p<N>.json), fetched only when a
    page needs one; the next idea's figure has usually arrived with the current one. If a part ever
    lacks the figure it should hold, map.json says where it really is. */
@@ -573,8 +599,9 @@ function routeLens(box, q){
     <article class="answer${a.ok ? '' : ' none'}" aria-live="polite">${answerHtml(a)}${alts}
       ${a.followups.length ? `<div class="askex follow">${a.followups.map(f => `<a href="#atlas/route/${encodeURIComponent(f)}">${esc(f)}</a>`).join('')}</div>` : ''}
       ${used.length ? `<details class="aused"><summary>The ${used.length} link${used.length === 1 ? '' : 's'} this rests on</summary>
-        <ol>${used.map(e => `<li><code>${esc(e.from)}</code> <span class="btype sm" style="--tc:${LTY(e.type).color}"><i class="${(LTY(e.type).dash || []).length ? 'dash' : ''}"></i>${esc(LTY(e.type).label)}</span> <code>${esc(e.to)}</code></li>`).join('')}</ol>
-        <p>Every sentence above is put together from these links, their reasons and the definitions of the ideas they join. Nothing else is added.</p></details>` : ''}
+        <ol>${used.map(e => { const t = linkTrust(e); return `<li><span class="lj"><code>${esc(e.from)}</code> <span class="btype sm" style="--tc:${LTY(e.type).color}"><i class="${(LTY(e.type).dash || []).length ? 'dash' : ''}"></i>${esc(LTY(e.type).label)}</span> <code>${esc(e.to)}</code></span>
+          <span class="lrow"><span class="st ${t.status}"${t.status !== 'draft' && creditLine(t) ? ` title="${esc(creditLine(t).replace(/<[^>]+>/g, ''))}"` : ''}>${t.status === 'draft' ? 'Draft' : STATUS_WORD[t.status]}</span><a class="lrev" href="${esc(linkReviewUrl(e))}" target="_blank" rel="noopener" aria-label="Review the link from ${esc(nodeTitle(e.from))} to ${esc(nodeTitle(e.to))} on GitHub (opens a new tab)">Review this</a></span></li>`; }).join('')}</ol>
+        <p>Every sentence above is put together from these links, their reasons and the definitions of the ideas they join. Nothing else is added.${a.trustNote ? ' ' + esc(a.trustNote) : ''} <a href="checked.html">How glassbox is checked</a></p></details>` : ''}
     </article>
     ${a.path.length > 1 && C[a.path[a.path.length - 1]] ? `<div class="cta lcta"><a class="btn p" href="#dive/${a.path[a.path.length - 1]}">Fly to ${esc(nodeTitle(a.path[a.path.length - 1]))} <span class="ar">→</span></a></div>` : ''}
   </div>`;
@@ -760,6 +787,14 @@ function renderGenome(turn){
 }
 
 /* ---------- One idea ---------- */
+/* How far this page is trusted, who checked it, and a way to review it. */
+function trustLine(id, depth){
+  const t = pageTrust(id), href = esc(reviewUrl(id, C[id].t, pageReviewText(id, depth)));
+  const rev = `<a class="hrev" href="${href}" target="_blank" rel="noopener" aria-label="Review this page on GitHub (opens a new tab)">Review this</a>`;
+  return t.status === 'draft'
+    ? `<p class="hdraft"><span>${STATUS_WORD.draft}</span><a class="hhow" href="checked.html">until an expert checks it</a>${rev}</p>`
+    : `<p class="hdraft ok"><span>${STATUS_WORD[t.status]}</span><a class="hhow" href="checked.html">${creditLine(t) || 'by a named reviewer'}</a>${rev}</p>`;
+}
 function renderIdea(id, depthArg){
   const c = C[id], st = stageOf(id), s = S();
   let depth = depthArg >= 1 && depthArg <= 5 ? depthArg : s.depth;
@@ -788,7 +823,7 @@ function renderIdea(id, depthArg){
         <div class="htags">${baseOf(id).field ? `<span class="htag k">From another field</span>` : `<a class="htag k" href="#genome/${rs}" aria-label="Turn ${st.n}: ${esc(st.title)}" title="${esc(st.title)}">Turn ${st.n}</a>`}<span class="htag"><i></i>${esc(baseOf(id).name)}${baseOf(id).field ? '' : G.backbone(id) ? ', just in time' : ''}</span>${c.gate ? '<span class="htag">◆ Gateway</span>' : ''}<span class="hstep" aria-label="Idea ${G.step[id]} of ${G.journey.length} in reading order">${G.step[id]} / ${G.journey.length.toLocaleString('en-GB')}</span></div>
         <h1 class="ctitle htitle" style="--lw:${Math.max(8, ...c.t.split(/\s+/).map(w => w.length))}">${esc(c.t)}</h1>
         <p class="hsay">${esc(c.s)}</p>
-        <p class="hdraft"><span>AI-assisted draft</span>until a teacher checks it</p>
+        ${trustLine(id, depth)}
         <div class="hq"><span class="k">Hold this question</span><p class="chook">${esc(c.q || baseOf(id).q)}</p></div>
       </header>
       ${c.written ? lensHTML(depth) : ''}
@@ -827,6 +862,7 @@ function renderIdea(id, depthArg){
 
   const paint = (n, animate) => {
     depth = n;
+    const rv = $('.hrev', v); if (rv) rv.href = reviewUrl(id, c.t, pageReviewText(id, n));
     const box = $('#depth');
     if (!c.written){
       box.innerHTML = `<div class="prose d2"><p>${esc(c.s)}</p></div><div class="soonbox"><b>The five depths for this idea are being written.</b>Its place in the genome is fixed: you can already see what it builds on, what makes it real on the other strand, and what it opens. Writing arrives turn by turn.</div>`;
@@ -1227,7 +1263,7 @@ function divePicker(){
     <form class="dvsearch" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="Fractions, backprop, ChatGPT…" aria-label="Dive into"><ul id="dvRes" role="listbox"></ul></form>
     <div class="dvrow"><small>Start from school</small><div>${DIVE_START.kids.filter(k => WL && WL.byId[k]).map(card).join('')}</div></div>
     <div class="dvrow"><small>Go straight into the engine</small><div>${DIVE_START.deep.filter(k => C[k]).map(card).join('')}</div></div>
-    <p class="dvfoot">${G.ids.length.toLocaleString('en-GB')} ideas and ${WL ? WL.concepts.length : 0} school topics, joined by links that each say why they hold. Everything here is an AI-assisted draft until a teacher has checked it. Free and <a href="https://github.com/GaganSA-ART/glassbox" target="_blank" rel="noopener">open source</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    <p class="dvfoot">${G.ids.length.toLocaleString('en-GB')} ideas and ${WL ? WL.concepts.length : 0} school topics, joined by links that each say why they hold. Everything here is an AI-assisted draft until an expert has <a href="checked.html">checked it</a>. Free and <a href="https://github.com/GaganSA-ART/glassbox" target="_blank" rel="noopener">open source</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
   </div>`;
   const f = $('form', pk), inp = f.q, ul = $('#dvRes', pk);
   const hits = () => {

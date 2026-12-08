@@ -120,11 +120,15 @@ const sourcesById = Object.fromEntries(S.sources.map(s => [s.id, s]));
 const TRUST = {version: VERSION, linkTypes: V.linkTypes, ideaAka: Object.fromEntries(S.ideas.filter(n => n.aka).map(n => [n.id, n.aka])), default: 'draft', counts, total: edges.length, edges: trustRows,
   nodeSources: Object.fromEntries([...S.ideas, ...S.topics].filter(n => n.sources && n.sources.length).map(n => [n.id, n.sources])),
   subjectSources: Object.fromEntries(V.subjects.map(s => [s.id, s.sources || []])),
-  sources: sourcesById, reviewers: S.reviewers.map(({id, name, role}) => ({id, name, role}))};
+  /* Pages earn trust like links: only the ones past draft are listed. */
+  ideas: S.ideas.length,
+  pages: Object.fromEntries(S.ideas.filter(n => n.status && n.status !== 'draft').map(n => [n.id, {status: n.status, sources: n.sources || [], checked: n.checked_by, ...(n.certified_by ? {certified: n.certified_by} : {})}])),
+  sources: sourcesById, reviewers: S.reviewers.map(({id, name, role, credentials, profile}) => ({id, name, role, ...(credentials ? {credentials} : {}), ...(profile ? {profile} : {})}))};
 out('data/meta.js', `/* ${GEN}
    How far each link is trusted. draft: written, not yet checked against a source.
-   checked: an editor checked it against the cited source. certified: a named teacher or
-   subject expert signed it off. Only exceptions to the default are listed. */
+   checked: a named reviewer checked it against the cited source, in a review accepted in public.
+   certified: a teacher or subject expert whose credentials are confirmed signed it off.
+   Only exceptions to the default are listed, for links (edges) and for idea pages (pages). */
 window.GBO.META = ${JSON.stringify(TRUST)};
 `);
 
@@ -132,7 +136,7 @@ window.GBO.META = ${JSON.stringify(TRUST)};
 const nodes = [
   ...S.ideas.map(n => ({id: n.id, type: 'idea', title: n.title, ...(n.aka ? {aka: n.aka} : {}), kind: n.kind, sentence: n.sentence, base: n.base, turn: GO.byId[n.id].st,
     ...(V.gates.includes(n.id) ? {gate: true} : {}), ...(n.question ? {question: n.question} : {}), ...(n.today ? {today: n.today} : {}), ...(n.ahead ? {ahead: n.ahead} : {}), ...(GO.byId[n.id].written ? {written: true} : {}),
-    ...(n.sources ? {sources: n.sources} : {}), url: `${SITE}/#idea/${n.id}`})),
+    ...(n.sources ? {sources: n.sources} : {}), ...(n.status && n.status !== 'draft' ? {status: n.status, checked_by: n.checked_by, checked_at: n.checked_at, ...(n.certified_by ? {certified_by: n.certified_by, certified_at: n.certified_at} : {})} : {}), url: `${SITE}/#idea/${n.id}`})),
   ...S.topics.map(n => ({id: n.id, type: 'topic', subject: n.subject, title: n.title, years: n.years, sentence: n.sentence, aka: n.aka || [],
     ...(n.sources ? {sources: n.sources} : {}), url: `${SITE}/#atlas/${n.id}`}))
 ];
@@ -149,7 +153,7 @@ const vocab = {linkTypes,
   subjects: V.subjects.map(s => ({id: s.id, name: s.name, short: s.short, field: s.field, curricula: s.from, sources: s.sources})),
   stages: V.stages, fields: V.fields,
   statuses: {proposed: 'Suggested, waiting for review. Never published.', draft: 'Written, not yet checked against a source.',
-    checked: 'Checked against the cited source by an editor.', certified: 'Signed off by a named teacher or subject expert.', derived: 'Worked out automatically from the writing.'}};
+    checked: 'Checked against the cited source by a named reviewer, in a review accepted in public.', certified: 'Signed off by a named teacher or subject expert.', derived: 'Worked out automatically from the writing.'}};
 const graph = {name: 'glassbox', description: 'An open map of how school subjects and AI ideas connect.', version: VERSION, generated: today,
   license: LICENSE, homepage: SITE, vocab, landmarks: V.landmarks, schoolTerms: V.schoolTerms, sources: S.sources, nodes, edges: apiEdges};
 fs.rmSync(path.join(ROOT, 'api/v1'), {recursive: true, force: true});

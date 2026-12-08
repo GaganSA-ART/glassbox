@@ -11,6 +11,7 @@ ontology/
   edges/        genome.jsonl (idea to idea), school.jsonl (topic to idea), cross.jsonl (topic to topic)
   questions/    bank.jsonl: real questions the graph must answer correctly
   proposals/    suggestions waiting for a person; never published
+  reviews/      accepted expert reviews, one small JSON file per GitHub issue
   schema/       JSON Schemas for every record
   reviewers.json  who may accept and certify, and in what role
 ```
@@ -85,8 +86,12 @@ Ids never change once published: they are in URLs, in the API and in other peopl
 |---|---|---|
 | `proposed` | Suggested, waiting in `proposals/`. Never published. | a reason |
 | `draft` | Accepted by a reviewer and live, shown as a draft. | a reviewer in `reviewers.json` |
-| `checked` | An editor checked it against a named source. | `sources`, `checked_by` |
-| `certified` | A named teacher or subject expert signed it off. | `sources`, `checked_by`, `certified_by` with role `teacher` or `expert` |
+| `checked` | A named reviewer checked it against a source they cite, and the maintainer accepted the review in public. | `sources`, `checked_by` |
+| `certified` | A teacher or subject expert whose credentials the maintainer has confirmed signed it off. | `sources`, `checked_by`, `certified_by` with role `teacher` or `expert` |
+
+An idea's page earns trust the same way: an idea can carry `status`, `sources`, `checked_by` and `checked_at` (and `certified_by`, `certified_at`). With no status it is a draft.
+
+**Expert review.** Every idea page, and every link an answer rests on, has a **Review this** button. It opens a GitHub issue form (`.github/ISSUE_TEMPLATE/review.yml`) already filled in. When the maintainer accepts a review, he records it in `reviews/` and runs `node tools/apply-review.mjs`, which marks the link or page checked and credits the reviewer in `reviewers.json` with the role `reviewer` and their credentials as they gave them. See `reviews/README.md`. The public explanation is at https://glassbox.page/checked.
 
 Every link in the first edition was drafted with AI assistance and is marked `"by": "seed"`. None has been checked yet. The site, the API and every answer say so.
 
@@ -106,7 +111,7 @@ npm run review -- accept <name> 2,5 --by <your-id>
 npm run mcp                    the MCP server, for an AI assistant
 ```
 
-To check a link, add the source to `nodes/sources.jsonl` if it is new, then change the link's line: `"status":"checked","sources":["src-…"],"checked_by":"<your-id>","checked_at":"2026-…"`. To certify, a teacher or expert adds `"certified_by"` and `"certified_at"` and sets `"status":"certified"`. The validator enforces the rules above.
+To check a link or page from an expert's review, see `reviews/README.md`. To check a link by hand, add the source to `nodes/sources.jsonl` if it is new, then change the link's line: `"status":"checked","sources":["src-…"],"checked_by":"<your-id>","checked_at":"2026-…"`. To certify, a teacher or expert adds `"certified_by"` and `"certified_at"` and sets `"status":"certified"`. The validator enforces the rules above.
 
 Add a question to `questions/bank.jsonl` whenever you find one the graph answers badly. A change that breaks a right answer fails the build.
 

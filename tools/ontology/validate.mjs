@@ -12,6 +12,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import Ajv2020 from 'ajv/dist/2020.js';
 import {loadStore, ROOT, STORE, STATUSES, edgeId} from './store.mjs';
+import {ID, isLink, applied} from './reviews.mjs';
 
 const args = new Set(process.argv.slice(2));
 const S = loadStore(), V = S.vocab;
@@ -88,6 +89,37 @@ S.edges.forEach(e => {
   if (e.status === 'proposed') err(id, 'proposals belong in ontology/proposals/ until a person accepts them');
 });
 
+/* An idea's page earns trust the same way a link does. Missing status means draft. */
+S.ideas.filter(n => n.status && n.status !== 'draft').forEach(n => {
+  const id = 'page ' + n.id;
+  if (!(n.sources || []).length) err(id, `a ${n.status} page must cite at least one source`);
+  if (!n.checked_by || !reviewers[n.checked_by]) err(id, 'a checked page must name who checked it (checked_by)');
+  if (n.status === 'certified'){
+    const r = reviewers[n.certified_by];
+    if (!r) err(id, 'a certified page must name who certified it (certified_by)');
+    else if (!['teacher', 'expert'].includes(r.role)) err(id, `${r.name} is not registered as a teacher or subject expert`);
+  }
+});
+S.ideas.filter(n => !n.status || n.status === 'draft').forEach(n => { if (n.checked_by || n.certified_by) err('page ' + n.id, 'a draft page cannot name a checker: set its status'); });
+
+/* Reviewers: people are credited by name, so a person must say what makes them able to judge. */
+S.reviewers.forEach(r => {
+  if (!ID.test(r.id || '')) err('reviewer ' + r.id, 'id must be lower case letters, digits and hyphens');
+  if (!['seed', 'editor', 'reviewer', 'teacher', 'expert'].includes(r.role)) err('reviewer ' + r.id, `unknown role ${r.role}`);
+  if (r.role !== 'seed' && !(r.credentials || r.note)) err('reviewer ' + r.id, 'a person must have their credentials stated');
+});
+
+/* Every accepted review in ontology/reviews/ must already be applied to the store. */
+{ const dir = path.join(STORE, 'reviews');
+  const edgeById = new Map(S.edges.map(e => [edgeId(e), e])), ideaById = new Map(S.ideas.map(n => [n.id, n]));
+  if (fs.existsSync(dir)) fs.readdirSync(dir).filter(f => f.endsWith('.json')).forEach(f => {
+    let rv; try { rv = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch (e) { return err('review ' + f, 'not valid JSON: ' + e.message); }
+    const rec = rv && (isLink(rv.target) ? edgeById.get(rv.target) : ideaById.get(rv.target));
+    if (!rec) return err('review ' + f, `its target ${rv && rv.target} is not in the store`);
+    if (!rv.reviewer || !reviewers[rv.reviewer.id]) return err('review ' + f, 'its reviewer is not in reviewers.json: run node tools/apply-review.mjs');
+    if (!applied(rv, rec)) err('review ' + f, 'accepted but not applied: run node tools/apply-review.mjs');
+  }); }
+
 /* Prerequisites must never loop. */
 const needs = {};
 S.edges.filter(e => e.type === 'needs' && e.status !== 'proposed').forEach(e => (needs[e.from] = needs[e.from] || []).push(e.to));
@@ -145,6 +177,8 @@ if (args.has('--json')) { console.log(JSON.stringify(report, null, 2)); process.
 const line = s => console.log(s);
 line(`glassbox ontology · ${report.counts.ideas} ideas · ${report.counts.topics} school topics · ${report.counts.links} links · ${report.counts.sources} sources`);
 line(`trust      ${byStatus.certified} certified · ${byStatus.checked} checked · ${byStatus.draft} draft · ${byStatus.proposed} waiting for review · ${withSource} links cite a source`);
+{ const ps = st => S.ideas.filter(n => (n.status || 'draft') === st).length;
+  line(`pages      ${ps('certified')} certified · ${ps('checked')} checked · ${ps('draft')} draft · ${S.reviewers.filter(r => r.role !== 'seed').length} people credited in reviewers.json`); }
 if (graphReport) line(`graph      ${graphReport.edges} edges in the site graph · ${graphReport.journey} ideas in reading order · deepest level ${graphReport.maxLevel}`);
 if (warnings.length){ line(`\n${warnings.length} things to look at:`); warnings.slice(0, args.has('--all') ? 1e9 : 12).forEach(w => line('  · ' + w)); if (warnings.length > 12 && !args.has('--all')) line(`  … and ${warnings.length - 12} more (--all to list them)`); }
 if (errors.length){ line(`\n${errors.length} errors:`); errors.forEach(e => line('  ✗ ' + e)); process.exit(1); }

@@ -8,7 +8,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+/* GLASSBOX_ROOT points the tools at a copy of the repository; the review tests use it to check a store they changed. */
+export const ROOT = process.env.GLASSBOX_ROOT ? path.resolve(process.env.GLASSBOX_ROOT) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const STORE = path.join(ROOT, 'ontology');
 
 export const STATUSES = ['proposed', 'draft', 'checked', 'certified'];

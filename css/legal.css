@@ -1,4 +1,4 @@
-/* The privacy and terms pages: plain, readable, no web fonts and no scripts. */
+/* The privacy, terms and checking pages: plain, readable, no web fonts. Only the checking page runs a script, to count from the site's own data. */
 :root{color-scheme:dark;--ink:#050d12;--tx:#e8f1f4;--tx2:#a9bcc4;--tx3:#6f8791;--line:rgba(255,255,255,.08);--acc:#9fd9ec}
 *{box-sizing:border-box}
 body{margin:0;background:var(--ink);color:var(--tx);font:17px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
@@ -14,3 +14,28 @@ b{color:var(--tx);font-weight:600}
 ul{padding-left:20px} li{margin:8px 0}
 a{color:var(--acc);text-underline-offset:3px}
 .foot{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
+
+/* How glassbox is checked: the live counts and the three labels. */
+.now{margin-top:8px}
+.tally{padding:18px 0 16px;border-top:1px solid var(--line)}
+.tally:first-of-type{border-top:0;padding-top:4px}
+.tk{margin:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--tx3)}
+.tn{margin:2px 0 12px;color:var(--tx2)}
+.tn b{font:600 34px/1.1 ui-serif,Georgia,serif;letter-spacing:-.01em;margin-right:6px}
+.bar{display:flex;gap:2px;height:8px;border-radius:999px;overflow:hidden;background:var(--line)}
+.bar i{flex:0 0 auto;flex-basis:0;min-width:0;transition:flex-grow .8s cubic-bezier(.2,.7,.1,1)}
+.c{--k:#6ee7b7} .k{--k:#9fd9ec} .d{--k:#fcd34d}
+.bar i,.tl i{background:var(--k)}
+.tl{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;padding:0;margin:12px 0 0;font-size:15px}
+.tl li{margin:0;display:flex;align-items:center;gap:8px}
+.tl i{width:8px;height:8px;border-radius:50%}
+.labels{margin:16px 0 0}
+.labels dt{margin:22px 0 6px}
+.labels dd{margin:0;color:var(--tx2)}
+.lab{display:inline-block;font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:4px;color:var(--ink);background:var(--k)}
+.steps{padding-left:22px} .steps li{margin:12px 0}
+.people{list-style:none;padding:0}
+.people li{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line);margin:0}
+.people li span{color:var(--tx2)} .people li small{color:var(--tx3);font-size:13px}
+.people .none{color:var(--tx3);border-top:0}
+@media (prefers-reduced-motion:reduce){ .bar i{transition:none} }

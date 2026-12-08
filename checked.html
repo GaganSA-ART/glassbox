@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How glassbox is checked · glassbox</title>
+<meta name="description" content="Every link and page on glassbox is labelled draft, checked or certified. What the labels mean, how to review, and where things stand today.">
+<link rel="canonical" href="https://glassbox.page/checked">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/legal.css">
+</head>
+<body>
+<main class="legal">
+  <a class="home" href="/"><i aria-hidden="true"></i>glassbox</a>
+  <h1>How glassbox is checked</h1>
+  <p class="lead">Everything on glassbox was written with AI help. That made it quick to build, and it also means parts of it will be wrong. So every link between two ideas, and every idea's page, carries a label that says how far you can trust it.</p>
+
+  <section class="now" aria-labelledby="now">
+    <h2 id="now">Where things stand</h2>
+    <div class="tally" id="links">
+      <p class="tk">Links between ideas</p>
+      <p class="tn"><b data-n="links.total">—</b> in all</p>
+      <div class="bar" aria-hidden="true"><i class="c" data-w="links.certified"></i><i class="k" data-w="links.checked"></i><i class="d" data-w="links.draft"></i></div>
+      <ul class="tl"><li><i class="c"></i><b data-n="links.certified">—</b> certified</li><li><i class="k"></i><b data-n="links.checked">—</b> checked</li><li><i class="d"></i><b data-n="links.draft">—</b> draft</li></ul>
+    </div>
+    <div class="tally" id="pages">
+      <p class="tk">Idea pages</p>
+      <p class="tn"><b data-n="pages.total">—</b> in all</p>
+      <div class="bar" aria-hidden="true"><i class="c" data-w="pages.certified"></i><i class="k" data-w="pages.checked"></i><i class="d" data-w="pages.draft"></i></div>
+      <ul class="tl"><li><i class="c"></i><b data-n="pages.certified">—</b> certified</li><li><i class="k"></i><b data-n="pages.checked">—</b> checked</li><li><i class="d"></i><b data-n="pages.draft">—</b> draft</li></ul>
+    </div>
+    <p class="date" id="asof">Counted from the same data the site is built from, so these numbers change as soon as a review goes live.</p>
+  </section>
+
+  <h2>The three labels</h2>
+  <dl class="labels">
+    <dt><span class="lab d">Draft</span></dt>
+    <dd>Written with AI help and read by the maintainer, but not yet checked by anyone with expert knowledge of the subject. A draft is a careful first attempt, not an established fact. Most of glassbox is a draft today.</dd>
+    <dt><span class="lab k">Checked</span></dt>
+    <dd>A named person who knows the subject has compared it with a source they cite, such as a textbook, a paper or a syllabus, and either confirmed it or corrected it. The maintainer accepted their review in public. The page shows their name and the source. Their credentials are shown as they gave them; the maintainer has not confirmed them.</dd>
+    <dt><span class="lab c">Certified</span></dt>
+    <dd>As well as being checked, it has been signed off by a teacher or subject expert whose credentials the maintainer has confirmed. This is the highest label.</dd>
+  </dl>
+
+  <h2>How to review</h2>
+  <ol class="steps">
+    <li>Open any idea's page and press <b>Review this</b> under its title. For a link, ask a question in Subjects, open <b>The links this rests on</b> under the answer, and press <b>Review this</b> beside the link.</li>
+    <li>A short form opens on GitHub, already filled in with what you are reviewing and what glassbox says now. Add your verdict, any correction, the source you checked it against, and your name and credentials. You need a free GitHub account. glassbox itself has no accounts and keeps nothing about you.</li>
+    <li>The maintainer reads your review in public, on GitHub. If he accepts it, he makes any correction and records the review in a small file in the open repository. A tool then marks the link or page as checked and credits you by name. The change goes live with the next release.</li>
+  </ol>
+  <p>A review that says "this is right" is as useful as a correction. If something is wrong, saying so is the most helpful thing you can do: a weak link is taken out rather than kept.</p>
+
+  <h2>What the labels do not promise</h2>
+  <ul>
+    <li><b>Checked is not a guarantee.</b> It means one knowledgeable person found it agrees with one good source. That is much better than a draft, and still short of certain.</li>
+    <li><b>A label belongs to one link or one page.</b> A checked page can sit next to draft links, and each one says so.</li>
+    <li><b>Answers show their working.</b> Every answer lists the links it is built from, with each link's label, so you can see how much of it has been checked.</li>
+  </ul>
+
+  <h2>People who have checked glassbox</h2>
+  <ul class="people" id="people"><li class="none">No one yet. The first name here could be yours.</li></ul>
+
+  <h2>Open for anyone to inspect</h2>
+  <p>Every label, every reviewer and every source is in the open data at <a href="/api/v1/graph.json">/api/v1/graph.json</a> and in the <a href="https://github.com/GaganSA-ART/glassbox">public repository</a>, where each review is a public issue and each change is a line anyone can read.</p>
+
+  <p class="foot"><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/">Back to glassbox</a></p>
+</main>
+<script>window.GBO = window.GBO || {};</script>
+<script src="data/meta.js"></script>
+<script>
+/* The counts come from data/meta.js, which the compiler writes from ontology/ at every build. */
+(() => {
+  const M = window.GBO.META; if (!M) return;
+  const nf = n => n.toLocaleString('en-GB');
+  const linkC = M.counts || {}, pages = Object.values(M.pages || {});
+  const pc = s => pages.filter(p => p.status === s).length;
+  const N = {
+    links: {total: M.total, certified: linkC.certified || 0, checked: linkC.checked || 0, draft: linkC.draft || 0},
+    pages: {total: M.ideas || 0, certified: pc('certified'), checked: pc('checked'), draft: (M.ideas || 0) - pc('certified') - pc('checked')}
+  };
+  const get = k => k.split('.').reduce((o, x) => o[x], N);
+  document.querySelectorAll('[data-n]').forEach(el => { el.textContent = nf(get(el.dataset.n)); });
+  document.querySelectorAll('[data-w]').forEach(el => { const [g] = el.dataset.w.split('.'), n = get(el.dataset.w), t = N[g].total || 1;
+    el.style.flexGrow = n; el.style.minWidth = n ? '3px' : '0'; el.title = `${nf(n)} of ${nf(t)}`; });
+  const people = (M.reviewers || []).filter(r => r.role !== 'seed');
+  if (people.length){
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+    const role = {reviewer: 'Reviewer', editor: 'Editor', teacher: 'Teacher, credentials confirmed', expert: 'Subject expert, credentials confirmed'};
+    document.getElementById('people').innerHTML = people.map(r => `<li><b>${r.profile ? `<a href="${esc(r.profile)}" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</b><span>${esc(r.credentials || '')}</span><small>${role[r.role] || ''}</small></li>`).join('');
+  }
+})();
+</script>
+</body>
+</html>

@@ -23,6 +23,8 @@ jobs:
       # The MCP server answers a real MCP client.
       - run: npm run test:mcp
       - run: npm run test:accounts
+      # An accepted expert review marks a link or page checked, credits the reviewer, and changes nothing else.
+      - run: npm run test:reviews
       # Generated files must be committed with the change that produced them.
       - name: Generated files are up to date
         run: git diff --exit-code -- data api || (echo "Run npm run check and commit data/ and api/." && exit 1)

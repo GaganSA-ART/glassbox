@@ -107,6 +107,29 @@
       "minLength": 10,
       "maxLength": 300,
       "description": "Where it is heading: what is unsolved and what it will make possible next. One sentence."
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "checked",
+        "certified"
+      ],
+      "description": "How far this idea's page is trusted. Missing means draft: written with AI help and not yet checked by an expert."
+    },
+    "checked_by": {
+      "type": "string",
+      "description": "Reviewer id from reviewers.json who checked the page against a source."
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "certified_by": {
+      "type": "string"
+    },
+    "certified_at": {
+      "type": "string",
+      "format": "date"
     }
   }
 }
