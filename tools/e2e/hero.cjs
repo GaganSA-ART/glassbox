@@ -20,7 +20,8 @@ const base = process.argv[2];
     t(h.hero && h.dots === 10 && h.hidden === 'true', `${label} hero with a field of Attention's 4 + 6 neighbours (${h.dots} dots, aria-hidden ${h.hidden})`);
     t(h.h1 === 'Attention' && h.size >= (label === '390' ? 64 : 90), `${label} large title (${h.size}px)`);
     t(h.sentence && h.draft && h.question, `${label} sentence, draft label and question all in the hero`);
-    t(h.turn === '#genome/t5' && /420/.test(h.step || ''), `${label} turn tag links to its turn (${h.turn}), place in reading order shown (${h.step})`);
+    const at = await p.evaluate(() => GBG.step.attention);
+    t(h.turn === '#genome/t5' && new RegExp('\\b' + at + '\\b').test(h.step || ''), `${label} turn tag links to its turn (${h.turn}), place in reading order shown (${h.step})`);
     t(h.anim === 'gb-drift', `${label} the field drifts when motion is allowed (${h.anim})`);
     // tap targets for the tags
     const tap = await p.evaluate(() => [...document.querySelectorAll('.chero a')].map(a => { const r = a.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
@@ -33,15 +34,15 @@ const base = process.argv[2];
     t(off.paused === 'paused' && off.stuck, `${label} field pauses off screen (${off.paused}); depth bar still sticks (${off.stuck})`);
     t(!reqs.some(u => /hero|field/i.test(u)), `${label} no extra files fetched for the hero`);
     t(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth) <= 0, `${label} no sideways scroll`);
-    // every title fits: open all 1,560 idea pages the way a reader would, and measure the title
+    // every title fits: open every idea page the way a reader would, and measure the title
     const fit = await p.evaluate(async () => { const bad = []; let min = 1e9, n = 0;
       for (const c of GBO.concepts){ location.hash = '#idea/' + c.id;
         let h1 = null; for (let k = 0; k < 200; k++){ h1 = document.querySelector('.view.on .chero h1'); if (h1 && h1.textContent === c.t) break; await new Promise(r => setTimeout(r, 10)); }
         if (!h1 || h1.textContent !== c.t){ bad.push(c.id + ' did not render'); continue; }
         n++; const r = h1.getBoundingClientRect(), s = parseFloat(getComputedStyle(h1).fontSize); min = Math.min(min, s);
         if (h1.scrollWidth > h1.clientWidth + 1 || r.right > innerWidth) bad.push(c.t + ' ' + Math.round(s) + 'px'); }
-      return {bad: bad.slice(0, 8), n: bad.length, seen: n, min: Math.round(min)}; });
-    t(!fit.n && fit.seen === 1560, `${label} all ${fit.seen} idea titles fit without overflow (smallest ${fit.min}px) ${fit.n ? JSON.stringify(fit.bad) : ''}`);
+      return {bad: bad.slice(0, 8), n: bad.length, seen: n, all: GBO.concepts.length, min: Math.round(min)}; });
+    t(!fit.n && fit.seen === fit.all, `${label} all ${fit.seen} idea titles fit without overflow (smallest ${fit.min}px) ${fit.n ? JSON.stringify(fit.bad) : ''}`);
     // a starting point (nothing before it) and an idea from another field still render
     for (const id of ['information', 'entropy-physics']){
       await p.goto(base + '/#idea/' + id); await p.waitForTimeout(1500);
