@@ -12,7 +12,7 @@ import {fileURLToPath} from 'node:url';
 import {build} from 'esbuild';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
-const KEEP = ['index.html', 'privacy.html', 'terms.html', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers', 'css', 'js', 'data', 'vendor', 'api'];
+const KEEP = ['index.html', 'privacy.html', 'terms.html', 'checked.html', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers', 'css', 'js', 'data', 'vendor', 'api'];
 fs.rmSync(DIST, {recursive: true, force: true}); fs.mkdirSync(DIST, {recursive: true});
 let n = 0;
 const SKIP = new Set([path.join(ROOT, 'api/v1/nodes')]);
@@ -26,7 +26,7 @@ KEEP.forEach(f => { if (fs.existsSync(path.join(ROOT, f))) walk(path.join(ROOT, 
 const stamp = rel => crypto.createHash('sha256').update(fs.readFileSync(path.join(DIST, rel))).digest('hex').slice(0, 10);
 const js = path.join(DIST, 'js/app.js');
 fs.writeFileSync(js, fs.readFileSync(js, 'utf8').replace(/import\('\.\/map3d\.js'\)/g, `import('./map3d.js?v=${stamp('js/map3d.js')}')`));
-for (const page of ['index.html', 'privacy.html', 'terms.html']){
+for (const page of ['index.html', 'privacy.html', 'terms.html', 'checked.html']){
   const f = path.join(DIST, page); if (!fs.existsSync(f)) continue;
   fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/((?:src|href)=")((?:js|data|css)\/[\w.-]+\.(?:js|css))"/g, (m, a, rel) => fs.existsSync(path.join(DIST, rel)) ? `${a}${rel}?v=${stamp(rel)}"` : m));
 }

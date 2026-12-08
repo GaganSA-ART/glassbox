@@ -1,0 +1,75 @@
+name: Review a link or page
+description: Check something glassbox says against a source you trust. Accepted reviews mark it "checked" and credit you by name.
+title: "Review: "
+labels: ["review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking glassbox. Everything on the site was written with AI help, and it stays marked as a draft until someone with the right knowledge has checked it.
+
+        If you came from a **Review this** button, the first two boxes are already filled in. Read what glassbox says, compare it with a source you trust, and tell us what you found. A review that says "this is right" is just as useful as a correction.
+
+        What happens next: the maintainer reads your review in public, here. If it is accepted, the link or page is marked **checked**, your source is cited, and your name and credentials are shown on the site and in its open data. How it works: https://glassbox.page/checked
+  - type: input
+    id: target
+    attributes:
+      label: What you are reviewing
+      description: A link looks like `line/needs/function`. A page is the idea's id, such as `gradient-descent`.
+      placeholder: gradient-descent
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What glassbox says now
+      description: Filled in for you. You do not need to change it.
+    validations:
+      required: false
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Your verdict
+      options:
+        - It is right as it stands
+        - It is mostly right but needs a correction
+        - It is wrong and should be removed
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Your correction
+      description: What it should say instead, and why. Leave empty if it is right as it stands. Plain words a pupil could follow are best.
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: The source you checked it against
+      description: A textbook, paper, syllabus or reference page, with the chapter or section, and a link if there is one.
+      placeholder: "Goodfellow, Bengio and Courville, Deep Learning (MIT Press, 2016), chapter 4.3. https://www.deeplearningbook.org"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Your name, as you would like to be credited
+      placeholder: Dr Jane Smith
+    validations:
+      required: true
+  - type: textarea
+    id: credentials
+    attributes:
+      label: Your credentials
+      description: What makes you able to judge this, such as your role, subject and where you teach or work. A link to a public profile helps the maintainer confirm it.
+      placeholder: Lecturer in machine learning, University of Leeds. https://example.ac.uk/staff/jsmith
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Credit
+      options:
+        - label: I agree that my name, my credentials as I gave them, and my review may be published on glassbox and in its open data, under CC BY-SA 4.0.
+          required: true
