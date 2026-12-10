@@ -1,0 +1,329 @@
+{"from": "proof-direct", "type": "needs", "to": "deduction-induction", "why": "A direct proof is deduction: if the starting facts are true, the conclusion must be.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-direct", "type": "made-real-by", "to": "formal-systems", "why": "In a formal system each step of a direct proof is checked against a fixed rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-idea", "to": "proof-direct", "why": "The school topic Proof is mostly practice at direct proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterexample", "type": "needs", "to": "proof-direct", "why": "A counterexample is the simplest kind of disproof, so it is learnt beside direct proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-idea", "to": "counterexample", "why": "Disproving by counterexample is part of school work on proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "math-induction", "type": "needs", "to": "proof-direct", "why": "Induction is a particular way of building a direct proof about all whole numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "math-induction", "type": "confused-with", "to": "deduction-induction", "why": "Mathematical induction is a form of deduction, unlike the everyday induction of guessing from past cases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-idea", "to": "math-induction", "why": "Induction is the standard method taught under school proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-sequences", "type": "same-maths", "to": "math-induction", "why": "Induction proves formulas for sequences and sums that are found by pattern.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-venn", "type": "same-idea", "to": "sets-basics", "why": "Venn diagrams are the picture of set union and intersection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "irrational-numbers", "type": "needs", "to": "reductio", "why": "The classic proof that the square root of 2 is irrational is a proof by contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primes", "type": "uses", "to": "algorithm", "why": "Finding primes, such as by the sieve of Eratosthenes, is one of the oldest algorithms.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-properties", "type": "same-idea", "to": "primes", "why": "Primes are named directly in the school topic on factors and primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-gcd", "type": "kind-of", "to": "algorithm", "why": "Euclid's method is the textbook example of an algorithm: a precise recipe that always finishes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-gcd", "type": "uses", "to": "big-o", "why": "Its running time grows only with the number of digits, which is why it stays fast for huge numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-theory", "type": "same-maths", "to": "euclid-gcd", "why": "The remainder method taught in school number work goes back to Euclid.", "status": "draft", "by": "auto-2026-12"}
+{"from": "unique-factorisation", "type": "needs", "to": "primes", "why": "The theorem says primes are the building blocks of every number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "unique-factorisation", "type": "needs", "to": "euclid-gcd", "why": "The standard proof of uniqueness uses a result from Euclid's algorithm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "unique-factorisation", "type": "uses", "to": "reductio", "why": "Uniqueness is often proved by contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-properties", "type": "same-maths", "to": "unique-factorisation", "why": "Prime factor trees in school are the existence half of this theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infinitely-many-primes", "type": "needs", "to": "unique-factorisation", "why": "The proof uses only that every whole number above 1 has a prime factor, so it rests on primes themselves.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infinitely-many-primes", "type": "confused-with", "to": "cardinality", "why": "Infinitely many primes is a different claim from the primes being a larger infinity than the whole numbers; they are not.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-maths", "to": "infinitely-many-primes", "why": "The best-known worked proof about primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modular-arithmetic", "type": "uses", "to": "euclid-gcd", "why": "Finding inverses in modular arithmetic uses Euclid's algorithm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modular-arithmetic", "type": "made-real-by", "to": "crypto", "why": "Public-key encryption such as RSA computes with remainders, and hash functions also wrap numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-theory", "type": "same-idea", "to": "modular-arithmetic", "why": "Remainders and clock sums in school are modular arithmetic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "needs", "to": "modular-arithmetic", "why": "The statement is a result about powers when only remainders are kept.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "needs", "to": "unique-factorisation", "why": "Standard proofs use that a prime dividing a product must divide one of the factors.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "uses", "to": "primes", "why": "The theorem is about prime moduli, and the Fermat primality test is built on it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "made-real-by", "to": "crypto", "why": "Modern encryption does its sums with remainders and powers like these.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "needs", "to": "fermat-little", "why": "Decryption works because of Euler's generalisation of Fermat's little theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "needs", "to": "unique-factorisation", "why": "Its security rests on there being only one way to split the public product into primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "made-real-by", "to": "crypto", "why": "Public-key encryption is how secure web connections are set up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "uses", "to": "complexity", "why": "Its safety rests on factoring being believed hard, not proved hard.", "status": "draft", "by": "auto-2026-12"}
+{"from": "permutations-combinations", "type": "needs", "to": "sets-basics", "why": "Counting is counting the members of sets.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-series", "type": "same-maths", "to": "permutations-combinations", "why": "Counting appears in the school topic on series, binomials and counting.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pigeonhole", "type": "needs", "to": "permutations-combinations", "why": "It is the simplest counting argument, learnt beside counting.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pigeonhole", "type": "made-real-by", "to": "crypto", "why": "Hash collisions are the pigeonhole principle in practice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "binomial-coefficients", "type": "needs", "to": "permutations-combinations", "why": "Each entry is a count of choices.", "status": "draft", "by": "auto-2026-12"}
+{"from": "binomial-coefficients", "type": "made-real-by", "to": "dist-zoo", "why": "The binomial distribution in the field guide of distributions is built from these coefficients.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-series", "type": "same-idea", "to": "binomial-coefficients", "why": "The binomial expansion is part of the school series topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "recurrence-relations", "type": "needs", "to": "math-induction", "why": "Formulas for recurrences are usually checked by induction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-sequences", "type": "same-idea", "to": "recurrence-relations", "why": "Term-to-term rules in school sequences are simple recurrences.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-series", "type": "same-idea", "to": "series-sums", "why": "Arithmetic and geometric series are the core of the school series topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "same-idea", "to": "limit-sequence", "why": "Limits and convergence in school begin here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "epsilon-delta", "type": "needs", "to": "limit-sequence", "why": "The definition for functions mirrors the one for sequences.", "status": "draft", "by": "auto-2026-12"}
+{"from": "epsilon-delta", "type": "needs", "to": "function", "why": "It is a statement about how a function behaves.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "same-idea", "to": "epsilon-delta", "why": "This is the exact version of the limits idea in school.", "status": "draft", "by": "auto-2026-12"}
+{"from": "continuity", "type": "needs", "to": "epsilon-delta", "why": "Continuity is defined with epsilon and delta.", "status": "draft", "by": "auto-2026-12"}
+{"from": "completeness-reals", "type": "needs", "to": "irrational-numbers", "why": "Irrational numbers are the gaps that fractions leave and the reals fill.", "status": "draft", "by": "auto-2026-12"}
+{"from": "completeness-reals", "type": "needs", "to": "limit-sequence", "why": "Completeness is what makes sequences that squeeze together have a limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "convergence-series", "type": "needs", "to": "limit-sequence", "why": "A series converges when its sequence of partial sums has a limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "convergence-series", "type": "needs", "to": "series-sums", "why": "Geometric series are the first example of an infinite sum that converges.", "status": "draft", "by": "auto-2026-12"}
+{"from": "convergence-series", "type": "made-real-by", "to": "taylor", "why": "Taylor series are infinite series whose usefulness depends on convergence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "same-idea", "to": "convergence-series", "why": "Convergence of infinite sums is the next step of the school limits topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "needs", "to": "continuity", "why": "The calculus theorem is stated for continuous functions.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "needs", "to": "limit-sequence", "why": "Both derivative and integral are limits.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "uses", "to": "integrals", "why": "It is the rule that links integrals to antiderivatives.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "uses", "to": "derivative", "why": "It says differentiating an integral returns the original function.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-integration", "type": "same-idea", "to": "ftc", "why": "School integration is taught as the reverse of differentiation by this theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "needs", "to": "exp-log", "why": "It connects the exponential function to angles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "needs", "to": "radians", "why": "The angle is measured in radians.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "made-real-by", "to": "fourier", "why": "The Fourier transform is built from complex exponentials of exactly this form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "uses", "to": "complex-numbers", "why": "It gives the complex plane its meaning as rotation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-complex", "type": "same-maths", "to": "eulers-formula", "why": "Polar form of complex numbers in school is a special case.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "needs", "to": "eulers-formula", "why": "Working with complex functions starts from Euler's formula.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "needs", "to": "ftc", "why": "Contour integrals extend the link between slope and area to the complex plane.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "uses", "to": "fourier", "why": "Many Fourier integrals are evaluated with residues.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "uses", "to": "complex-numbers", "why": "It studies functions of a complex variable.", "status": "draft", "by": "auto-2026-12"}
+{"from": "radians", "type": "needs", "to": "function", "why": "Sine and cosine are functions of an angle.", "status": "draft", "by": "auto-2026-12"}
+{"from": "radians", "type": "made-real-by", "to": "fourier", "why": "Waves of sine and cosine are the parts the Fourier transform finds.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-trigonometry", "type": "same-maths", "to": "radians", "why": "School trigonometry on triangles extends to the unit circle.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-circles", "type": "same-maths", "to": "radians", "why": "Radians come from the length of a circle's arc.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ode-basics", "type": "needs", "to": "derivative", "why": "The equation is written in terms of derivatives.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ode-basics", "type": "needs", "to": "exp-log", "why": "Many solutions are exponentials or logarithms.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ode-basics", "type": "uses", "to": "linear-systems", "why": "Linear systems are the equations whose solutions simply add up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-differential-equations", "type": "same-idea", "to": "ode-basics", "why": "Solving growth, decay and oscillation equations is school differential equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "phase-portraits", "type": "needs", "to": "ode-basics", "why": "Phase portraits are drawn from differential equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "phase-portraits", "type": "needs", "to": "eigen", "why": "Eigenvalues of the linearised system decide stability.", "status": "draft", "by": "auto-2026-12"}
+{"from": "phase-portraits", "type": "made-real-by", "to": "predator-prey", "why": "Predator and prey numbers trace a loop in a phase portrait.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "needs", "to": "limit-sequence", "why": "Whether iteration settles is a question about the limit of a sequence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "needs", "to": "function", "why": "Iterating needs a function from a set to itself.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "made-real-by", "to": "value-iteration", "why": "Value iteration is a fixed-point method that converges because it shrinks differences.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "made-real-by", "to": "gradient-descent", "why": "Each descent step is an iterated map.", "status": "draft", "by": "auto-2026-12"}
+{"from": "numerical-error", "type": "needs", "to": "limit-sequence", "why": "Truncation error is about how close a finite approximation is to the limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "numerical-error", "type": "made-real-by", "to": "floating-point", "why": "Floating-point numbers are the source of rounding error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "numerical-error", "type": "made-real-by", "to": "mixed-precision", "why": "Training in 16-bit numbers balances speed against this error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-estimation", "type": "works-like", "to": "numerical-error", "why": "Rounding and estimating in school are the small version of controlling error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "needs", "to": "fixed-point-iteration", "why": "Each method is an iteration whose fixed point is the answer.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "needs", "to": "derivative", "why": "Newton-Raphson uses the slope at the current guess.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "made-real-by", "to": "newton", "why": "Second-order optimisation applies the same step to the gradient.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "uses", "to": "numerical-error", "why": "Stopping rules depend on rounding and truncation error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-differentiation", "type": "same-maths", "to": "root-finding", "why": "Newton-Raphson is a school use of the derivative.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-axioms", "type": "needs", "to": "proof-direct", "why": "Geometry proofs are chains of direct deductions from earlier results.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-angles", "type": "same-idea", "to": "euclid-axioms", "why": "Angle facts in school are theorems of Euclid's geometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "non-euclidean", "type": "needs", "to": "euclid-axioms", "why": "It starts by dropping one of Euclid's rules.", "status": "draft", "by": "auto-2026-12"}
+{"from": "non-euclidean", "type": "made-real-by", "to": "general-relativity", "why": "Gravity as curved spacetime is the main physical use of such geometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "non-euclidean", "type": "made-real-by", "to": "embedding", "why": "Some embeddings place data in hyperbolic space to fit hierarchies.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-angles", "type": "false-friend", "to": "non-euclidean", "why": "The rule that triangle angles total 180 degrees holds only on a flat surface.", "status": "draft", "by": "auto-2026-12"}
+{"from": "topology-intro", "type": "needs", "to": "continuity", "why": "Deforming without tearing is continuity of maps.", "status": "draft", "by": "auto-2026-12"}
+{"from": "topology-intro", "type": "needs", "to": "sets-basics", "why": "A topology is defined by choosing which sets count as open.", "status": "draft", "by": "auto-2026-12"}
+{"from": "topology-intro", "type": "uses", "to": "graphs", "why": "Networks are the simplest topological objects, with only connections kept.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "needs", "to": "topology-intro", "why": "A manifold is a topological space with a locally flat structure.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "needs", "to": "derivative", "why": "Smooth structure means derivatives make sense on it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "made-real-by", "to": "autoencoders", "why": "An autoencoder's small code is a coordinate system on the data's surface.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "uses", "to": "embedding", "why": "Embeddings place things on such a surface.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "uses", "to": "non-euclidean", "why": "Curved manifolds need non-Euclidean geometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "needs", "to": "sets-basics", "why": "A group is a set with a rule for combining its members.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "needs", "to": "function", "why": "Group elements often act as functions that can be reversed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "made-real-by", "to": "symmetry-conservation", "why": "The continuous symmetries of the laws of nature form groups, and Noether's theorem links each to a conserved quantity.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "uses", "to": "matrix", "why": "Matrices give groups of rotations and reflections a concrete form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-transformations", "type": "same-maths", "to": "groups", "why": "Turns and reflections in school form the simplest groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "group-actions", "type": "needs", "to": "groups", "why": "Equivariance is defined for a group acting on data.", "status": "draft", "by": "auto-2026-12"}
+{"from": "group-actions", "type": "made-real-by", "to": "convolution", "why": "A convolution layer is the equivariant layer for the group of shifts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "group-actions", "type": "uses", "to": "symmetry-conservation", "why": "The same group idea underlies conservation laws in physics.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rings-fields", "type": "needs", "to": "groups", "why": "A ring and a field are built from groups with extra rules.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rings-fields", "type": "needs", "to": "modular-arithmetic", "why": "Whole numbers modulo a prime form the simplest finite fields.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rings-fields", "type": "made-real-by", "to": "crypto", "why": "Elliptic-curve and block-cipher cryptography compute in finite fields.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "needs", "to": "line", "why": "Constraints and the quantity to maximise are straight lines or planes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "uses", "to": "convexity", "why": "The feasible region is convex, so a local best is the global best.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "uses", "to": "lagrange", "why": "The dual variables of a linear programme act like Lagrange multipliers: prices on the constraints.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "made-real-by", "to": "scheduling-time", "why": "Some resource-allocation problems are solved as linear programmes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-optimisation", "type": "works-like", "to": "linear-programming", "why": "School maximum and minimum problems are the one-variable version of choosing the best under several linear limits.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cardinality", "type": "needs", "to": "sets-basics", "why": "Size is compared by pairing off members of sets.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cardinality", "type": "uses", "to": "reductio", "why": "The diagonal proof is by contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "false-friend", "to": "cardinality", "why": "Infinity as a limit that is approached differs from infinity as a completed size.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "needs", "to": "cardinality", "why": "The proof uses a diagonal argument like Cantor's.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "needs", "to": "algorithm", "why": "The question is about what any algorithm can do.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "uses", "to": "godel-limits", "why": "Both rest on the same diagonal self-reference.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "uses", "to": "verification", "why": "Rice's theorem means no tool can decide every non-trivial question about what programs do, so verifiers must be partial.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "confused-with", "to": "complexity", "why": "Undecidable means no algorithm at all; hard means one exists but is slow.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "needs", "to": "brownian-motion", "why": "Brownian motion is what random walks with tiny steps become.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "needs", "to": "ode-basics", "why": "A stochastic equation is a differential equation plus a noise term.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "needs", "to": "measure-theory", "why": "Making sense of random paths needs measure theory.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "made-real-by", "to": "diffusion", "why": "Generative diffusion models are built on these equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "uses", "to": "gaussian", "why": "Brownian increments are normally distributed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "measure-theory", "type": "needs", "to": "integrals", "why": "The Lebesgue integral rebuilds integration on measures.", "status": "draft", "by": "auto-2026-12"}
+{"from": "measure-theory", "type": "needs", "to": "completeness-reals", "why": "Measures are defined on sets of real numbers and need completeness.", "status": "draft", "by": "auto-2026-12"}
+{"from": "measure-theory", "type": "needs", "to": "cardinality", "why": "Handling uncountable sets leads to measure theory.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modelling-cycle", "type": "kind-of", "to": "models-idealisation", "why": "Mathematical modelling is a case of simplifying on purpose.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-estimation", "type": "works-like", "to": "modelling-cycle", "why": "Estimating with stated assumptions is a small version of this.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "needs", "to": "primes", "why": "Many of the best-known open questions are about primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "needs", "to": "proof-direct", "why": "Understanding what is missing needs the idea of proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "uses", "to": "complexity", "why": "P versus NP is one of the seven Millennium Prize Problems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "uses", "to": "godel-limits", "why": "Some open questions might be unprovable from the usual axioms, which Godel makes possible.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "needs", "to": "formal-systems", "why": "A proof assistant is software for working inside a formal system.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "needs", "to": "proof-direct", "why": "What it checks is the chain of steps of a proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "uses", "to": "theorem-proving", "why": "Automated proof search is used alongside the checker.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "made-real-by", "to": "verification", "why": "Proof assistants are used to verify software and hardware.", "status": "draft", "by": "auto-2026-12"}
+{"from": "math-induction", "type": "confused-with", "to": "problem-of-induction", "why": "Mathematical induction is deduction; the everyday problem of induction is about guessing from past cases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infinitely-many-primes", "type": "uses", "to": "reductio", "why": "A common retelling assumes the list of primes is complete and reaches a contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "probability", "type": "uses", "to": "sets-basics", "why": "Events in probability are sets of outcomes, joined by union and intersection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "probability", "type": "uses", "to": "permutations-combinations", "why": "Chances of equally likely outcomes are found by counting.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vector-spaces", "type": "uses", "to": "rings-fields", "why": "A vector space needs a field of scalars to scale by.", "status": "draft", "by": "auto-2026-12"}
+{"from": "densities", "type": "uses", "to": "measure-theory", "why": "A probability density gives a measure by its areas under the curve.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rl-verifiable", "type": "uses", "to": "proof-assistants", "why": "A proof checker gives an exact, automatic reward for reinforcement learning on maths.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sets-basics", "type": "needs", "to": "function", "why": "Learners meet functions first as input-output rules; sets then give the exact language for what goes in and out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primes", "type": "needs", "to": "sets-basics", "why": "Divisibility and primes are first stated about the set of whole numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-gcd", "type": "needs", "to": "algorithm", "why": "The method is an algorithm, so the idea of a precise recipe comes first.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modular-arithmetic", "type": "needs", "to": "function", "why": "Reducing a number to its remainder is a function from the whole numbers to a small set of values.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sequence-nets", "type": "uses", "to": "recurrence-relations", "why": "A recurrent network updates its state from the previous one, which is a recurrence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "series-sums", "type": "needs", "to": "function", "why": "A sequence is a function of the term number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "limit-sequence", "type": "needs", "to": "function", "why": "A sequence is a function of the term number, and the limit is about its behaviour far along.", "status": "draft", "by": "auto-2026-12"}
+{"from": "continuity", "type": "needs", "to": "function", "why": "Continuity is a property of a function.", "status": "draft", "by": "auto-2026-12"}
+{"from": "integrals", "type": "uses", "to": "completeness-reals", "why": "The integral of a continuous function exists because the real numbers have no gaps.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-axioms", "type": "uses", "to": "deduction-induction", "why": "Every later result is deduced from the starting rules.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modelling-cycle", "type": "needs", "to": "models-idealisation", "why": "Simplifying on purpose comes first, because every model leaves detail out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterexample", "type": "needs", "to": "deduction-induction", "why": "Why examples can never prove a general claim comes from the difference between deduction and induction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "codebreaking-computers", "type": "needs", "to": "cryptography-history", "why": "The wartime machines were built to break the machine ciphers that earlier secret writing had led to.", "status": "draft", "by": "auto-2026-12"}
+{"from": "codebreaking-computers", "type": "uses", "to": "computer", "why": "Colossus and ENIAC were early electronic machines that calculated at electronic speed, but they were rewired for each job rather than running stored programs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "codebreaking-computers", "type": "uses", "to": "godel-limits", "why": "Alan Turing's work on what can be computed came from questions in logic about the limits of proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dartmouth-1956", "type": "needs", "to": "codebreaking-computers", "why": "Early AI used the digital computers that wartime and postwar projects had built.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dartmouth-1956", "type": "uses", "to": "turing-test", "why": "Turing's 1950 paper on machine thinking framed the questions the early researchers took up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dartmouth-1956", "type": "uses", "to": "logic", "why": "Early AI leaned on logic and search to make machines reason.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ai-winters", "type": "needs", "to": "dartmouth-1956", "why": "The cycle of promise and disappointment began with the claims made in the early years.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ai-winters", "type": "uses", "to": "expert-systems", "why": "The second downturn followed the rise and costly failure of 1980s expert systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-codebreaking", "type": "same-idea", "to": "codebreaking-computers", "why": "The school topic covers Bletchley Park and the first electronic computers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-computing-history", "type": "same-idea", "to": "codebreaking-computers", "why": "The school history of computers includes Colossus and the first electronic machines.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primes", "type": "made-real-by", "to": "crypto", "why": "Public-key encryption such as RSA is built on large primes and on how hard it is to factor their product.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-process", "type": "needs", "to": "requirements", "why": "A design process starts by writing down what the thing must do, which is what requirements are.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-design", "type": "same-idea", "to": "design-process", "why": "The school design process of brief, research, prototype, test and improve is the engineering design cycle.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-measures", "type": "same-idea", "to": "units-dimensions", "why": "Careful work with units in school sums grows into dimensional checking in engineering.", "status": "draft", "by": "auto-2026-12"}
+{"from": "free-body-diagram", "type": "needs", "to": "newton-laws", "why": "The diagram is a picture of the forces that Newton's laws add up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "free-body-diagram", "type": "needs", "to": "scalars-vectors", "why": "Each arrow is a vector, so forces are added with direction as well as size.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-forces", "type": "works-like", "to": "free-body-diagram", "why": "Force arrows in a school diagram are the same arrows an engineer draws on a free-body diagram.", "status": "draft", "by": "auto-2026-12"}
+{"from": "static-equilibrium", "type": "needs", "to": "free-body-diagram", "why": "You find the balance conditions by writing down the forces shown on the diagram.", "status": "draft", "by": "auto-2026-12"}
+{"from": "static-equilibrium", "type": "needs", "to": "rotation-torque", "why": "Balance needs both forces and turning effects to cancel, and torque is the turning effect.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-moments", "type": "same-idea", "to": "static-equilibrium", "why": "The principle of moments for a lever is the turning balance used to analyse every static structure.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-pressure", "type": "works-like", "to": "stress-strain", "why": "Pressure is force over an area, and stress is the same idea applied to the inside of a solid.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stiffness-hookes-law", "type": "needs", "to": "stress-strain", "why": "The modulus is defined as stress divided by strain.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stiffness-hookes-law", "type": "made-real-by", "to": "oscillations", "why": "A spring's stiffness sets the rhythm of its oscillation, so the same law shows up in springs and pendulum-like systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain-curve", "type": "needs", "to": "stiffness-hookes-law", "why": "The first straight part of the curve is Hooke's law.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain-curve", "type": "uses", "to": "crystals-lattices", "why": "In metals, yielding happens when layers of atoms in the crystal slip past each other.", "status": "draft", "by": "auto-2026-12"}
+{"from": "factor-of-safety", "type": "needs", "to": "stress-strain-curve", "why": "The margin is measured against the strength found from the stress-strain curve.", "status": "draft", "by": "auto-2026-12"}
+{"from": "factor-of-safety", "type": "needs", "to": "measurement-error", "why": "The margin exists because loads, materials and measurements are never known exactly.", "status": "draft", "by": "auto-2026-12"}
+{"from": "factor-of-safety", "type": "uses", "to": "risk-ethics", "why": "Choosing how big a margin to use is a decision about how much risk to impose on other people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "beam-bending", "type": "needs", "to": "static-equilibrium", "why": "Shear forces and bending moments come from cutting the beam and balancing each piece.", "status": "draft", "by": "auto-2026-12"}
+{"from": "beam-bending", "type": "needs", "to": "stress-strain", "why": "Bending causes stretching and squashing stress that varies across the beam.", "status": "draft", "by": "auto-2026-12"}
+{"from": "beam-bending", "type": "uses", "to": "integrals", "why": "Deflection of a beam is found by adding up (integrating) the curvature along its length.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-integration", "type": "same-maths", "to": "beam-bending", "why": "Integration turns the load along a beam into shear force, then bending moment, then deflection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "needs", "to": "static-equilibrium", "why": "Each joint is solved by making the bar forces balance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "needs", "to": "free-body-diagram", "why": "You isolate each joint or section with its own diagram.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "uses", "to": "scalars-vectors", "why": "Bar forces are vectors, resolved into horizontal and vertical parts at each joint.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "part-of", "to": "civil-structures", "why": "Trusses are a common frame in bridges, roofs and cranes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "needs", "to": "beam-bending", "why": "Buckling is bending that grows as the load pushes the column further out of line.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "needs", "to": "stiffness-hookes-law", "why": "How early a column buckles depends on its stiffness and length.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "uses", "to": "materials-science", "why": "How a material stiffens or yields sets where a column buckles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "confused-with", "to": "stress-strain-curve", "why": "Buckling is a sudden loss of shape, not the material reaching its strength.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-concentration", "type": "needs", "to": "stress-strain", "why": "The local stress is a multiple of the average stress.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-concentration", "type": "uses", "to": "pde-fields", "why": "The stress field around a hole is found by solving equations for how stress varies across space.", "status": "draft", "by": "auto-2026-12"}
+{"from": "metal-fatigue", "type": "needs", "to": "stress-concentration", "why": "Fatigue cracks nearly always start at a stress concentration.", "status": "draft", "by": "auto-2026-12"}
+{"from": "metal-fatigue", "type": "needs", "to": "stress-strain-curve", "why": "Fatigue life is compared against the strength found in a single pull.", "status": "draft", "by": "auto-2026-12"}
+{"from": "metal-fatigue", "type": "confused-with", "to": "flow-fatigue", "why": "Metal fatigue is cracking from repeated loading, not tiredness in a person.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fracture-cracks", "type": "needs", "to": "stress-concentration", "why": "A crack tip is the sharpest stress concentration there is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fracture-cracks", "type": "uses", "to": "chemical-bonds", "why": "Cracking is the breaking of bonds between atoms, so toughness depends on how they are bonded.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vibration-damping", "type": "needs", "to": "oscillations", "why": "Damping adds an energy-losing force to the simple oscillator.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vibration-damping", "type": "needs", "to": "resonance", "why": "Damping decides how big the response gets at resonance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vibration-damping", "type": "uses", "to": "friction-drag", "why": "Damping is a friction-like force that turns motion into heat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fluid-pressure", "type": "needs", "to": "newton-laws", "why": "Pressure differences are forces, and the fluid obeys Newton's laws.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fluid-pressure", "type": "needs", "to": "conservation-of-energy", "why": "Bernoulli's principle is energy conservation for a flowing fluid.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-pressure", "type": "same-idea", "to": "fluid-pressure", "why": "Pressure, floating and flying in school physics is hydrostatics and Bernoulli in engineering.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pipe-flow", "type": "needs", "to": "fluid-pressure", "why": "A pump must supply the pressure lost along the pipe.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pipe-flow", "type": "needs", "to": "friction-drag", "why": "Pressure is lost mainly to drag against the pipe wall.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pipe-flow", "type": "made-real-by", "to": "cooling", "why": "Liquid cooling of chips is pipe flow carrying heat away.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fluid-flow", "type": "made-real-by", "to": "pipe-flow", "why": "Fluid flow and turbulence are put to work when engineers size pumps and pipes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "carnot-limit", "type": "needs", "to": "heat-engines", "why": "The limit is the best any heat engine can do.", "status": "draft", "by": "auto-2026-12"}
+{"from": "carnot-limit", "type": "needs", "to": "second-law", "why": "It follows from the second law of thermodynamics.", "status": "draft", "by": "auto-2026-12"}
+{"from": "carnot-limit", "type": "uses", "to": "power-efficiency", "why": "It sets the ceiling for efficiency in engines and power stations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "thermal-resistance", "type": "needs", "to": "heat-transfer", "why": "The method adds up conduction, convection and radiation paths.", "status": "draft", "by": "auto-2026-12"}
+{"from": "thermal-resistance", "type": "needs", "to": "series-parallel", "why": "Layers add like resistors in series and parallel.", "status": "draft", "by": "auto-2026-12"}
+{"from": "thermal-resistance", "type": "made-real-by", "to": "cooling", "why": "Heat sinks and fans on a chip are the design of a thermal path.", "status": "draft", "by": "auto-2026-12"}
+{"from": "feedback-control", "type": "needs", "to": "systems-feedback", "why": "Control is feedback designed on purpose to hold a target.", "status": "draft", "by": "auto-2026-12"}
+{"from": "feedback-control", "type": "confused-with", "to": "feedback-loops", "why": "Control feedback is chosen and tuned, while feedback loops in data happen unplanned.", "status": "draft", "by": "auto-2026-12"}
+{"from": "homeostasis", "type": "kind-of", "to": "feedback-control", "why": "The body holds its temperature and sugar steady by negative feedback, which is a control loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cs-robotics", "type": "works-like", "to": "feedback-control", "why": "A robot that senses and corrects its movement is running a feedback loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "needs", "to": "feedback-control", "why": "PID is the most common form of feedback control.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "needs", "to": "integrals", "why": "The integral term sums the error over time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "uses", "to": "derivative", "why": "The derivative term predicts where the error is heading.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "needs", "to": "feedback-control", "why": "Stability is the first question to ask of any control loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "needs", "to": "linear-systems", "why": "The tests for stability are clearest for linear systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "uses", "to": "dynamical-attractors", "why": "A stable loop settles to an attractor and an unstable one runs away from it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "impulse-response", "type": "needs", "to": "linear-systems", "why": "Adding up scaled and delayed copies only works for linear systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "impulse-response", "type": "needs", "to": "integrals", "why": "The output is an integral of the input against the flipped response.", "status": "draft", "by": "auto-2026-12"}
+{"from": "transfer-functions", "type": "needs", "to": "impulse-response", "why": "The transfer function is the transform of the impulse response.", "status": "draft", "by": "auto-2026-12"}
+{"from": "transfer-functions", "type": "needs", "to": "complex-numbers", "why": "Frequencies are handled as complex numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-differential-equations", "type": "same-maths", "to": "transfer-functions", "why": "The transform turns a differential equation of a system into simple algebra.", "status": "draft", "by": "auto-2026-12"}
+{"from": "frequency-response", "type": "needs", "to": "transfer-functions", "why": "The response is read from the transfer function at each frequency.", "status": "draft", "by": "auto-2026-12"}
+{"from": "frequency-response", "type": "needs", "to": "fourier", "why": "Fourier ideas let any signal be treated as a mix of frequencies.", "status": "draft", "by": "auto-2026-12"}
+{"from": "signal-filters", "type": "needs", "to": "frequency-response", "why": "A filter is designed by choosing its frequency response.", "status": "draft", "by": "auto-2026-12"}
+{"from": "signal-filters", "type": "needs", "to": "noise-signal", "why": "Filters exist to separate signal from noise.", "status": "draft", "by": "auto-2026-12"}
+{"from": "signal-filters", "type": "uses", "to": "capacitors", "why": "A simple analogue filter is a resistor and a capacitor.", "status": "draft", "by": "auto-2026-12"}
+{"from": "state-estimation", "type": "needs", "to": "noise-signal", "why": "Noisy readings are the reason an estimate is needed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "state-estimation", "type": "needs", "to": "bayes", "why": "Updating a belief with a new reading is Bayes' rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "kalman", "type": "kind-of", "to": "state-estimation", "why": "The Kalman filter is the standard way to estimate state when the noise is close to Gaussian.", "status": "draft", "by": "auto-2026-12"}
+{"from": "state-estimation", "type": "uses", "to": "gaussian", "why": "Many estimators assume errors follow the normal distribution.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensors-actuators", "type": "needs", "to": "charge-current", "why": "Signals from sensors are small currents and voltages.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensors-actuators", "type": "made-real-by", "to": "motors-generators", "why": "A motor is the commonest actuator.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-electronics", "type": "works-like", "to": "sensors-actuators", "why": "The light-dependent resistors and thermistors in school are sensors.", "status": "draft", "by": "auto-2026-12"}
+{"from": "analogue-to-digital", "type": "needs", "to": "sampling-theorem", "why": "How often to measure comes from the sampling theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "analogue-to-digital", "type": "needs", "to": "bits", "why": "The number of bits sets the finest step the converter can tell apart.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cs-binary", "type": "works-like", "to": "analogue-to-digital", "why": "Writing a measurement in binary is the last step of conversion.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sequential-logic", "type": "needs", "to": "logic-gates-phys", "why": "Flip-flops are made by wiring gates in a loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sequential-logic", "type": "part-of", "to": "cpu", "why": "Registers, counters and the control unit in a processor are built from clocked logic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "embedded-systems", "type": "needs", "to": "sensors-actuators", "why": "It reads sensors and drives actuators.", "status": "draft", "by": "auto-2026-12"}
+{"from": "embedded-systems", "type": "needs", "to": "analogue-to-digital", "why": "Analogue readings must be converted before the program can use them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "embedded-systems", "type": "uses", "to": "cpu", "why": "A microcontroller is a small processor with memory and inputs on one chip.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cs-robotics", "type": "works-like", "to": "embedded-systems", "why": "The microcontroller boards used for school robots are embedded systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "power-transmission", "type": "needs", "to": "ac-power", "why": "Transformers only work with alternating current, which makes stepping the voltage up and down possible.", "status": "draft", "by": "auto-2026-12"}
+{"from": "power-transmission", "type": "needs", "to": "electrical-power", "why": "Heating in a wire grows with the square of the current.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-power", "type": "same-idea", "to": "power-transmission", "why": "The power and heating rule for a wire explains why the grid uses high voltage.", "status": "draft", "by": "auto-2026-12"}
+{"from": "grid-balance", "type": "needs", "to": "feedback-control", "why": "Generators adjust output automatically in a control loop based on the grid frequency.", "status": "draft", "by": "auto-2026-12"}
+{"from": "grid-balance", "type": "uses", "to": "solvers", "why": "Operators use optimisation solvers to decide which plants to run.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-renewables", "type": "works-like", "to": "grid-balance", "why": "Wind and solar vary with the weather, so the grid has to adapt to them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "es-energy-sources", "type": "same-idea", "to": "grid-balance", "why": "The mix of power sources has to be balanced against use at each moment.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modulation", "type": "needs", "to": "waves-frequency", "why": "A carrier is a wave with a frequency that the message changes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modulation", "type": "needs", "to": "fourier-physics", "why": "The signal's frequencies determine how much bandwidth it takes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-spectrum", "type": "works-like", "to": "modulation", "why": "Radio waves are the carriers that modulation puts a message on.", "status": "draft", "by": "auto-2026-12"}
+{"from": "channel-capacity", "type": "needs", "to": "information", "why": "Capacity is measured in the bits of information that get through.", "status": "draft", "by": "auto-2026-12"}
+{"from": "channel-capacity", "type": "needs", "to": "noise-signal", "why": "Noise is what limits the rate.", "status": "draft", "by": "auto-2026-12"}
+{"from": "channel-capacity", "type": "uses", "to": "probability", "why": "Capacity is worked out from the probabilities of what is sent and what arrives.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "needs", "to": "bits", "why": "Codes are rules for adding and checking bits.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "protects-against", "to": "noise-signal", "why": "Coding guards messages against noise in the channel.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reliability-redundancy", "type": "needs", "to": "probability", "why": "Reliability is a probability: parts in series multiply, and spares in parallel combine as the chance that all of them fail.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reliability-redundancy", "type": "made-real-by", "to": "distributed", "why": "Copies of data on many machines are redundancy in software.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reliability-redundancy", "type": "protects-against", "to": "failures", "why": "Spare parts keep a system running when one part fails.", "status": "draft", "by": "auto-2026-12"}
+{"from": "failure-modes-analysis", "type": "needs", "to": "reliability-redundancy", "why": "Likelihoods in the analysis come from reliability figures.", "status": "draft", "by": "auto-2026-12"}
+{"from": "failure-modes-analysis", "type": "needs", "to": "risk-uncertainty", "why": "It ranks failures by risk, weighing chance against harm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systems-engineering", "type": "needs", "to": "design-process", "why": "It is the design process applied to something large.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systems-engineering", "type": "needs", "to": "requirements", "why": "Every part traces back to a requirement.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tolerances-fits", "type": "needs", "to": "measurement-error", "why": "A tolerance is an agreed allowance for the error in making and measuring.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tolerances-fits", "type": "needs", "to": "design-process", "why": "Tolerances are decided during design and drawn on the plans.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tolerances-fits", "type": "uses", "to": "distribution", "why": "Variation in a batch follows a distribution, which sets how many parts are rejected.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manufacturing-methods", "type": "needs", "to": "materials-science", "why": "What can be made depends on how the material behaves when worked.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manufacturing-methods", "type": "needs", "to": "tolerances-fits", "why": "Each method can hold a different tolerance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "needs", "to": "stress-strain", "why": "Each small piece obeys the stress and strain relations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "needs", "to": "matrix", "why": "The pieces are joined into one large matrix equation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "uses", "to": "pde-fields", "why": "It solves differential equations for a field over space by chopping space into pieces.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "uses", "to": "inverse", "why": "The matrix equation is a large set of linear equations, the problem the inverse idea is about.", "status": "draft", "by": "auto-2026-12"}
+{"from": "robot-kinematics", "type": "needs", "to": "matrix", "why": "Each joint is a rotation, and rotations are matrices that multiply along the arm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "robot-kinematics", "type": "uses", "to": "jacobian", "why": "The Jacobian relates joint speeds to hand speed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-trigonometry", "type": "same-maths", "to": "robot-kinematics", "why": "Finding the joint angles of a two-link arm uses the same sine and cosine rules as school trigonometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mass-energy-balance", "type": "needs", "to": "conservation-of-energy", "why": "Energy balance is conservation of energy applied to a plant.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mass-energy-balance", "type": "needs", "to": "stoichiometry", "why": "Mass balance uses the reacting amounts from the equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ch-moles", "type": "same-idea", "to": "mass-energy-balance", "why": "The mole sums learned in school chemistry are the first step of a mass balance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chemical-process", "type": "needs", "to": "mass-energy-balance", "why": "Every unit in the plant is checked with a balance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chemical-process", "type": "needs", "to": "reaction-rates", "why": "How big the reactor must be depends on how fast the reaction goes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chemical-process", "type": "uses", "to": "equilibrium-chem", "why": "Conditions are chosen to push the reaction towards product.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ch-industry", "type": "same-idea", "to": "chemical-process", "why": "The Haber process and other large-scale school examples are process plants.", "status": "draft", "by": "auto-2026-12"}
+{"from": "civil-structures", "type": "needs", "to": "beam-bending", "why": "Floors and decks are beams.", "status": "draft", "by": "auto-2026-12"}
+{"from": "civil-structures", "type": "needs", "to": "factor-of-safety", "why": "Codes apply safety margins to both the loads and the strengths of materials.", "status": "draft", "by": "auto-2026-12"}
+{"from": "civil-structures", "type": "uses", "to": "materials-science", "why": "Steel, concrete and timber are chosen for how they carry load.", "status": "draft", "by": "auto-2026-12"}
+{"from": "safety-and-ethics-cases", "type": "needs", "to": "failure-modes-analysis", "why": "The argument rests on the hazards and failures found by analysis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "safety-and-ethics-cases", "type": "needs", "to": "risk-ethics", "why": "Deciding what risk is acceptable is an ethical question.", "status": "draft", "by": "auto-2026-12"}
+{"from": "safety-and-ethics-cases", "type": "uses", "to": "ethics", "why": "Professional ethics set the duty that safety cases carry out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "impulse-response", "type": "uses", "to": "convolution", "why": "A system's output is its input convolved with the impulse response, the same slide-and-add that image networks use.", "status": "draft", "by": "auto-2026-12"}
+{"from": "qec", "type": "uses", "to": "error-correcting-codes", "why": "Quantum error correction borrows the idea of spreading information over extra bits, with extra tricks because qubits cannot be copied.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-process", "type": "made-real-by", "to": "system-design", "why": "System design is the design cycle for software, with components and trade-offs drawn up before building.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manufacturing-methods", "type": "made-real-by", "to": "chip-design", "why": "Chip fabrication is manufacturing at nanometre scale, adding and etching away layers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain", "type": "needs", "to": "static-equilibrium", "why": "Stress is found by cutting a part in imagination and balancing the forces on each piece.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain", "type": "uses", "to": "materials-science", "why": "How a material responds to stress depends on its atoms and bonds.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "uses", "to": "channel-capacity", "why": "Good codes approach the capacity limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "units-dimensions", "type": "needs", "to": "measurement-error", "why": "A measurement is a number with a unit and an uncertainty, so knowing what a measurement is comes first.", "status": "draft", "by": "auto-2026-12"}
+{"from": "frequency-response", "type": "uses", "to": "eulers-formula", "why": "A sine wave input is written as e to the power i omega t, so the response at each frequency is a single complex number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "transfer-functions", "type": "uses", "to": "complex-analytic", "why": "The poles of a transfer function are points in the complex plane, and where they lie decides whether the system is stable.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "uses", "to": "ode-basics", "why": "The controlled system is described by a differential equation, and the three PID terms change that equation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "uses", "to": "phase-portraits", "why": "A phase portrait shows at a glance whether a feedback loop settles, spirals outwards or cycles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "uses", "to": "rings-fields", "why": "Strong codes such as Reed-Solomon do their arithmetic in finite fields.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "uses", "to": "numerical-error", "why": "Results depend on mesh size and rounding, so engineers check how the answer changes as the mesh is refined.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "needs", "to": "systems-feedback", "why": "A loop runs away when its correction comes back too late or too strongly, the question systems thinking asks of every loop.", "status": "draft", "by": "auto-2026-12"}

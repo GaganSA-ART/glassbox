@@ -130,5 +130,25 @@
   "backbone": true,
   "field": true,
   "glyph": "◇"
+ },
+ "hist": {
+  "strand": "systems",
+  "name": "History",
+  "short": "History",
+  "q": "What happened, how we know, and why it matters.",
+  "color": "#9C6B3F",
+  "backbone": true,
+  "field": true,
+  "glyph": "⧖"
+ },
+ "eng": {
+  "strand": "systems",
+  "name": "Engineering",
+  "short": "Engineering",
+  "q": "How people design and build things that work and stay safe.",
+  "color": "#56709A",
+  "backbone": true,
+  "field": true,
+  "glyph": "△"
  }
 }

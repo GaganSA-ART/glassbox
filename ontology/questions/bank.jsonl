@@ -68,14 +68,14 @@
 {"id": "q-think-3", "who": "Practitioner", "q": "What do I need before I can judge whether a result replicates?", "expect": {"ok": true, "mentions": ["replicating-results", "hypothesis-tests"]}}
 {"id": "q-think-4", "who": "Practitioner", "q": "How is a premortem different from red-teaming?", "expect": {"ok": true, "mentions": ["premortem", "red-teaming"]}}
 {"id": "q-think-5", "who": "Practitioner", "q": "How do I estimate how long a new AI project will really take?", "expect": {"ok": true, "mentions": ["reference-class", "back-of-envelope"]}}
-{"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "mentions": ["systems-feedback", "feedback-loops"]}}
+{"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "focus": "control-stability", "mentions": ["systems-feedback"]}}
 {"id": "q-ring2-1", "who": "Student", "q": "What is natural selection?", "expect": {"ok": true, "mentions": ["natural-selection"]}}
 {"id": "q-ring2-2", "who": "Curious adult", "q": "What is the Chinese room?", "expect": {"ok": true, "mentions": ["chinese-room"]}}
 {"id": "q-ring2-3", "who": "Student", "q": "What is the prisoner's dilemma?", "expect": {"ok": true, "mentions": ["prisoners-dilemma"]}}
 {"id": "q-ring2-4", "who": "Year 9 pupil", "q": "I'm learning the periodic table, where does it fit?", "expect": {"ok": true}}
 {"id": "q-geom-1", "who": "Year 9 pupil", "q": "Circle geometry", "expect": {"ok": true, "focus": "ma-circles"}}
 {"id": "q-geom-2", "who": "Year 7 pupil", "q": "Where do angles fit?", "expect": {"ok": true, "focus": "ma-angles", "mentions": ["similarity"]}}
-{"id": "q-geom-3", "who": "Year 8 pupil", "q": "Why do prime numbers matter?", "expect": {"ok": true, "focus": "ma-number-properties", "mentions": ["crypto"]}}
+{"id": "q-geom-3", "who": "Year 8 pupil", "q": "Why do prime numbers matter?", "expect": {"ok": true, "focus": "primes", "mentions": ["crypto"]}}
 {"id": "q-geom-4", "who": "Year 10 pupil", "q": "histograms", "expect": {"ok": true, "focus": "ma-charts"}}
 {"id": "q-ring3-1", "who": "Student", "q": "What is a black hole?", "expect": {"ok": true, "mentions": ["black-holes"]}}
 {"id": "q-ring3-2", "who": "Year 10 pupil", "q": "How does the greenhouse effect connect to AI?", "expect": {"ok": true, "mentions": ["greenhouse"]}}
@@ -104,5 +104,15 @@
 {"id": "m1206d", "who": "Year 13 pupil", "q": "how is integration connected to change of variables", "expect": {"intent": "connect", "path": ["ma-integration", "change-of-variables"], "max_steps": 1}}
 {"id": "m1206e", "who": "Year 12 pupil", "q": "how are matrices connected to eigenvectors", "expect": {"intent": "connect", "path": ["ma-matrices", "eigen"], "max_steps": 1}}
 {"id": "m1206f", "who": "Year 13 pupil", "q": "roots of unity", "expect": {"focus": "ma-complex"}}
-{"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "ma-trigonometry"}}
+{"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "radians"}}
 {"id": "m1206h", "who": "Year 10 pupil", "q": "laws of indices", "expect": {"focus": "ma-exponentials"}}
+{"id": "f-maths-1", "who": "Year 11 pupil", "q": "How can one infinity be bigger than another?", "expect": {"ok": true, "focus": "cardinality"}}
+{"id": "f-maths-2", "who": "Year 12 pupil", "q": "How does proof by induction work?", "expect": {"ok": true, "focus": "math-induction"}}
+{"id": "f-maths-3", "who": "Undergraduate", "q": "What is equivariance?", "expect": {"ok": true, "focus": "group-actions"}}
+{"id": "f-hist-1", "who": "Curious adult", "q": "What was the Dartmouth workshop?", "expect": {"ok": true, "focus": "dartmouth-1956"}}
+{"id": "f-hist-2", "who": "Curious adult", "q": "What is an AI winter?", "expect": {"ok": true, "focus": "ai-winters"}}
+{"id": "f-eng-1", "who": "Year 12 pupil", "q": "What is a PID controller?", "expect": {"ok": true, "focus": "pid-control"}}
+{"id": "f-eng-2", "who": "Year 9 pupil", "q": "Why do power lines use high voltage?", "expect": {"ok": true, "focus": "power-transmission"}}
+{"id": "f-eng-3", "who": "Curious adult", "q": "What is metal fatigue?", "expect": {"ok": true, "focus": "metal-fatigue"}}
+{"id": "f-eng-4", "who": "Year 10 pupil", "q": "What is a truss?", "expect": {"ok": true, "focus": "trusses"}}
+{"id": "f-eng-5", "who": "Undergraduate", "q": "How much data can a noisy channel carry?", "expect": {"ok": true, "focus": "channel-capacity"}}
