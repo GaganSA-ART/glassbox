@@ -1,0 +1,2201 @@
+{
+ "field": "health",
+ "title": "Medicine and health",
+ "proposedBase": {
+  "id": "health",
+  "name": "Medicine and health",
+  "short": "Health",
+  "q": "How does the body work, fail and get helped?",
+  "strand": "science",
+  "glyph": "+"
+ },
+ "status": "proposal: not reviewed, not in the store",
+ "by": "auto-2026-12",
+ "date": "2026-12-09",
+ "sources": [
+  {
+   "title": "GMC Medical Licensing Assessment content map: Domain 3, clinical and professional capabilities",
+   "url": "https://www.gmc-uk.org/education/medical-licensing-assessment/mla-content-map/domain-3-clinical-and-professional--capabilities",
+   "what": "Lists what a newly qualified UK doctor must do: history and examination, differential diagnosis, safe prescribing, evidence, safety and teamwork."
+  },
+  {
+   "title": "GMC Outcomes for graduates: professional knowledge",
+   "url": "https://www.gmc-uk.org/education/standards-guidance-and-curricula/standards-and-outcomes/outcomes-for-graduates/outcomes-for-graduates/outcomes-3---professional-knowledge",
+   "what": "Sets out the science expected of graduates: physiology, pathology, pharmacology, population health, epidemiology, evidence hierarchy and personalised medicine."
+  },
+  {
+   "title": "AQA GCSE Biology 8461: infection and response",
+   "url": "https://www.aqa.org.uk/subjects/biology/gcse/biology-8461/specification/subject-content/infection-and-response",
+   "what": "School coverage of infection, immunity, vaccines, antibiotics, painkillers, drug discovery and clinical trials with placebo and double-blinding."
+  },
+  {
+   "title": "AQA A-level Biology 7402: organisms respond to changes in their environments",
+   "url": "https://www.aqa.org.uk/subjects/biology/a-level/biology-7402/specification/subject-content/organisms-respond-to-changes-in-their-internal-and-external-environments-a-level-only",
+   "what": "Sixth-form coverage of homeostasis, blood glucose and diabetes, the kidney, nerve impulses, muscle contraction and hormones."
+  }
+ ],
+ "coverage": "A strong school course covers the main body systems, infection and immunity, diet, exercise, homeostasis, drugs and how trials work. A first-degree medical or health course adds clinical method (history, examination, differential diagnosis, triage and prognosis), pharmacology, epidemiology and evidence appraisal, public and global health, health systems, patient safety and health data. This set puts the body-systems and disease ideas first, then clinical method, then the numbers and study designs used to judge evidence, then population health and the systems around care. It builds on the existing life, mind and knowledge ideas rather than repeating them.",
+ "alreadyInGlassbox": [
+  "health-disease",
+  "pathogens",
+  "innate-adaptive",
+  "immune-memory",
+  "antibodies",
+  "vaccines-programmes",
+  "antibiotics-antivirals",
+  "antibiotic-resistance",
+  "drug-action",
+  "drug-discovery",
+  "dose-response",
+  "side-effects",
+  "clinical-trial",
+  "screening",
+  "diagnosis-tests",
+  "medical-imaging",
+  "cancer",
+  "personalised-medicine",
+  "medical-ethics",
+  "bioethics",
+  "consent",
+  "public-health",
+  "epidemic-models",
+  "genetic-disease",
+  "allergy-autoimmunity",
+  "homeostasis",
+  "blood-sugar",
+  "temperature-control",
+  "digestion",
+  "kidneys",
+  "hormones",
+  "breathing-circulation",
+  "inflammation",
+  "microbiome",
+  "ageing",
+  "sleep-stages",
+  "circadian",
+  "mental-health-basics",
+  "touch-pain",
+  "base-rates",
+  "confounders",
+  "selection-bias",
+  "causal-graphs",
+  "hypothesis-tests",
+  "confidence-intervals",
+  "power",
+  "statistical-evidence",
+  "replication-crisis"
+ ],
+ "gaps": "Left out: organ-by-organ pathology and named diseases, reproduction and pregnancy, mental health detail, dentistry, nursing practice, and detailed pharmacology of drug classes, because they are long lists rather than ideas. Genetics and neuroscience are already well covered elsewhere in glassbox.",
+ "nodes": [
+  {
+   "id": "heart-pump",
+   "type": "idea",
+   "title": "The heart as a pump",
+   "aka": [
+    "heart",
+    "cardiac cycle"
+   ],
+   "kind": "system",
+   "sentence": "The heart is a muscular pump with two sides: the right side sends blood to the lungs and the left side sends it around the rest of the body.",
+   "turn": null,
+   "base": "health",
+   "question": "Why does the heart have two sides and four chambers?"
+  },
+  {
+   "id": "blood-components",
+   "type": "idea",
+   "title": "What blood is made of",
+   "aka": [
+    "red cells",
+    "white cells",
+    "platelets",
+    "plasma"
+   ],
+   "kind": "idea",
+   "sentence": "Blood is a liquid called plasma carrying red cells that move oxygen, white cells that fight germs, and platelets that help it clot.",
+   "turn": null,
+   "base": "health",
+   "question": "What is actually in a drop of blood, and what does each part do?"
+  },
+  {
+   "id": "blood-pressure",
+   "type": "idea",
+   "title": "Blood pressure",
+   "aka": [
+    "hypertension",
+    "BP"
+   ],
+   "kind": "idea",
+   "sentence": "Blood pressure is the force of blood pushing on artery walls, and it is written as two numbers: the peak as the heart squeezes and the lowest as it relaxes.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do doctors measure two numbers for blood pressure, and why does high pressure matter?"
+  },
+  {
+   "id": "gas-exchange-lungs",
+   "type": "idea",
+   "title": "Gas exchange in the lungs",
+   "aka": [
+    "alveoli",
+    "lungs",
+    "breathing"
+   ],
+   "kind": "system",
+   "sentence": "Oxygen passes from air into the blood, and carbon dioxide passes out, across the very thin walls of millions of tiny air sacs.",
+   "turn": null,
+   "base": "health",
+   "question": "Why are the lungs made of millions of tiny sacs instead of one big bag?"
+  },
+  {
+   "id": "muscle-contraction",
+   "type": "idea",
+   "title": "How muscles contract",
+   "aka": [
+    "muscles",
+    "skeletal muscle",
+    "sliding filament"
+   ],
+   "kind": "system",
+   "sentence": "Muscle fibres shorten when protein filaments slide past each other, using energy from ATP and a signal from a nerve, and muscles can only pull, so they work in pairs.",
+   "turn": null,
+   "base": "health",
+   "question": "How does a muscle pull, and why do muscles come in opposing pairs?"
+  },
+  {
+   "id": "ecg-heart-signal",
+   "type": "idea",
+   "title": "The ECG",
+   "aka": [
+    "ECG",
+    "EKG",
+    "electrocardiogram"
+   ],
+   "kind": "method",
+   "sentence": "An electrocardiogram records the tiny electrical signals the heart makes on every beat, and the shape of the trace shows how the beat spreads and whether the rhythm is normal.",
+   "turn": null,
+   "base": "health",
+   "question": "How can a few stickers on the chest show what the heart is doing?"
+  },
+  {
+   "id": "wound-healing",
+   "type": "idea",
+   "title": "How wounds heal",
+   "aka": [
+    "healing",
+    "scarring",
+    "repair"
+   ],
+   "kind": "idea",
+   "sentence": "After an injury the body seals the gap with a clot, clears dead cells and germs, grows new tissue and finally strengthens it, which often leaves a scar.",
+   "turn": null,
+   "base": "health",
+   "question": "What happens inside a cut between the bleeding and the scar?"
+  },
+  {
+   "id": "blood-clotting",
+   "type": "idea",
+   "title": "Blood clotting",
+   "aka": [
+    "coagulation",
+    "thrombosis",
+    "clot"
+   ],
+   "kind": "idea",
+   "sentence": "When a vessel is damaged, platelets stick together and chemicals in the blood form a mesh of fibres that plugs the hole, but a clot in the wrong place can block a vessel.",
+   "turn": null,
+   "base": "health",
+   "question": "Why does blood clot at a cut but not normally inside the vessels?"
+  },
+  {
+   "id": "fever",
+   "type": "idea",
+   "title": "Fever",
+   "aka": [
+    "high temperature",
+    "pyrexia"
+   ],
+   "kind": "idea",
+   "sentence": "A fever is a rise in body temperature set by the brain during infection, and it may make life harder for some germs, although a very high one can be dangerous.",
+   "turn": null,
+   "base": "health",
+   "question": "Why does the body get hotter when you are ill?"
+  },
+  {
+   "id": "sepsis",
+   "type": "idea",
+   "title": "Sepsis",
+   "aka": [
+    "blood poisoning",
+    "septicaemia"
+   ],
+   "kind": "risk",
+   "sentence": "Sepsis is a life-threatening reaction in which the body, fighting an infection, starts to damage its own organs, and it needs urgent treatment.",
+   "turn": null,
+   "base": "health",
+   "question": "Why can an ordinary infection suddenly become life-threatening?"
+  },
+  {
+   "id": "infection-control",
+   "type": "idea",
+   "title": "Infection control",
+   "aka": [
+    "hygiene",
+    "hand washing",
+    "hospital infection"
+   ],
+   "kind": "practice",
+   "sentence": "Hand washing, clean equipment, isolating infectious patients and protective clothing stop germs passing from one patient to another in hospitals and homes.",
+   "turn": null,
+   "base": "health",
+   "question": "Why does washing hands matter so much in a hospital?"
+  },
+  {
+   "id": "outbreak-investigation",
+   "type": "idea",
+   "title": "Investigating an outbreak",
+   "aka": [
+    "contact tracing",
+    "outbreak",
+    "epidemiology of infection"
+   ],
+   "kind": "method",
+   "sentence": "When cases of an infection cluster, investigators count cases, map who was where and when, find the shared source or contact, and act to stop further spread.",
+   "turn": null,
+   "base": "health",
+   "question": "How do investigators work out where an outbreak started?"
+  },
+  {
+   "id": "zoonoses-one-health",
+   "type": "idea",
+   "title": "Infections from animals",
+   "aka": [
+    "zoonosis",
+    "one health",
+    "spillover"
+   ],
+   "kind": "idea",
+   "sentence": "Many new human infections began in animals, so the health of people, animals and their shared environment cannot be treated separately.",
+   "turn": null,
+   "base": "health",
+   "question": "Where do new human diseases come from?"
+  },
+  {
+   "id": "pharmacokinetics",
+   "type": "idea",
+   "title": "How the body handles a drug",
+   "aka": [
+    "absorption",
+    "metabolism",
+    "half-life",
+    "ADME"
+   ],
+   "kind": "idea",
+   "sentence": "Pharmacokinetics follows a drug through absorption, distribution, metabolism and clearance, and its half-life, the time for the amount in the body to halve, sets how often doses are needed.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do some medicines work for hours and others for days?"
+  },
+  {
+   "id": "drug-interactions",
+   "type": "idea",
+   "title": "Drug interactions",
+   "aka": [
+    "polypharmacy",
+    "interactions"
+   ],
+   "kind": "risk",
+   "sentence": "One medicine can speed up, slow down or add to the effect of another, so people who take many medicines at once face a higher chance of harm.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do doctors and pharmacists check every medicine a person takes together?"
+  },
+  {
+   "id": "antimicrobial-stewardship",
+   "type": "idea",
+   "title": "Using antibiotics carefully",
+   "aka": [
+    "stewardship",
+    "antibiotic prescribing"
+   ],
+   "kind": "practice",
+   "sentence": "Stewardship means giving antibiotics only when they will help, choosing the narrowest suitable drug and stopping on time, so that resistant germs spread less.",
+   "turn": null,
+   "base": "health",
+   "question": "If antibiotics save lives, why do doctors sometimes refuse to give them?"
+  },
+  {
+   "id": "anaesthesia-basics",
+   "type": "idea",
+   "title": "Anaesthesia",
+   "aka": [
+    "anaesthetic",
+    "general anaesthesia",
+    "local anaesthetic"
+   ],
+   "kind": "idea",
+   "sentence": "Anaesthesia blocks pain either in one part of the body or by putting the whole person into a controlled, reversible sleep while an anaesthetist watches breathing, heart and blood pressure.",
+   "turn": null,
+   "base": "health",
+   "question": "How can doctors make someone unconscious and then bring them back safely?"
+  },
+  {
+   "id": "surgery-basics",
+   "type": "idea",
+   "title": "Surgery and its risks",
+   "aka": [
+    "operation",
+    "surgical risk"
+   ],
+   "kind": "practice",
+   "sentence": "Surgery treats disease or injury by operating on the body, and each operation weighs the benefit against risks such as bleeding, infection and the effects of anaesthesia.",
+   "turn": null,
+   "base": "health",
+   "question": "How does a surgeon decide whether an operation is worth the risk?"
+  },
+  {
+   "id": "clinical-history",
+   "type": "idea",
+   "title": "Taking a history",
+   "aka": [
+    "history taking",
+    "medical history",
+    "symptoms"
+   ],
+   "kind": "method",
+   "sentence": "The conversation in which a doctor asks what is wrong, how it started and what else is going on is often the single most useful step towards a diagnosis.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do doctors ask so many questions before they examine you?"
+  },
+  {
+   "id": "physical-examination",
+   "type": "idea",
+   "title": "Examination: signs and symptoms",
+   "aka": [
+    "clinical examination",
+    "signs",
+    "stethoscope"
+   ],
+   "kind": "method",
+   "sentence": "Symptoms are what a patient feels and signs are what a doctor finds by looking, touching, listening and measuring, and the two together point towards a cause.",
+   "turn": null,
+   "base": "health",
+   "question": "What is the difference between a sign and a symptom?"
+  },
+  {
+   "id": "differential-diagnosis",
+   "type": "idea",
+   "title": "Differential diagnosis",
+   "aka": [
+    "differential",
+    "diagnostic reasoning"
+   ],
+   "kind": "method",
+   "sentence": "A doctor lists the several conditions that could explain the findings, ranks them by how likely and how dangerous they are, and uses tests to rule them in or out.",
+   "turn": null,
+   "base": "health",
+   "question": "How do doctors choose between illnesses that look alike at first?"
+  },
+  {
+   "id": "triage",
+   "type": "idea",
+   "title": "Triage",
+   "aka": [
+    "emergency triage",
+    "priority"
+   ],
+   "kind": "method",
+   "sentence": "Triage sorts patients by how urgent their need is, so that the sickest are seen first and the whole waiting room is treated safely.",
+   "turn": null,
+   "base": "health",
+   "question": "Why is someone who arrived later sometimes seen before you in an emergency department?"
+  },
+  {
+   "id": "prognosis",
+   "type": "idea",
+   "title": "Prognosis",
+   "aka": [
+    "outlook",
+    "expected course"
+   ],
+   "kind": "idea",
+   "sentence": "Prognosis is the expected course of an illness: how likely it is to get better, stay the same or worsen, and over what time.",
+   "turn": null,
+   "base": "health",
+   "question": "How do doctors say what is likely to happen to a patient next?"
+  },
+  {
+   "id": "sensitivity-specificity",
+   "type": "idea",
+   "title": "Sensitivity and specificity",
+   "aka": [
+    "false positive",
+    "false negative",
+    "test accuracy"
+   ],
+   "kind": "maths",
+   "sentence": "Sensitivity is the share of people with a condition whom a test catches, and specificity is the share of healthy people whom it correctly clears.",
+   "turn": null,
+   "base": "health",
+   "question": "How can a test be 95% accurate and still mostly wrong when it says positive?"
+  },
+  {
+   "id": "incidence-prevalence",
+   "type": "idea",
+   "title": "Incidence and prevalence",
+   "aka": [
+    "rate",
+    "prevalence",
+    "new cases"
+   ],
+   "kind": "maths",
+   "sentence": "Incidence counts new cases appearing over a period, while prevalence counts everyone who has the condition at one moment, and a long-lasting illness can have low incidence and high prevalence.",
+   "turn": null,
+   "base": "health",
+   "question": "How do health reports say how common a disease is?"
+  },
+  {
+   "id": "cohort-case-control",
+   "type": "idea",
+   "title": "Cohort and case-control studies",
+   "aka": [
+    "cohort study",
+    "case-control",
+    "observational study"
+   ],
+   "kind": "method",
+   "sentence": "A cohort study follows groups with and without an exposure forward in time, while a case-control study compares people who have a disease with similar people who do not, and looks back at how their past exposures differ.",
+   "turn": null,
+   "base": "health",
+   "question": "How can researchers find out what is linked to a disease without running an experiment?"
+  },
+  {
+   "id": "placebo-blinding",
+   "type": "idea",
+   "title": "Placebo and blinding",
+   "aka": [
+    "placebo effect",
+    "double-blind",
+    "blinding"
+   ],
+   "kind": "method",
+   "sentence": "A placebo looks like the real treatment but has no active ingredient, and blinding keeps patients and researchers from knowing who got which, so hopes and expectations do not colour the result.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do some trials give half the people a pill with nothing in it?"
+  },
+  {
+   "id": "relative-absolute-risk",
+   "type": "idea",
+   "title": "Relative and absolute risk",
+   "aka": [
+    "relative risk",
+    "absolute risk",
+    "risk ratio",
+    "odds ratio"
+   ],
+   "kind": "maths",
+   "sentence": "A treatment that halves a risk sounds large, but halving a risk from 2 in 1,000 to 1 in 1,000 helps far fewer people than halving one from 20 in 100.",
+   "turn": null,
+   "base": "health",
+   "question": "Why can a headline say risk doubled when the real chance barely moved?"
+  },
+  {
+   "id": "number-needed-to-treat",
+   "type": "idea",
+   "title": "Number needed to treat",
+   "aka": [
+    "NNT",
+    "number needed to harm"
+   ],
+   "kind": "maths",
+   "sentence": "The number needed to treat is how many people must be given a treatment for one of them to benefit, found as one divided by the absolute reduction in risk over a stated time.",
+   "turn": null,
+   "base": "health",
+   "question": "How many people have to take a medicine for one person to be helped?"
+  },
+  {
+   "id": "evidence-hierarchy",
+   "type": "idea",
+   "title": "The hierarchy of evidence",
+   "aka": [
+    "levels of evidence",
+    "evidence-based medicine"
+   ],
+   "kind": "idea",
+   "sentence": "Different kinds of study deserve different trust, with well-run randomised trials and reviews of them usually ranking above single case reports and expert opinion.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do doctors trust some kinds of study more than others?"
+  },
+  {
+   "id": "systematic-reviews",
+   "type": "idea",
+   "title": "Systematic reviews and meta-analysis",
+   "aka": [
+    "meta-analysis",
+    "review",
+    "Cochrane"
+   ],
+   "kind": "method",
+   "sentence": "A systematic review searches for every study on a question by a stated method, and a meta-analysis combines their numbers, so that no single chance result carries too much weight.",
+   "turn": null,
+   "base": "health",
+   "question": "How do experts decide what many conflicting studies add up to?"
+  },
+  {
+   "id": "overdiagnosis",
+   "type": "idea",
+   "title": "Overdiagnosis and overtreatment",
+   "aka": [
+    "overdetection",
+    "overtreatment",
+    "incidentaloma"
+   ],
+   "kind": "risk",
+   "sentence": "Sensitive tests can find abnormalities that would never have caused harm, so some people are labelled and treated for a condition that would never have troubled them.",
+   "turn": null,
+   "base": "health",
+   "question": "Can finding a disease early ever do more harm than good?"
+  },
+  {
+   "id": "prevention-levels",
+   "type": "idea",
+   "title": "Levels of prevention",
+   "aka": [
+    "primary prevention",
+    "secondary prevention",
+    "tertiary prevention"
+   ],
+   "kind": "idea",
+   "sentence": "Primary prevention stops illness from starting, secondary prevention catches it early, and tertiary prevention limits harm in people already ill.",
+   "turn": null,
+   "base": "health",
+   "question": "What is the difference between preventing a disease and catching it early?"
+  },
+  {
+   "id": "balanced-diet",
+   "type": "idea",
+   "title": "Diet and energy balance",
+   "aka": [
+    "nutrition",
+    "calories",
+    "malnutrition",
+    "obesity"
+   ],
+   "kind": "idea",
+   "sentence": "The body needs energy, protein, fats, carbohydrate, fibre, vitamins and minerals in suitable amounts, and weight changes depend on how energy taken in compares with energy used.",
+   "turn": null,
+   "base": "health",
+   "question": "What does the body need from food, and what happens with too little or too much?"
+  },
+  {
+   "id": "noncommunicable-disease",
+   "type": "idea",
+   "title": "Long-term and lifestyle diseases",
+   "aka": [
+    "chronic disease",
+    "non-communicable",
+    "risk factors"
+   ],
+   "kind": "idea",
+   "sentence": "Heart disease, type 2 diabetes, many cancers and lung disease are not caught from others but build up over years through genes, habits and surroundings.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do diseases that no one catches kill so many people?"
+  },
+  {
+   "id": "exercise-physiology",
+   "type": "idea",
+   "title": "What exercise does to the body",
+   "aka": [
+    "fitness",
+    "physical activity",
+    "training"
+   ],
+   "kind": "idea",
+   "sentence": "Regular exercise makes the heart stronger, muscles bigger and stronger, bones denser and the body better at using sugar, and it lowers the risk of many long-term diseases.",
+   "turn": null,
+   "base": "health",
+   "question": "What actually changes inside the body when you train?"
+  },
+  {
+   "id": "sleep-health",
+   "type": "idea",
+   "title": "Sleep and health",
+   "aka": [
+    "sleep loss",
+    "sleep deprivation"
+   ],
+   "kind": "idea",
+   "sentence": "Regularly too little sleep is linked to poorer mood and learning, more accidents and a higher risk of several illnesses, though how much is needed varies with age and person.",
+   "turn": null,
+   "base": "health",
+   "question": "How does missing sleep affect your health?"
+  },
+  {
+   "id": "life-course-health",
+   "type": "idea",
+   "title": "Health across a lifetime",
+   "aka": [
+    "life course",
+    "developmental origins"
+   ],
+   "kind": "idea",
+   "sentence": "Health at each age is shaped by earlier years, so what happens in pregnancy, childhood and working life can change the risk of illness decades later.",
+   "turn": null,
+   "base": "health",
+   "question": "Why can events in childhood affect health sixty years later?"
+  },
+  {
+   "id": "global-health",
+   "type": "idea",
+   "title": "Global health",
+   "aka": [
+    "global burden of disease",
+    "world health",
+    "DALY"
+   ],
+   "kind": "idea",
+   "sentence": "Where a person is born changes their chances of dying young, with infections, childbirth and poor nutrition weighing more in poorer countries and long-term disease growing everywhere.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do people in different countries die of different things?"
+  },
+  {
+   "id": "health-inequalities",
+   "type": "idea",
+   "title": "Health inequalities",
+   "aka": [
+    "social determinants",
+    "health gap",
+    "deprivation"
+   ],
+   "kind": "idea",
+   "sentence": "People with less money, poorer housing or less schooling tend to be ill sooner and die younger, and the causes run through living conditions as well as care.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do poorer people tend to die younger even in rich countries?"
+  },
+  {
+   "id": "health-systems",
+   "type": "idea",
+   "title": "How health systems work",
+   "aka": [
+    "NHS",
+    "health insurance",
+    "universal coverage",
+    "primary care"
+   ],
+   "kind": "system",
+   "sentence": "A health system is the set of people, buildings, rules and money that delivers care, and countries differ in who pays, who provides and who decides what is covered.",
+   "turn": null,
+   "base": "health",
+   "question": "Who pays for healthcare, and why do countries do it differently?"
+  },
+  {
+   "id": "patient-safety",
+   "type": "idea",
+   "title": "Patient safety and error",
+   "aka": [
+    "medical error",
+    "human error",
+    "adverse events",
+    "Swiss cheese model"
+   ],
+   "kind": "risk",
+   "sentence": "Many harms in healthcare come from ordinary human mistakes in a hard system, so safety work looks for faults in the system and learns from errors rather than blaming one person.",
+   "turn": null,
+   "base": "health",
+   "question": "Why do mistakes happen in hospitals, and how do hospitals reduce them?"
+  },
+  {
+   "id": "medical-devices",
+   "type": "idea",
+   "title": "Medical devices",
+   "aka": [
+    "device regulation",
+    "pacemaker",
+    "software as a medical device"
+   ],
+   "kind": "system",
+   "sentence": "Medical devices range from thermometers and pacemakers to scanners and software, and the riskier a device is, the more evidence and checking a regulator asks for before it is used.",
+   "turn": null,
+   "base": "health",
+   "question": "How are medical devices tested and approved before use?"
+  },
+  {
+   "id": "health-records",
+   "type": "idea",
+   "title": "Health records and data",
+   "aka": [
+    "electronic health record",
+    "EHR",
+    "patient data",
+    "confidentiality"
+   ],
+   "kind": "practice",
+   "sentence": "A health record collects a person's history, results and treatments in one place, which helps care but raises strict questions about who may see it and for what purpose.",
+   "turn": null,
+   "base": "health",
+   "question": "Who can see your medical records, and what can they be used for?"
+  },
+  {
+   "id": "clinical-risk-scores",
+   "type": "idea",
+   "title": "Clinical risk scores",
+   "aka": [
+    "risk calculator",
+    "clinical prediction rule",
+    "early warning score"
+   ],
+   "kind": "method",
+   "sentence": "A clinical risk score combines a few easy measurements such as age, blood pressure and test results into one estimate of a person's chance of an outcome, to guide decisions.",
+   "turn": null,
+   "base": "health",
+   "question": "How can a handful of numbers say who is likely to get ill?"
+  },
+  {
+   "id": "hospital-data-shift",
+   "type": "idea",
+   "title": "The same model in a different hospital",
+   "aka": [
+    "external validation",
+    "dataset shift",
+    "generalisation across sites"
+   ],
+   "kind": "risk",
+   "sentence": "A prediction tool trained on one hospital's patients, scanners and habits can work worse in another, because the people and the way data is collected differ.",
+   "turn": null,
+   "base": "health",
+   "question": "Why can a medical AI that works well in one hospital fail in the next?"
+  },
+  {
+   "id": "palliative-care",
+   "type": "idea",
+   "title": "Palliative and end-of-life care",
+   "aka": [
+    "end of life",
+    "hospice",
+    "supportive care"
+   ],
+   "kind": "practice",
+   "sentence": "Palliative care aims to ease pain and distress and support patients and families when illness cannot be cured, and it can start alongside treatment.",
+   "turn": null,
+   "base": "health",
+   "question": "What does care look like when a disease cannot be cured?"
+  },
+  {
+   "id": "life-expectancy",
+   "type": "idea",
+   "title": "Life expectancy and mortality",
+   "aka": [
+    "mortality rate",
+    "life tables",
+    "child mortality"
+   ],
+   "kind": "maths",
+   "sentence": "Life expectancy at birth is how long a newborn would live on average if today's death rates stayed the same throughout life, and it has risen a lot in most countries over the last two centuries, mainly through fewer early deaths.",
+   "turn": null,
+   "base": "health",
+   "question": "What does it mean when a country has a life expectancy of 80?"
+  }
+ ],
+ "edges": [
+  {
+   "from": "heart-pump",
+   "type": "needs",
+   "to": "breathing-circulation",
+   "why": "The heart is the pump that drives the blood round the circuit described in breathing and blood.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "heart-pump",
+   "type": "uses",
+   "to": "blood-components",
+   "why": "The blood the heart pumps is a liquid carrying cells and chemicals to every tissue.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "blood-components",
+   "type": "needs",
+   "to": "biomolecules",
+   "why": "Plasma carries proteins, sugars and fats, and red cells are packed with a protein called haemoglobin.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "blood-components",
+   "type": "part-of",
+   "to": "breathing-circulation",
+   "why": "Blood is the fluid half of the circulatory system that lungs, heart and vessels serve.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "blood-pressure",
+   "type": "needs",
+   "to": "heart-pump",
+   "why": "Pressure in the arteries comes from the heart squeezing blood into them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "blood-pressure",
+   "type": "uses",
+   "to": "homeostasis",
+   "why": "The body holds pressure steady by sensing it and adjusting vessel width and heart rate.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "gas-exchange-lungs",
+   "type": "needs",
+   "to": "breathing-circulation",
+   "why": "This goes into the detail of the first half of breathing and blood.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "gas-exchange-lungs",
+   "type": "needs",
+   "to": "cell-membrane",
+   "why": "Gases cross the thin sac walls by moving from high to low concentration through cell membranes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "muscle-contraction",
+   "type": "needs",
+   "to": "respiration",
+   "why": "Contraction uses energy released by cell respiration, and tired muscle makes lactic acid without oxygen.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "muscle-contraction",
+   "type": "needs",
+   "to": "action-potential",
+   "why": "A nerve impulse reaching the muscle is what starts the contraction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "muscle-contraction",
+   "type": "needs",
+   "to": "protein-roles",
+   "why": "Muscle shortens through the movement of protein filaments.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ecg-heart-signal",
+   "type": "needs",
+   "to": "heart-pump",
+   "why": "The trace shows the electrical wave that triggers each heartbeat.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ecg-heart-signal",
+   "type": "needs",
+   "to": "action-potential",
+   "why": "Each heartbeat is set off by a spreading wave of electrical impulses in heart cells.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ecg-heart-signal",
+   "type": "uses",
+   "to": "noise-signal",
+   "why": "A trace is a small signal mixed with noise from muscle and movement, which has to be filtered out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "wound-healing",
+   "type": "needs",
+   "to": "inflammation",
+   "why": "After the clot forms, the next stage of healing is the inflammation that clears germs and damaged cells.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "wound-healing",
+   "type": "uses",
+   "to": "stem-cells",
+   "why": "Some new tissue, such as skin, is rebuilt by stem cells.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "blood-clotting",
+   "type": "needs",
+   "to": "blood-components",
+   "why": "Platelets and plasma proteins make the clot.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "blood-clotting",
+   "type": "part-of",
+   "to": "wound-healing",
+   "why": "Clotting seals the wound and is the first step of repair.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "blood-clotting",
+   "type": "needs",
+   "to": "enzymes",
+   "why": "Clotting is a chain of enzyme steps, each switching on the next.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fever",
+   "type": "needs",
+   "to": "temperature-control",
+   "why": "A fever is the body's thermostat being set higher for a time.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fever",
+   "type": "part-of",
+   "to": "innate-adaptive",
+   "why": "Fever is one of the body's general defences against infection.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sepsis",
+   "type": "needs",
+   "to": "pathogens",
+   "why": "Sepsis starts with a serious infection by bacteria or other germs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sepsis",
+   "type": "needs",
+   "to": "inflammation",
+   "why": "Sepsis is inflammation that spreads through the whole body and harms organs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "infection-control",
+   "type": "protects-against",
+   "to": "pathogens",
+   "why": "Hygiene breaks the route by which germs move between people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "infection-control",
+   "type": "needs",
+   "to": "public-health",
+   "why": "Clean hands and clean water are public health in its simplest form.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "outbreak-investigation",
+   "type": "uses",
+   "to": "epidemic-models",
+   "why": "Models show how spread should look, and investigators compare a real outbreak with that.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "outbreak-investigation",
+   "type": "needs",
+   "to": "incidence-prevalence",
+   "why": "Investigators start by counting cases against what would normally be expected.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "outbreak-investigation",
+   "type": "uses",
+   "to": "contagion",
+   "why": "Tracing contacts follows the links along which an infection passed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "zoonoses-one-health",
+   "type": "needs",
+   "to": "viruses",
+   "why": "Many outbreaks begin when a virus from animals manages to infect people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "zoonoses-one-health",
+   "type": "needs",
+   "to": "pathogens",
+   "why": "Germs from animals cause illness in people in the same ways as other germs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pharmacokinetics",
+   "type": "needs",
+   "to": "dose-response",
+   "why": "Dose-response says how much drug gives what effect; this adds how the amount in the body changes over time.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pharmacokinetics",
+   "type": "needs",
+   "to": "enzymes",
+   "why": "Liver enzymes change most drugs into forms the body can remove.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pharmacokinetics",
+   "type": "uses",
+   "to": "kidneys",
+   "why": "The kidneys clear many drugs, so poor kidney function can make a drug stay longer.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "drug-interactions",
+   "type": "needs",
+   "to": "pharmacokinetics",
+   "why": "Many interactions happen because one drug changes how another is broken down.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "drug-interactions",
+   "type": "needs",
+   "to": "side-effects",
+   "why": "Interactions are a main way an otherwise safe medicine causes harm.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "antimicrobial-stewardship",
+   "type": "needs",
+   "to": "antibiotic-resistance",
+   "why": "Stewardship exists because use of antibiotics selects for resistant germs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "antimicrobial-stewardship",
+   "type": "needs",
+   "to": "antibiotics-antivirals",
+   "why": "Using the right drug for the right germ is the starting point.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "antimicrobial-stewardship",
+   "type": "protects-against",
+   "to": "antibiotic-resistance",
+   "why": "Careful prescribing slows the rise of resistant strains.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "anaesthesia-basics",
+   "type": "needs",
+   "to": "touch-pain",
+   "why": "Pain relief works by blocking the pain signals on their way to the brain or the brain's awareness of them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "anaesthesia-basics",
+   "type": "needs",
+   "to": "drug-action",
+   "why": "Anaesthetic drugs act on proteins in nerve cells, such as ion channels and receptors.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "surgery-basics",
+   "type": "needs",
+   "to": "wound-healing",
+   "why": "Every operation makes a wound that has to heal.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "surgery-basics",
+   "type": "needs",
+   "to": "anaesthesia-basics",
+   "why": "Most operations depend on safe anaesthesia.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "surgery-basics",
+   "type": "uses",
+   "to": "medical-imaging",
+   "why": "Scans show surgeons what is wrong before and during an operation.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "clinical-history",
+   "type": "needs",
+   "to": "health-disease",
+   "why": "Knowing the many causes of disease tells a doctor what to ask about.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "clinical-history",
+   "type": "part-of",
+   "to": "diagnosis-tests",
+   "why": "Taking a history is the first step in how doctors reach a diagnosis.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "physical-examination",
+   "type": "needs",
+   "to": "clinical-history",
+   "why": "The history decides what to look for in the examination.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "physical-examination",
+   "type": "part-of",
+   "to": "diagnosis-tests",
+   "why": "Examination findings are among the clues doctors combine.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "differential-diagnosis",
+   "type": "needs",
+   "to": "base-rates",
+   "why": "A rare cause is less likely than a common one with the same signs, so how common each is guides the ranking.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "differential-diagnosis",
+   "type": "needs",
+   "to": "physical-examination",
+   "why": "The list is built from the history and the signs found.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "prognosis",
+   "type": "needs",
+   "to": "health-disease",
+   "why": "Prognosis follows from what the disease is and how it usually runs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sensitivity-specificity",
+   "type": "needs",
+   "to": "screening",
+   "why": "They put numbers on the false-alarm problem raised in screening.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sensitivity-specificity",
+   "type": "needs",
+   "to": "base-rates",
+   "why": "How trustworthy a positive result is depends on both these figures and how common the illness is.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sensitivity-specificity",
+   "type": "needs",
+   "to": "diagnosis-tests",
+   "why": "They are the standard ways to describe how good a test is.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "incidence-prevalence",
+   "type": "needs",
+   "to": "sampling-stats",
+   "why": "Both are estimated by counting a sample of a population.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "incidence-prevalence",
+   "type": "needs",
+   "to": "public-health",
+   "why": "Public health begins with measuring how much illness there is.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cohort-case-control",
+   "type": "needs",
+   "to": "selection-bias",
+   "why": "Both designs can be misled by how people ended up in the groups.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cohort-case-control",
+   "type": "needs",
+   "to": "confounders",
+   "why": "Without randomising, other differences between groups can explain the result.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cohort-case-control",
+   "type": "needs",
+   "to": "incidence-prevalence",
+   "why": "The designs measure and compare rates of disease in exposed and unexposed groups.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "placebo-blinding",
+   "type": "needs",
+   "to": "clinical-trial",
+   "why": "Placebo and blinding are the main tools that make a trial fair.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "placebo-blinding",
+   "type": "uses",
+   "to": "confirmation-bias",
+   "why": "Blinding stops the hopes of patients and researchers from steering what they notice.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "relative-absolute-risk",
+   "type": "needs",
+   "to": "base-rates",
+   "why": "The starting risk decides how much a relative change matters in real terms.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "relative-absolute-risk",
+   "type": "uses",
+   "to": "statistical-evidence",
+   "why": "Reading a study means asking how big the effect is as well as whether it is real.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "number-needed-to-treat",
+   "type": "needs",
+   "to": "relative-absolute-risk",
+   "why": "It is calculated from the absolute difference in risk.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "number-needed-to-treat",
+   "type": "uses",
+   "to": "cost-benefit",
+   "why": "It lets benefits be weighed against cost and harm per person treated.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "evidence-hierarchy",
+   "type": "needs",
+   "to": "scientific-method",
+   "why": "The ranking follows how well each design guards against being fooled.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "evidence-hierarchy",
+   "type": "needs",
+   "to": "clinical-trial",
+   "why": "Randomised trials sit near the top because chance, not choice, makes the groups.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "evidence-hierarchy",
+   "type": "uses",
+   "to": "peer-review",
+   "why": "Published studies are checked by other experts, which adds some trust but is not a guarantee.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "systematic-reviews",
+   "type": "needs",
+   "to": "evidence-hierarchy",
+   "why": "Reviews of trials sit at the top of the ranking.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "systematic-reviews",
+   "type": "needs",
+   "to": "confidence-intervals",
+   "why": "Combining studies usually narrows the range of the estimated effect.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "systematic-reviews",
+   "type": "uses",
+   "to": "replication-crisis",
+   "why": "A review can show whether a striking result has been repeated.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "overdiagnosis",
+   "type": "needs",
+   "to": "screening",
+   "why": "Overdiagnosis is a cost of screening that is hard to see.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "overdiagnosis",
+   "type": "needs",
+   "to": "sensitivity-specificity",
+   "why": "Overdiagnosis is not a false alarm: the test is right that the abnormality is there, but it would never have caused harm. Tests that find ever smaller abnormalities find more of it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "overdiagnosis",
+   "type": "uses",
+   "to": "bioethics",
+   "why": "Deciding how much to look for weighs possible benefit against harm to healthy people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "prevention-levels",
+   "type": "needs",
+   "to": "public-health",
+   "why": "Prevention is the main business of public health.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "prevention-levels",
+   "type": "needs",
+   "to": "health-disease",
+   "why": "Which level applies depends on the stage and cause of the disease.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "prevention-levels",
+   "type": "uses",
+   "to": "screening",
+   "why": "Screening is the commonest form of secondary prevention.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "balanced-diet",
+   "type": "needs",
+   "to": "digestion",
+   "why": "Food is useful only after the gut breaks it down and absorbs it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "balanced-diet",
+   "type": "needs",
+   "to": "biomolecules",
+   "why": "The main food groups are carbohydrates, fats and proteins.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "balanced-diet",
+   "type": "uses",
+   "to": "blood-sugar",
+   "why": "Both too much and too little energy intake show up in how the body handles sugar.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "noncommunicable-disease",
+   "type": "needs",
+   "to": "health-disease",
+   "why": "This is the group of diseases that are not caused by a germ passing between people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "noncommunicable-disease",
+   "type": "uses",
+   "to": "genetic-variation",
+   "why": "Inherited differences change the risk, though habits and surroundings add to it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "exercise-physiology",
+   "type": "needs",
+   "to": "muscle-contraction",
+   "why": "Training changes muscle and the systems that feed it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "exercise-physiology",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Exercise tests the body's control of temperature, sugar and breathing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "exercise-physiology",
+   "type": "uses",
+   "to": "blood-sugar",
+   "why": "Active muscle takes up more sugar from the blood.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sleep-health",
+   "type": "needs",
+   "to": "sleep-stages",
+   "why": "Knowing what sleep is made of helps in understanding what is lost when it is cut short.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sleep-health",
+   "type": "uses",
+   "to": "circadian",
+   "why": "Shift work and late light disturb the body clock and are linked with worse health.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sleep-health",
+   "type": "uses",
+   "to": "mental-health-basics",
+   "why": "Sleep problems and mood problems often go together.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "life-course-health",
+   "type": "needs",
+   "to": "ageing",
+   "why": "Ageing is the later part of the long pathway this idea follows.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "life-course-health",
+   "type": "needs",
+   "to": "neural-development",
+   "why": "Early years shape the developing brain and body, with effects that last.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "life-course-health",
+   "type": "uses",
+   "to": "confounders",
+   "why": "Linking early life to later illness is hard because many other things change in between.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "global-health",
+   "type": "needs",
+   "to": "public-health",
+   "why": "Global health is public health across countries with very different resources.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "global-health",
+   "type": "needs",
+   "to": "life-expectancy",
+   "why": "Differences in life expectancy and causes of death are the starting evidence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "global-health",
+   "type": "uses",
+   "to": "inequality",
+   "why": "Income gaps, within and between countries, track gaps in health.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "health-inequalities",
+   "type": "needs",
+   "to": "public-health",
+   "why": "Reducing gaps is a main aim of public health.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "health-inequalities",
+   "type": "needs",
+   "to": "inequality",
+   "why": "Health differences follow differences in income and living conditions.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "health-systems",
+   "type": "needs",
+   "to": "public-health",
+   "why": "Health systems carry out public health and also treat individuals.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "health-systems",
+   "type": "uses",
+   "to": "cost-benefit",
+   "why": "Systems decide what to fund by comparing benefits with costs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "patient-safety",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Common errors of judgement lie behind many mistakes in care.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "medical-devices",
+   "type": "needs",
+   "to": "regulation",
+   "why": "Devices are controlled by regulators who ask for evidence before use.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "medical-devices",
+   "type": "needs",
+   "to": "medical-ethics",
+   "why": "Device makers and users owe patients safety and honesty about risks.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "medical-devices",
+   "type": "uses",
+   "to": "medical-imaging",
+   "why": "Scanners are among the most complex medical devices.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "health-records",
+   "type": "needs",
+   "to": "medical-ethics",
+   "why": "Confidentiality is one of the oldest rules of medicine.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "health-records",
+   "type": "needs",
+   "to": "databases",
+   "why": "Records are stored and found in databases.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "health-records",
+   "type": "uses",
+   "to": "consent",
+   "why": "Using records beyond a patient's own care raises questions of consent.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "clinical-risk-scores",
+   "type": "needs",
+   "to": "prognosis",
+   "why": "Scores turn the idea of prognosis into a number.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "clinical-risk-scores",
+   "type": "uses",
+   "to": "logistic",
+   "why": "Many scores come from logistic or Cox regression fitted to patient data, or are simplified into points tables.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "clinical-risk-scores",
+   "type": "uses",
+   "to": "calibration",
+   "why": "A score is useful only if its stated chances match what happens.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hospital-data-shift",
+   "type": "needs",
+   "to": "clinical-risk-scores",
+   "why": "Scores and models are built on one set of patients and then applied to others.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hospital-data-shift",
+   "type": "needs",
+   "to": "drift",
+   "why": "This is a spatial form of the same mismatch between training and use.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hospital-data-shift",
+   "type": "uses",
+   "to": "data-bias",
+   "why": "Differences in who attends a hospital are one cause of the shift.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "palliative-care",
+   "type": "needs",
+   "to": "medical-ethics",
+   "why": "Decisions at the end of life rest on consent, dignity and the patient's wishes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "palliative-care",
+   "type": "needs",
+   "to": "prognosis",
+   "why": "Knowing the likely course helps plan care.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "palliative-care",
+   "type": "uses",
+   "to": "touch-pain",
+   "why": "Controlling pain is a main part of palliative care.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "life-expectancy",
+   "type": "needs",
+   "to": "average",
+   "why": "Life expectancy is an average over a population, and averages hide who dies when.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "life-expectancy",
+   "type": "uses",
+   "to": "population-growth",
+   "why": "Falling death rates changed the shape of populations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "life-expectancy",
+   "type": "uses",
+   "to": "public-health",
+   "why": "Clean water, vaccines, better food and later medicines are all part of the rise, and historians still argue over how much each counted.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-body-systems",
+   "type": "same-idea",
+   "to": "heart-pump",
+   "why": "The school topic on body systems teaches the heart and lungs as organs that this idea explains in detail.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-body-systems",
+   "type": "same-idea",
+   "to": "gas-exchange-lungs",
+   "why": "The school topic on body systems introduces the lungs that this idea explains in detail.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pe-muscles",
+   "type": "same-idea",
+   "to": "muscle-contraction",
+   "why": "The school topic on muscles covers how muscles work and tire, which this idea explains at cell level.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pe-heart",
+   "type": "works-like",
+   "to": "ecg-heart-signal",
+   "why": "Heart rate data and the ECG both measure the heart beat by beat.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-health",
+   "type": "same-idea",
+   "to": "noncommunicable-disease",
+   "why": "The school topic on health and disease covers lifestyle diseases such as heart disease and diabetes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-nutrition",
+   "type": "same-idea",
+   "to": "balanced-diet",
+   "why": "The school topic on diet and nutrition is this idea.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pe-fitness",
+   "type": "same-idea",
+   "to": "exercise-physiology",
+   "why": "The school topic on fitness covers what training does to the body.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-sleep",
+   "type": "works-like",
+   "to": "sleep-health",
+   "why": "The sleep topic covers why we sleep, and this idea carries that on to what happens to health when sleep is cut short.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-immune",
+   "type": "same-idea",
+   "to": "fever",
+   "why": "The school topic on the immune system covers the body's defences, of which fever is one.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-health",
+   "type": "works-like",
+   "to": "sensitivity-specificity",
+   "why": "The health topic covers how diseases are found, and this idea puts numbers on how far a test result can be trusted.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-homeostasis",
+   "type": "same-idea",
+   "to": "blood-pressure",
+   "why": "Blood pressure is one of the body variables kept steady by feedback.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cohort-case-control",
+   "type": "uses",
+   "to": "relative-absolute-risk",
+   "why": "Cohort studies report risk ratios, and case-control studies report odds ratios.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-medicine-history",
+   "type": "same-idea",
+   "to": "infection-control",
+   "why": "The history of medicine tells how hand washing and clean practice came to be accepted, which is the idea of infection control.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cancer",
+   "type": "kind-of",
+   "to": "noncommunicable-disease",
+   "why": "Cancer builds up over years through genes, habits and surroundings, and it is counted among the long-term diseases.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "triage",
+   "type": "uses",
+   "to": "differential-diagnosis",
+   "why": "Both weigh how likely and how dangerous a problem is, but triage does it in a minute.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "triage",
+   "type": "needs",
+   "to": "prognosis",
+   "why": "Triage ranks patients by how fast they are likely to get worse, which is a quick, short-term prognosis.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "heart-pump",
+   "type": "needs",
+   "to": "muscle-contraction",
+   "why": "The heart is a muscle that contracts in the same way.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "triage",
+   "type": "uses",
+   "to": "diagnosis-tests",
+   "why": "A triage nurse takes quick measurements such as pulse, breathing rate and temperature, the simplest of the clues doctors use to reach a diagnosis.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  }
+ ],
+ "review": [
+  {
+   "id": "heart-pump",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "blood-components",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Blood counts are among the commonest lab tests, and models trained on routine blood results are used to flag illness, though the biology itself is not an AI topic."
+  },
+  {
+   "id": "blood-pressure",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Pressure readings are inputs to clinical risk scores [calibration] and to models that predict heart disease, but the physiology is not AI."
+  },
+  {
+   "id": "gas-exchange-lungs",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "muscle-contraction",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "ecg-heart-signal",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Neural networks classify ECG traces for rhythm problems such as atrial fibrillation, and watches record a single-lead version; the trace is a noisy signal like [noise-signal] and can be studied with the [fourier] transform."
+  },
+  {
+   "id": "wound-healing",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "blood-clotting",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "fever",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "sepsis",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Hospital models that watch routine measurements and lab results to warn of sepsis early are a well-known use of clinical prediction, and also a well-known case of alert fatigue and false alarms [precision-recall]."
+  },
+  {
+   "id": "infection-control",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "outbreak-investigation",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Network and mobility models help trace spread [networks-physics], and text mining of reports gives early warnings, but the careful interviewing and lab typing are human work."
+  },
+  {
+   "id": "zoonoses-one-health",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "pharmacokinetics",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Models predict how drug-like molecules will be absorbed and cleared during [drug-discovery], though measured data from people still decides."
+  },
+  {
+   "id": "drug-interactions",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Software that checks prescriptions against known interactions is a rule-based safety tool, and learning models are being tried to find interactions not yet recorded, but evidence for them is still early."
+  },
+  {
+   "id": "antimicrobial-stewardship",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Decision-support tools suggest narrower antibiotics, and models predict resistance from lab and genome data [drug-discovery]; the prescriber stays responsible."
+  },
+  {
+   "id": "anaesthesia-basics",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Closed-loop systems and prediction of low blood pressure during operations are being studied, so a machine assists a monitored process, but the anaesthetist stays in charge."
+  },
+  {
+   "id": "surgery-basics",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Robot-assisted systems and image guidance help surgeons, and risk calculators estimate complications, but the main operating skills and decisions remain human."
+  },
+  {
+   "id": "clinical-history",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Language models can summarise and draft histories and ask follow-up questions, and studies of how well they match clinicians are ongoing; they depend on what the patient is able to say."
+  },
+  {
+   "id": "physical-examination",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Cameras and sensors can read some signs, such as skin changes or breathing sounds, and image models are used on skin photographs [medical-imaging], but touch and judgement are hard to automate."
+  },
+  {
+   "id": "differential-diagnosis",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Bayesian updating [bayes] is the ideal it aims at, though clinicians mostly use pattern recognition; old expert systems and modern language models have both been tested on ranking diagnoses; known weaknesses are anchoring and over-confidence, which people and models share [heuristics-biases]."
+  },
+  {
+   "id": "triage",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Models that predict who will need admission from triage data are an active research area, but they must be checked for unfair differences [fairness]."
+  },
+  {
+   "id": "prognosis",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "Predicting outcomes from a patient's measurements is a standard prediction task [logistic], and the honesty of a forecast depends on [calibration] as much as on accuracy."
+  },
+  {
+   "id": "sensitivity-specificity",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "They are the medical names for recall and for the true-negative rate of a classifier [precision-recall], and the [roc-auc] curve plots sensitivity against one minus specificity."
+  },
+  {
+   "id": "incidence-prevalence",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "cohort-case-control",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Large health databases make these designs cheap to run, and causal-inference methods from machine learning are used on them [causal-graphs], but confounding is not removed by more data."
+  },
+  {
+   "id": "placebo-blinding",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "relative-absolute-risk",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Models report risk as a probability, and the same framing trap applies when a model's improvement is quoted in relative terms [metrics]."
+  },
+  {
+   "id": "number-needed-to-treat",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "evidence-hierarchy",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Choosing training and test data is also a question of evidence quality, and the idea that a well-designed comparison beats anecdote applies to judging AI tools in clinics [statistical-evidence]."
+  },
+  {
+   "id": "systematic-reviews",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Language models are being tested to speed up screening of papers for reviews, but the question and judgements about bias still need people."
+  },
+  {
+   "id": "overdiagnosis",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Image-reading AI that finds ever smaller abnormalities risks adding to overdiagnosis, and more sensitivity is not the same as more benefit [screening]."
+  },
+  {
+   "id": "prevention-levels",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "balanced-diet",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Apps estimate food from photographs and glucose sensors give personal data, but the science behind diet advice is mostly large observational studies, which are hard to interpret [confounders]."
+  },
+  {
+   "id": "noncommunicable-disease",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Risk-factor models estimate a person's chance of developing such disease in the next years, and fairness across groups is a live concern [fairness]."
+  },
+  {
+   "id": "exercise-physiology",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "sleep-health",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Wearable data and models try to detect sleep stages and sleep apnoea, and their accuracy against lab sleep studies is mixed."
+  },
+  {
+   "id": "life-course-health",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "global-health",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Models of satellite images and phone data help map disease where records are thin, but they inherit the gaps of the data [data-bias]."
+  },
+  {
+   "id": "health-inequalities",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Algorithms trained on past use of care can underestimate need among groups who used care less, a documented risk of unfairness [data-bias]."
+  },
+  {
+   "id": "health-systems",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "patient-safety",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "The same system view applies to [monitoring] AI tools after launch, and incident reporting and [audit-logs] help find where a tool contributed to harm."
+  },
+  {
+   "id": "medical-devices",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Many AI tools in hospitals count as medical devices and go through regulators, which raises questions of how to approve a model that may be updated [model-cards]."
+  },
+  {
+   "id": "health-records",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Records are the raw material for most health AI, and training on them raises questions of consent and re-identification [privacy] and ways to learn without moving the data [federated]."
+  },
+  {
+   "id": "clinical-risk-scores",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "They are small prediction models, fitted by logistic or Cox regression [logistic] or written as points tables, and modern ones swap in learned models; judged by [calibration] and [roc-auc], and needing external validation."
+  },
+  {
+   "id": "hospital-data-shift",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "It is [drift] in space rather than time: a model built on one site's data meets a different mix of patients and equipment elsewhere, which is why testing on patients from other sites matters; this differs from [overfitting], where the model fails even on new patients from the same source."
+  },
+  {
+   "id": "palliative-care",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Models that predict who is likely to die within a year are used to prompt earlier palliative conversations, and raise worries about accuracy and about who is flagged [calibration]."
+  },
+  {
+   "id": "life-expectancy",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  }
+ ],
+ "aiSummary": {
+  "strongest": [
+   "ecg-heart-signal",
+   "sepsis",
+   "differential-diagnosis",
+   "prognosis",
+   "sensitivity-specificity",
+   "overdiagnosis",
+   "medical-devices",
+   "health-records",
+   "clinical-risk-scores",
+   "hospital-data-shift"
+  ],
+  "none": [
+   "heart-pump",
+   "gas-exchange-lungs",
+   "muscle-contraction",
+   "wound-healing",
+   "blood-clotting",
+   "fever",
+   "infection-control",
+   "zoonoses-one-health",
+   "incidence-prevalence",
+   "placebo-blinding",
+   "number-needed-to-treat",
+   "prevention-levels",
+   "exercise-physiology",
+   "life-course-health",
+   "health-systems",
+   "life-expectancy"
+  ],
+  "note": "AI meets medicine most clearly where it reads images, signals and records, predicts outcomes and meets data from a new hospital, and in each case the evidence rules of the field (sensitivity, calibration, trials, bias) decide whether it can be trusted. Most of the physiology, public health and systems ideas have no real link to AI, and that is left as it is."
+ }
+}

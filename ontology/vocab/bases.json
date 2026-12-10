@@ -130,5 +130,15 @@
   "backbone": true,
   "field": true,
   "glyph": "◇"
+ },
+ "hist": {
+  "strand": "systems",
+  "name": "History",
+  "short": "History",
+  "q": "What happened, how we know, and why it matters.",
+  "color": "#9C6B3F",
+  "backbone": true,
+  "field": true,
+  "glyph": "⧖"
  }
 }
