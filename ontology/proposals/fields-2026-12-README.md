@@ -1,5 +1,7 @@
 # Five new fields: plans for review (December 2026)
 
+**Status, 10 December 2026:** all five fields have been built from these plans as drafts, in five pull requests, with five-depth pages and figures. The wider maths ideas went in under the existing maths backbone (`math`), and 22 existing medical ideas moved into the new Health field. The plan files below are kept as the record of what was proposed.
+
 These five files plan the fields glassbox does not cover yet. They are proposals only: nothing here is in the store, and no pages, figures or search entries have been made. Every line was drafted with AI assistance and then fact-checked by a second, separate AI pass; none of it has been reviewed by a teacher or subject expert.
 
 | File | Field | Ideas | Links | To existing ideas | School bridges | AI: strong · some · none |

@@ -126,3 +126,7 @@
 {"id": "f-arts-3", "who": "Year 8 pupil", "q": "What is the difference between additive and subtractive colour?", "expect": {"ok": true, "focus": "colour-mixing"}}
 {"id": "f-arts-4", "who": "Curious adult", "q": "Can an AI be the author of a picture?", "expect": {"ok": true, "focus": "authorship-originality"}}
 {"id": "f-arts-5", "who": "Year 11 pupil", "q": "What is iambic pentameter?", "expect": {"ok": true, "focus": "poetic-form"}}
+{"id": "f-hist-3", "who": "Undergraduate", "q": "What is historiography?", "expect": {"ok": true, "focus": "historiography"}}
+{"id": "f-hist-4", "who": "Year 9 pupil", "q": "What is corroboration?", "expect": {"ok": true, "focus": "corroboration"}}
+{"id": "f-hist-5", "who": "Year 12 pupil", "q": "What is periodisation?", "expect": {"ok": true, "focus": "periodisation"}}
+{"id": "f-hist-6", "who": "Year 11 pupil", "q": "What caused the Cold War?", "expect": {"ok": true, "focus": "cold-war"}}
