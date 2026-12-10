@@ -121,3 +121,8 @@
 {"id": "f-health-3", "who": "Undergraduate", "q": "What is a cohort study?", "expect": {"ok": true, "focus": "cohort-case-control"}}
 {"id": "f-health-4", "who": "Year 8 pupil", "q": "Why does a fever happen?", "expect": {"ok": true, "focus": "fever"}}
 {"id": "f-health-5", "who": "Curious adult", "q": "What is overdiagnosis?", "expect": {"ok": true, "focus": "overdiagnosis"}}
+{"id": "f-arts-1", "who": "Year 10 pupil", "q": "What is counterpoint?", "expect": {"ok": true, "focus": "counterpoint"}}
+{"id": "f-arts-2", "who": "Musician", "q": "What is equal temperament?", "expect": {"ok": true, "focus": "tuning-systems"}}
+{"id": "f-arts-3", "who": "Year 8 pupil", "q": "What is the difference between additive and subtractive colour?", "expect": {"ok": true, "focus": "colour-mixing"}}
+{"id": "f-arts-4", "who": "Curious adult", "q": "Can an AI be the author of a picture?", "expect": {"ok": true, "focus": "authorship-originality"}}
+{"id": "f-arts-5", "who": "Year 11 pupil", "q": "What is iambic pentameter?", "expect": {"ok": true, "focus": "poetic-form"}}

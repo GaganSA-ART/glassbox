@@ -462,3 +462,153 @@
 {"from": "heart-pump", "type": "needs", "to": "muscle-contraction", "why": "The heart is a muscle that contracts in the same way.", "status": "draft", "by": "auto-2026-12"}
 {"from": "triage", "type": "uses", "to": "diagnosis-tests", "why": "A triage nurse takes quick measurements such as pulse, breathing rate and temperature, the simplest of the clues doctors use to reach a diagnosis.", "status": "draft", "by": "auto-2026-12"}
 {"from": "pharmacokinetics", "type": "uses", "to": "ode-basics", "why": "When the body clears a fixed fraction of a drug each hour, a simple differential equation gives exponential decay and a steady half-life.", "status": "draft", "by": "auto-2026-12"}
+{"from": "elements-of-art", "type": "needs", "to": "gestalt-grouping", "why": "Lines and shapes only read as figures because the mind groups marks and separates figure from ground.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-mixing", "type": "needs", "to": "colour-vision", "why": "Additive mixing follows from three kinds of cone; paint mixing follows from which wavelengths the pigments absorb, which the eye then sees.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-mixing", "type": "made-real-by", "to": "images", "why": "On a screen each pixel's colour is stored as red, green and blue numbers, which is additive mixing in practice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-harmony", "type": "needs", "to": "colour-mixing", "why": "You need to know how colours are made before you can choose which ones go together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-harmony", "type": "uses", "to": "colour-vision", "why": "Warm and cool contrast and complementary pairs rely on how the eye and brain compare colours.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-perspective", "type": "needs", "to": "elements-of-art", "why": "Perspective is a way of arranging line and shape so they suggest depth.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-perspective", "type": "uses", "to": "optics-lenses", "why": "The same straight-line travel of light that makes a camera image makes distant things look smaller.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composition-balance", "type": "needs", "to": "elements-of-art", "why": "Composition is the arrangement of the basic visual elements within a frame.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composition-balance", "type": "uses", "to": "gestalt-grouping", "why": "Balance and focal points work because viewers group shapes and are drawn to contrast.", "status": "draft", "by": "auto-2026-12"}
+{"from": "visual-pattern", "type": "needs", "to": "elements-of-art", "why": "A pattern is a shape, line or colour unit repeated on purpose.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-media-techniques", "type": "needs", "to": "elements-of-art", "why": "Each material changes how line, tone and texture can be made.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-media-techniques", "type": "uses", "to": "materials-science", "why": "The way a pigment, clay or metal behaves comes from the properties of the material.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-exposure", "type": "needs", "to": "optics-lenses", "why": "A camera is a lens that focuses light onto a sensor, exactly as lenses do in the eye.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-exposure", "type": "uses", "to": "images", "why": "A digital photograph is a grid of numbers per pixel that software can then change.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-truth", "type": "needs", "to": "photo-exposure", "why": "You need to know how a photo is made to see where choices and edits enter.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-truth", "type": "uses", "to": "propaganda-media", "why": "Selected, cropped or staged photographs have long been used to persuade.", "status": "draft", "by": "auto-2026-12"}
+{"from": "typography", "type": "needs", "to": "writing-systems", "why": "Type is the designed shape given to the letters of a writing system.", "status": "draft", "by": "auto-2026-12"}
+{"from": "typography", "type": "uses", "to": "printing-press", "why": "Setting type for print gave the craft its vocabulary of fonts, spacing and layout.", "status": "draft", "by": "auto-2026-12"}
+{"from": "graphic-design", "type": "needs", "to": "typography", "why": "Type is one of the main tools of a designer.", "status": "draft", "by": "auto-2026-12"}
+{"from": "graphic-design", "type": "needs", "to": "colour-harmony", "why": "Colour choice carries mood and attention in a layout.", "status": "draft", "by": "auto-2026-12"}
+{"from": "graphic-design", "type": "uses", "to": "propaganda-media", "why": "Persuasive posters are one major use of the same tools of emotion, repetition and selection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-iteration", "type": "needs", "to": "elements-of-art", "why": "Sketching ideas relies on the basic visual elements.", "status": "draft", "by": "auto-2026-12"}
+{"from": "architecture-art", "type": "needs", "to": "composition-balance", "why": "Architects balance mass, void and light in the way painters balance a picture.", "status": "draft", "by": "auto-2026-12"}
+{"from": "architecture-art", "type": "uses", "to": "materials-science", "why": "What a building can look like depends on what its materials can bear.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-movements-style", "type": "needs", "to": "elements-of-art", "why": "A style is a consistent way of using the basic elements.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-movements-style", "type": "needs", "to": "colour-harmony", "why": "Many movements, such as Impressionism, are defined partly by new ways of using colour.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-criticism", "type": "needs", "to": "art-movements-style", "why": "Judging a work needs a sense of the styles and traditions it sits in.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-criticism", "type": "uses", "to": "meaning-as-use", "why": "What a work 'means' is often settled by how a community of viewers uses and talks about it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pitch-intervals", "type": "needs", "to": "sound", "why": "Pitch is the frequency of a sound wave as heard by the ear.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pitch-intervals", "type": "uses", "to": "exp-log", "why": "Equal steps in pitch are equal ratios of frequency, so pitch follows a logarithmic scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scales-keys", "type": "needs", "to": "pitch-intervals", "why": "A scale is a chosen set of intervals above a home note.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scales-keys", "type": "uses", "to": "statistical-learning", "why": "Listeners learn which notes belong in a key from hearing them often, without being told.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "needs", "to": "pitch-intervals", "why": "Tuning is about exact frequency ratios between notes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "needs", "to": "standing-waves", "why": "Simple ratios come from the harmonics of a vibrating string or air column.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "uses", "to": "exp-log", "why": "Equal temperament divides the octave into twelve equal frequency ratios, which needs powers and roots.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "needs", "to": "timbre-overtones", "why": "Blending and roughness depend on which overtones of two notes line up or beat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "needs", "to": "tuning-systems", "why": "Which ratios count as 'in tune' depends on the tuning system.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "uses", "to": "hearing-brain", "why": "The ear splits sound into frequency bands, and rough sounds come from nearby bands interfering.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "uses", "to": "culture-psychology", "why": "How pleasant listeners find an interval varies with their musical background.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chords-harmony", "type": "needs", "to": "scales-keys", "why": "Chords are built from the notes of a scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chords-harmony", "type": "needs", "to": "consonance-dissonance", "why": "Why chords sound stable or tense comes from consonance and dissonance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tension-resolution", "type": "needs", "to": "chords-harmony", "why": "Tension and release are made by moving between chords.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tension-resolution", "type": "uses", "to": "predictive-processing", "why": "One account says the pleasure comes from the brain's predictions being met or surprised.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tension-resolution", "type": "uses", "to": "surprise", "why": "How unexpected a chord is can be measured as surprise, which has been tested against listeners' responses.", "status": "draft", "by": "auto-2026-12"}
+{"from": "timbre-overtones", "type": "needs", "to": "standing-waves", "why": "A string or air column vibrates in several patterns at once, and each adds an overtone.", "status": "draft", "by": "auto-2026-12"}
+{"from": "timbre-overtones", "type": "needs", "to": "fourier-physics", "why": "Any tone can be seen as a sum of sine waves, which is how its overtone mix is described.", "status": "draft", "by": "auto-2026-12"}
+{"from": "timbre-overtones", "type": "uses", "to": "hearing-brain", "why": "The ear measures how much energy sits at each frequency, which the brain hears as tone colour.", "status": "draft", "by": "auto-2026-12"}
+{"from": "melody-motif", "type": "needs", "to": "scales-keys", "why": "A melody is built from the notes of a scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "melody-motif", "type": "needs", "to": "rhythm-metre", "why": "A melody is notes arranged in time, so rhythm shapes it as much as pitch.", "status": "draft", "by": "auto-2026-12"}
+{"from": "musical-form", "type": "needs", "to": "melody-motif", "why": "Sections of a piece are made from repeated and changed melodic material.", "status": "draft", "by": "auto-2026-12"}
+{"from": "musical-form", "type": "uses", "to": "pattern", "why": "Form is repetition and contrast at the scale of a whole piece.", "status": "draft", "by": "auto-2026-12"}
+{"from": "music-notation", "type": "needs", "to": "pitch-intervals", "why": "Each note symbol on the staff stands for a pitch.", "status": "draft", "by": "auto-2026-12"}
+{"from": "music-notation", "type": "needs", "to": "rhythm-metre", "why": "Note shapes show how long each sound lasts within the metre.", "status": "draft", "by": "auto-2026-12"}
+{"from": "music-notation", "type": "uses", "to": "encoding", "why": "A score turns sound into a small set of symbols that can be stored and passed on, as encoding does for other data.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterpoint", "type": "needs", "to": "chords-harmony", "why": "Independent lines must still fit together as chords at each moment.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterpoint", "type": "needs", "to": "melody-motif", "why": "Every voice in counterpoint is a melody in its own right.", "status": "draft", "by": "auto-2026-12"}
+{"from": "improvisation", "type": "needs", "to": "scales-keys", "why": "Improvisers choose notes from the scale that fits the chord.", "status": "draft", "by": "auto-2026-12"}
+{"from": "improvisation", "type": "needs", "to": "chords-harmony", "why": "The chord changes are the framework a solo is made on.", "status": "draft", "by": "auto-2026-12"}
+{"from": "improvisation", "type": "uses", "to": "creativity", "why": "Improvising shows creative thinking as search through learned material under time pressure.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-audio-editing", "type": "needs", "to": "sound", "why": "Recording captures a pressure wave in the air.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-audio-editing", "type": "needs", "to": "sampling-theorem", "why": "How often the wave is measured decides which frequencies are kept.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-audio-editing", "type": "uses", "to": "encoding", "why": "Once recorded, sound is a list of numbers like any other data.", "status": "draft", "by": "auto-2026-12"}
+{"from": "synthesis", "type": "needs", "to": "timbre-overtones", "why": "A synthesiser sets the overtone mix and how it changes over time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "synthesis", "type": "uses", "to": "oscillations", "why": "The basic sound source is an oscillator repeating a wave shape at a set frequency.", "status": "draft", "by": "auto-2026-12"}
+{"from": "narrative-structure", "type": "needs", "to": "self-narrative", "why": "People make sense of events by arranging them into stories, which is why plot works.", "status": "draft", "by": "auto-2026-12"}
+{"from": "narrative-structure", "type": "uses", "to": "pattern", "why": "Plot shapes recur across stories, so readers learn what usually follows.", "status": "draft", "by": "auto-2026-12"}
+{"from": "point-of-view", "type": "needs", "to": "narrative-structure", "why": "Choosing a narrator is a choice about how the story is told.", "status": "draft", "by": "auto-2026-12"}
+{"from": "point-of-view", "type": "uses", "to": "theory-of-mind", "why": "Doubting a narrator needs us to model what they know, want and might hide.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genre-convention", "type": "needs", "to": "narrative-structure", "why": "Genres are families of plot shapes and expectations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genre-convention", "type": "uses", "to": "pragmatics", "why": "Genre tells readers how to take what is said, as context does in conversation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "poetic-form", "type": "needs", "to": "syllables-stress", "why": "Metre in verse counts stressed and unstressed syllables.", "status": "draft", "by": "auto-2026-12"}
+{"from": "poetic-form", "type": "needs", "to": "phonemes", "why": "Rhyme and alliteration depend on repeated speech sounds.", "status": "draft", "by": "auto-2026-12"}
+{"from": "poetic-form", "type": "uses", "to": "language-structure", "why": "Verse bends the normal order of words and sentences and arranges sounds for effect.", "status": "draft", "by": "auto-2026-12"}
+{"from": "imagery-symbolism", "type": "needs", "to": "metaphor", "why": "Comparison is one of the main ways images carry meaning.", "status": "draft", "by": "auto-2026-12"}
+{"from": "intertextuality", "type": "needs", "to": "genre-convention", "why": "Echoes of earlier works are easiest to hear when forms and genres are shared.", "status": "draft", "by": "auto-2026-12"}
+{"from": "literary-translation", "type": "needs", "to": "imagery-symbolism", "why": "A translator must decide how to carry images and sound into another language.", "status": "draft", "by": "auto-2026-12"}
+{"from": "literary-translation", "type": "needs", "to": "poetic-form", "why": "Verse form is often the hardest thing to keep across languages.", "status": "draft", "by": "auto-2026-12"}
+{"from": "literary-translation", "type": "uses", "to": "translation-indeterminacy", "why": "Quine argued that several translations can fit all the evidence equally well; literary translators meet a practical version of that.", "status": "draft", "by": "auto-2026-12"}
+{"from": "close-reading", "type": "uses", "to": "imagery-symbolism", "why": "Close reading looks at how images and word choice create effects.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reader-meaning", "type": "needs", "to": "close-reading", "why": "You need to have read closely before arguing what a text can mean.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reader-meaning", "type": "uses", "to": "meaning-as-use", "why": "One view says meaning comes from how words are used by a community, not from the author's head.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reader-meaning", "type": "uses", "to": "speech-acts", "why": "Asking what a writer was doing with the words ties interpretation to speech acts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "performance-character", "type": "needs", "to": "narrative-structure", "why": "A performer serves a story and a character's place in it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "performance-character", "type": "uses", "to": "theory-of-mind", "why": "Acting needs a working model of what a character believes and wants.", "status": "draft", "by": "auto-2026-12"}
+{"from": "performance-character", "type": "uses", "to": "play", "why": "Pretend play may be one of the childhood roots of performing.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cinematography", "type": "needs", "to": "photo-exposure", "why": "A film camera works by the same lens and exposure principles as a still camera.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cinematography", "type": "needs", "to": "composition-balance", "why": "Each frame is composed like a picture.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cinematography", "type": "uses", "to": "perceptual-illusions", "why": "Film itself works because still frames shown quickly are seen as motion.", "status": "draft", "by": "auto-2026-12"}
+{"from": "film-editing", "type": "needs", "to": "cinematography", "why": "Editing arranges the shots that the camera has produced.", "status": "draft", "by": "auto-2026-12"}
+{"from": "film-editing", "type": "needs", "to": "narrative-structure", "why": "Cutting decides the order and pace in which a story is told.", "status": "draft", "by": "auto-2026-12"}
+{"from": "film-editing", "type": "uses", "to": "attention-mind", "why": "Cuts guide where the viewer looks and what they notice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "aesthetics-beauty", "type": "needs", "to": "emotion-theory", "why": "Many accounts tie beauty to the feelings a work stirs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "aesthetics-beauty", "type": "uses", "to": "evolution-psychology", "why": "Some argue that tastes for faces, landscapes or symmetry have evolved; others say culture dominates.", "status": "draft", "by": "auto-2026-12"}
+{"from": "aesthetics-beauty", "type": "uses", "to": "reward-circuit", "why": "Brain imaging links liked music and images to reward areas, though this does not explain taste.", "status": "draft", "by": "auto-2026-12"}
+{"from": "authorship-originality", "type": "needs", "to": "art-movements-style", "why": "Influence and imitation within styles raise the question of originality.", "status": "draft", "by": "auto-2026-12"}
+{"from": "authorship-originality", "type": "uses", "to": "creativity", "why": "Many accounts define creative work as new and valuable combinations of existing ideas.", "status": "draft", "by": "auto-2026-12"}
+{"from": "copyright-creators", "type": "needs", "to": "authorship-originality", "why": "Copyright protects an author's original expression, so it depends on what counts as both.", "status": "draft", "by": "auto-2026-12"}
+{"from": "copyright-creators", "type": "needs", "to": "property-rights", "why": "Copyright is a kind of property right over a creative work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-market", "type": "needs", "to": "property-rights", "why": "A market in art needs clear ownership of works.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-market", "type": "uses", "to": "signalling", "why": "Famous names, galleries and prices act as signals of quality when buyers cannot judge for themselves.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-market", "type": "uses", "to": "information-asymmetry", "why": "Sellers, dealers and experts often know more about a work than buyers do.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-and-power", "type": "needs", "to": "art-criticism", "why": "Reading what an image is for needs the skill of reading it in context.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-and-power", "type": "uses", "to": "propaganda-media", "why": "Rulers have used images, music and stories to shape opinion.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-and-power", "type": "uses", "to": "censorship", "why": "Banned and restricted art shows where societies draw the limits of expression.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-colour", "type": "same-idea", "to": "colour-mixing", "why": "Mixing paint and light is exactly the colour mixing taught here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-perspective", "type": "same-idea", "to": "linear-perspective", "why": "Both are about drawing depth on a flat page.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-composition", "type": "same-idea", "to": "composition-balance", "why": "The school topic is the arrangement of shapes and balance named here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-pattern", "type": "same-idea", "to": "visual-pattern", "why": "Pattern, shape and texture in art are the repeating units described here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-drawing", "type": "same-idea", "to": "art-media-techniques", "why": "Drawing and painting are the materials and techniques covered here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-making", "type": "same-idea", "to": "art-media-techniques", "why": "Printmaking, sculpture and textiles are further materials and techniques.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-graphics", "type": "works-like", "to": "graphic-design", "why": "Graphic design is the part of this topic about image, type and message; illustration and animation go further.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-design", "type": "same-idea", "to": "design-iteration", "why": "Brief, research, prototype, test, improve is the design process.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-movements", "type": "same-idea", "to": "art-movements-style", "why": "Art movements are groups who shared a style.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-artists", "type": "works-like", "to": "art-movements-style", "why": "Studying artists' styles and influences is the heart of this idea.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-critique", "type": "same-idea", "to": "art-criticism", "why": "Describing and judging artworks is the same topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-pitch", "type": "same-idea", "to": "pitch-intervals", "why": "High and low notes are pitch.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-rhythm", "type": "same-idea", "to": "rhythm-metre", "why": "Beats and patterns in music are rhythm and metre.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-notation", "type": "same-idea", "to": "music-notation", "why": "Writing music as symbols is notation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-melody", "type": "same-idea", "to": "scales-keys", "why": "Melodies are built from the notes of a scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-melody", "type": "same-idea", "to": "chords-harmony", "why": "Harmony is what happens when notes sound together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-form", "type": "same-idea", "to": "musical-form", "why": "Sections that repeat or return are musical form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-composition", "type": "works-like", "to": "improvisation", "why": "Composing and improvising both make up new music, but one is planned and revised and the other is made in the moment.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-technology", "type": "same-idea", "to": "digital-audio-editing", "why": "Recording software and MIDI are covered here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-technology", "type": "same-idea", "to": "synthesis", "why": "Synthesisers are part of music technology.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-instruments", "type": "works-like", "to": "timbre-overtones", "why": "Each instrument family has its own overtone mix, which is why they sound different.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-drama", "type": "same-idea", "to": "performance-character", "why": "Becoming a character and speaking as them is performance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-poetry", "type": "same-idea", "to": "poetic-form", "why": "Rhyme, rhythm and fixed forms are poetic form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-stories", "type": "same-idea", "to": "narrative-structure", "why": "People, plot and setting make up narrative.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-stories", "type": "same-idea", "to": "genre-convention", "why": "Kinds of story from fairy tale to tragedy are genres.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-analysis", "type": "works-like", "to": "close-reading", "why": "Both back a point with evidence from the text, though close reading is about attending to how the words work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-figurative", "type": "same-idea", "to": "imagery-symbolism", "why": "Metaphors, similes and analogies are imagery.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-translation", "type": "works-like", "to": "literary-translation", "why": "Translating between languages meets the same trade-offs as literary translation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "copyright", "type": "uses", "to": "copyright-creators", "why": "The data question for model training is this law applied to datasets.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "needs", "to": "musical-form", "why": "A composer decides how sections repeat and return.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "needs", "to": "melody-motif", "why": "Pieces grow from motifs that are repeated and changed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "needs", "to": "chords-harmony", "why": "A composer chooses the chords that support the melody.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-composition", "type": "same-idea", "to": "composing-music", "why": "Making up new music includes composing.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-filters", "type": "works-like", "to": "photo-exposure", "why": "Taking the photo is exposure; the filters then edit the picture it produced.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rhythm-metre", "type": "needs", "to": "syllables-stress", "why": "Strong and weak beats are first met in the stress patterns of speech.", "status": "draft", "by": "auto-2026-12"}
+{"from": "close-reading", "type": "needs", "to": "semantics", "why": "A close reader works from what the words mean and how they combine.", "status": "draft", "by": "auto-2026-12"}
+{"from": "visual-pattern", "type": "uses", "to": "gestalt-grouping", "why": "Repeated units are seen as a group because the mind groups things that look alike.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-iteration", "type": "uses", "to": "creativity", "why": "Sketching several ideas before choosing one is creative thinking at work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "text-to-image", "type": "uses", "to": "art-movements-style", "why": "Prompts for image generators often name a style, treated as something that can be applied to any subject.", "status": "draft", "by": "auto-2026-12"}
+{"from": "melody-motif", "type": "uses", "to": "statistical-learning", "why": "Listeners pick up recurring note patterns just by hearing them, which is how motifs become familiar.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chords-harmony", "type": "uses", "to": "hearing-brain", "why": "The ear splits sound into frequency bands, so chords are heard as blends or clashes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterpoint", "type": "uses", "to": "hearing-brain", "why": "The brain separates several lines sounding at once, which is what lets a listener follow each voice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "intertextuality", "type": "uses", "to": "discourse", "why": "Meaning also comes from links between texts, beyond the sentences within one.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "uses", "to": "creativity", "why": "Composing is creative thinking carried out over several drafts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "visual-pattern", "type": "uses", "to": "groups", "why": "The symmetries of a repeating pattern form a group, and mathematicians have shown there are exactly 17 kinds of flat wallpaper pattern.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "uses", "to": "unique-factorisation", "why": "A power of 3 can never equal a power of 2, so stacking pure fifths can never land exactly on an octave.", "status": "draft", "by": "auto-2026-12"}

@@ -160,5 +160,15 @@
   "backbone": true,
   "field": true,
   "glyph": "✚"
+ },
+ "arts": {
+  "strand": "systems",
+  "name": "The arts",
+  "short": "Arts",
+  "q": "How people make and read pictures, music, stories and performance.",
+  "color": "#6E8B3D",
+  "backbone": true,
+  "field": true,
+  "glyph": "♪"
  }
 }
