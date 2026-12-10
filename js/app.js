@@ -59,10 +59,12 @@ function legacy(name, a, b){
   if (['home', 'trail', 'dna', 'check', 'open', 'across', 'roots', 'helix', 'map', 'idea'].includes(name)) return '#';
   return null;
 }
+/* The hash is decoded once in route(); a second decode of "80%" would throw, so later decodes must not. */
+const undo = t => { try { return decodeURIComponent(t); } catch { return t; } };
 function route(){
   const raw = location.hash.replace(/^#\/?/, '');
   if (!/^dive(\/|$)/.test(raw)) diveHush();
-  const [name, a, b] = decodeURIComponent(raw).split('/');
+  const [name, a, b] = undo(raw).split('/');
   hidePeek();
   if (!name || name === 'dive') return show('dive', () => renderDive(a || null));
   if (name === 'idea' && C[a]) return show('idea', () => withFull(a, () => renderIdea(a, b ? +b : null), views.idea));
@@ -394,7 +396,7 @@ function wireAtlasHead(v){
 function renderAtlas(key, term){
   const v = views.atlas;
   if (!WL){ v.innerHTML = '<div class="wrap"><p>The Atlas could not load.</p></div>'; return; }
-  const route = key === 'route' && term ? decodeURIComponent(term) : null;
+  const route = key === 'route' && term ? undo(term) : null;
   const sel = route ? null : atlasParse(key);
   if (!$('#atlasHost', v) || !atlasInst.page){
     v.innerHTML = `<div class="atlaspage"><div class="wrap">${atlasHead()}</div><div class="lens" id="lens"></div><div class="wrap athead"><h2>Every topic at once</h2><p>Each row is a subject, Year 1 on the left to Year 13 on the right. Tap any bar to see the topic and where it leads in AI.</p></div><div class="atlas-host" id="atlasHost"></div><div class="wrap">${atlasLegend()}</div></div>`;
@@ -414,7 +416,7 @@ function renderAtlas(key, term){
     return;
   }
   atlasInst.page.select(sel);
-  renderLens(sel, term ? decodeURIComponent(term) : null);
+  renderLens(sel, term ? undo(term) : null);
 }
 function selectInAtlas(h, scroll){
   history.pushState(null, '', '#atlas/' + atlasKey(h)); current = 'atlas' + location.hash;
@@ -517,7 +519,7 @@ const nodeTitle = (id, labels = {}) => labels[id] || (C[id] ? C[id].t : WL && WL
 
 /* ---------- Routes: a question answered from the graph, and the route drawn on the Subjects map ---------- */
 const LTY = id => (O.META && O.META.linkTypes.find(t => t.id === id)) || {label: id, color: '#7B828C', dash: []};
-const refsHtml = (t, labels) => esc(t).replace(/\[\[([^\]]+)\]\]/g, (_, id) => `<a class="aref" href="#atlas/${id}" style="--rc:${nodeColor(id)}">${esc(nodeTitle(id, labels))}</a>`).replace(/ → /g, '<span class="aar" aria-label="then">→</span>');
+const refsHtml = (t, labels) => esc(t).replace(/\[\[([^\]]+)\]\]/g, (_, id) => `<a class="aref" href="#atlas/${id}" style="--rc:${nodeColor(id)}">${esc(nodeTitle(id, labels))}</a>`).replace(/ → /g, '<span class="aar" aria-label="then">→</span><wbr>');
 function answerHtml(a){
   let html = '', chain = null;
   const close = () => { if (chain){ html += `<ol class="chain">${chain}</ol>`; chain = null; } };

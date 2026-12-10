@@ -20,7 +20,8 @@ const MEANING = new URL('../../data/meaning.json', import.meta.url);
 if (fs.existsSync(MEANING)) E.useMeaning(JSON.parse(fs.readFileSync(MEANING, 'utf8')));
 const verbose = process.argv.includes('--verbose');
 const dir = path.join(ROOT, 'ontology/questions');
-const qs = fs.readdirSync(dir).filter(f => f.endsWith('.jsonl')).flatMap(f => readJsonl(path.join(dir, f)));
+/* meaning-bank.jsonl is scored by tools/eval-meaning.mjs, as a percentage with a floor, not as pass-or-fail questions here. */
+const qs = fs.readdirSync(dir).filter(f => f.endsWith('.jsonl') && f !== 'meaning-bank.jsonl').flatMap(f => readJsonl(path.join(dir, f)));
 
 let pass = 0; const fails = [], filled = [];
 for (const item of qs){
