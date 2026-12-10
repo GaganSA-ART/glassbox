@@ -150,5 +150,15 @@
   "backbone": true,
   "field": true,
   "glyph": "△"
+ },
+ "health": {
+  "strand": "science",
+  "name": "Medicine and health",
+  "short": "Health",
+  "q": "How the body fails and heals, and how we know what helps.",
+  "color": "#D2504A",
+  "backbone": true,
+  "field": true,
+  "glyph": "✚"
  }
 }

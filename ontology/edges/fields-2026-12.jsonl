@@ -327,3 +327,138 @@
 {"from": "error-correcting-codes", "type": "uses", "to": "rings-fields", "why": "Strong codes such as Reed-Solomon do their arithmetic in finite fields.", "status": "draft", "by": "auto-2026-12"}
 {"from": "finite-element-analysis", "type": "uses", "to": "numerical-error", "why": "Results depend on mesh size and rounding, so engineers check how the answer changes as the mesh is refined.", "status": "draft", "by": "auto-2026-12"}
 {"from": "control-stability", "type": "needs", "to": "systems-feedback", "why": "A loop runs away when its correction comes back too late or too strongly, the question systems thinking asks of every loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "heart-pump", "type": "needs", "to": "breathing-circulation", "why": "The heart is the pump that drives the blood round the circuit described in breathing and blood.", "status": "draft", "by": "auto-2026-12"}
+{"from": "heart-pump", "type": "uses", "to": "blood-components", "why": "The blood the heart pumps is a liquid carrying cells and chemicals to every tissue.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-components", "type": "needs", "to": "biomolecules", "why": "Plasma carries proteins, sugars and fats, and red cells are packed with a protein called haemoglobin.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-components", "type": "part-of", "to": "breathing-circulation", "why": "Blood is the fluid half of the circulatory system that lungs, heart and vessels serve.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-pressure", "type": "needs", "to": "heart-pump", "why": "Pressure in the arteries comes from the heart squeezing blood into them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-pressure", "type": "uses", "to": "homeostasis", "why": "The body holds pressure steady by sensing it and adjusting vessel width and heart rate.", "status": "draft", "by": "auto-2026-12"}
+{"from": "gas-exchange-lungs", "type": "needs", "to": "breathing-circulation", "why": "This goes into the detail of the first half of breathing and blood.", "status": "draft", "by": "auto-2026-12"}
+{"from": "gas-exchange-lungs", "type": "needs", "to": "cell-membrane", "why": "Gases cross the thin sac walls by moving from high to low concentration through cell membranes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "muscle-contraction", "type": "needs", "to": "respiration", "why": "Contraction uses energy released by cell respiration, and tired muscle makes lactic acid without oxygen.", "status": "draft", "by": "auto-2026-12"}
+{"from": "muscle-contraction", "type": "needs", "to": "action-potential", "why": "A nerve impulse reaching the muscle is what starts the contraction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "muscle-contraction", "type": "needs", "to": "protein-roles", "why": "Muscle shortens through the movement of protein filaments.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ecg-heart-signal", "type": "needs", "to": "heart-pump", "why": "The trace shows the electrical wave that triggers each heartbeat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ecg-heart-signal", "type": "needs", "to": "action-potential", "why": "Each heartbeat is set off by a spreading wave of electrical impulses in heart cells.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ecg-heart-signal", "type": "uses", "to": "noise-signal", "why": "A trace is a small signal mixed with noise from muscle and movement, which has to be filtered out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "wound-healing", "type": "needs", "to": "inflammation", "why": "After the clot forms, the next stage of healing is the inflammation that clears germs and damaged cells.", "status": "draft", "by": "auto-2026-12"}
+{"from": "wound-healing", "type": "uses", "to": "stem-cells", "why": "Some new tissue, such as skin, is rebuilt by stem cells.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-clotting", "type": "needs", "to": "blood-components", "why": "Platelets and plasma proteins make the clot.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-clotting", "type": "part-of", "to": "wound-healing", "why": "Clotting seals the wound and is the first step of repair.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-clotting", "type": "needs", "to": "enzymes", "why": "Clotting is a chain of enzyme steps, each switching on the next.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fever", "type": "needs", "to": "temperature-control", "why": "A fever is the body's thermostat being set higher for a time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fever", "type": "part-of", "to": "innate-adaptive", "why": "Fever is one of the body's general defences against infection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sepsis", "type": "needs", "to": "pathogens", "why": "Sepsis starts with a serious infection by bacteria or other germs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sepsis", "type": "needs", "to": "inflammation", "why": "Sepsis is inflammation that spreads through the whole body and harms organs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infection-control", "type": "protects-against", "to": "pathogens", "why": "Hygiene breaks the route by which germs move between people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infection-control", "type": "needs", "to": "public-health", "why": "Clean hands and clean water are public health in its simplest form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "outbreak-investigation", "type": "uses", "to": "epidemic-models", "why": "Models show how spread should look, and investigators compare a real outbreak with that.", "status": "draft", "by": "auto-2026-12"}
+{"from": "outbreak-investigation", "type": "needs", "to": "incidence-prevalence", "why": "Investigators start by counting cases against what would normally be expected.", "status": "draft", "by": "auto-2026-12"}
+{"from": "outbreak-investigation", "type": "uses", "to": "contagion", "why": "Tracing contacts follows the links along which an infection passed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "zoonoses-one-health", "type": "needs", "to": "viruses", "why": "Many outbreaks begin when a virus from animals manages to infect people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "zoonoses-one-health", "type": "needs", "to": "pathogens", "why": "Germs from animals cause illness in people in the same ways as other germs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "needs", "to": "dose-response", "why": "Dose-response says how much drug gives what effect; this adds how the amount in the body changes over time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "needs", "to": "enzymes", "why": "Liver enzymes change most drugs into forms the body can remove.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "uses", "to": "kidneys", "why": "The kidneys clear many drugs, so poor kidney function can make a drug stay longer.", "status": "draft", "by": "auto-2026-12"}
+{"from": "drug-interactions", "type": "needs", "to": "pharmacokinetics", "why": "Many interactions happen because one drug changes how another is broken down.", "status": "draft", "by": "auto-2026-12"}
+{"from": "drug-interactions", "type": "needs", "to": "side-effects", "why": "Interactions are a main way an otherwise safe medicine causes harm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "antimicrobial-stewardship", "type": "needs", "to": "antibiotic-resistance", "why": "Stewardship exists because use of antibiotics selects for resistant germs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "antimicrobial-stewardship", "type": "needs", "to": "antibiotics-antivirals", "why": "Using the right drug for the right germ is the starting point.", "status": "draft", "by": "auto-2026-12"}
+{"from": "antimicrobial-stewardship", "type": "protects-against", "to": "antibiotic-resistance", "why": "Careful prescribing slows the rise of resistant strains.", "status": "draft", "by": "auto-2026-12"}
+{"from": "anaesthesia-basics", "type": "needs", "to": "touch-pain", "why": "Pain relief works by blocking the pain signals on their way to the brain or the brain's awareness of them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "anaesthesia-basics", "type": "needs", "to": "drug-action", "why": "Anaesthetic drugs act on proteins in nerve cells, such as ion channels and receptors.", "status": "draft", "by": "auto-2026-12"}
+{"from": "surgery-basics", "type": "needs", "to": "wound-healing", "why": "Every operation makes a wound that has to heal.", "status": "draft", "by": "auto-2026-12"}
+{"from": "surgery-basics", "type": "needs", "to": "anaesthesia-basics", "why": "Most operations depend on safe anaesthesia.", "status": "draft", "by": "auto-2026-12"}
+{"from": "surgery-basics", "type": "uses", "to": "medical-imaging", "why": "Scans show surgeons what is wrong before and during an operation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-history", "type": "needs", "to": "health-disease", "why": "Knowing the many causes of disease tells a doctor what to ask about.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-history", "type": "part-of", "to": "diagnosis-tests", "why": "Taking a history is the first step in how doctors reach a diagnosis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "physical-examination", "type": "needs", "to": "clinical-history", "why": "The history decides what to look for in the examination.", "status": "draft", "by": "auto-2026-12"}
+{"from": "physical-examination", "type": "part-of", "to": "diagnosis-tests", "why": "Examination findings are among the clues doctors combine.", "status": "draft", "by": "auto-2026-12"}
+{"from": "differential-diagnosis", "type": "needs", "to": "base-rates", "why": "A rare cause is less likely than a common one with the same signs, so how common each is guides the ranking.", "status": "draft", "by": "auto-2026-12"}
+{"from": "differential-diagnosis", "type": "needs", "to": "physical-examination", "why": "The list is built from the history and the signs found.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prognosis", "type": "needs", "to": "health-disease", "why": "Prognosis follows from what the disease is and how it usually runs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensitivity-specificity", "type": "needs", "to": "screening", "why": "They put numbers on the false-alarm problem raised in screening.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensitivity-specificity", "type": "needs", "to": "base-rates", "why": "How trustworthy a positive result is depends on both these figures and how common the illness is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensitivity-specificity", "type": "needs", "to": "diagnosis-tests", "why": "They are the standard ways to describe how good a test is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "incidence-prevalence", "type": "needs", "to": "sampling-stats", "why": "Both are estimated by counting a sample of a population.", "status": "draft", "by": "auto-2026-12"}
+{"from": "incidence-prevalence", "type": "needs", "to": "public-health", "why": "Public health begins with measuring how much illness there is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "needs", "to": "selection-bias", "why": "Both designs can be misled by how people ended up in the groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "needs", "to": "confounders", "why": "Without randomising, other differences between groups can explain the result.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "needs", "to": "incidence-prevalence", "why": "The designs measure and compare rates of disease in exposed and unexposed groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "placebo-blinding", "type": "needs", "to": "clinical-trial", "why": "Placebo and blinding are the main tools that make a trial fair.", "status": "draft", "by": "auto-2026-12"}
+{"from": "placebo-blinding", "type": "uses", "to": "confirmation-bias", "why": "Blinding stops the hopes of patients and researchers from steering what they notice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "relative-absolute-risk", "type": "needs", "to": "base-rates", "why": "The starting risk decides how much a relative change matters in real terms.", "status": "draft", "by": "auto-2026-12"}
+{"from": "relative-absolute-risk", "type": "uses", "to": "statistical-evidence", "why": "Reading a study means asking how big the effect is as well as whether it is real.", "status": "draft", "by": "auto-2026-12"}
+{"from": "number-needed-to-treat", "type": "needs", "to": "relative-absolute-risk", "why": "It is calculated from the absolute difference in risk.", "status": "draft", "by": "auto-2026-12"}
+{"from": "number-needed-to-treat", "type": "uses", "to": "cost-benefit", "why": "It lets benefits be weighed against cost and harm per person treated.", "status": "draft", "by": "auto-2026-12"}
+{"from": "evidence-hierarchy", "type": "needs", "to": "scientific-method", "why": "The ranking follows how well each design guards against being fooled.", "status": "draft", "by": "auto-2026-12"}
+{"from": "evidence-hierarchy", "type": "needs", "to": "clinical-trial", "why": "Randomised trials sit near the top because chance, not choice, makes the groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "evidence-hierarchy", "type": "uses", "to": "peer-review", "why": "Published studies are checked by other experts, which adds some trust but is not a guarantee.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systematic-reviews", "type": "needs", "to": "evidence-hierarchy", "why": "Reviews of trials sit at the top of the ranking.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systematic-reviews", "type": "needs", "to": "confidence-intervals", "why": "Combining studies usually narrows the range of the estimated effect.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systematic-reviews", "type": "uses", "to": "replication-crisis", "why": "A review can show whether a striking result has been repeated.", "status": "draft", "by": "auto-2026-12"}
+{"from": "overdiagnosis", "type": "needs", "to": "screening", "why": "Overdiagnosis is a cost of screening that is hard to see.", "status": "draft", "by": "auto-2026-12"}
+{"from": "overdiagnosis", "type": "needs", "to": "sensitivity-specificity", "why": "Overdiagnosis is not a false alarm: the test is right that the abnormality is there, but it would never have caused harm. Tests that find ever smaller abnormalities find more of it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "overdiagnosis", "type": "uses", "to": "bioethics", "why": "Deciding how much to look for weighs possible benefit against harm to healthy people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prevention-levels", "type": "needs", "to": "public-health", "why": "Prevention is the main business of public health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prevention-levels", "type": "needs", "to": "health-disease", "why": "Which level applies depends on the stage and cause of the disease.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prevention-levels", "type": "uses", "to": "screening", "why": "Screening is the commonest form of secondary prevention.", "status": "draft", "by": "auto-2026-12"}
+{"from": "balanced-diet", "type": "needs", "to": "digestion", "why": "Food is useful only after the gut breaks it down and absorbs it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "balanced-diet", "type": "needs", "to": "biomolecules", "why": "The main food groups are carbohydrates, fats and proteins.", "status": "draft", "by": "auto-2026-12"}
+{"from": "balanced-diet", "type": "uses", "to": "blood-sugar", "why": "Both too much and too little energy intake show up in how the body handles sugar.", "status": "draft", "by": "auto-2026-12"}
+{"from": "noncommunicable-disease", "type": "needs", "to": "health-disease", "why": "This is the group of diseases that are not caused by a germ passing between people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "noncommunicable-disease", "type": "uses", "to": "genetic-variation", "why": "Inherited differences change the risk, though habits and surroundings add to it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "exercise-physiology", "type": "needs", "to": "muscle-contraction", "why": "Training changes muscle and the systems that feed it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "exercise-physiology", "type": "needs", "to": "homeostasis", "why": "Exercise tests the body's control of temperature, sugar and breathing.", "status": "draft", "by": "auto-2026-12"}
+{"from": "exercise-physiology", "type": "uses", "to": "blood-sugar", "why": "Active muscle takes up more sugar from the blood.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sleep-health", "type": "needs", "to": "sleep-stages", "why": "Knowing what sleep is made of helps in understanding what is lost when it is cut short.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sleep-health", "type": "uses", "to": "circadian", "why": "Shift work and late light disturb the body clock and are linked with worse health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sleep-health", "type": "uses", "to": "mental-health-basics", "why": "Sleep problems and mood problems often go together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-course-health", "type": "needs", "to": "ageing", "why": "Ageing is the later part of the long pathway this idea follows.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-course-health", "type": "needs", "to": "neural-development", "why": "Early years shape the developing brain and body, with effects that last.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-course-health", "type": "uses", "to": "confounders", "why": "Linking early life to later illness is hard because many other things change in between.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-health", "type": "needs", "to": "public-health", "why": "Global health is public health across countries with very different resources.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-health", "type": "needs", "to": "life-expectancy", "why": "Differences in life expectancy and causes of death are the starting evidence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-health", "type": "uses", "to": "inequality", "why": "Income gaps, within and between countries, track gaps in health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-inequalities", "type": "needs", "to": "public-health", "why": "Reducing gaps is a main aim of public health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-inequalities", "type": "needs", "to": "inequality", "why": "Health differences follow differences in income and living conditions.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-systems", "type": "needs", "to": "public-health", "why": "Health systems carry out public health and also treat individuals.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-systems", "type": "uses", "to": "cost-benefit", "why": "Systems decide what to fund by comparing benefits with costs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "patient-safety", "type": "needs", "to": "heuristics-biases", "why": "Common errors of judgement lie behind many mistakes in care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "medical-devices", "type": "needs", "to": "regulation", "why": "Devices are controlled by regulators who ask for evidence before use.", "status": "draft", "by": "auto-2026-12"}
+{"from": "medical-devices", "type": "needs", "to": "medical-ethics", "why": "Device makers and users owe patients safety and honesty about risks.", "status": "draft", "by": "auto-2026-12"}
+{"from": "medical-devices", "type": "uses", "to": "medical-imaging", "why": "Scanners are among the most complex medical devices.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-records", "type": "needs", "to": "medical-ethics", "why": "Confidentiality is one of the oldest rules of medicine.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-records", "type": "needs", "to": "databases", "why": "Records are stored and found in databases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-records", "type": "uses", "to": "consent", "why": "Using records beyond a patient's own care raises questions of consent.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-risk-scores", "type": "needs", "to": "prognosis", "why": "Scores turn the idea of prognosis into a number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-risk-scores", "type": "uses", "to": "logistic", "why": "Many scores come from logistic or Cox regression fitted to patient data, or are simplified into points tables.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-risk-scores", "type": "uses", "to": "calibration", "why": "A score is useful only if its stated chances match what happens.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hospital-data-shift", "type": "needs", "to": "clinical-risk-scores", "why": "Scores and models are built on one set of patients and then applied to others.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hospital-data-shift", "type": "needs", "to": "drift", "why": "This is a spatial form of the same mismatch between training and use.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hospital-data-shift", "type": "uses", "to": "data-bias", "why": "Differences in who attends a hospital are one cause of the shift.", "status": "draft", "by": "auto-2026-12"}
+{"from": "palliative-care", "type": "needs", "to": "medical-ethics", "why": "Decisions at the end of life rest on consent, dignity and the patient's wishes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "palliative-care", "type": "needs", "to": "prognosis", "why": "Knowing the likely course helps plan care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "palliative-care", "type": "uses", "to": "touch-pain", "why": "Controlling pain is a main part of palliative care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-expectancy", "type": "needs", "to": "average", "why": "Life expectancy is an average over a population, and averages hide who dies when.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-expectancy", "type": "uses", "to": "population-growth", "why": "Falling death rates changed the shape of populations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-expectancy", "type": "uses", "to": "public-health", "why": "Clean water, vaccines, better food and later medicines are all part of the rise, and historians still argue over how much each counted.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-body-systems", "type": "same-idea", "to": "heart-pump", "why": "The school topic on body systems teaches the heart and lungs as organs that this idea explains in detail.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-body-systems", "type": "same-idea", "to": "gas-exchange-lungs", "why": "The school topic on body systems introduces the lungs that this idea explains in detail.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pe-muscles", "type": "same-idea", "to": "muscle-contraction", "why": "The school topic on muscles covers how muscles work and tire, which this idea explains at cell level.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pe-heart", "type": "works-like", "to": "ecg-heart-signal", "why": "Heart rate data and the ECG both measure the heart beat by beat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-health", "type": "same-idea", "to": "noncommunicable-disease", "why": "The school topic on health and disease covers lifestyle diseases such as heart disease and diabetes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-nutrition", "type": "same-idea", "to": "balanced-diet", "why": "The school topic on diet and nutrition is this idea.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pe-fitness", "type": "same-idea", "to": "exercise-physiology", "why": "The school topic on fitness covers what training does to the body.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ps-sleep", "type": "works-like", "to": "sleep-health", "why": "The sleep topic covers why we sleep, and this idea carries that on to what happens to health when sleep is cut short.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-immune", "type": "same-idea", "to": "fever", "why": "The school topic on the immune system covers the body's defences, of which fever is one.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-health", "type": "works-like", "to": "sensitivity-specificity", "why": "The health topic covers how diseases are found, and this idea puts numbers on how far a test result can be trusted.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-homeostasis", "type": "same-idea", "to": "blood-pressure", "why": "Blood pressure is one of the body variables kept steady by feedback.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "uses", "to": "relative-absolute-risk", "why": "Cohort studies report risk ratios, and case-control studies report odds ratios.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-medicine-history", "type": "same-idea", "to": "infection-control", "why": "The history of medicine tells how hand washing and clean practice came to be accepted, which is the idea of infection control.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cancer", "type": "kind-of", "to": "noncommunicable-disease", "why": "Cancer builds up over years through genes, habits and surroundings, and it is counted among the long-term diseases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "triage", "type": "uses", "to": "differential-diagnosis", "why": "Both weigh how likely and how dangerous a problem is, but triage does it in a minute.", "status": "draft", "by": "auto-2026-12"}
+{"from": "triage", "type": "needs", "to": "prognosis", "why": "Triage ranks patients by how fast they are likely to get worse, which is a quick, short-term prognosis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "heart-pump", "type": "needs", "to": "muscle-contraction", "why": "The heart is a muscle that contracts in the same way.", "status": "draft", "by": "auto-2026-12"}
+{"from": "triage", "type": "uses", "to": "diagnosis-tests", "why": "A triage nurse takes quick measurements such as pulse, breathing rate and temperature, the simplest of the clues doctors use to reach a diagnosis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "uses", "to": "ode-basics", "why": "When the body clears a fixed fraction of a drug each hour, a simple differential equation gives exponential decay and a steady half-life.", "status": "draft", "by": "auto-2026-12"}

@@ -116,3 +116,8 @@
 {"id": "f-eng-3", "who": "Curious adult", "q": "What is metal fatigue?", "expect": {"ok": true, "focus": "metal-fatigue"}}
 {"id": "f-eng-4", "who": "Year 10 pupil", "q": "What is a truss?", "expect": {"ok": true, "focus": "trusses"}}
 {"id": "f-eng-5", "who": "Undergraduate", "q": "How much data can a noisy channel carry?", "expect": {"ok": true, "focus": "channel-capacity"}}
+{"id": "f-health-1", "who": "Curious adult", "q": "What is sepsis?", "expect": {"ok": true, "focus": "sepsis"}}
+{"id": "f-health-2", "who": "Year 12 pupil", "q": "What is the difference between sensitivity and specificity?", "expect": {"ok": true, "focus": "sensitivity-specificity"}}
+{"id": "f-health-3", "who": "Undergraduate", "q": "What is a cohort study?", "expect": {"ok": true, "focus": "cohort-case-control"}}
+{"id": "f-health-4", "who": "Year 8 pupil", "q": "Why does a fever happen?", "expect": {"ok": true, "focus": "fever"}}
+{"id": "f-health-5", "who": "Curious adult", "q": "What is overdiagnosis?", "expect": {"ok": true, "focus": "overdiagnosis"}}
