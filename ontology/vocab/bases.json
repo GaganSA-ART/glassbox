@@ -140,5 +140,15 @@
   "backbone": true,
   "field": true,
   "glyph": "⧖"
+ },
+ "eng": {
+  "strand": "systems",
+  "name": "Engineering",
+  "short": "Engineering",
+  "q": "How people design and build things that work and stay safe.",
+  "color": "#56709A",
+  "backbone": true,
+  "field": true,
+  "glyph": "△"
  }
 }
