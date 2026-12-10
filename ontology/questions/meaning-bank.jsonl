@@ -1,0 +1,150 @@
+{"id":"mq001","q":"when i throw a ball why does it go in a curve and not straight","who":"year7","kind":"loose","want":"projectiles"}
+{"id":"mq002","q":"is a virus alive and why cant it make copys of itself on its own","who":"year7","kind":"loose","want":"viruses"}
+{"id":"mq003","q":"cant taste anythng when my nose is blocked why","who":"year7","kind":"spelling","want":"smell-taste"}
+{"id":"mq004","q":"why do we dreem when we sleep","who":"year7","kind":"spelling","want":"dreaming"}
+{"id":"mq005","q":"why do sharks and dolphins look so alike when one is a fish and one is a mammal","who":"year7","kind":"loose","want":"convergent-evolution"}
+{"id":"mq006","q":"why are all the elements in that big chart on the science classroom wall in rows and columns","who":"year7","kind":"loose","want":"periodic-table"}
+{"id":"mq007","q":"what is a share in a company and why do people buy and sell them","who":"year7","kind":"loose","want":"stock-markets"}
+{"id":"mq008","q":"why does a metal spoon get hot in my tea but the plastic handle doesnt","who":"year7","kind":"loose","want":"heat-transfer"}
+{"id":"mq009","q":"how do cells get energy out of glucose, with and without oxygen","who":"alevel","kind":"loose","want":"respiration"}
+{"id":"mq010","q":"price elasticity of demand: why is demand for petrol so unresponsive when price goes up","who":"alevel","kind":"mixed","want":"elasticity"}
+{"id":"mq011","q":"what does p less than 0.05 actually mean in my stats coursework, signifcance","who":"alevel","kind":"spelling","want":"hypothesis-tests"}
+{"id":"mq012","q":"difference between reasoning that guarantees the conclusion and reasoning that only makes it likely, for philosophy essay","who":"alevel","kind":"loose","want":"deduction-induction"}
+{"id":"mq013","q":"faint radiation coming from every direction in the sky left over from the early universe","who":"alevel","kind":"loose","want":"cosmic-background"}
+{"id":"mq014","q":"why does light through two narrow slits make bright and dark stripes, diffraction and interferance","who":"alevel","kind":"spelling","want":"wave-interference"}
+{"id":"mq015","q":"ice cream sales and drownings rise together, how do i argue correlation does not imply causation","who":"alevel","kind":"mixed","want":"correlation-cause"}
+{"id":"mq016","q":"our classifier says 80% confident but is only right 60% of the time, are the probabilities calibrated","who":"career","kind":"mixed","want":"calibration"}
+{"id":"mq017","q":"how do we make sure training and live prediction compute inputs the same way, from one shared place","who":"career","kind":"loose","want":"feature-store"}
+{"id":"mq018","q":"which language do analysts use to pull and join data from database tables at work","who":"career","kind":"loose","want":"sql"}
+{"id":"mq019","q":"need a tamper-proof record of what our ai agent did and who authorised it for compliance","who":"career","kind":"loose","want":"audit-logs"}
+{"id":"mq020","q":"how do i stop our ai agent having more permissions than its job needs","who":"career","kind":"loose","want":"access-control"}
+{"id":"mq021","q":"how does xgboost build trees one after another to fix earlier mistakes","who":"career","kind":"mixed","want":"boosting"}
+{"id":"mq022","q":"regression from only 30 data points where i still need honest uncertainty bands, a distribution over functions","who":"phd","kind":"loose","want":"gaussian-processes"}
+{"id":"mq023","q":"how do I maximize a function subject to an equality constraint, lagrangian and pricing the constraint","who":"phd","kind":"spelling","want":"lagrange"}
+{"id":"mq024","q":"fitting a mixture model with missing labels by alternating E and M steps, why does it converge","who":"phd","kind":"mixed","want":"em"}
+{"id":"mq025","q":"from an economics view, how do I design incentives and write the rules so self-interested players reveal their true values","who":"phd","kind":"loose","want":"mechanism-design"}
+{"id":"mq026","q":"probability that a system occupies a state as a function of its energy and temperature, exp(-E/kT)","who":"phd","kind":"loose","want":"boltzmann-distribution"}
+{"id":"mq027","q":"estimating a hidden state from noisy sensor readings over time, kalman filter or hidden markov","who":"phd","kind":"mixed","want":"time-models"}
+{"id":"mq028","q":"does the chain of thought an LLM writes reflect how it really got its answer or is it post hoc","who":"phd","kind":"loose","want":"cot-faithfulness"}
+{"id":"mq029","q":"as a physicist: is observation theory-laden, do my instruments already presuppose the theory I test","who":"phd","kind":"mixed","want":"observation-theory"}
+{"id":"mq030","q":"chinchilla result: given fixed FLOPs how should i split between parameters and training tokens","who":"phd","kind":"mixed","want":"compute-optimal"}
+{"id":"mq031","q":"how do systems avoid losing jobs when a downstream service is slow or down, message queue style","who":"career","kind":"mixed","want":"queues"}
+{"id":"mq032","q":"why does a ball slow down and stop rolling on the floor when nobody is touching it","who":"year7","kind":"loose","want":"friction-drag"}
+{"id":"mq033","q":"why does my hair stand up and crackle after i take off my woolly hat","who":"year7","kind":"loose","want":"static-charge"}
+{"id":"mq034","q":"who eats who in a forest and what happens to the dead leaves","who":"year7","kind":"loose","want":"food-webs"}
+{"id":"mq035","q":"why does my hand pull away from something hot before i even feel it","who":"year7","kind":"loose","want":"spinal-reflex"}
+{"id":"mq036","q":"why can the word bank mean the side of a river and also a place for money","who":"year7","kind":"loose","want":"polysemy"}
+{"id":"mq037","q":"how do dinasaur bones turn into stone fosils in the ground","who":"year7","kind":"spelling","want":"fossils"}
+{"id":"mq038","q":"whats an algorithm and why do teachers say its like a recipe","who":"year7","kind":"mixed","want":"algorithm"}
+{"id":"mq039","q":"why does a wine glass shatter when a singer holds one exact note","who":"alevel","kind":"loose","want":"resonance"}
+{"id":"mq040","q":"wave equation v = f lambda: if frequency doubles what happens to the wavelength","who":"alevel","kind":"mixed","want":"wave-speed"}
+{"id":"mq041","q":"if both parents have brown eyes how can their child have blue eyes","who":"alevel","kind":"loose","want":"dominance"}
+{"id":"mq042","q":"why do plant cells go floppy when put in very salty water","who":"alevel","kind":"loose","want":"transport"}
+{"id":"mq043","q":"why does losing 20 pounds feel worse than finding 20 pounds feels good","who":"alevel","kind":"loose","want":"prospect-theory"}
+{"id":"mq044","q":"bias varience tradeoff explained simply for my ml exam","who":"alevel","kind":"spelling","want":"bias-variance"}
+{"id":"mq045","q":"probability of rolling a six given that i already know the number is even","who":"alevel","kind":"loose","want":"conditional"}
+{"id":"mq046","q":"why do i feel uneasy and make excuses after doing something against my own beliefs","who":"alevel","kind":"loose","want":"cognitive-dissonance"}
+{"id":"mq047","q":"how does the invisible hand know how much bread to bake with nobody in charge","who":"alevel","kind":"mixed","want":"price-signals"}
+{"id":"mq048","q":"model scored 99 percent in testing but flopped live, someone said info from the future got in","who":"career","kind":"loose","want":"leakage"}
+{"id":"mq049","q":"our chatbot confidently told a client about a refund policy that does not exist","who":"career","kind":"loose","want":"hallucination"}
+{"id":"mq050","q":"fraud model: how do i lay out the real frauds it missed and the false alarms in one table","who":"career","kind":"loose","want":"confusion-matrix"}
+{"id":"mq051","q":"got a new spreadsheet of data, what should i do before building any model","who":"career","kind":"loose","want":"eda"}
+{"id":"mq052","q":"terraform: writing servers and networks in files so we can rebuild identical environments","who":"career","kind":"mixed","want":"iac"}
+{"id":"mq053","q":"counterexamples where a justified true belief is right only by luck, like the stopped clock","who":"phd","kind":"mixed","want":"gettier-cases"}
+{"id":"mq054","q":"why does my gradient thing keep blowing up in deep nets with many layers","who":"phd","kind":"mixed","want":"vanishing"}
+{"id":"mq055","q":"soft clustering where each cluster is a gaussian, which cluster did each point come from","who":"phd","kind":"mixed","want":"gmm"}
+{"id":"mq056","q":"estimating gradients of a variational circuit on real hardware without finite differences","who":"phd","kind":"loose","want":"parameter-shift"}
+{"id":"mq057","q":"what can patients with focal brain damage and double dissociations tell us about function","who":"phd","kind":"loose","want":"lesion-studies"}
+{"id":"mq058","q":"scale-free networks: why do a few nodes end up with most of the links","who":"phd","kind":"mixed","want":"hubs"}
+{"id":"mq059","q":"std error vs std deviation which one do i report for my sample mean","who":"phd","kind":"spelling","want":"sampling-distribution"}
+{"id":"mq060","q":"how do plants make their own food from sunlight","who":"year7","kind":"loose","want":"photosynthesis"}
+{"id":"mq061","q":"why does the moon look like a different shape every few weeks","who":"year7","kind":"loose","want":"earth-moon-sun"}
+{"id":"mq062","q":"what happens to my lunch after i swallow it","who":"year7","kind":"loose","want":"digestion"}
+{"id":"mq063","q":"why is my bulb dimmer when the wire is really long and thin","who":"year7","kind":"loose","want":"resistance-ohm"}
+{"id":"mq064","q":"wat is antimater, is it real or just in star trek","who":"year7","kind":"spelling","want":"antimatter"}
+{"id":"mq065","q":"how do rocks slowly turn into other kinds of rock over millions of years","who":"year7","kind":"loose","want":"rock-cycle"}
+{"id":"mq066","q":"why do i get so tired after flying to another contry","who":"year7","kind":"spelling","want":"circadian"}
+{"id":"mq067","q":"in my equilibrium exam question, what happens if i add more reactant or raise the pressure","who":"alevel","kind":"loose","want":"le-chatelier"}
+{"id":"mq068","q":"heterozygous x heterozygous cross, how do i work out the 3:1 ratio of offspring","who":"alevel","kind":"mixed","want":"punnett"}
+{"id":"mq069","q":"depolarisation, threshold and all-or-nothing in a neurone, how does the signal travel along the axon","who":"alevel","kind":"mixed","want":"action-potential"}
+{"id":"mq070","q":"how many grams of carbon dioxide do i get from burning 10 g of methane","who":"alevel","kind":"loose","want":"stoichiometry"}
+{"id":"mq071","q":"poll says 52% plus or minus 3, what does the 95% actually mean","who":"alevel","kind":"mixed","want":"confidence-intervals"}
+{"id":"mq072","q":"how do gametes end up with half the chromosomes of normal cells","who":"alevel","kind":"loose","want":"meiosis"}
+{"id":"mq073","q":"what is the square root of minus one and why do we even need it","who":"alevel","kind":"loose","want":"complex-numbers"}
+{"id":"mq074","q":"how to find the exact area under a curve, intergrals revision","who":"alevel","kind":"spelling","want":"integrals"}
+{"id":"mq075","q":"how did LIGO detect ripples from two black holes merging","who":"alevel","kind":"mixed","want":"gravitational-waves"}
+{"id":"mq076","q":"how do i check our website will not fall over when a thousand people use it at once","who":"career","kind":"loose","want":"load-testing"}
+{"id":"mq077","q":"shortcuts the team took building our ML system last year keep slowing down every new feature we build","who":"career","kind":"loose","want":"tech-debt"}
+{"id":"mq078","q":"how do i get a script to run automatically every morning, like a cron job","who":"career","kind":"mixed","want":"scheduling"}
+{"id":"mq079","q":"my model got worse months after launch because customers changed behaviour, drifted?","who":"career","kind":"mixed","want":"drift"}
+{"id":"mq080","q":"my manager wants to know how long the project will take, how do i estimate it","who":"career","kind":"loose","want":"estimation"}
+{"id":"mq081","q":"what is it actually like being paged at 3am as an engineer and how do rotas work","who":"career","kind":"loose","want":"on-call"}
+{"id":"mq082","q":"send easy questions to a cheap llm and hard ones to a big one, how","who":"career","kind":"mixed","want":"model-routing"}
+{"id":"mq083","q":"how do i test a ml model b4 shipping it, not just look at accuracy","who":"career","kind":"spelling","want":"ml-tests"}
+{"id":"mq084","q":"Metropolis-Hastings to draw samples from a posterior when the normalising constant is intractable","who":"phd","kind":"mixed","want":"mcmc"}
+{"id":"mq085","q":"KL divergance between my fitted gaussian and the true distribution, why is it asymmetric","who":"phd","kind":"spelling","want":"kl-divergence"}
+{"id":"mq086","q":"factorising a data matrix into rotations and stretches, keeping only the biggest singular values for the best approximation","who":"phd","kind":"mixed","want":"svd"}
+{"id":"mq087","q":"why do superconducting qubits lose their state so fast from the environment","who":"phd","kind":"loose","want":"decoherence"}
+{"id":"mq088","q":"what is the minimum heat dissipated when a computer irreversibly wipes one bit of memory","who":"phd","kind":"loose","want":"landauer"}
+{"id":"mq089","q":"how can the tokens an LLM manipulates mean anything if they never touch the world","who":"phd","kind":"loose","want":"symbol-grounding"}
+{"id":"mq090","q":"can any consistent axiom system for arithmetic prove every true statement","who":"phd","kind":"loose","want":"godel-limits"}
+{"id":"mq091","q":"how do the parts of my eye turn light into a picture i can see","who":"year7","kind":"loose","want":"eye"}
+{"id":"mq092","q":"why cant even light escape from that dark thing in space that sucks in everything","who":"year7","kind":"loose","want":"black-holes"}
+{"id":"mq093","q":"how do scientists work out where an earthquake started and how big it was","who":"year7","kind":"loose","want":"seismic-waves"}
+{"id":"mq094","q":"my dog runs to the door when he hears the lead jingle, why does he do that","who":"year7","kind":"loose","want":"classical-conditioning"}
+{"id":"mq095","q":"why do the bulbs get dimmer when i put more in one loop but not when each has its own wire","who":"year7","kind":"loose","want":"series-parallel"}
+{"id":"mq096","q":"how do i work out probabilty of rolling a six twice in a row","who":"year7","kind":"spelling","want":"probability"}
+{"id":"mq097","q":"what is the brain of a computer actually doing when it runs my game","who":"year7","kind":"loose","want":"cpu"}
+{"id":"mq098","q":"Hess cycle question: why can I get an enthalpy change by going a different route round","who":"alevel","kind":"mixed","want":"enthalpy"}
+{"id":"mq099","q":"how do I differentiate something when there is a function inside another function, chain rule steps","who":"alevel","kind":"mixed","want":"chain-rule"}
+{"id":"mq100","q":"people watching a video counting passes did not notice something big walking through, why","who":"alevel","kind":"loose","want":"change-inattentional-blindness"}
+{"id":"mq101","q":"reaction never goes all the way, forward and backward rates are equal and amounts stay constant","who":"alevel","kind":"loose","want":"equilibrium-chem"}
+{"id":"mq102","q":"Mill's rule on when the state may stop you doing something, philosophy essay help","who":"alevel","kind":"mixed","want":"harm-principle"}
+{"id":"mq103","q":"our devops team keeps talking about a tool that places and restarts containers across lots of servers","who":"career","kind":"loose","want":"kubernetes"}
+{"id":"mq104","q":"half my spreadsheet columns have blanks, do I delete those rows or fill them in","who":"career","kind":"loose","want":"missing-values"}
+{"id":"mq105","q":"how does a streaming site guess which show I will like next from what others watched","who":"career","kind":"loose","want":"recommenders"}
+{"id":"mq106","q":"why does everyone suddenly pile into the same trend or stock without checking for themselves","who":"career","kind":"loose","want":"herding"}
+{"id":"mq107","q":"who gets to use which datasets in our company and how is that actually enforced, data governance","who":"career","kind":"mixed","want":"data-governance"}
+{"id":"mq108","q":"why does the chatbot bill me by tkns, what even is one","who":"career","kind":"spelling","want":"tokens"}
+{"id":"mq109","q":"how do devs write small checks that tell them code still works after every change","who":"career","kind":"loose","want":"testing"}
+{"id":"mq110","q":"how do I prove to my boss the model saves real money, not just that accuracy is good","who":"career","kind":"loose","want":"business-metrics"}
+{"id":"mq111","q":"should our services talk over normal REST web requests or something faster and typed","who":"career","kind":"mixed","want":"rest-grpc"}
+{"id":"mq112","q":"why were people a few generations ago scoring lower on IQ tests than kids do now","who":"phd","kind":"loose","want":"flynn-effect"}
+{"id":"mq113","q":"I want confidence intervals without assuming a distribution, resampling my own data repeatedly, bootstraping?","who":"phd","kind":"spelling","want":"bootstrap"}
+{"id":"mq114","q":"both players only care about picking the same option, like which side of the road to drive on","who":"phd","kind":"loose","want":"coordination"}
+{"id":"mq115","q":"how do I pick parameters so the observed data is most probable, MLE derivation","who":"phd","kind":"spelling","want":"mle"}
+{"id":"mq116","q":"pulling superposed features out of a transformer's activations into readable directions with an autoencoder","who":"phd","kind":"mixed","want":"sparse-autoencoders"}
+{"id":"mq117","q":"Clark and Chalmers: can my notebook count as part of my cognition rather than just a tool","who":"phd","kind":"mixed","want":"extended-mind"}
+{"id":"mq118","q":"two rival theories fit all the same data, how can a scientist choose between them","who":"phd","kind":"loose","want":"underdetermination"}
+{"id":"mq119","q":"POMDP style decisions where the agent only gets noisy glimpses of the world and has to act on what it thinks is going on","who":"phd","kind":"mixed","want":"pomdp"}
+{"id":"mq120","q":"backprop runs out of memory, can I recompute some activations in the backward pass instead of storing them all","who":"phd","kind":"loose","want":"grad-checkpointing"}
+{"id":"mq121","q":"why do the continents move and how come earthquakes happen at the edges of them","who":"year7","kind":"loose","want":"plate-tectonics"}
+{"id":"mq122","q":"what does insulin do and why do diabetics need it after eating sugar","who":"year7","kind":"mixed","want":"blood-sugar"}
+{"id":"mq123","q":"how do you tell if somthing is a acid or alkali, what is the ph scale for","who":"year7","kind":"spelling","want":"acids-bases"}
+{"id":"mq124","q":"how can a battery make electricity when its just chemicals inside a case","who":"year7","kind":"loose","want":"batteries"}
+{"id":"mq125","q":"how did one animal speceis turn into 2 diffrent ones over millions of yrs","who":"year7","kind":"spelling","want":"speciation"}
+{"id":"mq126","q":"is a bit just a 1 or a 0 in a computer? how many make a byte","who":"year7","kind":"mixed","want":"bits"}
+{"id":"mq127","q":"why do u get pushed sideways in a car when it goes round a corner fast","who":"year7","kind":"spelling","want":"circular-motion"}
+{"id":"mq128","q":"how does light travel down a glass cable for the internet and not leak out","who":"year7","kind":"loose","want":"lasers-fibre"}
+{"id":"mq129","q":"revising: what happens at the anode and cathode when current goes through molten sodium chloride","who":"alevel","kind":"loose","want":"electrolysis"}
+{"id":"mq130","q":"why does adenine always pair with thymine in the double helix and how does that store information","who":"alevel","kind":"mixed","want":"dna-structure"}
+{"id":"mq131","q":"philosophy essay: how does descartes argue mind and body are two separate things, and the main objection","who":"alevel","kind":"mixed","want":"dualism"}
+{"id":"mq132","q":"when is the mean misleading and how do i describe how spread out my results are","who":"alevel","kind":"loose","want":"average"}
+{"id":"mq133","q":"economics exam: how do governments weigh up if a new railway is worth the money","who":"alevel","kind":"loose","want":"cost-benefit"}
+{"id":"mq134","q":"why do fishermen overfish a shared lake even though it will ruin it for everyone","who":"alevel","kind":"loose","want":"commons"}
+{"id":"mq135","q":"why do hare and lynx numbers keep rising and falling in cycles","who":"alevel","kind":"loose","want":"predator-prey"}
+{"id":"mq136","q":"rawls thought we should design society without knowing who we will be in it, why","who":"alevel","kind":"mixed","want":"veil-of-ignorance"}
+{"id":"mq137","q":"our website has two versions of the button, how do we know which one gets more clicks for real","who":"career","kind":"loose","want":"ab-test"}
+{"id":"mq138","q":"my fraud model flags lots of customers, how do i judge how many flags are right vs how many frauds we miss","who":"career","kind":"loose","want":"precision-recall"}
+{"id":"mq139","q":"do we need to score customers overnight in one go or live each time they click","who":"career","kind":"loose","want":"batch-online"}
+{"id":"mq140","q":"how do i write down what the stakeholders actually want before the data team starts building","who":"career","kind":"loose","want":"requirements"}
+{"id":"mq141","q":"manager wants a design doc before we build the pipeline, what goes in one","who":"career","kind":"mixed","want":"design-docs"}
+{"id":"mq142","q":"quick guess how much storage we will need if 10 million users each make 5 events a day","who":"career","kind":"loose","want":"back-of-envelope"}
+{"id":"mq143","q":"what is a risk framwork and which one should an ml team follow","who":"career","kind":"spelling","want":"risk-frameworks"}
+{"id":"mq144","q":"grid serch vs random search for tuning hyperparameters, which is quicker","who":"career","kind":"spelling","want":"grid-search"}
+{"id":"mq145","q":"conjugate beta binomial pair: why does the posterior stay in the same family with closed form updates","who":"phd","kind":"mixed","want":"conjugate-priors"}
+{"id":"mq146","q":"i ran 200 hypothesis tests on my genomics data, how do i stop false positives from piling up","who":"phd","kind":"loose","want":"multiple-testing"}
+{"id":"mq147","q":"variational quantum circuit gradients vanish exponentially as qubits grow, why does training stall","who":"phd","kind":"loose","want":"barren-plateaus"}
+{"id":"mq148","q":"how much noise do i add so a query result does not reveal whether one person is in the dataset, epsilon budget","who":"phd","kind":"mixed","want":"differential-privacy"}
+{"id":"mq149","q":"if im unsure which moral theory is right, how should i act, can i weight them like credences","who":"phd","kind":"loose","want":"moral-uncertainty"}
+{"id":"mq150","q":"exact derivatives of arbitrary program code by tracing operations, not finite differences or symbolic maths","who":"phd","kind":"loose","want":"autodiff"}

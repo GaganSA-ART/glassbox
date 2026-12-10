@@ -162,7 +162,7 @@ function create(graph){
       it.choice = hits[0];
       it.alternatives = hits.filter(h => h !== it.choice && h.w >= it.choice.w - 0.12 && !isSubject(h.id)).slice(0, 4).map(h => h.id);
     });
-    return {tokens, items, aiTail};
+    return {tokens, items, aiTail, spans};
   }
 
   /* ---------- Paths ---------- */
@@ -376,10 +376,27 @@ function create(graph){
   /* Several names, no question linking them: show each nearest idea on its own, plainly, and let the reader choose. Never invent a path. */
   /* Search by meaning: data/meaning.json, built by tools/build-meaning.mjs. */
   let MEAN = null, MEAN_MIN = 0;
-  const useMeaning = M => { MEAN = M && M.post ? M : null; return !!MEAN; };
+  /* Words that ask how ideas link, or what to learn when, rather than what a thing is. */
+  const LINKW = new Set('need know before after first next lead leads connect connected connection link linked related relate relation relationship same different difference differ compare compared versus vs fit matter study studying doing learn learning'.split(' '));
+  /* Filler that says how to explain, not what about: "in real life", "with a simple example", "for beginners". */
+  const FILLER = 'simple simpler simplest simply example examples real life world everyday practice practical beginner beginners please basic basics easy easier quick quickly briefly short overview summary summarise eli5 layman laymans terms exactly actually properly kind sort stuff'.split(' ');
+  const TELLSTOP = new Set([...QWORDS, ...LINKW, ...FILLER].map(mstem));
+  const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+  const useMeaning = M => { MEAN = M && M.post ? M : null; if (MEAN){ MEAN.first = new Map(); Object.keys(MEAN.post).forEach(w => { const f = w[0]; if (!MEAN.first.has(f)) MEAN.first.set(f, []); MEAN.first.get(f).push(w); }); } return !!MEAN; };
+  /* A word the index has never seen is most likely a slip ("probabilty", "interferance"): use the commonest indexed word one or two letters away, with the same first letter. */
+  function nearWord(t){
+    if (t.length < 5 || /\d/.test(t)) return null;
+    const max = t.length >= 8 ? 2 : 1; let best = null, bd = max + 1, bn = 0;
+    for (const w of MEAN.first.get(t[0]) || []){
+      if (Math.abs(w.length - t.length) > max || w.length < 4) continue;
+      const d = lev(t, w, max); const n = MEAN.post[w].length;
+      if (d < bd || (d === bd && n > bn)){ best = w; bd = d; bn = n; }
+    }
+    return bd <= max ? best : null;
+  }
   function meaningRank(words, k = 4){
     const sc = new Map();
-    for (const t of new Set(words)){ const p = Object.prototype.hasOwnProperty.call(MEAN.post, t) ? MEAN.post[t] : null; if (!p) continue; for (let i = 0; i < p.length; i += 2) sc.set(p[i], (sc.get(p[i]) || 0) + p[i + 1]); }
+    for (let t of new Set(words)){ if (!own(MEAN.post, t)) t = nearWord(t); const p = t ? MEAN.post[t] : null; if (!p) continue; for (let i = 0; i < p.length; i += 2) sc.set(p[i], (sc.get(p[i]) || 0) + p[i + 1]); }
     return [...sc].sort((x, y) => y[1] - x[1]).slice(0, k).map(([i, v]) => [MEAN.ids[i], v]).filter(([id]) => N.get(id));
   }
   function byMeaning(r, a){
@@ -437,12 +454,15 @@ function create(graph){
     if (unknown.length && things.length === 1 && generic(things[0]) && !subjects.length) things.length = 0;
     if (things.length === 1 && intent === 'after' && /\bwhy (does|do|is|are)\b/.test(qn) && !/\b(matter|important|used for|useful|point of)\b/.test(qn)) intent = 'what';
     const a = Answer(text, intent);
-    /* A question in its own words (four or more telling words, no linking words) is matched by meaning across the written pages, once that index is loaded. Named prerequisite and "what next" questions keep the name match. */
+    /* Search by meaning, across the written pages once that index is loaded, takes a question when the name match cannot place it:
+       nothing named at all, or two or more telling words left over. Telling words are what is left once names, question words,
+       linking words ("before", "connected") and filler ("in real life", "a simple example") are set aside. Two of them describe a thing
+       in the learner's own words, so a name spotted on the way ("mean" in "what does it mean", "music" in "how does a music app...")
+       must not decide the answer alone. Measured on the held-out and meaning-bank questions in tools/eval-meaning.mjs. */
     const mw = mtoks(text);
-    const askLink = things.length >= 2 && /\b(vs|versus|between|link|linked|links|connect\w*|relat\w*|difference|different|differ|compar\w*|same)\b/.test(qn);
-    /* Meaning is for the words the name match could not place: nothing named at all, or three or more telling words left over. */
-    const placed = new Set(sp.items.flatMap(it => mtoks(it.phrase))), loose = mw.filter(w => !placed.has(w)).length;
-    const longQ = ((!things.length && mw.length >= 2) || loose >= 3) && !askLink && intent !== 'subject' && !(things.length === 1 && (intent === 'before' || intent === 'after'));
+    const named = new Set(sp.spans.flatMap(it => mtoks(it.phrase)));
+    const telling = mw.filter(w => !named.has(w) && !TELLSTOP.has(w)).length;
+    const longQ = (!things.length && intent !== 'subject' && mw.length >= 1) || telling >= 2;
     if (longQ && !MEAN) a.wantsMeaning = true;
     if (longQ && MEAN){
       const r = meaningRank(mw);
@@ -538,8 +558,24 @@ function fromSite(O){
 }
 
 /* Words for search by meaning. The index builder (tools/build-meaning.mjs) uses this same function, so the two always agree. */
-const MSTOP = new Set('a an the and or of to in on for with by from as at is are was were be been it its this that these those how what why when where who which do does did can could would should will may might your you i we they he she them their our his her not no yes if then than so such also into about over under more most less very just only one two there here all any each some much many get gets got make makes made use used using like way ways thing things'.split(' '));
-const mstem = w => w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 3 && /(sh|ch|x|ss|z)es$/.test(w) ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+const MSTOP = new Set('a an the and or of to in on for with by from as at is are was were be been it its this that these those how what why when where who which do does did can could would should will may might your you i we they he she them their our his her not no yes if then than so such also into about over under more most less very just only one two there here all any each some much many get gets got make makes made use used using like way ways thing things my me mine myself us ours yours im ive id dont doesnt didnt cant isnt arent wasnt wont wouldnt shouldnt couldnt whats thats theres hows whys wat'.split(' '));
+const mplural = w => w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 3 && /(sh|ch|x|ss|z)es$/.test(w) ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+/* British and American spellings fold to one form, so "optimize", "color" and "modeling" find "optimise", "colour" and "modelling". */
+const MSPELL = {centre: 'center', metre: 'meter', litre: 'liter', fibre: 'fiber', theatre: 'theater', calibre: 'caliber', manoeuvre: 'maneuver', analogue: 'analog', catalogue: 'catalog', dialogue: 'dialog',
+  programme: 'program', defence: 'defense', offence: 'offense', licence: 'license', grey: 'gray', aluminium: 'aluminum', sulphur: 'sulfur', mould: 'mold', maths: 'math', diarrhoea: 'diarrhea'};
+const mspell = w => MSPELL[w] || w.replace(/^(.{3,})iz(e|es|ed|ing|ation|ations|er|ers)?$/, '$1is$2').replace(/^(.{2,})yz(e|es|ed|ing|er|ers)?$/, '$1ys$2')
+  .replace(/^(.{2,}[^aeo])our(s|ed|ing|ite|ites|able|ful)?$/, '$1or$2').replace(/^(.{3,})ell(ing|ed|er|ers)$/, '$1el$2')
+  .replace(/(h|an|leuk|septic)aem/, '$1em').replace(/^paed/, 'ped').replace(/^oe(str|soph)/, 'e$1').replace(/^foet/, 'fet');
+/* A light suffix trim, the same on both sides: "computing", "computed" and "compute" all become "comput". */
+const mtrim = w => {
+  if (w.length < 5 || /\d/.test(w)) return w;
+  let t = w;
+  if (t.length > 5 && t.endsWith('ing')) t = t.slice(0, -3); else if (t.length > 4 && t.endsWith('ed') && !t.endsWith('eed')) t = t.slice(0, -2);
+  if (t !== w && /([^aeioulsz])\1$/.test(t)) t = t.slice(0, -1);
+  if (t.length > 4 && t.endsWith('e')) t = t.slice(0, -1);
+  return t;
+};
+const mstem = w => mtrim(mspell(mplural(w)));
 const mtoks = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w && w.length > 1 && !MSTOP.has(w)).map(mstem);
 
 return {create, fromSite, norm, VERSION, mtoks};

@@ -924,7 +924,7 @@ body.palopen{overflow:hidden}
 .answer .anote{color:var(--tx3);font-size:15px}
 .answer .aclimb{line-height:2.15}
 .answer.none .a1,.answer.none .a{color:var(--tx2)}
-.aref{color:var(--tx);text-decoration:none;font-weight:500;padding:1px 7px;margin:0 1px;border-radius:7px;background:color-mix(in srgb,var(--rc) 15%,transparent);box-shadow:inset 0 -1px 0 color-mix(in srgb,var(--rc) 55%,transparent);white-space:nowrap;transition:background .2s}
+.aref{color:var(--tx);text-decoration:none;font-weight:500;padding:1px 7px;margin:0 1px;border-radius:7px;background:color-mix(in srgb,var(--rc) 15%,transparent);box-shadow:inset 0 -1px 0 color-mix(in srgb,var(--rc) 55%,transparent);display:inline-block;max-width:100%;vertical-align:baseline;transition:background .2s}
 .aref:hover{background:color-mix(in srgb,var(--rc) 28%,transparent)}
 .aar{color:var(--tx3);margin:0 3px}
 .chain{list-style:none;margin:6px 0 22px;padding:0 0 0 4px}

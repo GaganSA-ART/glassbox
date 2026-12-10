@@ -106,3 +106,8 @@
 {"id": "m1206f", "who": "Year 13 pupil", "q": "roots of unity", "expect": {"focus": "ma-complex"}}
 {"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "ma-trigonometry"}}
 {"id": "m1206h", "who": "Year 10 pupil", "q": "laws of indices", "expect": {"focus": "ma-exponentials"}}
+{"id": "s1210a", "who": "Year 7 pupil", "q": "what is probabilty", "expect": {"focus": "probability"}}
+{"id": "s1210b", "who": "Student", "q": "neurone", "expect": {"focus": "neuron"}}
+{"id": "s1210c", "who": "Student", "q": "explain backprop with a simple example", "expect": {"focus": "backprop"}}
+{"id": "s1210d", "who": "Engineer", "q": "how do I optimize my learning rate schedule", "expect": {"focus": "lr-schedules"}}
+{"id": "s1210e", "who": "Curious adult", "q": "why does overfitting matter in real life", "expect": {"focus": "overfitting"}}
