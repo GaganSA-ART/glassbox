@@ -75,7 +75,7 @@
 {"id": "q-ring2-4", "who": "Year 9 pupil", "q": "I'm learning the periodic table, where does it fit?", "expect": {"ok": true}}
 {"id": "q-geom-1", "who": "Year 9 pupil", "q": "Circle geometry", "expect": {"ok": true, "focus": "ma-circles"}}
 {"id": "q-geom-2", "who": "Year 7 pupil", "q": "Where do angles fit?", "expect": {"ok": true, "focus": "ma-angles", "mentions": ["similarity"]}}
-{"id": "q-geom-3", "who": "Year 8 pupil", "q": "Why do prime numbers matter?", "expect": {"ok": true, "focus": "ma-number-properties", "mentions": ["crypto"]}}
+{"id": "q-geom-3", "who": "Year 8 pupil", "q": "Why do prime numbers matter?", "expect": {"ok": true, "focus": "primes", "mentions": ["crypto"]}}
 {"id": "q-geom-4", "who": "Year 10 pupil", "q": "histograms", "expect": {"ok": true, "focus": "ma-charts"}}
 {"id": "q-ring3-1", "who": "Student", "q": "What is a black hole?", "expect": {"ok": true, "mentions": ["black-holes"]}}
 {"id": "q-ring3-2", "who": "Year 10 pupil", "q": "How does the greenhouse effect connect to AI?", "expect": {"ok": true, "mentions": ["greenhouse"]}}
@@ -104,5 +104,10 @@
 {"id": "m1206d", "who": "Year 13 pupil", "q": "how is integration connected to change of variables", "expect": {"intent": "connect", "path": ["ma-integration", "change-of-variables"], "max_steps": 1}}
 {"id": "m1206e", "who": "Year 12 pupil", "q": "how are matrices connected to eigenvectors", "expect": {"intent": "connect", "path": ["ma-matrices", "eigen"], "max_steps": 1}}
 {"id": "m1206f", "who": "Year 13 pupil", "q": "roots of unity", "expect": {"focus": "ma-complex"}}
-{"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "ma-trigonometry"}}
+{"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "radians"}}
 {"id": "m1206h", "who": "Year 10 pupil", "q": "laws of indices", "expect": {"focus": "ma-exponentials"}}
+{"id": "f-maths-1", "who": "Year 11 pupil", "q": "How can one infinity be bigger than another?", "expect": {"ok": true, "focus": "cardinality"}}
+{"id": "f-maths-2", "who": "Year 12 pupil", "q": "How does proof by induction work?", "expect": {"ok": true, "focus": "math-induction"}}
+{"id": "f-maths-3", "who": "Undergraduate", "q": "What is equivariance?", "expect": {"ok": true, "focus": "group-actions"}}
+{"id": "f-hist-1", "who": "Curious adult", "q": "What was the Dartmouth workshop?", "expect": {"ok": true, "focus": "dartmouth-1956"}}
+{"id": "f-hist-2", "who": "Curious adult", "q": "What is an AI winter?", "expect": {"ok": true, "focus": "ai-winters"}}

@@ -49,19 +49,22 @@ for (const file of files){
   if (!Array.isArray(d.sources) || d.sources.length < 2) bad('needs at least two research sources in "sources"');
   if (nodes.length < 30 || nodes.length > 50) bad(`has ${nodes.length} ideas; want 30 to 50`);
 
-  const newIds = new Set();
+  const newIds = new Set(), admittedIds = new Set();
   for (const n of nodes){
     const at = n.id || '(no id)';
     if (!/^[a-z0-9][a-z0-9-]*$/.test(n.id || '') || n.id.length > 48) bad(`${at}: id must be lower-case words joined by hyphens, at most 48 characters`);
     if (newIds.has(n.id)) bad(`${at}: repeated in this file`);
     newIds.add(n.id);
-    if (storeIdeas.has(n.id) || storeTopics.has(n.id)) bad(`${at}: id already used in glassbox`);
+    /* An idea already admitted from this plan (same id and title in the store) is not a clash. */
+    const admitted = storeIdeas.has(n.id) && norm(storeIdeas.get(n.id).title) === norm(n.title);
+    if (admitted) admittedIds.add(n.id);
+    else if (storeIdeas.has(n.id) || storeTopics.has(n.id)) bad(`${at}: id already used in glassbox`);
     if (seenIds.has(n.id)) bad(`${at}: id also proposed in ${seenIds.get(n.id)}`);
     seenIds.set(n.id, name);
     if (n.type !== 'idea') bad(`${at}: type must be "idea"`);
     if (!n.title || n.title.length < 2 || n.title.length > 80) bad(`${at}: title must be 2 to 80 characters`);
     const t = norm(n.title);
-    if (storeTitles.has(t)) bad(`${at}: title "${n.title}" already used by ${storeTitles.get(t)}`);
+    if (storeTitles.has(t) && !admittedIds.has(n.id)) bad(`${at}: title "${n.title}" already used by ${storeTitles.get(t)}`);
     if (seenTitles.has(t)) bad(`${at}: title "${n.title}" also used in ${seenTitles.get(t)}`);
     seenTitles.set(t, name);
     if (!KINDS.includes(n.kind)) bad(`${at}: kind "${n.kind}" is not one of ${KINDS.join(', ')}`);
@@ -154,7 +157,7 @@ for (const file of files){
   if (P.length){ failed++; console.log(`✗ ${name}: ${P.length} problem${P.length > 1 ? 's' : ''}`); P.forEach(p => console.log('   ' + p)); }
   else {
     const c = k => review.filter(r => r.ai === k).length;
-    console.log(`✓ ${name}: ${nodes.length} ideas, ${edges.length} links, AI strong ${c('strong')} · some ${c('some')} · none ${c('none')}`);
+    console.log(`✓ ${name}: ${nodes.length} ideas, ${edges.length} links, AI strong ${c('strong')} · some ${c('some')} · none ${c('none')}${admittedIds.size ? ` · ${admittedIds.size} already admitted` : ''}`);
   }
 }
 process.exit(failed ? 1 : 0);
