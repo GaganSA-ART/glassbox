@@ -68,7 +68,7 @@
 {"id": "q-think-3", "who": "Practitioner", "q": "What do I need before I can judge whether a result replicates?", "expect": {"ok": true, "mentions": ["replicating-results", "hypothesis-tests"]}}
 {"id": "q-think-4", "who": "Practitioner", "q": "How is a premortem different from red-teaming?", "expect": {"ok": true, "mentions": ["premortem", "red-teaming"]}}
 {"id": "q-think-5", "who": "Practitioner", "q": "How do I estimate how long a new AI project will really take?", "expect": {"ok": true, "mentions": ["reference-class", "back-of-envelope"]}}
-{"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "focus": "control-stability", "mentions": ["systems-feedback"]}}
+{"id": "q-think-6", "who": "Practitioner", "q": "Why does a feedback loop sometimes run away?", "expect": {"ok": true, "mentions": ["systems-feedback", "feedback-loops"]}}
 {"id": "q-ring2-1", "who": "Student", "q": "What is natural selection?", "expect": {"ok": true, "mentions": ["natural-selection"]}}
 {"id": "q-ring2-2", "who": "Curious adult", "q": "What is the Chinese room?", "expect": {"ok": true, "mentions": ["chinese-room"]}}
 {"id": "q-ring2-3", "who": "Student", "q": "What is the prisoner's dilemma?", "expect": {"ok": true, "mentions": ["prisoners-dilemma"]}}
@@ -130,3 +130,28 @@
 {"id": "f-hist-4", "who": "Year 9 pupil", "q": "What is corroboration?", "expect": {"ok": true, "focus": "corroboration"}}
 {"id": "f-hist-5", "who": "Year 12 pupil", "q": "What is periodisation?", "expect": {"ok": true, "focus": "periodisation"}}
 {"id": "f-hist-6", "who": "Year 11 pupil", "q": "What caused the Cold War?", "expect": {"ok": true, "focus": "cold-war"}}
+{"id": "f-psych-1", "who": "Student", "q": "Does teaching to my learning style help me learn?", "expect": {"ok": true, "focus": "learning-styles"}}
+{"id": "f-psych-2", "who": "Student", "q": "Is the ten percent of the brain myth true?", "expect": {"ok": true, "focus": "ten-percent-brain"}}
+{"id": "f-psych-3", "who": "Adult learner", "q": "How long does it really take to form a habit?", "expect": {"ok": true, "focus": "habit-timeline"}}
+{"id": "f-psych-4", "who": "Adult learner", "q": "Do I need ten thousand hours of practice to become an expert?", "expect": {"ok": true, "focus": "ten-thousand-hours"}}
+{"id": "f-psych-5", "who": "Adult learner", "q": "Does power posing actually work?", "expect": {"ok": true, "focus": "power-posing"}}
+{"id": "f-psych-6", "who": "Adult learner", "q": "Why do we judge a decision by how it turned out?", "expect": {"ok": true, "focus": "decisions-vs-outcomes"}}
+{"id": "f-psych-7", "who": "Undergraduate", "q": "What is the ELIZA effect?", "expect": {"ok": true, "focus": "eliza-effect"}}
+{"id": "f-psych-8", "who": "Practitioner", "q": "Why do people trust automated advice too much?", "expect": {"ok": true, "focus": "automation-bias"}}
+{"id": "f-psych-9", "who": "Student", "q": "Does listening to Mozart make you smarter?", "expect": {"ok": true, "focus": "mozart-effect"}}
+{"id": "f-psych-10", "who": "Student", "q": "Can a lie detector really tell if someone is lying?", "expect": {"ok": true, "focus": "polygraph"}}
+{"id": "f-psych-11", "who": "Adult learner", "q": "What is the Dunning-Kruger effect?", "expect": {"ok": true, "focus": "dunning-kruger"}}
+{"id": "f-psych-12", "who": "Student", "q": "What is the best way to study for an exam?", "expect": {"ok": true, "focus": "study-methods-that-work"}}
+{"id": "f-psych-13", "who": "Undergraduate", "q": "Do people and AI learn in the same way?", "expect": {"ok": true, "focus": "learning-in-people-and-machines"}}
+{"id": "f-psych-14", "who": "Adult learner", "q": "Why do people keep going with something just because they already paid for it?", "expect": {"ok": true, "focus": "sunk-cost-fallacy"}}
+{"id": "f-psych-15", "who": "Student", "q": "Why do I feel like everyone is watching me?", "expect": {"ok": true, "focus": "spotlight-effect"}}
+{"id": "f-psych-16", "who": "Student", "q": "How does compound interest work?", "expect": {"ok": true, "focus": "compound-growth"}}
+{"id": "f-psych-17", "who": "Student", "q": "Does catching up on sleep at the weekend work?", "expect": {"ok": true, "focus": "sleep-debt"}}
+{"id": "f-psych-18", "who": "Undergraduate", "q": "Was the Stanford prison experiment reliable?", "expect": {"ok": true, "focus": "stanford-prison-experiment"}}
+{"id": "f-psych-19", "who": "Adult learner", "q": "Is intermittent fasting better than normal dieting?", "expect": {"ok": true, "focus": "intermittent-fasting"}}
+{"id": "f-psych-20", "who": "Adult learner", "q": "Is the Myers-Briggs test scientific?", "expect": {"ok": true, "focus": "myers-briggs"}}
+{"id": "f-psych-21", "who": "Undergraduate", "q": "Why do we remember how an experience ended more than how long it lasted?", "expect": {"ok": true, "focus": "peak-end-rule"}}
+{"id": "f-psych-22", "who": "Student", "q": "Does teaching someone else help me learn?", "expect": {"ok": true, "focus": "protege-effect"}}
+{"id": "f-psych-23", "who": "Adult learner", "q": "Why do experts explain things badly?", "expect": {"ok": true, "focus": "curse-of-knowledge"}}
+{"id": "f-psych-24", "who": "Adult learner", "q": "Does a cold plunge improve your health?", "expect": {"ok": true, "focus": "cold-exposure"}}
+{"id": "f-psych-25", "who": "Adult learner", "q": "Do brain training games make you smarter?", "expect": {"ok": true, "focus": "brain-training"}}
