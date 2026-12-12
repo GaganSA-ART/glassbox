@@ -926,7 +926,7 @@ $$\text{rate} = k\,[\text{A}]^m[\text{B}]^n$$
 
 **Where you meet it.** Drug makers use rate equations to work out how long a medicine lasts and when to give a dose. Engineers use them to size chemical reactors ([[reaction-rates]]). Environmental scientists use them for how fast a pollutant breaks down, and archaeologists for radioactive decay, which is first order.
 
-**What it is not.** The orders are not read from the balanced equation. For $2\text{NO}_2 \rightarrow 2\text{NO} + \text{O}_2$, the reaction is second order in NO₂, but for many reactions the order differs from the balancing numbers because the reaction happens in a sequence of small steps.
+**What it is not.** The orders are not read from the balanced equation. In $2\text{N}_2\text{O}_5 \rightarrow 4\text{NO}_2 + \text{O}_2$ there is a 2 in front of N₂O₅, yet the reaction is first order in N₂O₅. Orders often differ from the balancing numbers because the reaction happens in a sequence of small steps.
 
 **How to think about it.** The rate is a rate of change, so a rate equation is a [[differential-equations|differential equation]]: it says how fast a quantity changes in terms of the quantity itself. The same pattern, "how fast it changes depends on how much there is", appears in cooling, population growth and the spread of a drug through the body. Solving the equation gives the amount at any time.
 
