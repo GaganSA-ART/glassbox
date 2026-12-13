@@ -70,7 +70,11 @@
         "O",
         "P",
         "R",
+        "arts",
         "comp",
+        "eng",
+        "health",
+        "hist",
         "know",
         "life",
         "math",
@@ -91,7 +95,7 @@
     },
     "ext": {
       "type": "object",
-      "description": "Identifiers in other systems, such as {\"wikidata\": \"Q\u2026\"}.",
+      "description": "Identifiers in other systems, such as {\"wikidata\": \"Q…\"}.",
       "additionalProperties": {
         "type": "string"
       }

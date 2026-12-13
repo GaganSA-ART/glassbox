@@ -1,0 +1,2438 @@
+{
+ "field": "maths",
+ "title": "Wider mathematics",
+ "proposedBase": {
+  "id": "maths",
+  "name": "Wider mathematics",
+  "short": "Maths beyond the AI core",
+  "q": "How do mathematicians prove things, and what lies beyond the maths AI uses?",
+  "strand": "science",
+  "glyph": "∑"
+ },
+ "status": "proposal: not reviewed, not in the store",
+ "by": "auto-2026-12",
+ "date": "2026-12-09",
+ "sources": [
+  {
+   "title": "QAA Subject Benchmark Statement: Mathematics, Statistics and Operational Research (2023)",
+   "url": "https://qaa.ac.uk/docs/qaa/sbs/sbs-mathematics-statistics-and-operational-research-23.pdf",
+   "what": "What UK graduates should know: calculus, linear algebra, probability, analysis and algebra, modelling, numerical methods and proof."
+  },
+  {
+   "title": "DfE: GCE AS and A level subject content for further mathematics",
+   "url": "https://assets.publishing.service.gov.uk/media/5a8185ebe5274a2e8ab54725/GCE_AS_and_A_level_subject_content_for_further_mathematics_with_appendices.pdf",
+   "what": "Core headings for A level Further Maths: proof by induction, complex numbers, matrices, further algebra and calculus, vectors, polar coordinates, hyperbolic functions, differential equations."
+  },
+  {
+   "title": "University of Cambridge, Mathematical Tripos Part IA lecture list",
+   "url": "https://www.maths.cam.ac.uk/undergrad/files/lecturelist/current/Part_IA.pdf",
+   "what": "First-year courses: Numbers and Sets, Groups, Analysis, Differential Equations, Probability, Vectors and Matrices, Geometry, Optimisation."
+  },
+  {
+   "title": "University of Cambridge, a brief introduction to the Tripos",
+   "url": "https://www.maths.cam.ac.uk/undergrad/admissions/files/intrototripos.pdf",
+   "what": "First-year strands: abstract algebra, analysis, number theory, differential equations, mathematical methods and probability."
+  }
+ ],
+ "coverage": "A strong school course (A level Further Maths, IB HL) adds proof, induction, sequences and series, complex numbers, differential equations and numerical methods to the core. A first-degree course adds sets and logic, number theory, analysis, groups and rings, geometry and topology, and then dynamical systems, measure theory and stochastic processes. This set of 46 ideas follows that order: proof and number first, then counting and series, then limits and analysis, then differential equations and iteration, then geometry, algebra, infinity and computability, and last the degree-level topics. About half are school level and half degree level.",
+ "alreadyInGlassbox": [
+  "reductio",
+  "deduction-induction",
+  "formal-systems",
+  "godel-limits",
+  "theorem-proving",
+  "verification",
+  "propositional",
+  "first-order",
+  "complexity",
+  "big-o",
+  "floating-point",
+  "crypto",
+  "shor",
+  "pqc",
+  "game-theory",
+  "nash-equilibrium",
+  "prisoners-dilemma",
+  "game-search",
+  "fractals",
+  "brownian-motion",
+  "bifurcations",
+  "symmetry-conservation",
+  "linear-systems",
+  "pde-fields",
+  "complex-numbers",
+  "derivative",
+  "integrals",
+  "taylor",
+  "fourier",
+  "eigen",
+  "vector-spaces",
+  "matrix",
+  "graphs",
+  "probability",
+  "markov",
+  "monte-carlo",
+  "convexity",
+  "lagrange",
+  "newton",
+  "universal-approx",
+  "mixed-precision",
+  "entropy-physics",
+  "ma-proof",
+  "ma-number-theory",
+  "ma-limits",
+  "ma-series",
+  "ma-complex",
+  "ma-differential-equations",
+  "chaos-sensitivity"
+ ],
+ "gaps": "Left out for now: knot theory, category theory, differential geometry in detail, algebraic geometry and analytic number theory, which are third-year material, and school statistics and mechanics, which glassbox already covers elsewhere. Game theory, computability of Turing machines in detail and information theory also have their own homes in other fields. Error-correcting codes are planned in the engineering file instead, to avoid two pages on one idea.",
+ "nodes": [
+  {
+   "id": "proof-direct",
+   "type": "idea",
+   "title": "Direct proof",
+   "aka": [
+    "proving a statement",
+    "how to prove"
+   ],
+   "kind": "method",
+   "sentence": "A direct proof starts from what you are allowed to assume and reaches the claim through steps that each follow from the one before.",
+   "turn": null,
+   "base": "maths",
+   "question": "What counts as a proof, and how is it different from just checking examples?"
+  },
+  {
+   "id": "counterexample",
+   "type": "idea",
+   "title": "Counterexample",
+   "aka": [
+    "disproof",
+    "one case that breaks a claim"
+   ],
+   "kind": "method",
+   "sentence": "To show a general claim is false you only need one case where it fails, and checking cases that work does not prove it true unless you have checked every case.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why can one example disprove a claim when a million examples cannot prove it?"
+  },
+  {
+   "id": "math-induction",
+   "type": "idea",
+   "title": "Proof by induction",
+   "aka": [
+    "mathematical induction",
+    "domino proof"
+   ],
+   "kind": "method",
+   "sentence": "To prove something for every whole number, show it works for the first, then show that if it works for one number it works for the next.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can you prove infinitely many cases with only two steps?"
+  },
+  {
+   "id": "sets-basics",
+   "type": "idea",
+   "title": "Sets and subsets",
+   "aka": [
+    "set theory",
+    "Venn diagrams",
+    "union and intersection"
+   ],
+   "kind": "maths",
+   "sentence": "A set is a collection of distinct things, and much of mathematics, from numbers to functions, can be built from sets and the ways they overlap.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why does mathematics start with collections of things?"
+  },
+  {
+   "id": "irrational-numbers",
+   "type": "idea",
+   "title": "Irrational numbers",
+   "aka": [
+    "root 2 is irrational",
+    "numbers that are not fractions"
+   ],
+   "kind": "maths",
+   "sentence": "Some numbers, such as the square root of 2 and pi, cannot be written as a fraction of two whole numbers, and the first is proved so by contradiction.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can we know a number never ends or repeats if we can only ever write finitely many digits?"
+  },
+  {
+   "id": "primes",
+   "type": "idea",
+   "title": "Prime numbers",
+   "aka": [
+    "primes",
+    "prime numbers"
+   ],
+   "kind": "maths",
+   "sentence": "A prime is a whole number above 1 that has no divisors except 1 and itself, and the primes are the building blocks of all other whole numbers.",
+   "turn": null,
+   "base": "maths",
+   "question": "What makes a number prime, and why do mathematicians care about them?"
+  },
+  {
+   "id": "euclid-gcd",
+   "type": "idea",
+   "title": "Euclid's algorithm",
+   "aka": [
+    "greatest common divisor",
+    "highest common factor",
+    "gcd"
+   ],
+   "kind": "method",
+   "sentence": "To find the largest number dividing two numbers, keep replacing the larger by its remainder on division by the smaller until the remainder is zero.",
+   "turn": null,
+   "base": "maths",
+   "question": "Is there a quick way to find the highest common factor of two huge numbers?"
+  },
+  {
+   "id": "unique-factorisation",
+   "type": "idea",
+   "title": "Unique prime factorisation",
+   "aka": [
+    "fundamental theorem of arithmetic",
+    "prime factors"
+   ],
+   "kind": "maths",
+   "sentence": "Every whole number above 1 can be written as a product of primes in exactly one way, apart from the order of the factors.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why does every number have only one set of prime factors?"
+  },
+  {
+   "id": "infinitely-many-primes",
+   "type": "idea",
+   "title": "Infinitely many primes",
+   "aka": [
+    "Euclid's proof of infinite primes"
+   ],
+   "kind": "maths",
+   "sentence": "Euclid showed that the primes never run out: multiply any finite list of primes together and add 1, and the result has a prime factor not on the list.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can anyone prove there are infinitely many primes without listing them?"
+  },
+  {
+   "id": "modular-arithmetic",
+   "type": "idea",
+   "title": "Modular arithmetic",
+   "aka": [
+    "clock arithmetic",
+    "remainders",
+    "congruence",
+    "mod"
+   ],
+   "kind": "maths",
+   "sentence": "In modular arithmetic numbers wrap round after reaching a fixed size, like hours on a clock, so only the remainder matters.",
+   "turn": null,
+   "base": "maths",
+   "question": "What does it mean to do sums where 12 comes back round to 0?"
+  },
+  {
+   "id": "fermat-little",
+   "type": "idea",
+   "title": "Fermat's little theorem",
+   "aka": [
+    "Euler's theorem",
+    "powers modulo a prime"
+   ],
+   "kind": "maths",
+   "sentence": "If p is a prime and a is not a multiple of p, then a raised to the power p minus 1 leaves remainder 1 when divided by p.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why do powers of a number repeat so neatly when you only keep remainders?"
+  },
+  {
+   "id": "rsa-maths",
+   "type": "idea",
+   "title": "The mathematics of RSA",
+   "aka": [
+    "RSA",
+    "public-key cryptography",
+    "why RSA works"
+   ],
+   "kind": "maths",
+   "sentence": "RSA picks two huge primes, publishes their product, and relies on the fact that multiplying is easy while finding the factors is believed to be very hard.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can two people share a secret code in public without ever meeting?"
+  },
+  {
+   "id": "permutations-combinations",
+   "type": "idea",
+   "title": "Counting arrangements and choices",
+   "aka": [
+    "permutations",
+    "combinations",
+    "nCr",
+    "factorial"
+   ],
+   "kind": "maths",
+   "sentence": "Counting orders gives factorials, and counting choices where order does not matter divides by the ways to reorder them.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do you count possibilities without listing them all?"
+  },
+  {
+   "id": "pigeonhole",
+   "type": "idea",
+   "title": "The pigeonhole principle",
+   "aka": [
+    "Dirichlet's box principle"
+   ],
+   "kind": "method",
+   "sentence": "If you put more objects than boxes, some box must hold at least two, which proves surprising facts without finding which box.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can you be certain two people share something without knowing who?"
+  },
+  {
+   "id": "binomial-coefficients",
+   "type": "idea",
+   "title": "Binomial coefficients",
+   "aka": [
+    "Pascal's triangle",
+    "binomial theorem",
+    "n choose k"
+   ],
+   "kind": "maths",
+   "sentence": "The numbers in Pascal's triangle count the ways to choose k things from n, and they are also the coefficients when a bracket is raised to a power.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why does Pascal's triangle show up both in counting and in expanding brackets?"
+  },
+  {
+   "id": "recurrence-relations",
+   "type": "idea",
+   "title": "Recurrence relations",
+   "aka": [
+    "Fibonacci sequence",
+    "difference equations",
+    "golden ratio"
+   ],
+   "kind": "maths",
+   "sentence": "A recurrence defines each term of a sequence from the ones before it, as in Fibonacci numbers, and can often be solved to give a direct formula.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do you turn a rule that depends on the last terms into a formula for any term?"
+  },
+  {
+   "id": "series-sums",
+   "type": "idea",
+   "title": "Arithmetic and geometric series",
+   "aka": [
+    "sum of a series",
+    "sigma notation",
+    "geometric series"
+   ],
+   "kind": "maths",
+   "sentence": "Adding the terms of an arithmetic series, which step by a fixed amount, or a geometric series, which multiply by a fixed ratio, has a short formula.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can you add a hundred terms in one step?"
+  },
+  {
+   "id": "limit-sequence",
+   "type": "idea",
+   "title": "Limit of a sequence",
+   "aka": [
+    "converging sequence",
+    "tends to",
+    "approaching a value"
+   ],
+   "kind": "maths",
+   "sentence": "A sequence has a limit if its terms get and stay as close as you like to a single number as you go further along.",
+   "turn": null,
+   "base": "maths",
+   "question": "What does it really mean for numbers to get closer and closer to something?"
+  },
+  {
+   "id": "epsilon-delta",
+   "type": "idea",
+   "title": "Epsilon and delta",
+   "aka": [
+    "epsilon-delta definition",
+    "formal limit"
+   ],
+   "kind": "maths",
+   "sentence": "The epsilon-delta definition says a function's value can be forced as close as you like to a target by choosing inputs close enough to a point.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do mathematicians say precisely what close enough means?"
+  },
+  {
+   "id": "continuity",
+   "type": "idea",
+   "title": "Continuity",
+   "aka": [
+    "continuous function",
+    "no jumps",
+    "intermediate value theorem"
+   ],
+   "kind": "maths",
+   "sentence": "A function is continuous if small changes in the input make only small changes in the output, which, on an interval, guarantees that it cannot skip over values.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why must a continuous curve that goes from below zero to above zero cross zero somewhere?"
+  },
+  {
+   "id": "completeness-reals",
+   "type": "idea",
+   "title": "Completeness of the real numbers",
+   "aka": [
+    "real numbers",
+    "least upper bound",
+    "supremum"
+   ],
+   "kind": "maths",
+   "sentence": "The real numbers have no gaps: every non-empty set of real numbers that is bounded above has a smallest upper bound, which is what rules out holes like those between fractions.",
+   "turn": null,
+   "base": "maths",
+   "question": "What is the difference between the fractions and the real numbers?"
+  },
+  {
+   "id": "convergence-series",
+   "type": "idea",
+   "title": "Convergence of series",
+   "aka": [
+    "convergent series",
+    "ratio test",
+    "harmonic series",
+    "divergent series"
+   ],
+   "kind": "maths",
+   "sentence": "An infinite sum can still be finite: the series converges if its running totals settle on a value, and tests like the ratio test often tell you when.",
+   "turn": null,
+   "base": "maths",
+   "question": "Can adding infinitely many numbers ever give a finite answer?"
+  },
+  {
+   "id": "ftc",
+   "type": "idea",
+   "title": "Integration undoes differentiation",
+   "aka": [
+    "fundamental theorem of calculus",
+    "calculus theorem"
+   ],
+   "kind": "maths",
+   "sentence": "Finding the area under a curve and finding a slope are opposite operations: differentiating an area function gives back the curve.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why are the slope of a curve and the area under it connected at all?"
+  },
+  {
+   "id": "eulers-formula",
+   "type": "idea",
+   "title": "Euler's formula",
+   "aka": [
+    "e to the i theta",
+    "Euler's identity"
+   ],
+   "kind": "maths",
+   "sentence": "Raising e to an imaginary power gives a point going round the unit circle, so e to the i theta equals cosine of theta plus i times sine of theta.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why do e, i and pi appear together in one equation?"
+  },
+  {
+   "id": "complex-analytic",
+   "type": "idea",
+   "title": "Complex functions and residues",
+   "aka": [
+    "complex analysis",
+    "analytic functions",
+    "contour integrals",
+    "Cauchy"
+   ],
+   "kind": "maths",
+   "sentence": "A complex function that is smooth in the complex sense is far more rigid than a real one, and this lets integrals around loops be found from a few special points.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why does going into the complex numbers make hard real integrals easier?"
+  },
+  {
+   "id": "radians",
+   "type": "idea",
+   "title": "Radians and the unit circle",
+   "aka": [
+    "trigonometry",
+    "sine and cosine",
+    "unit circle",
+    "trig identities"
+   ],
+   "kind": "maths",
+   "sentence": "Measuring an angle by the length of arc it cuts off a circle of radius 1 turns sine and cosine into the heights and widths of a point going round the circle.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why do mathematicians measure angles in radians instead of degrees?"
+  },
+  {
+   "id": "ode-basics",
+   "type": "idea",
+   "title": "Solving differential equations",
+   "aka": [
+    "ODE",
+    "ordinary differential equations",
+    "separation of variables",
+    "oscillation"
+   ],
+   "kind": "maths",
+   "sentence": "A differential equation links a quantity to its rates of change, and solving it gives the whole pattern, such as decay, growth or a swinging spring.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do you find a quantity when you only know how fast it changes?"
+  },
+  {
+   "id": "phase-portraits",
+   "type": "idea",
+   "title": "Phase portraits and stability",
+   "aka": [
+    "stable and unstable points",
+    "equilibrium",
+    "phase plane"
+   ],
+   "kind": "maths",
+   "sentence": "Plotting how a system's variables change together shows whether it settles to a steady state, spirals away or cycles forever.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can you tell what a system will do over time without solving its equations?"
+  },
+  {
+   "id": "fixed-point-iteration",
+   "type": "idea",
+   "title": "Iteration and fixed points",
+   "aka": [
+    "iterating a function",
+    "fixed point",
+    "cobweb diagram"
+   ],
+   "kind": "maths",
+   "sentence": "Applying a function again and again to its own output either settles on a value that stays put, a fixed point, or wanders without settling.",
+   "turn": null,
+   "base": "maths",
+   "question": "What happens if you press the same calculator button over and over?"
+  },
+  {
+   "id": "numerical-error",
+   "type": "idea",
+   "title": "Rounding, truncation and stability",
+   "aka": [
+    "numerical analysis",
+    "round-off error",
+    "ill-conditioned",
+    "catastrophic cancellation"
+   ],
+   "kind": "maths",
+   "sentence": "Computers give approximate answers, and a good method keeps both the rounding of numbers and the cutting short of formulas from growing into a wrong result.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why does a computer sometimes give a clearly wrong answer to a simple sum?"
+  },
+  {
+   "id": "root-finding",
+   "type": "idea",
+   "title": "Solving equations by iteration",
+   "aka": [
+    "Newton-Raphson",
+    "bisection",
+    "numerical solutions"
+   ],
+   "kind": "method",
+   "sentence": "When an equation cannot be solved exactly, start with a guess and use a rule to improve it again and again until the answer settles.",
+   "turn": null,
+   "base": "maths",
+   "question": "How does a calculator solve an equation it cannot rearrange?"
+  },
+  {
+   "id": "euclid-axioms",
+   "type": "idea",
+   "title": "Euclid's geometry and axioms",
+   "aka": [
+    "Euclidean geometry",
+    "axiom",
+    "parallel postulate",
+    "congruence",
+    "similar triangles"
+   ],
+   "kind": "maths",
+   "sentence": "Euclid built the geometry of points, lines and circles from a few simple starting rules, and every later result had to be proved from them.",
+   "turn": null,
+   "base": "maths",
+   "question": "How can you prove a fact about every triangle, not just the ones you drew?"
+  },
+  {
+   "id": "non-euclidean",
+   "type": "idea",
+   "title": "Curved and non-Euclidean geometry",
+   "aka": [
+    "hyperbolic geometry",
+    "spherical geometry",
+    "parallel postulate"
+   ],
+   "kind": "maths",
+   "sentence": "Change Euclid's rule about parallel lines and you get other consistent geometries; on a sphere, for example, straight lines are great circles and triangle angles add up to more than 180 degrees.",
+   "turn": null,
+   "base": "maths",
+   "question": "What happens to geometry on a curved surface?"
+  },
+  {
+   "id": "topology-intro",
+   "type": "idea",
+   "title": "Topology",
+   "aka": [
+    "rubber-sheet geometry",
+    "continuous deformation",
+    "Euler characteristic",
+    "connected spaces"
+   ],
+   "kind": "maths",
+   "sentence": "Topology studies which properties of a shape survive stretching and bending without tearing or gluing, so a mug and a doughnut count as the same.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why is a coffee mug the same shape as a doughnut?"
+  },
+  {
+   "id": "manifolds",
+   "type": "idea",
+   "title": "Manifolds",
+   "aka": [
+    "curved spaces",
+    "smooth surfaces",
+    "tangent space"
+   ],
+   "kind": "maths",
+   "sentence": "A manifold is a space that looks flat when you zoom in close, like the surface of the Earth, however curved it is as a whole.",
+   "turn": null,
+   "base": "maths",
+   "question": "What does it mean for a space to be curved without sitting inside anything?"
+  },
+  {
+   "id": "groups",
+   "type": "idea",
+   "title": "Groups",
+   "aka": [
+    "group theory",
+    "abstract algebra",
+    "symmetry and groups"
+   ],
+   "kind": "maths",
+   "sentence": "A group is a set of actions that can be combined and undone, such as the turns and flips of a square, and group theory studies what all such sets share.",
+   "turn": null,
+   "base": "maths",
+   "question": "What do the turns and flips of a square have in common with adding whole numbers?"
+  },
+  {
+   "id": "group-actions",
+   "type": "idea",
+   "title": "Symmetry and equivariance",
+   "aka": [
+    "group actions",
+    "invariance",
+    "equivariant networks",
+    "orbits"
+   ],
+   "kind": "maths",
+   "sentence": "A group acts on a space when each of its moves rearranges the space, and a rule is equivariant if moving the input and then applying it gives the same as applying it and then moving the result.",
+   "turn": null,
+   "base": "maths",
+   "question": "Why does a cat photo stay a cat photo when you shift it, and can a model be built to know that?"
+  },
+  {
+   "id": "rings-fields",
+   "type": "idea",
+   "title": "Rings and fields",
+   "aka": [
+    "abstract algebra",
+    "polynomials",
+    "finite fields",
+    "Galois fields"
+   ],
+   "kind": "maths",
+   "sentence": "A ring is a set where you can add, subtract and multiply, and a field also lets you divide by anything except zero, with the whole numbers modulo a prime giving small finite fields.",
+   "turn": null,
+   "base": "maths",
+   "question": "Which number systems can you add, multiply and divide in, and are there ones with only a handful of numbers?"
+  },
+  {
+   "id": "linear-programming",
+   "type": "idea",
+   "title": "Linear programming",
+   "aka": [
+    "optimisation with linear constraints",
+    "simplex method",
+    "operational research"
+   ],
+   "kind": "method",
+   "sentence": "Linear programming finds the best value of a quantity, such as profit, when everything is a straight-line rule and the choices are limited by straight-line constraints.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do factories and airlines choose the best plan from millions of options?"
+  },
+  {
+   "id": "cardinality",
+   "type": "idea",
+   "title": "Different sizes of infinity",
+   "aka": [
+    "Cantor",
+    "countable and uncountable",
+    "diagonal argument",
+    "infinity"
+   ],
+   "kind": "maths",
+   "sentence": "Two sets are the same size if their members can be paired off exactly, and by this test the real numbers are a strictly larger infinity than the whole numbers.",
+   "turn": null,
+   "base": "maths",
+   "question": "Are some infinities bigger than others?"
+  },
+  {
+   "id": "computability",
+   "type": "idea",
+   "title": "Computability and the halting problem",
+   "aka": [
+    "Turing machine",
+    "undecidable",
+    "Church-Turing thesis"
+   ],
+   "kind": "maths",
+   "sentence": "Turing showed that no program can look at any other program and its input and always say whether it will finish, so some well-posed questions have no general algorithm.",
+   "turn": null,
+   "base": "maths",
+   "question": "Are there questions no computer can ever answer?"
+  },
+  {
+   "id": "stochastic-calculus",
+   "type": "idea",
+   "title": "Stochastic differential equations",
+   "aka": [
+    "Wiener process",
+    "stochastic differential equation",
+    "Ito calculus",
+    "martingale"
+   ],
+   "kind": "maths",
+   "sentence": "Stochastic calculus extends differential equations by adding a random push at every instant, so the path jitters even when its trend is smooth.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do you write an equation for something that is pushed by chance at every moment?"
+  },
+  {
+   "id": "measure-theory",
+   "type": "idea",
+   "title": "Measure theory",
+   "aka": [
+    "Lebesgue integral",
+    "sigma-algebra",
+    "measure"
+   ],
+   "kind": "maths",
+   "sentence": "Measure theory says precisely how to give length, area or probability to a very wide family of sets, and it shows why some sets are too awkward to be given a size at all.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do you define probability for a continuous quantity when a single exact value has chance zero?"
+  },
+  {
+   "id": "modelling-cycle",
+   "type": "idea",
+   "title": "The mathematical modelling cycle",
+   "aka": [
+    "mathematical modelling",
+    "modelling",
+    "assumptions"
+   ],
+   "kind": "practice",
+   "sentence": "Mathematical modelling turns a real problem into equations, solves them, checks the answer against reality, and revises the assumptions if it does not fit.",
+   "turn": null,
+   "base": "maths",
+   "question": "How do you use maths on a messy real problem and know whether to trust the answer?"
+  },
+  {
+   "id": "open-problems",
+   "type": "idea",
+   "title": "Famous unsolved problems",
+   "aka": [
+    "Riemann hypothesis",
+    "Goldbach conjecture",
+    "twin primes",
+    "Millennium Prize Problems"
+   ],
+   "kind": "idea",
+   "sentence": "Some simple-sounding questions, such as whether every even number above 2 is a sum of two primes, have resisted proof for centuries.",
+   "turn": null,
+   "base": "maths",
+   "question": "What are the biggest questions in maths that nobody has answered?"
+  },
+  {
+   "id": "proof-assistants",
+   "type": "idea",
+   "title": "Proof assistants",
+   "aka": [
+    "Lean",
+    "Coq",
+    "Isabelle",
+    "formalised mathematics",
+    "computer-checked proof"
+   ],
+   "kind": "system",
+   "sentence": "A proof assistant is a program in which a proof is written in a strict language and the computer checks every step, so a mistake in the reasoning cannot slip through, provided the small checking core and the statement itself are right.",
+   "turn": null,
+   "base": "maths",
+   "question": "Can a computer check a proof so well that you only need to trust a small program?"
+  }
+ ],
+ "edges": [
+  {
+   "from": "proof-direct",
+   "type": "needs",
+   "to": "deduction-induction",
+   "why": "A direct proof is deduction: if the starting facts are true, the conclusion must be.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "proof-direct",
+   "type": "made-real-by",
+   "to": "formal-systems",
+   "why": "In a formal system each step of a direct proof is checked against a fixed rule.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-proof",
+   "type": "same-idea",
+   "to": "proof-direct",
+   "why": "The school topic Proof is mostly practice at direct proof.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "counterexample",
+   "type": "needs",
+   "to": "proof-direct",
+   "why": "A counterexample is the simplest kind of disproof, so it is learnt beside direct proof.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-proof",
+   "type": "same-idea",
+   "to": "counterexample",
+   "why": "Disproving by counterexample is part of school work on proof.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "math-induction",
+   "type": "needs",
+   "to": "proof-direct",
+   "why": "Induction is a particular way of building a direct proof about all whole numbers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "math-induction",
+   "type": "confused-with",
+   "to": "deduction-induction",
+   "why": "Mathematical induction is a form of deduction, unlike the everyday induction of guessing from past cases.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-proof",
+   "type": "same-idea",
+   "to": "math-induction",
+   "why": "Induction is the standard method taught under school proof.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-sequences",
+   "type": "same-maths",
+   "to": "math-induction",
+   "why": "Induction proves formulas for sequences and sums that are found by pattern.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-venn",
+   "type": "same-idea",
+   "to": "sets-basics",
+   "why": "Venn diagrams are the picture of set union and intersection.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "irrational-numbers",
+   "type": "needs",
+   "to": "reductio",
+   "why": "The classic proof that the square root of 2 is irrational is a proof by contradiction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "primes",
+   "type": "uses",
+   "to": "algorithm",
+   "why": "Finding primes, such as by the sieve of Eratosthenes, is one of the oldest algorithms.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-number-properties",
+   "type": "same-idea",
+   "to": "primes",
+   "why": "Primes are named directly in the school topic on factors and primes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "euclid-gcd",
+   "type": "kind-of",
+   "to": "algorithm",
+   "why": "Euclid's method is the textbook example of an algorithm: a precise recipe that always finishes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "euclid-gcd",
+   "type": "uses",
+   "to": "big-o",
+   "why": "Its running time grows only with the number of digits, which is why it stays fast for huge numbers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-number-theory",
+   "type": "same-maths",
+   "to": "euclid-gcd",
+   "why": "The remainder method taught in school number work goes back to Euclid.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "unique-factorisation",
+   "type": "needs",
+   "to": "primes",
+   "why": "The theorem says primes are the building blocks of every number.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "unique-factorisation",
+   "type": "needs",
+   "to": "euclid-gcd",
+   "why": "The standard proof of uniqueness uses a result from Euclid's algorithm.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "unique-factorisation",
+   "type": "uses",
+   "to": "reductio",
+   "why": "Uniqueness is often proved by contradiction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-number-properties",
+   "type": "same-maths",
+   "to": "unique-factorisation",
+   "why": "Prime factor trees in school are the existence half of this theorem.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "infinitely-many-primes",
+   "type": "needs",
+   "to": "unique-factorisation",
+   "why": "The proof uses only that every whole number above 1 has a prime factor, so it rests on primes themselves.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "infinitely-many-primes",
+   "type": "confused-with",
+   "to": "cardinality",
+   "why": "Infinitely many primes is a different claim from the primes being a larger infinity than the whole numbers; they are not.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-proof",
+   "type": "same-maths",
+   "to": "infinitely-many-primes",
+   "why": "The best-known worked proof about primes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "modular-arithmetic",
+   "type": "uses",
+   "to": "euclid-gcd",
+   "why": "Finding inverses in modular arithmetic uses Euclid's algorithm.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "modular-arithmetic",
+   "type": "made-real-by",
+   "to": "crypto",
+   "why": "Public-key encryption such as RSA computes with remainders, and hash functions also wrap numbers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-number-theory",
+   "type": "same-idea",
+   "to": "modular-arithmetic",
+   "why": "Remainders and clock sums in school are modular arithmetic.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fermat-little",
+   "type": "needs",
+   "to": "modular-arithmetic",
+   "why": "The statement is a result about powers when only remainders are kept.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fermat-little",
+   "type": "needs",
+   "to": "unique-factorisation",
+   "why": "Standard proofs use that a prime dividing a product must divide one of the factors.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fermat-little",
+   "type": "uses",
+   "to": "primes",
+   "why": "The theorem is about prime moduli, and the Fermat primality test is built on it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fermat-little",
+   "type": "made-real-by",
+   "to": "crypto",
+   "why": "Modern encryption does its sums with remainders and powers like these.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rsa-maths",
+   "type": "needs",
+   "to": "fermat-little",
+   "why": "Decryption works because of Euler's generalisation of Fermat's little theorem.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rsa-maths",
+   "type": "needs",
+   "to": "unique-factorisation",
+   "why": "Its security rests on there being only one way to split the public product into primes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rsa-maths",
+   "type": "made-real-by",
+   "to": "crypto",
+   "why": "Public-key encryption is how secure web connections are set up.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rsa-maths",
+   "type": "uses",
+   "to": "complexity",
+   "why": "Its safety rests on factoring being believed hard, not proved hard.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "permutations-combinations",
+   "type": "needs",
+   "to": "sets-basics",
+   "why": "Counting is counting the members of sets.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-series",
+   "type": "same-maths",
+   "to": "permutations-combinations",
+   "why": "Counting appears in the school topic on series, binomials and counting.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pigeonhole",
+   "type": "needs",
+   "to": "permutations-combinations",
+   "why": "It is the simplest counting argument, learnt beside counting.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pigeonhole",
+   "type": "made-real-by",
+   "to": "crypto",
+   "why": "Hash collisions are the pigeonhole principle in practice.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "binomial-coefficients",
+   "type": "needs",
+   "to": "permutations-combinations",
+   "why": "Each entry is a count of choices.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "binomial-coefficients",
+   "type": "made-real-by",
+   "to": "dist-zoo",
+   "why": "The binomial distribution in the field guide of distributions is built from these coefficients.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-series",
+   "type": "same-idea",
+   "to": "binomial-coefficients",
+   "why": "The binomial expansion is part of the school series topic.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "recurrence-relations",
+   "type": "needs",
+   "to": "math-induction",
+   "why": "Formulas for recurrences are usually checked by induction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-sequences",
+   "type": "same-idea",
+   "to": "recurrence-relations",
+   "why": "Term-to-term rules in school sequences are simple recurrences.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-series",
+   "type": "same-idea",
+   "to": "series-sums",
+   "why": "Arithmetic and geometric series are the core of the school series topic.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-limits",
+   "type": "same-idea",
+   "to": "limit-sequence",
+   "why": "Limits and convergence in school begin here.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "epsilon-delta",
+   "type": "needs",
+   "to": "limit-sequence",
+   "why": "The definition for functions mirrors the one for sequences.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "epsilon-delta",
+   "type": "needs",
+   "to": "function",
+   "why": "It is a statement about how a function behaves.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-limits",
+   "type": "same-idea",
+   "to": "epsilon-delta",
+   "why": "This is the exact version of the limits idea in school.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "continuity",
+   "type": "needs",
+   "to": "epsilon-delta",
+   "why": "Continuity is defined with epsilon and delta.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "completeness-reals",
+   "type": "needs",
+   "to": "irrational-numbers",
+   "why": "Irrational numbers are the gaps that fractions leave and the reals fill.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "completeness-reals",
+   "type": "needs",
+   "to": "limit-sequence",
+   "why": "Completeness is what makes sequences that squeeze together have a limit.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "convergence-series",
+   "type": "needs",
+   "to": "limit-sequence",
+   "why": "A series converges when its sequence of partial sums has a limit.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "convergence-series",
+   "type": "needs",
+   "to": "series-sums",
+   "why": "Geometric series are the first example of an infinite sum that converges.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "convergence-series",
+   "type": "made-real-by",
+   "to": "taylor",
+   "why": "Taylor series are infinite series whose usefulness depends on convergence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-limits",
+   "type": "same-idea",
+   "to": "convergence-series",
+   "why": "Convergence of infinite sums is the next step of the school limits topic.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ftc",
+   "type": "needs",
+   "to": "continuity",
+   "why": "The calculus theorem is stated for continuous functions.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ftc",
+   "type": "needs",
+   "to": "limit-sequence",
+   "why": "Both derivative and integral are limits.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ftc",
+   "type": "uses",
+   "to": "integrals",
+   "why": "It is the rule that links integrals to antiderivatives.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ftc",
+   "type": "uses",
+   "to": "derivative",
+   "why": "It says differentiating an integral returns the original function.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-integration",
+   "type": "same-idea",
+   "to": "ftc",
+   "why": "School integration is taught as the reverse of differentiation by this theorem.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eulers-formula",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "It connects the exponential function to angles.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eulers-formula",
+   "type": "needs",
+   "to": "radians",
+   "why": "The angle is measured in radians.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eulers-formula",
+   "type": "made-real-by",
+   "to": "fourier",
+   "why": "The Fourier transform is built from complex exponentials of exactly this form.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eulers-formula",
+   "type": "uses",
+   "to": "complex-numbers",
+   "why": "It gives the complex plane its meaning as rotation.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-complex",
+   "type": "same-maths",
+   "to": "eulers-formula",
+   "why": "Polar form of complex numbers in school is a special case.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "complex-analytic",
+   "type": "needs",
+   "to": "eulers-formula",
+   "why": "Working with complex functions starts from Euler's formula.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "complex-analytic",
+   "type": "needs",
+   "to": "ftc",
+   "why": "Contour integrals extend the link between slope and area to the complex plane.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "complex-analytic",
+   "type": "uses",
+   "to": "fourier",
+   "why": "Many Fourier integrals are evaluated with residues.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "complex-analytic",
+   "type": "uses",
+   "to": "complex-numbers",
+   "why": "It studies functions of a complex variable.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "radians",
+   "type": "needs",
+   "to": "function",
+   "why": "Sine and cosine are functions of an angle.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "radians",
+   "type": "made-real-by",
+   "to": "fourier",
+   "why": "Waves of sine and cosine are the parts the Fourier transform finds.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-trigonometry",
+   "type": "same-maths",
+   "to": "radians",
+   "why": "School trigonometry on triangles extends to the unit circle.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-circles",
+   "type": "same-maths",
+   "to": "radians",
+   "why": "Radians come from the length of a circle's arc.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ode-basics",
+   "type": "needs",
+   "to": "derivative",
+   "why": "The equation is written in terms of derivatives.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ode-basics",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "Many solutions are exponentials or logarithms.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ode-basics",
+   "type": "uses",
+   "to": "linear-systems",
+   "why": "Linear systems are the equations whose solutions simply add up.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-differential-equations",
+   "type": "same-idea",
+   "to": "ode-basics",
+   "why": "Solving growth, decay and oscillation equations is school differential equations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "phase-portraits",
+   "type": "needs",
+   "to": "ode-basics",
+   "why": "Phase portraits are drawn from differential equations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "phase-portraits",
+   "type": "needs",
+   "to": "eigen",
+   "why": "Eigenvalues of the linearised system decide stability.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "phase-portraits",
+   "type": "made-real-by",
+   "to": "predator-prey",
+   "why": "Predator and prey numbers trace a loop in a phase portrait.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fixed-point-iteration",
+   "type": "needs",
+   "to": "limit-sequence",
+   "why": "Whether iteration settles is a question about the limit of a sequence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fixed-point-iteration",
+   "type": "needs",
+   "to": "function",
+   "why": "Iterating needs a function from a set to itself.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fixed-point-iteration",
+   "type": "made-real-by",
+   "to": "value-iteration",
+   "why": "Value iteration is a fixed-point method that converges because it shrinks differences.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fixed-point-iteration",
+   "type": "made-real-by",
+   "to": "gradient-descent",
+   "why": "Each descent step is an iterated map.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "numerical-error",
+   "type": "needs",
+   "to": "limit-sequence",
+   "why": "Truncation error is about how close a finite approximation is to the limit.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "numerical-error",
+   "type": "made-real-by",
+   "to": "floating-point",
+   "why": "Floating-point numbers are the source of rounding error.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "numerical-error",
+   "type": "made-real-by",
+   "to": "mixed-precision",
+   "why": "Training in 16-bit numbers balances speed against this error.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-estimation",
+   "type": "works-like",
+   "to": "numerical-error",
+   "why": "Rounding and estimating in school are the small version of controlling error.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "root-finding",
+   "type": "needs",
+   "to": "fixed-point-iteration",
+   "why": "Each method is an iteration whose fixed point is the answer.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "root-finding",
+   "type": "needs",
+   "to": "derivative",
+   "why": "Newton-Raphson uses the slope at the current guess.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "root-finding",
+   "type": "made-real-by",
+   "to": "newton",
+   "why": "Second-order optimisation applies the same step to the gradient.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "root-finding",
+   "type": "uses",
+   "to": "numerical-error",
+   "why": "Stopping rules depend on rounding and truncation error.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-differentiation",
+   "type": "same-maths",
+   "to": "root-finding",
+   "why": "Newton-Raphson is a school use of the derivative.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "euclid-axioms",
+   "type": "needs",
+   "to": "proof-direct",
+   "why": "Geometry proofs are chains of direct deductions from earlier results.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-angles",
+   "type": "same-idea",
+   "to": "euclid-axioms",
+   "why": "Angle facts in school are theorems of Euclid's geometry.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "non-euclidean",
+   "type": "needs",
+   "to": "euclid-axioms",
+   "why": "It starts by dropping one of Euclid's rules.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "non-euclidean",
+   "type": "made-real-by",
+   "to": "general-relativity",
+   "why": "Gravity as curved spacetime is the main physical use of such geometry.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "non-euclidean",
+   "type": "made-real-by",
+   "to": "embedding",
+   "why": "Some embeddings place data in hyperbolic space to fit hierarchies.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-angles",
+   "type": "false-friend",
+   "to": "non-euclidean",
+   "why": "The rule that triangle angles total 180 degrees holds only on a flat surface.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "topology-intro",
+   "type": "needs",
+   "to": "continuity",
+   "why": "Deforming without tearing is continuity of maps.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "topology-intro",
+   "type": "needs",
+   "to": "sets-basics",
+   "why": "A topology is defined by choosing which sets count as open.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "topology-intro",
+   "type": "uses",
+   "to": "graphs",
+   "why": "Networks are the simplest topological objects, with only connections kept.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifolds",
+   "type": "needs",
+   "to": "topology-intro",
+   "why": "A manifold is a topological space with a locally flat structure.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifolds",
+   "type": "needs",
+   "to": "derivative",
+   "why": "Smooth structure means derivatives make sense on it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifolds",
+   "type": "made-real-by",
+   "to": "autoencoders",
+   "why": "An autoencoder's small code is a coordinate system on the data's surface.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifolds",
+   "type": "uses",
+   "to": "embedding",
+   "why": "Embeddings place things on such a surface.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifolds",
+   "type": "uses",
+   "to": "non-euclidean",
+   "why": "Curved manifolds need non-Euclidean geometry.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "groups",
+   "type": "needs",
+   "to": "sets-basics",
+   "why": "A group is a set with a rule for combining its members.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "groups",
+   "type": "needs",
+   "to": "function",
+   "why": "Group elements often act as functions that can be reversed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "groups",
+   "type": "made-real-by",
+   "to": "symmetry-conservation",
+   "why": "The continuous symmetries of the laws of nature form groups, and Noether's theorem links each to a conserved quantity.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "groups",
+   "type": "uses",
+   "to": "matrix",
+   "why": "Matrices give groups of rotations and reflections a concrete form.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-transformations",
+   "type": "same-maths",
+   "to": "groups",
+   "why": "Turns and reflections in school form the simplest groups.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "group-actions",
+   "type": "needs",
+   "to": "groups",
+   "why": "Equivariance is defined for a group acting on data.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "group-actions",
+   "type": "made-real-by",
+   "to": "convolution",
+   "why": "A convolution layer is the equivariant layer for the group of shifts.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "group-actions",
+   "type": "uses",
+   "to": "symmetry-conservation",
+   "why": "The same group idea underlies conservation laws in physics.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rings-fields",
+   "type": "needs",
+   "to": "groups",
+   "why": "A ring and a field are built from groups with extra rules.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rings-fields",
+   "type": "needs",
+   "to": "modular-arithmetic",
+   "why": "Whole numbers modulo a prime form the simplest finite fields.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rings-fields",
+   "type": "made-real-by",
+   "to": "crypto",
+   "why": "Elliptic-curve and block-cipher cryptography compute in finite fields.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "linear-programming",
+   "type": "needs",
+   "to": "line",
+   "why": "Constraints and the quantity to maximise are straight lines or planes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "linear-programming",
+   "type": "uses",
+   "to": "convexity",
+   "why": "The feasible region is convex, so a local best is the global best.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "linear-programming",
+   "type": "uses",
+   "to": "lagrange",
+   "why": "The dual variables of a linear programme act like Lagrange multipliers: prices on the constraints.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "linear-programming",
+   "type": "made-real-by",
+   "to": "scheduling-time",
+   "why": "Some resource-allocation problems are solved as linear programmes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-optimisation",
+   "type": "works-like",
+   "to": "linear-programming",
+   "why": "School maximum and minimum problems are the one-variable version of choosing the best under several linear limits.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cardinality",
+   "type": "needs",
+   "to": "sets-basics",
+   "why": "Size is compared by pairing off members of sets.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cardinality",
+   "type": "uses",
+   "to": "reductio",
+   "why": "The diagonal proof is by contradiction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-limits",
+   "type": "false-friend",
+   "to": "cardinality",
+   "why": "Infinity as a limit that is approached differs from infinity as a completed size.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "computability",
+   "type": "needs",
+   "to": "cardinality",
+   "why": "The proof uses a diagonal argument like Cantor's.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "computability",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "The question is about what any algorithm can do.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "computability",
+   "type": "uses",
+   "to": "godel-limits",
+   "why": "Both rest on the same diagonal self-reference.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "computability",
+   "type": "uses",
+   "to": "verification",
+   "why": "Rice's theorem means no tool can decide every non-trivial question about what programs do, so verifiers must be partial.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "computability",
+   "type": "confused-with",
+   "to": "complexity",
+   "why": "Undecidable means no algorithm at all; hard means one exists but is slow.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stochastic-calculus",
+   "type": "needs",
+   "to": "brownian-motion",
+   "why": "Brownian motion is what random walks with tiny steps become.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stochastic-calculus",
+   "type": "needs",
+   "to": "ode-basics",
+   "why": "A stochastic equation is a differential equation plus a noise term.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stochastic-calculus",
+   "type": "needs",
+   "to": "measure-theory",
+   "why": "Making sense of random paths needs measure theory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stochastic-calculus",
+   "type": "made-real-by",
+   "to": "diffusion",
+   "why": "Generative diffusion models are built on these equations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stochastic-calculus",
+   "type": "uses",
+   "to": "gaussian",
+   "why": "Brownian increments are normally distributed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "measure-theory",
+   "type": "needs",
+   "to": "integrals",
+   "why": "The Lebesgue integral rebuilds integration on measures.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "measure-theory",
+   "type": "needs",
+   "to": "completeness-reals",
+   "why": "Measures are defined on sets of real numbers and need completeness.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "measure-theory",
+   "type": "needs",
+   "to": "cardinality",
+   "why": "Handling uncountable sets leads to measure theory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "modelling-cycle",
+   "type": "kind-of",
+   "to": "models-idealisation",
+   "why": "Mathematical modelling is a case of simplifying on purpose.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-estimation",
+   "type": "works-like",
+   "to": "modelling-cycle",
+   "why": "Estimating with stated assumptions is a small version of this.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "open-problems",
+   "type": "needs",
+   "to": "primes",
+   "why": "Many of the best-known open questions are about primes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "open-problems",
+   "type": "needs",
+   "to": "proof-direct",
+   "why": "Understanding what is missing needs the idea of proof.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "open-problems",
+   "type": "uses",
+   "to": "complexity",
+   "why": "P versus NP is one of the seven Millennium Prize Problems.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "open-problems",
+   "type": "uses",
+   "to": "godel-limits",
+   "why": "Some open questions might be unprovable from the usual axioms, which Godel makes possible.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "proof-assistants",
+   "type": "needs",
+   "to": "formal-systems",
+   "why": "A proof assistant is software for working inside a formal system.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "proof-assistants",
+   "type": "needs",
+   "to": "proof-direct",
+   "why": "What it checks is the chain of steps of a proof.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "proof-assistants",
+   "type": "uses",
+   "to": "theorem-proving",
+   "why": "Automated proof search is used alongside the checker.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "proof-assistants",
+   "type": "made-real-by",
+   "to": "verification",
+   "why": "Proof assistants are used to verify software and hardware.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "math-induction",
+   "type": "confused-with",
+   "to": "problem-of-induction",
+   "why": "Mathematical induction is deduction; the everyday problem of induction is about guessing from past cases.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "infinitely-many-primes",
+   "type": "uses",
+   "to": "reductio",
+   "why": "A common retelling assumes the list of primes is complete and reaches a contradiction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "probability",
+   "type": "uses",
+   "to": "sets-basics",
+   "why": "Events in probability are sets of outcomes, joined by union and intersection.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "probability",
+   "type": "uses",
+   "to": "permutations-combinations",
+   "why": "Chances of equally likely outcomes are found by counting.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "vector-spaces",
+   "type": "uses",
+   "to": "rings-fields",
+   "why": "A vector space needs a field of scalars to scale by.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "densities",
+   "type": "uses",
+   "to": "measure-theory",
+   "why": "A probability density gives a measure by its areas under the curve.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rl-verifiable",
+   "type": "uses",
+   "to": "proof-assistants",
+   "why": "A proof checker gives an exact, automatic reward for reinforcement learning on maths.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sets-basics",
+   "type": "needs",
+   "to": "function",
+   "why": "Learners meet functions first as input-output rules; sets then give the exact language for what goes in and out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "primes",
+   "type": "needs",
+   "to": "sets-basics",
+   "why": "Divisibility and primes are first stated about the set of whole numbers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "euclid-gcd",
+   "type": "needs",
+   "to": "algorithm",
+   "why": "The method is an algorithm, so the idea of a precise recipe comes first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "modular-arithmetic",
+   "type": "needs",
+   "to": "function",
+   "why": "Reducing a number to its remainder is a function from the whole numbers to a small set of values.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sequence-nets",
+   "type": "uses",
+   "to": "recurrence-relations",
+   "why": "A recurrent network updates its state from the previous one, which is a recurrence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "series-sums",
+   "type": "needs",
+   "to": "function",
+   "why": "A sequence is a function of the term number.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "limit-sequence",
+   "type": "needs",
+   "to": "function",
+   "why": "A sequence is a function of the term number, and the limit is about its behaviour far along.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "continuity",
+   "type": "needs",
+   "to": "function",
+   "why": "Continuity is a property of a function.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "integrals",
+   "type": "uses",
+   "to": "completeness-reals",
+   "why": "The integral of a continuous function exists because the real numbers have no gaps.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "euclid-axioms",
+   "type": "uses",
+   "to": "deduction-induction",
+   "why": "Every later result is deduced from the starting rules.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "modelling-cycle",
+   "type": "needs",
+   "to": "models-idealisation",
+   "why": "Simplifying on purpose comes first, because every model leaves detail out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "counterexample",
+   "type": "needs",
+   "to": "deduction-induction",
+   "why": "Why examples can never prove a general claim comes from the difference between deduction and induction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  }
+ ],
+ "review": [
+  {
+   "id": "proof-direct",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Formal systems and proof checkers verify exactly this chain of steps, but everyday AI models do not prove things this way."
+  },
+  {
+   "id": "counterexample",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Searching for inputs that break a model or program is the same move, and adversarial examples are counterexamples to a model's apparent skill."
+  },
+  {
+   "id": "math-induction",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Induction is the same shape as recursion and as unrolling a recurrent network step by step, though it proves facts rather than computing them."
+  },
+  {
+   "id": "sets-basics",
+   "level": "school",
+   "ai": "none",
+   "aiHow": "Sets underlie probability events and data categories, but sets in AI are used as bookkeeping rather than as the main idea."
+  },
+  {
+   "id": "irrational-numbers",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "primes",
+   "level": "school",
+   "ai": "none",
+   "aiHow": "Large primes secure encryption and primality testing is a real algorithm task, but primes appear nowhere in how models learn."
+  },
+  {
+   "id": "euclid-gcd",
+   "level": "school",
+   "ai": "none",
+   "aiHow": "It is among the oldest algorithms and a standard example of cost growth, and it is used inside cryptographic code."
+  },
+  {
+   "id": "unique-factorisation",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "infinitely-many-primes",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "modular-arithmetic",
+   "level": "school",
+   "ai": "none",
+   "aiHow": "Hashing and many random number generators work by wrapping numbers, and the same idea gives cryptography its sums, but it is not a learning method."
+  },
+  {
+   "id": "fermat-little",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": "It sits behind RSA and primality testing, but it is not used in models themselves."
+  },
+  {
+   "id": "rsa-maths",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": "It protects the connections AI services run over and is the target of Shor's algorithm on quantum computers; it is not used in models themselves."
+  },
+  {
+   "id": "permutations-combinations",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Counting explains why search spaces and the number of possible word orders explode, and it underlies probability on equally likely outcomes."
+  },
+  {
+   "id": "pigeonhole",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "It explains why any hash function must collide and why lossless compression cannot shrink every file."
+  },
+  {
+   "id": "binomial-coefficients",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "They give the shape of the binomial distribution, which models counts of successes in repeated trials."
+  },
+  {
+   "id": "recurrence-relations",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Recurrent networks and state machines update a state from the previous one, which is a recurrence, though learned rather than solved."
+  },
+  {
+   "id": "series-sums",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Geometric sums describe discounted rewards in reinforcement learning and the decay of influence over time."
+  },
+  {
+   "id": "limit-sequence",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Training is hoped to converge, meaning the loss sequence approaches a limit, but real training stops long before any limit."
+  },
+  {
+   "id": "epsilon-delta",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": "Error bounds in numerical work have the same form, a guaranteed accuracy for a stated closeness, though machine learning seldom proves such bounds."
+  },
+  {
+   "id": "continuity",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Networks of continuous functions give nearby inputs nearby outputs, and the universal approximation result is stated for continuous functions."
+  },
+  {
+   "id": "completeness-reals",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "convergence-series",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": "Power series and Taylor approximations only work inside the region where they converge, which limits how far such approximations can be trusted."
+  },
+  {
+   "id": "ftc",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Derivatives and integrals are the two basic tools of calculus used throughout machine learning, and this theorem is what ties them together."
+  },
+  {
+   "id": "eulers-formula",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Fourier transforms write signals as rotating complex waves given by this formula, and rotary position encodings in language models use the same rotation."
+  },
+  {
+   "id": "complex-analytic",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": "Complex analysis supplies tools for signal processing and for characteristic functions in probability, but it is seldom used directly in machine learning."
+  },
+  {
+   "id": "radians",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Sine and cosine make up the position codes in the original transformer and the waves behind Fourier analysis."
+  },
+  {
+   "id": "ode-basics",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "Neural ODEs treat a network's layers as steps of a differential equation, and physics-informed models learn from such equations."
+  },
+  {
+   "id": "phase-portraits",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Training dynamics are a system moving through parameter space, and stability of the update rule decides whether learning settles or blows up."
+  },
+  {
+   "id": "fixed-point-iteration",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Gradient descent and value iteration are iterated maps, their convergence is a fixed-point question, and deep equilibrium models solve directly for a fixed point."
+  },
+  {
+   "id": "numerical-error",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Mixed-precision training and low-bit quantisation of models are choices about numerical error, and overflow in softmax is a standard stability problem."
+  },
+  {
+   "id": "root-finding",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "Newton's method is the idea behind second-order optimisers, and bisection is how many tuning and search routines home in on a value."
+  },
+  {
+   "id": "euclid-axioms",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "non-euclidean",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Hyperbolic spaces are used to embed tree-like data such as word hierarchies, and curved space is the stage for relativity."
+  },
+  {
+   "id": "topology-intro",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Topological data analysis looks for holes and loops in data, but it is a niche tool next to mainstream learning methods."
+  },
+  {
+   "id": "manifolds",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "The manifold hypothesis says real data such as faces lie on low-dimensional curved surfaces inside huge spaces, and it motivates autoencoders and embeddings."
+  },
+  {
+   "id": "groups",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Group theory is the language of symmetry, which geometric deep learning uses to design networks that respect rotations and shifts."
+  },
+  {
+   "id": "group-actions",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Convolution layers are equivariant to shifts, and geometric deep learning builds networks for rotations, graphs and other symmetries on the same plan."
+  },
+  {
+   "id": "rings-fields",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Finite fields supply the arithmetic of error-correcting codes and elliptic-curve cryptography, and floating-point numbers only approximate a field."
+  },
+  {
+   "id": "linear-programming",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "It is the simplest kind of constrained optimisation and a special case of convex problems, but modern AI training does not use it directly."
+  },
+  {
+   "id": "cardinality",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": "The diagonal argument is the template for Turing's halting proof and for Godel's results, which bound what any program can do."
+  },
+  {
+   "id": "computability",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "It bounds what can be checked automatically about any program, including AI code, and the diagonal idea behind it echoes Godel's limits."
+  },
+  {
+   "id": "stochastic-calculus",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Diffusion models are defined by a stochastic differential equation that adds noise and a learned reverse that removes it, and Langevin sampling uses the same tool."
+  },
+  {
+   "id": "measure-theory",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "It supplies the rigorous foundation of probability that statistical learning theory builds on, but practitioners rarely use it directly."
+  },
+  {
+   "id": "modelling-cycle",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Building an AI system follows the same cycle of choosing assumptions, fitting, testing against data and revising."
+  },
+  {
+   "id": "open-problems",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "P versus NP is both an open maths problem and a limit on what search can achieve, and AI systems are now being used to hunt for patterns and proofs in such problems."
+  },
+  {
+   "id": "proof-assistants",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Language models are trained to write Lean proofs that the checker accepts or rejects, which gives an exact reward signal, and proofs of code correctness use the same tools."
+  }
+ ],
+ "aiSummary": {
+  "strongest": [
+   "group-actions",
+   "manifolds",
+   "stochastic-calculus",
+   "proof-assistants",
+   "ode-basics",
+   "numerical-error",
+   "fixed-point-iteration"
+  ],
+  "none": [
+   "sets-basics",
+   "irrational-numbers",
+   "primes",
+   "euclid-gcd",
+   "unique-factorisation",
+   "infinitely-many-primes",
+   "modular-arithmetic",
+   "fermat-little",
+   "rsa-maths",
+   "epsilon-delta",
+   "completeness-reals",
+   "convergence-series",
+   "complex-analytic",
+   "euclid-axioms",
+   "cardinality"
+  ],
+  "note": "Maths meets AI most strongly where symmetry, curved spaces, differential equations, noise and numerical precision shape how models are built and trained, and where proof checkers give exact feedback. Much of number theory, classical geometry and counting honestly stands apart from AI and is worth learning for itself."
+ }
+}

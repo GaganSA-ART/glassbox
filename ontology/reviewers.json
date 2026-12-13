@@ -40,5 +40,11 @@
   "name": "Maths audit, December 2026",
   "role": "seed",
   "note": "School maths topics and links added in a December 2026 audit of the maths strand, with AI assistance. Not yet reviewed by a teacher or subject expert."
+ },
+ {
+  "id": "auto-2026-12",
+  "name": "New fields, December 2026",
+  "role": "seed",
+  "note": "Maths, engineering, medicine and health, history and arts ideas added in December 2026 with AI assistance, from the fields-2026-12 proposals. Not yet reviewed by a teacher or subject expert."
  }
 ]

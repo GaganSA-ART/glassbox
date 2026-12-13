@@ -1,0 +1,2215 @@
+{
+ "field": "engineering",
+ "title": "Engineering",
+ "proposedBase": {
+  "id": "eng",
+  "name": "Engineering",
+  "short": "Engineering",
+  "q": "How do we design and build things that work, and keep working?",
+  "strand": "systems",
+  "glyph": "⚙"
+ },
+ "status": "proposal: not reviewed, not in the store",
+ "by": "auto-2026-12",
+ "date": "2026-12-09",
+ "sources": [
+  {
+   "title": "University of Southampton FEEG1002 Mechanics, Structures and Materials",
+   "url": "https://southampton.ac.uk/courses/modules/feeg1002",
+   "what": "A first-year module covering statics, trusses, beams, stress and strain, vibration and failure by fracture and fatigue."
+  },
+  {
+   "title": "Carleton University first-year engineering courses",
+   "url": "https://carleton.ca/engineering-design/first-year-courses",
+   "what": "A common first year of programming, circuits and mechatronics, statics and dynamics, plus professional standards."
+  },
+  {
+   "title": "AQA GCSE Engineering 8852: Systems",
+   "url": "https://www.aqa.org.uk/subjects/engineering/gcse/engineering-8852/specification/subject-content/systems",
+   "what": "School-level mechanical, electrical, electronic, structural and pneumatic systems, sensors, logic and microcontrollers."
+  },
+  {
+   "title": "AQA A-level Design and Technology 7552: Technical principles",
+   "url": "https://www.aqa.org.uk/subjects/design-and-technology/a-level/design-and-technology-7552/specification/subject-content/technical-principles",
+   "what": "Materials, forming and joining, digital design and manufacture, design requirements, health and safety."
+  },
+  {
+   "title": "Engineering Council: AHEP fourth edition",
+   "url": "https://www.engc.org.uk/ahep4th",
+   "what": "The Engineering Council's fourth edition of the UK standard for accrediting engineering degrees, published in August 2020; used only to confirm that it exists, not for its outcome themes."
+  }
+ ],
+ "coverage": "A strong school course (GCSE engineering, design and technology, physics) covers the design process, simple mechanisms, circuits, sensors, logic and microcontrollers, materials and how things are made. A first-year degree adds statics, stress, beams and trusses, vibration, fluids and thermodynamics, circuits and signals, programming and control, with fatigue, reliability, ethics and professional safety running through later years. This set follows that order, from the design cycle and statics up to control, signals, communications, reliability and the professional duty to keep people safe. Specialist branches (power, chemical, civil, robotics) get one or two ideas each, so they can be extended later.",
+ "alreadyInGlassbox": [
+  "newton-laws",
+  "rotation-torque",
+  "potential-energy",
+  "conservation-of-energy",
+  "friction-drag",
+  "materials-science",
+  "crystals-lattices",
+  "oscillations",
+  "resonance",
+  "fluid-flow",
+  "heat-engines",
+  "heat-transfer",
+  "first-law",
+  "second-law",
+  "power-efficiency",
+  "ac-power",
+  "motors-generators",
+  "circuits-analysis",
+  "series-parallel",
+  "logic-gates-phys",
+  "diodes-transistors",
+  "noise-signal",
+  "sampling-theorem",
+  "linear-systems",
+  "fourier",
+  "convolution",
+  "kalman",
+  "hmm",
+  "robotics",
+  "reinforcement",
+  "systems-feedback",
+  "homeostasis",
+  "requirements",
+  "system-design",
+  "failures",
+  "slos",
+  "ethics",
+  "risk-frameworks",
+  "verification",
+  "chip-design",
+  "cooling",
+  "datacentres",
+  "solvers",
+  "cpu",
+  "ai-chips"
+ ],
+ "gaps": "Left out: detailed mechanical design of gears, cams and linkages, power electronics, aerodynamics, geotechnics and soil mechanics, construction management and project costing, because each needs its own set of ideas and is better added once this base is reviewed.",
+ "nodes": [
+  {
+   "id": "design-process",
+   "type": "idea",
+   "title": "The engineering design process",
+   "aka": [
+    "design cycle",
+    "engineering design"
+   ],
+   "kind": "practice",
+   "sentence": "Engineers solve a problem by defining what is needed, sketching and choosing a design, building a test version, and improving it until it works.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do engineers get from a problem to a thing that works?"
+  },
+  {
+   "id": "units-dimensions",
+   "type": "idea",
+   "title": "Units and dimensional analysis",
+   "aka": [
+    "dimensional analysis",
+    "checking units"
+   ],
+   "kind": "method",
+   "sentence": "Every physical quantity has a unit, and an equation can only be right if both sides have the same units, so checking units catches many mistakes.",
+   "turn": null,
+   "base": "eng",
+   "question": "How can checking the units tell me an answer is wrong before I have even calculated it?"
+  },
+  {
+   "id": "free-body-diagram",
+   "type": "idea",
+   "title": "Free-body diagrams",
+   "aka": [
+    "force diagrams"
+   ],
+   "kind": "method",
+   "sentence": "A free-body diagram draws one object on its own and shows every push and pull on it as an arrow, so you can see what must balance.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do you work out all the forces on a bridge, a ladder or a crane?"
+  },
+  {
+   "id": "static-equilibrium",
+   "type": "idea",
+   "title": "Static equilibrium",
+   "aka": [
+    "statics",
+    "balanced forces and moments"
+   ],
+   "kind": "idea",
+   "sentence": "A structure stays still only when the forces on it add to zero and the turning effects, called moments, also add to zero.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why does a building or a seesaw stay put, and what makes it fall?"
+  },
+  {
+   "id": "stress-strain",
+   "type": "idea",
+   "title": "Stress and strain",
+   "aka": [
+    "stress",
+    "strain"
+   ],
+   "kind": "idea",
+   "sentence": "Stress is the force spread over an area inside a material, and strain is how much the material stretches or squashes as a fraction of its length.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a material know how much load it is carrying?"
+  },
+  {
+   "id": "stiffness-hookes-law",
+   "type": "idea",
+   "title": "Hooke's law and Young's modulus",
+   "aka": [
+    "Young's modulus",
+    "elastic modulus"
+   ],
+   "kind": "idea",
+   "sentence": "Within its elastic range a material stretches in proportion to the load, and the ratio of stress to strain, called Young's modulus, is a fixed property of the material.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why does a steel rod barely stretch while a rubber band stretches a lot?"
+  },
+  {
+   "id": "stress-strain-curve",
+   "type": "idea",
+   "title": "The stress-strain curve",
+   "aka": [
+    "yield point",
+    "ultimate tensile strength"
+   ],
+   "kind": "idea",
+   "sentence": "Pulling a ductile metal until it breaks gives a curve with an elastic stage where it springs back, a yield point where it stays bent, a peak strength, and then fracture.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do we find out how strong a metal really is?"
+  },
+  {
+   "id": "factor-of-safety",
+   "type": "idea",
+   "title": "Factor of safety",
+   "aka": [
+    "safety factor",
+    "design margin"
+   ],
+   "kind": "practice",
+   "sentence": "Engineers design a part to fail only at a load larger than the biggest they expect, and the ratio of the two is the factor of safety.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why do engineers make things much stronger than they seem to need?"
+  },
+  {
+   "id": "beam-bending",
+   "type": "idea",
+   "title": "Beams and bending",
+   "aka": [
+    "bending moment",
+    "shear force"
+   ],
+   "kind": "idea",
+   "sentence": "A loaded beam that sags bends so that its top edge squashes and its bottom edge stretches (a cantilever is the other way round), and the bending moment along its length tells you where it is most likely to fail.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why is a tall thin plank much stiffer on its edge than lying flat?"
+  },
+  {
+   "id": "trusses",
+   "type": "idea",
+   "title": "Trusses",
+   "aka": [
+    "truss analysis",
+    "pin-jointed frames"
+   ],
+   "kind": "system",
+   "sentence": "A truss is a frame of straight bars joined at their ends in triangles, so, to a good approximation, every bar carries only a pull or a push.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why are bridges and roofs made of triangles?"
+  },
+  {
+   "id": "buckling",
+   "type": "idea",
+   "title": "Buckling",
+   "aka": [
+    "Euler buckling",
+    "column failure"
+   ],
+   "kind": "risk",
+   "sentence": "A long thin column under a squashing load can suddenly bow sideways and collapse at a load far below what the material could withstand.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why does a ruler snap sideways when you press its ends together?"
+  },
+  {
+   "id": "stress-concentration",
+   "type": "idea",
+   "title": "Stress concentration",
+   "aka": [
+    "notch effect",
+    "stress raisers"
+   ],
+   "kind": "idea",
+   "sentence": "Holes, sharp corners and scratches make the stress much higher in a small spot than the average, which is where cracks start.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why does a small scratch or square window corner make something break?"
+  },
+  {
+   "id": "metal-fatigue",
+   "type": "idea",
+   "title": "Metal fatigue",
+   "aka": [
+    "fatigue failure",
+    "cyclic loading"
+   ],
+   "kind": "risk",
+   "sentence": "A part that is loaded and unloaded many times can crack and break at a stress far below its normal strength.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why can a paperclip break after bending it back and forth?"
+  },
+  {
+   "id": "fracture-cracks",
+   "type": "idea",
+   "title": "Cracks and fracture toughness",
+   "aka": [
+    "brittle fracture",
+    "fracture mechanics"
+   ],
+   "kind": "idea",
+   "sentence": "A tiny crack in a loaded material can spread suddenly when the stress at its tip is high enough, and toughness measures how much a material resists that.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why does glass shatter while steel bends first?"
+  },
+  {
+   "id": "vibration-damping",
+   "type": "idea",
+   "title": "Vibration and damping",
+   "aka": [
+    "damped oscillation",
+    "natural frequency"
+   ],
+   "kind": "idea",
+   "sentence": "Every structure has natural frequencies at which it sways easily, and damping removes energy so that the sway dies away.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why did some bridges and buildings shake dangerously in wind or footsteps, and how do dampers help?"
+  },
+  {
+   "id": "fluid-pressure",
+   "type": "idea",
+   "title": "Pressure, buoyancy and Bernoulli",
+   "aka": [
+    "hydrostatics",
+    "Bernoulli's principle"
+   ],
+   "kind": "idea",
+   "sentence": "Pressure in a fluid grows with depth, lifts floating things, and, along a steady flow, drops where the fluid moves faster, which is one part of how air flows past a wing.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do ships float and wings lift?"
+  },
+  {
+   "id": "pipe-flow",
+   "type": "idea",
+   "title": "Flow in pipes and Reynolds number",
+   "aka": [
+    "laminar and turbulent flow",
+    "pressure drop"
+   ],
+   "kind": "idea",
+   "sentence": "Whether flow in a pipe is smooth or turbulent depends on the Reynolds number, found from speed, pipe width and how thick the fluid is, and fast turbulent flow needs more pressure to push it.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do engineers size a pipe or pump for a given flow?"
+  },
+  {
+   "id": "carnot-limit",
+   "type": "idea",
+   "title": "The Carnot limit",
+   "aka": [
+    "maximum engine efficiency",
+    "Carnot efficiency"
+   ],
+   "kind": "idea",
+   "sentence": "No heat engine working between a hot and a cold temperature can turn more of the heat it takes in into work than one minus the cold temperature over the hot temperature, with both in kelvin.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why can a power station never turn all its heat into electricity?"
+  },
+  {
+   "id": "thermal-resistance",
+   "type": "idea",
+   "title": "Thermal resistance",
+   "aka": [
+    "thermal circuits",
+    "heat sinks"
+   ],
+   "kind": "method",
+   "sentence": "Heat flowing through layers behaves like current through resistors in series, so you can add up their thermal resistances to find how hot a part gets.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do you know how hot a chip or an engine part will get?"
+  },
+  {
+   "id": "feedback-control",
+   "type": "idea",
+   "title": "Feedback control",
+   "aka": [
+    "closed-loop control",
+    "control engineering"
+   ],
+   "kind": "idea",
+   "sentence": "A feedback controller measures what a system is doing, compares it with what you want, and adjusts the input to shrink the difference.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a thermostat or cruise control keep things steady?"
+  },
+  {
+   "id": "pid-control",
+   "type": "idea",
+   "title": "PID control",
+   "aka": [
+    "proportional integral derivative",
+    "PID controller"
+   ],
+   "kind": "method",
+   "sentence": "A PID controller adjusts its output using the present error, the error added up over time, and how fast the error is changing.",
+   "turn": null,
+   "base": "eng",
+   "question": "How is a controller tuned so it reaches its target quickly without overshooting?"
+  },
+  {
+   "id": "control-stability",
+   "type": "idea",
+   "title": "Stability in feedback systems",
+   "aka": [
+    "overshoot",
+    "oscillation in control loops"
+   ],
+   "kind": "idea",
+   "sentence": "Feedback that arrives too late or too strongly can make a system swing wider and wider instead of settling.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why does turning up the gain sometimes make a system go wild?"
+  },
+  {
+   "id": "impulse-response",
+   "type": "idea",
+   "title": "Impulse response and convolution of signals",
+   "aka": [
+    "system response",
+    "convolution integral"
+   ],
+   "kind": "maths",
+   "sentence": "For a linear system whose behaviour does not change over time, its reaction to one sharp kick tells you its reaction to any input, which you find by sliding and adding up copies of that kick.",
+   "turn": null,
+   "base": "eng",
+   "question": "How can one test pulse tell you what a circuit or room will do to any sound?"
+  },
+  {
+   "id": "transfer-functions",
+   "type": "idea",
+   "title": "Transfer functions",
+   "aka": [
+    "Laplace transform",
+    "s-domain"
+   ],
+   "kind": "maths",
+   "sentence": "A transfer function packs how a linear system treats every frequency into one formula, so systems can be joined by multiplying.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do engineers describe and combine whole systems with a single formula?"
+  },
+  {
+   "id": "frequency-response",
+   "type": "idea",
+   "title": "Frequency response and Bode plots",
+   "aka": [
+    "Bode plot",
+    "gain and phase"
+   ],
+   "kind": "idea",
+   "sentence": "A system's frequency response says by how much it boosts or cuts each frequency and how much it delays it, and a Bode plot draws both.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do you show what a circuit or a loudspeaker does to every pitch?"
+  },
+  {
+   "id": "signal-filters",
+   "type": "idea",
+   "title": "Filters",
+   "aka": [
+    "low-pass filter",
+    "digital filter"
+   ],
+   "kind": "method",
+   "sentence": "A filter keeps the frequencies you want and weakens the rest, such as cutting hiss from a recording.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a circuit or an app remove noise from a signal?"
+  },
+  {
+   "id": "state-estimation",
+   "type": "idea",
+   "title": "State estimation",
+   "aka": [
+    "observers",
+    "tracking from sensors"
+   ],
+   "kind": "method",
+   "sentence": "A machine often cannot measure what it needs directly, so it combines a model of how the system moves with noisy readings to estimate the true state.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a phone or a drone know where it is when its sensors are noisy?"
+  },
+  {
+   "id": "sensors-actuators",
+   "type": "idea",
+   "title": "Sensors and actuators",
+   "aka": [
+    "transducers",
+    "inputs and outputs"
+   ],
+   "kind": "system",
+   "sentence": "A sensor turns something in the world, such as heat or movement, into an electrical signal, and an actuator turns an electrical signal back into movement or force.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a machine feel and move in the real world?"
+  },
+  {
+   "id": "analogue-to-digital",
+   "type": "idea",
+   "title": "Analogue to digital conversion",
+   "aka": [
+    "ADC",
+    "digital to analogue"
+   ],
+   "kind": "method",
+   "sentence": "A converter measures a smoothly changing voltage at regular moments and writes each measurement as a number with a fixed number of bits.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a microphone signal become numbers a computer can use?"
+  },
+  {
+   "id": "sequential-logic",
+   "type": "idea",
+   "title": "Flip-flops and clocked logic",
+   "aka": [
+    "memory circuits",
+    "registers"
+   ],
+   "kind": "idea",
+   "sentence": "A flip-flop is a small circuit of gates that remembers one bit, and a clock signal tells many of them when to change together.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a circuit remember something and keep in step?"
+  },
+  {
+   "id": "embedded-systems",
+   "type": "idea",
+   "title": "Microcontrollers and embedded systems",
+   "aka": [
+    "embedded computing",
+    "Arduino"
+   ],
+   "kind": "system",
+   "sentence": "An embedded system is a small computer built into a device, reading sensors and driving actuators to do one job, such as running a washing machine.",
+   "turn": null,
+   "base": "eng",
+   "question": "What is the tiny computer inside a car, a kettle or a drone?"
+  },
+  {
+   "id": "power-transmission",
+   "type": "idea",
+   "title": "Why the grid uses high voltage",
+   "aka": [
+    "transformers and power lines",
+    "transmission losses"
+   ],
+   "kind": "idea",
+   "sentence": "Power lines carry electricity at very high voltage because that needs less current for the same power, so less energy is lost as heat in the wires.",
+   "turn": null,
+   "base": "eng",
+   "question": "Why are there big pylons and not just thin wires to your house?"
+  },
+  {
+   "id": "grid-balance",
+   "type": "idea",
+   "title": "Balancing the power grid",
+   "aka": [
+    "grid frequency",
+    "supply and demand"
+   ],
+   "kind": "system",
+   "sentence": "The grid has to match what is generated to what is used at every moment, and its frequency drifts if the two do not match.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does the grid keep the lights on when demand and wind keep changing?"
+  },
+  {
+   "id": "modulation",
+   "type": "idea",
+   "title": "Modulation",
+   "aka": [
+    "AM and FM",
+    "carrier waves"
+   ],
+   "kind": "method",
+   "sentence": "To send a message by radio, you change a steady wave, its strength, frequency or phase, in step with the message.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a radio wave carry music or data?"
+  },
+  {
+   "id": "channel-capacity",
+   "type": "idea",
+   "title": "Channel capacity",
+   "aka": [
+    "Shannon limit",
+    "bandwidth and noise"
+   ],
+   "kind": "maths",
+   "sentence": "Every noisy channel, such as a phone line or radio link, has a top rate of data it can carry with as few errors as you like, set by its bandwidth and by how strong the signal is compared with the noise.",
+   "turn": null,
+   "base": "eng",
+   "question": "What is the fastest that data can possibly be sent over a noisy wire or radio link?"
+  },
+  {
+   "id": "error-correcting-codes",
+   "type": "idea",
+   "title": "Error-correcting codes",
+   "aka": [
+    "Hamming code",
+    "checksum"
+   ],
+   "kind": "method",
+   "sentence": "Adding a few extra bits, calculated from the message, lets the receiver spot and fix mistakes caused by noise.",
+   "turn": null,
+   "base": "eng",
+   "question": "How can a scratched disc or a bad connection still give the right data?"
+  },
+  {
+   "id": "reliability-redundancy",
+   "type": "idea",
+   "title": "Reliability and redundancy",
+   "aka": [
+    "failure rate",
+    "backup systems"
+   ],
+   "kind": "idea",
+   "sentence": "A part's reliability is the chance it keeps working for a given time, and adding spare parts that take over, called redundancy, makes a whole system more reliable.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do aeroplanes and servers keep working when parts fail?"
+  },
+  {
+   "id": "failure-modes-analysis",
+   "type": "idea",
+   "title": "Failure modes and fault trees",
+   "aka": [
+    "FMEA",
+    "fault tree analysis"
+   ],
+   "kind": "method",
+   "sentence": "Engineers list every way each part could fail, how likely and how serious it would be, and then trace which failures could combine to cause a disaster.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do engineers find what could go wrong before it does?"
+  },
+  {
+   "id": "systems-engineering",
+   "type": "idea",
+   "title": "Systems engineering",
+   "aka": [
+    "interfaces and integration",
+    "V-model"
+   ],
+   "kind": "practice",
+   "sentence": "Systems engineering breaks a big product, such as an aircraft, into parts with clear interfaces, then checks at every level that the parts together meet the requirements.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do thousands of people design something as big as an aircraft or a satellite?"
+  },
+  {
+   "id": "tolerances-fits",
+   "type": "idea",
+   "title": "Tolerances and fits",
+   "aka": [
+    "engineering tolerance",
+    "limits and fits"
+   ],
+   "kind": "method",
+   "sentence": "No part can be made exactly to size, so engineers say how far each dimension may vary and still let the parts fit together.",
+   "turn": null,
+   "base": "eng",
+   "question": "How can parts made in different factories still fit together?"
+  },
+  {
+   "id": "manufacturing-methods",
+   "type": "idea",
+   "title": "Manufacturing methods",
+   "aka": [
+    "casting and machining",
+    "3D printing"
+   ],
+   "kind": "practice",
+   "sentence": "Parts are made by taking material away, such as cutting, by shaping it, such as casting or bending, or by adding it layer by layer, and each method suits some materials and volumes.",
+   "turn": null,
+   "base": "eng",
+   "question": "How is a metal or plastic part actually made, and why that way?"
+  },
+  {
+   "id": "finite-element-analysis",
+   "type": "idea",
+   "title": "Finite element analysis",
+   "aka": [
+    "FEA",
+    "simulation of structures"
+   ],
+   "kind": "method",
+   "sentence": "A computer cuts a part into thousands of small pieces, solves the forces on each piece, and joins the answers to show where the part is under most stress.",
+   "turn": null,
+   "base": "eng",
+   "question": "How can a computer test a bridge or a car before it is built?"
+  },
+  {
+   "id": "robot-kinematics",
+   "type": "idea",
+   "title": "Robot arm kinematics",
+   "aka": [
+    "forward and inverse kinematics",
+    "joint angles"
+   ],
+   "kind": "maths",
+   "sentence": "Forward kinematics turns the joint angles of a robot arm into where its hand is, and inverse kinematics works backwards to find the angles needed to reach a point.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a robot arm know how to move its joints to reach a cup?"
+  },
+  {
+   "id": "mass-energy-balance",
+   "type": "idea",
+   "title": "Mass and energy balances",
+   "aka": [
+    "material balance",
+    "conservation accounting"
+   ],
+   "kind": "method",
+   "sentence": "Chemical engineers track everything going into and out of a process and insist that what goes in equals what comes out plus what builds up.",
+   "turn": null,
+   "base": "eng",
+   "question": "How do you work out how much of each chemical a factory needs and makes?"
+  },
+  {
+   "id": "chemical-process",
+   "type": "idea",
+   "title": "Chemical process plants",
+   "aka": [
+    "reactors and separation",
+    "process engineering"
+   ],
+   "kind": "system",
+   "sentence": "A chemical plant combines a reactor, where raw materials change, with units that separate, heat, cool and recycle, so a continuous stream of product comes out.",
+   "turn": null,
+   "base": "eng",
+   "question": "How is a small lab reaction turned into a factory that makes tonnes?"
+  },
+  {
+   "id": "civil-structures",
+   "type": "idea",
+   "title": "Civil structures",
+   "aka": [
+    "bridges and buildings",
+    "foundations"
+   ],
+   "kind": "system",
+   "sentence": "Bridges, buildings and dams carry their own weight and loads such as people, wind and water, passing them through beams, columns, arches and walls into the ground.",
+   "turn": null,
+   "base": "eng",
+   "question": "How does a building or bridge pass its weight safely to the ground?"
+  },
+  {
+   "id": "safety-and-ethics-cases",
+   "type": "idea",
+   "title": "Safety cases",
+   "aka": [
+    "safety case",
+    "safety argument"
+   ],
+   "kind": "practice",
+   "sentence": "In safety-critical industries such as rail, nuclear and aviation, engineers must present an evidence-based argument that a design is acceptably safe.",
+   "turn": null,
+   "base": "eng",
+   "question": "What do engineers owe the public when their work could hurt people?"
+  }
+ ],
+ "edges": [
+  {
+   "from": "design-process",
+   "type": "needs",
+   "to": "requirements",
+   "why": "A design process starts by writing down what the thing must do, which is what requirements are.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ar-design",
+   "type": "same-idea",
+   "to": "design-process",
+   "why": "The school design process of brief, research, prototype, test and improve is the engineering design cycle.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-measures",
+   "type": "same-idea",
+   "to": "units-dimensions",
+   "why": "Careful work with units in school sums grows into dimensional checking in engineering.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "free-body-diagram",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "The diagram is a picture of the forces that Newton's laws add up.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "free-body-diagram",
+   "type": "needs",
+   "to": "scalars-vectors",
+   "why": "Each arrow is a vector, so forces are added with direction as well as size.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-forces",
+   "type": "works-like",
+   "to": "free-body-diagram",
+   "why": "Force arrows in a school diagram are the same arrows an engineer draws on a free-body diagram.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "static-equilibrium",
+   "type": "needs",
+   "to": "free-body-diagram",
+   "why": "You find the balance conditions by writing down the forces shown on the diagram.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "static-equilibrium",
+   "type": "needs",
+   "to": "rotation-torque",
+   "why": "Balance needs both forces and turning effects to cancel, and torque is the turning effect.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-moments",
+   "type": "same-idea",
+   "to": "static-equilibrium",
+   "why": "The principle of moments for a lever is the turning balance used to analyse every static structure.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-pressure",
+   "type": "works-like",
+   "to": "stress-strain",
+   "why": "Pressure is force over an area, and stress is the same idea applied to the inside of a solid.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stiffness-hookes-law",
+   "type": "needs",
+   "to": "stress-strain",
+   "why": "The modulus is defined as stress divided by strain.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stiffness-hookes-law",
+   "type": "made-real-by",
+   "to": "oscillations",
+   "why": "A spring's stiffness sets the rhythm of its oscillation, so the same law shows up in springs and pendulum-like systems.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-strain-curve",
+   "type": "needs",
+   "to": "stiffness-hookes-law",
+   "why": "The first straight part of the curve is Hooke's law.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-strain-curve",
+   "type": "uses",
+   "to": "crystals-lattices",
+   "why": "In metals, yielding happens when layers of atoms in the crystal slip past each other.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "factor-of-safety",
+   "type": "needs",
+   "to": "stress-strain-curve",
+   "why": "The margin is measured against the strength found from the stress-strain curve.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "factor-of-safety",
+   "type": "needs",
+   "to": "measurement-error",
+   "why": "The margin exists because loads, materials and measurements are never known exactly.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "factor-of-safety",
+   "type": "uses",
+   "to": "risk-ethics",
+   "why": "Choosing how big a margin to use is a decision about how much risk to impose on other people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "beam-bending",
+   "type": "needs",
+   "to": "static-equilibrium",
+   "why": "Shear forces and bending moments come from cutting the beam and balancing each piece.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "beam-bending",
+   "type": "needs",
+   "to": "stress-strain",
+   "why": "Bending causes stretching and squashing stress that varies across the beam.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "beam-bending",
+   "type": "uses",
+   "to": "integrals",
+   "why": "Deflection of a beam is found by adding up (integrating) the curvature along its length.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-integration",
+   "type": "same-maths",
+   "to": "beam-bending",
+   "why": "Integration turns the load along a beam into shear force, then bending moment, then deflection.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trusses",
+   "type": "needs",
+   "to": "static-equilibrium",
+   "why": "Each joint is solved by making the bar forces balance.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trusses",
+   "type": "needs",
+   "to": "free-body-diagram",
+   "why": "You isolate each joint or section with its own diagram.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trusses",
+   "type": "uses",
+   "to": "scalars-vectors",
+   "why": "Bar forces are vectors, resolved into horizontal and vertical parts at each joint.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trusses",
+   "type": "part-of",
+   "to": "civil-structures",
+   "why": "Trusses are a common frame in bridges, roofs and cranes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "buckling",
+   "type": "needs",
+   "to": "beam-bending",
+   "why": "Buckling is bending that grows as the load pushes the column further out of line.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "buckling",
+   "type": "needs",
+   "to": "stiffness-hookes-law",
+   "why": "How early a column buckles depends on its stiffness and length.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "buckling",
+   "type": "uses",
+   "to": "materials-science",
+   "why": "How a material stiffens or yields sets where a column buckles.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "buckling",
+   "type": "confused-with",
+   "to": "stress-strain-curve",
+   "why": "Buckling is a sudden loss of shape, not the material reaching its strength.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-concentration",
+   "type": "needs",
+   "to": "stress-strain",
+   "why": "The local stress is a multiple of the average stress.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-concentration",
+   "type": "uses",
+   "to": "pde-fields",
+   "why": "The stress field around a hole is found by solving equations for how stress varies across space.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "metal-fatigue",
+   "type": "needs",
+   "to": "stress-concentration",
+   "why": "Fatigue cracks nearly always start at a stress concentration.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "metal-fatigue",
+   "type": "needs",
+   "to": "stress-strain-curve",
+   "why": "Fatigue life is compared against the strength found in a single pull.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "metal-fatigue",
+   "type": "confused-with",
+   "to": "flow-fatigue",
+   "why": "Metal fatigue is cracking from repeated loading, not tiredness in a person.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fracture-cracks",
+   "type": "needs",
+   "to": "stress-concentration",
+   "why": "A crack tip is the sharpest stress concentration there is.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fracture-cracks",
+   "type": "uses",
+   "to": "chemical-bonds",
+   "why": "Cracking is the breaking of bonds between atoms, so toughness depends on how they are bonded.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "vibration-damping",
+   "type": "needs",
+   "to": "oscillations",
+   "why": "Damping adds an energy-losing force to the simple oscillator.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "vibration-damping",
+   "type": "needs",
+   "to": "resonance",
+   "why": "Damping decides how big the response gets at resonance.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "vibration-damping",
+   "type": "uses",
+   "to": "friction-drag",
+   "why": "Damping is a friction-like force that turns motion into heat.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fluid-pressure",
+   "type": "needs",
+   "to": "newton-laws",
+   "why": "Pressure differences are forces, and the fluid obeys Newton's laws.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fluid-pressure",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "Bernoulli's principle is energy conservation for a flowing fluid.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-pressure",
+   "type": "same-idea",
+   "to": "fluid-pressure",
+   "why": "Pressure, floating and flying in school physics is hydrostatics and Bernoulli in engineering.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pipe-flow",
+   "type": "needs",
+   "to": "fluid-pressure",
+   "why": "A pump must supply the pressure lost along the pipe.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pipe-flow",
+   "type": "needs",
+   "to": "friction-drag",
+   "why": "Pressure is lost mainly to drag against the pipe wall.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pipe-flow",
+   "type": "made-real-by",
+   "to": "cooling",
+   "why": "Liquid cooling of chips is pipe flow carrying heat away.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fluid-flow",
+   "type": "made-real-by",
+   "to": "pipe-flow",
+   "why": "Fluid flow and turbulence are put to work when engineers size pumps and pipes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "carnot-limit",
+   "type": "needs",
+   "to": "heat-engines",
+   "why": "The limit is the best any heat engine can do.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "carnot-limit",
+   "type": "needs",
+   "to": "second-law",
+   "why": "It follows from the second law of thermodynamics.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "carnot-limit",
+   "type": "uses",
+   "to": "power-efficiency",
+   "why": "It sets the ceiling for efficiency in engines and power stations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "thermal-resistance",
+   "type": "needs",
+   "to": "heat-transfer",
+   "why": "The method adds up conduction, convection and radiation paths.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "thermal-resistance",
+   "type": "needs",
+   "to": "series-parallel",
+   "why": "Layers add like resistors in series and parallel.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "thermal-resistance",
+   "type": "made-real-by",
+   "to": "cooling",
+   "why": "Heat sinks and fans on a chip are the design of a thermal path.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "feedback-control",
+   "type": "needs",
+   "to": "systems-feedback",
+   "why": "Control is feedback designed on purpose to hold a target.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "feedback-control",
+   "type": "confused-with",
+   "to": "feedback-loops",
+   "why": "Control feedback is chosen and tuned, while feedback loops in data happen unplanned.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "homeostasis",
+   "type": "kind-of",
+   "to": "feedback-control",
+   "why": "The body holds its temperature and sugar steady by negative feedback, which is a control loop.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cs-robotics",
+   "type": "works-like",
+   "to": "feedback-control",
+   "why": "A robot that senses and corrects its movement is running a feedback loop.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pid-control",
+   "type": "needs",
+   "to": "feedback-control",
+   "why": "PID is the most common form of feedback control.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pid-control",
+   "type": "needs",
+   "to": "integrals",
+   "why": "The integral term sums the error over time.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pid-control",
+   "type": "uses",
+   "to": "derivative",
+   "why": "The derivative term predicts where the error is heading.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "control-stability",
+   "type": "needs",
+   "to": "feedback-control",
+   "why": "Stability is the first question to ask of any control loop.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "control-stability",
+   "type": "needs",
+   "to": "linear-systems",
+   "why": "The tests for stability are clearest for linear systems.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "control-stability",
+   "type": "uses",
+   "to": "dynamical-attractors",
+   "why": "A stable loop settles to an attractor and an unstable one runs away from it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "impulse-response",
+   "type": "needs",
+   "to": "linear-systems",
+   "why": "Adding up scaled and delayed copies only works for linear systems.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "impulse-response",
+   "type": "needs",
+   "to": "integrals",
+   "why": "The output is an integral of the input against the flipped response.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "transfer-functions",
+   "type": "needs",
+   "to": "impulse-response",
+   "why": "The transfer function is the transform of the impulse response.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "transfer-functions",
+   "type": "needs",
+   "to": "complex-numbers",
+   "why": "Frequencies are handled as complex numbers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-differential-equations",
+   "type": "same-maths",
+   "to": "transfer-functions",
+   "why": "The transform turns a differential equation of a system into simple algebra.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "frequency-response",
+   "type": "needs",
+   "to": "transfer-functions",
+   "why": "The response is read from the transfer function at each frequency.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "frequency-response",
+   "type": "needs",
+   "to": "fourier",
+   "why": "Fourier ideas let any signal be treated as a mix of frequencies.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "signal-filters",
+   "type": "needs",
+   "to": "frequency-response",
+   "why": "A filter is designed by choosing its frequency response.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "signal-filters",
+   "type": "needs",
+   "to": "noise-signal",
+   "why": "Filters exist to separate signal from noise.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "signal-filters",
+   "type": "uses",
+   "to": "capacitors",
+   "why": "A simple analogue filter is a resistor and a capacitor.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "state-estimation",
+   "type": "needs",
+   "to": "noise-signal",
+   "why": "Noisy readings are the reason an estimate is needed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "state-estimation",
+   "type": "needs",
+   "to": "bayes",
+   "why": "Updating a belief with a new reading is Bayes' rule.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "kalman",
+   "type": "kind-of",
+   "to": "state-estimation",
+   "why": "The Kalman filter is the standard way to estimate state when the noise is close to Gaussian.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "state-estimation",
+   "type": "uses",
+   "to": "gaussian",
+   "why": "Many estimators assume errors follow the normal distribution.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sensors-actuators",
+   "type": "needs",
+   "to": "charge-current",
+   "why": "Signals from sensors are small currents and voltages.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sensors-actuators",
+   "type": "made-real-by",
+   "to": "motors-generators",
+   "why": "A motor is the commonest actuator.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-electronics",
+   "type": "works-like",
+   "to": "sensors-actuators",
+   "why": "The light-dependent resistors and thermistors in school are sensors.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "analogue-to-digital",
+   "type": "needs",
+   "to": "sampling-theorem",
+   "why": "How often to measure comes from the sampling theorem.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "analogue-to-digital",
+   "type": "needs",
+   "to": "bits",
+   "why": "The number of bits sets the finest step the converter can tell apart.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cs-binary",
+   "type": "works-like",
+   "to": "analogue-to-digital",
+   "why": "Writing a measurement in binary is the last step of conversion.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sequential-logic",
+   "type": "needs",
+   "to": "logic-gates-phys",
+   "why": "Flip-flops are made by wiring gates in a loop.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sequential-logic",
+   "type": "part-of",
+   "to": "cpu",
+   "why": "Registers, counters and the control unit in a processor are built from clocked logic.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "embedded-systems",
+   "type": "needs",
+   "to": "sensors-actuators",
+   "why": "It reads sensors and drives actuators.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "embedded-systems",
+   "type": "needs",
+   "to": "analogue-to-digital",
+   "why": "Analogue readings must be converted before the program can use them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "embedded-systems",
+   "type": "uses",
+   "to": "cpu",
+   "why": "A microcontroller is a small processor with memory and inputs on one chip.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cs-robotics",
+   "type": "works-like",
+   "to": "embedded-systems",
+   "why": "The microcontroller boards used for school robots are embedded systems.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "power-transmission",
+   "type": "needs",
+   "to": "ac-power",
+   "why": "Transformers only work with alternating current, which makes stepping the voltage up and down possible.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "power-transmission",
+   "type": "needs",
+   "to": "electrical-power",
+   "why": "Heating in a wire grows with the square of the current.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-power",
+   "type": "same-idea",
+   "to": "power-transmission",
+   "why": "The power and heating rule for a wire explains why the grid uses high voltage.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "grid-balance",
+   "type": "needs",
+   "to": "feedback-control",
+   "why": "Generators adjust output automatically in a control loop based on the grid frequency.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "grid-balance",
+   "type": "uses",
+   "to": "solvers",
+   "why": "Operators use optimisation solvers to decide which plants to run.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-renewables",
+   "type": "works-like",
+   "to": "grid-balance",
+   "why": "Wind and solar vary with the weather, so the grid has to adapt to them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "es-energy-sources",
+   "type": "same-idea",
+   "to": "grid-balance",
+   "why": "The mix of power sources has to be balanced against use at each moment.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "modulation",
+   "type": "needs",
+   "to": "waves-frequency",
+   "why": "A carrier is a wave with a frequency that the message changes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "modulation",
+   "type": "needs",
+   "to": "fourier-physics",
+   "why": "The signal's frequencies determine how much bandwidth it takes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ph-spectrum",
+   "type": "works-like",
+   "to": "modulation",
+   "why": "Radio waves are the carriers that modulation puts a message on.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "channel-capacity",
+   "type": "needs",
+   "to": "information",
+   "why": "Capacity is measured in the bits of information that get through.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "channel-capacity",
+   "type": "needs",
+   "to": "noise-signal",
+   "why": "Noise is what limits the rate.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "channel-capacity",
+   "type": "uses",
+   "to": "probability",
+   "why": "Capacity is worked out from the probabilities of what is sent and what arrives.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "error-correcting-codes",
+   "type": "needs",
+   "to": "bits",
+   "why": "Codes are rules for adding and checking bits.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "error-correcting-codes",
+   "type": "protects-against",
+   "to": "noise-signal",
+   "why": "Coding guards messages against noise in the channel.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "reliability-redundancy",
+   "type": "needs",
+   "to": "probability",
+   "why": "Reliability is a probability: parts in series multiply, and spares in parallel combine as the chance that all of them fail.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "reliability-redundancy",
+   "type": "made-real-by",
+   "to": "distributed",
+   "why": "Copies of data on many machines are redundancy in software.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "reliability-redundancy",
+   "type": "protects-against",
+   "to": "failures",
+   "why": "Spare parts keep a system running when one part fails.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "failure-modes-analysis",
+   "type": "needs",
+   "to": "reliability-redundancy",
+   "why": "Likelihoods in the analysis come from reliability figures.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "failure-modes-analysis",
+   "type": "needs",
+   "to": "risk-uncertainty",
+   "why": "It ranks failures by risk, weighing chance against harm.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "systems-engineering",
+   "type": "needs",
+   "to": "design-process",
+   "why": "It is the design process applied to something large.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "systems-engineering",
+   "type": "needs",
+   "to": "requirements",
+   "why": "Every part traces back to a requirement.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "tolerances-fits",
+   "type": "needs",
+   "to": "measurement-error",
+   "why": "A tolerance is an agreed allowance for the error in making and measuring.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "tolerances-fits",
+   "type": "needs",
+   "to": "design-process",
+   "why": "Tolerances are decided during design and drawn on the plans.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "tolerances-fits",
+   "type": "uses",
+   "to": "distribution",
+   "why": "Variation in a batch follows a distribution, which sets how many parts are rejected.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manufacturing-methods",
+   "type": "needs",
+   "to": "materials-science",
+   "why": "What can be made depends on how the material behaves when worked.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manufacturing-methods",
+   "type": "needs",
+   "to": "tolerances-fits",
+   "why": "Each method can hold a different tolerance.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "finite-element-analysis",
+   "type": "needs",
+   "to": "stress-strain",
+   "why": "Each small piece obeys the stress and strain relations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "finite-element-analysis",
+   "type": "needs",
+   "to": "matrix",
+   "why": "The pieces are joined into one large matrix equation.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "finite-element-analysis",
+   "type": "uses",
+   "to": "pde-fields",
+   "why": "It solves differential equations for a field over space by chopping space into pieces.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "finite-element-analysis",
+   "type": "uses",
+   "to": "inverse",
+   "why": "The matrix equation is a large set of linear equations, the problem the inverse idea is about.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "robot-kinematics",
+   "type": "needs",
+   "to": "matrix",
+   "why": "Each joint is a rotation, and rotations are matrices that multiply along the arm.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "robot-kinematics",
+   "type": "uses",
+   "to": "jacobian",
+   "why": "The Jacobian relates joint speeds to hand speed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-trigonometry",
+   "type": "same-maths",
+   "to": "robot-kinematics",
+   "why": "Finding the joint angles of a two-link arm uses the same sine and cosine rules as school trigonometry.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mass-energy-balance",
+   "type": "needs",
+   "to": "conservation-of-energy",
+   "why": "Energy balance is conservation of energy applied to a plant.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mass-energy-balance",
+   "type": "needs",
+   "to": "stoichiometry",
+   "why": "Mass balance uses the reacting amounts from the equations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ch-moles",
+   "type": "same-idea",
+   "to": "mass-energy-balance",
+   "why": "The mole sums learned in school chemistry are the first step of a mass balance.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "chemical-process",
+   "type": "needs",
+   "to": "mass-energy-balance",
+   "why": "Every unit in the plant is checked with a balance.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "chemical-process",
+   "type": "needs",
+   "to": "reaction-rates",
+   "why": "How big the reactor must be depends on how fast the reaction goes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "chemical-process",
+   "type": "uses",
+   "to": "equilibrium-chem",
+   "why": "Conditions are chosen to push the reaction towards product.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ch-industry",
+   "type": "same-idea",
+   "to": "chemical-process",
+   "why": "The Haber process and other large-scale school examples are process plants.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "civil-structures",
+   "type": "needs",
+   "to": "beam-bending",
+   "why": "Floors and decks are beams.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "civil-structures",
+   "type": "needs",
+   "to": "factor-of-safety",
+   "why": "Codes apply safety margins to both the loads and the strengths of materials.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "civil-structures",
+   "type": "uses",
+   "to": "materials-science",
+   "why": "Steel, concrete and timber are chosen for how they carry load.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "safety-and-ethics-cases",
+   "type": "needs",
+   "to": "failure-modes-analysis",
+   "why": "The argument rests on the hazards and failures found by analysis.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "safety-and-ethics-cases",
+   "type": "needs",
+   "to": "risk-ethics",
+   "why": "Deciding what risk is acceptable is an ethical question.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "safety-and-ethics-cases",
+   "type": "uses",
+   "to": "ethics",
+   "why": "Professional ethics set the duty that safety cases carry out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "impulse-response",
+   "type": "uses",
+   "to": "convolution",
+   "why": "A system's output is its input convolved with the impulse response, the same slide-and-add that image networks use.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "qec",
+   "type": "uses",
+   "to": "error-correcting-codes",
+   "why": "Quantum error correction borrows the idea of spreading information over extra bits, with extra tricks because qubits cannot be copied.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "design-process",
+   "type": "made-real-by",
+   "to": "system-design",
+   "why": "System design is the design cycle for software, with components and trade-offs drawn up before building.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manufacturing-methods",
+   "type": "made-real-by",
+   "to": "chip-design",
+   "why": "Chip fabrication is manufacturing at nanometre scale, adding and etching away layers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-strain",
+   "type": "needs",
+   "to": "static-equilibrium",
+   "why": "Stress is found by cutting a part in imagination and balancing the forces on each piece.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-strain",
+   "type": "uses",
+   "to": "materials-science",
+   "why": "How a material responds to stress depends on its atoms and bonds.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "error-correcting-codes",
+   "type": "uses",
+   "to": "channel-capacity",
+   "why": "Good codes approach the capacity limit.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "units-dimensions",
+   "type": "needs",
+   "to": "measurement-error",
+   "why": "A measurement is a number with a unit and an uncertainty, so knowing what a measurement is comes first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  }
+ ],
+ "review": [
+  {
+   "id": "design-process",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Training and deploying a model follows the same loop of specify, build, test and revise (see [requirements]), though the loop is looser in machine learning."
+  },
+  {
+   "id": "units-dimensions",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "free-body-diagram",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "static-equilibrium",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "stress-strain",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "stiffness-hookes-law",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "stress-strain-curve",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "factor-of-safety",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Safety margins appear in AI as guardrails and conservative thresholds, but a model's failure has no clean load limit, so the analogy is loose."
+  },
+  {
+   "id": "beam-bending",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "trusses",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "buckling",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "stress-concentration",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "metal-fatigue",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "fracture-cracks",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "vibration-damping",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "A damped oscillation is the same maths as a model settling during training with momentum ([optimisers]), though in machine learning damping is chosen for speed, not safety."
+  },
+  {
+   "id": "fluid-pressure",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "pipe-flow",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Cooling AI chips and data centres depends on pumped liquid flow ([cooling], [datacentres]), but AI itself does not use pipe flow."
+  },
+  {
+   "id": "carnot-limit",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "thermal-resistance",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Chip temperature limits set how fast AI hardware can run ([cooling]), and thermal circuits are used to design it, though the model itself does not use the idea."
+  },
+  {
+   "id": "feedback-control",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "Reinforcement learning ([reinforcement], [deep-rl]) is learned control, and control theory supplies its vocabulary of state, action and stability; learned controllers run robots ([robotics])."
+  },
+  {
+   "id": "pid-control",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "PID is the workhorse of robot and drone control that AI planners sit on top of; the three terms resemble momentum in [optimisers], but that analogy is loose."
+  },
+  {
+   "id": "control-stability",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Too large a learning rate makes training diverge in the same way ([learning-rate]), and recurrent networks have stability problems too, though the matching of maths is partial."
+  },
+  {
+   "id": "impulse-response",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "This is nearly the same operation as the [convolution] layers in image networks (those skip the kernel flip), with the kernel acting like an impulse response."
+  },
+  {
+   "id": "transfer-functions",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "State-space models in control and sequence models in AI ([sequence-nets]) both describe how a state evolves, but transfer functions are a classical tool that learning rarely uses directly."
+  },
+  {
+   "id": "frequency-response",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Frequency views are how audio and radar signals are fed to models ([fourier]); the response itself is a signal-processing tool."
+  },
+  {
+   "id": "signal-filters",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Convolution layers ([convolution]) learn filters, and a Kalman filter ([kalman]) blends prediction and measurement according to how noisy each is."
+  },
+  {
+   "id": "state-estimation",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "State estimation is the engineering name for what [kalman] filters and [hmm] do, and it is how robots ([robotics]) and self-driving systems track the world."
+  },
+  {
+   "id": "sensors-actuators",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Sensors produce the data that robots ([robotics]) and perception networks ([vision]) learn from, and actuators carry out their decisions, though the idea is general to all machines."
+  },
+  {
+   "id": "analogue-to-digital",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Every sound or sensor input to a model passes through conversion like this ([sampling-theorem]), though the model sees only the numbers."
+  },
+  {
+   "id": "sequential-logic",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Registers and control logic inside AI chips ([ai-chips]) are built from clocked logic; [hbm] is a different kind of memory."
+  },
+  {
+   "id": "embedded-systems",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Small models now run on such chips at the edge ([quantisation], [compression]), and they are the brains of simple robots ([robotics])."
+  },
+  {
+   "id": "power-transmission",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "grid-balance",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "AI forecasts demand and wind to schedule generators, solvers ([solvers]) dispatch power, and AI data centres ([datacentres]) are large new loads."
+  },
+  {
+   "id": "modulation",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Radio signals are classified by neural networks in spectrum monitoring, but modulation itself is classical engineering."
+  },
+  {
+   "id": "channel-capacity",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Capacity itself is not used by models, but it comes from the same entropy maths as [cross-entropy] and [kl-divergence]."
+  },
+  {
+   "id": "error-correcting-codes",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "The same idea of redundant encoding protects qubits in [qec] and guards GPU memory, and decoding some codes is the same message passing used in [bayes-nets]; ordinary models do not use these codes themselves."
+  },
+  {
+   "id": "reliability-redundancy",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Large training runs plan for chip failures ([failures]), and services promise uptime ([slos]); the same arithmetic on failure rates applies."
+  },
+  {
+   "id": "failure-modes-analysis",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "The same habit of listing failure modes is used to test AI systems ([incident-response], [sim-tests]), though a model's failures are harder to list."
+  },
+  {
+   "id": "systems-engineering",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Building a large AI system means the same splitting into parts and interfaces ([system-design], [mcp]), and the same worry about testing the whole."
+  },
+  {
+   "id": "tolerances-fits",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "manufacturing-methods",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "finite-element-analysis",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Neural surrogates now stand in for slow simulations, and meshes of connected points are the kind of data that graph networks ([gnn]) read."
+  },
+  {
+   "id": "robot-kinematics",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Learned policies for [robotics] often still send joint commands, and the [jacobian] links small joint changes to hand movement, but kinematics itself is classical geometry."
+  },
+  {
+   "id": "mass-energy-balance",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "chemical-process",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Optimisers ([bayes-opt]) tune plant conditions and models predict faults, but the chemistry and plant design are not AI."
+  },
+  {
+   "id": "civil-structures",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "safety-and-ethics-cases",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Safety cases are being adapted for AI systems ([risk-frameworks]), formal proof ([verification]) is one kind of evidence, and the duty to refuse harmful work is shared with [ethics]."
+  }
+ ],
+ "aiSummary": {
+  "strongest": [
+   "feedback-control",
+   "impulse-response",
+   "signal-filters",
+   "state-estimation",
+   "embedded-systems",
+   "grid-balance",
+   "reliability-redundancy",
+   "finite-element-analysis",
+   "safety-and-ethics-cases"
+  ],
+  "none": [
+   "units-dimensions",
+   "free-body-diagram",
+   "static-equilibrium",
+   "stress-strain",
+   "stiffness-hookes-law",
+   "stress-strain-curve",
+   "beam-bending",
+   "trusses",
+   "buckling",
+   "stress-concentration",
+   "metal-fatigue",
+   "fracture-cracks",
+   "fluid-pressure",
+   "carnot-limit",
+   "power-transmission",
+   "tolerances-fits",
+   "manufacturing-methods",
+   "mass-energy-balance",
+   "civil-structures"
+  ],
+  "note": "Engineering meets AI most closely through signals and control: convolution, filtering and Kalman estimation are the maths that sensors and robots rely on, and reinforcement learning is learned control. Statics, structures, fluids and manufacturing are honestly separate from AI, apart from the hardware AI runs on and simulation shortcuts."
+ }
+}

@@ -1,0 +1,802 @@
+{"from": "proof-direct", "type": "needs", "to": "deduction-induction", "why": "A direct proof is deduction: if the starting facts are true, the conclusion must be.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-direct", "type": "made-real-by", "to": "formal-systems", "why": "In a formal system each step of a direct proof is checked against a fixed rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-idea", "to": "proof-direct", "why": "The school topic Proof is mostly practice at direct proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterexample", "type": "needs", "to": "proof-direct", "why": "A counterexample is the simplest kind of disproof, so it is learnt beside direct proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-idea", "to": "counterexample", "why": "Disproving by counterexample is part of school work on proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "math-induction", "type": "needs", "to": "proof-direct", "why": "Induction is a particular way of building a direct proof about all whole numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "math-induction", "type": "confused-with", "to": "deduction-induction", "why": "Mathematical induction is a form of deduction, unlike the everyday induction of guessing from past cases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-idea", "to": "math-induction", "why": "Induction is the standard method taught under school proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-sequences", "type": "same-maths", "to": "math-induction", "why": "Induction proves formulas for sequences and sums that are found by pattern.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-venn", "type": "same-idea", "to": "sets-basics", "why": "Venn diagrams are the picture of set union and intersection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "irrational-numbers", "type": "needs", "to": "reductio", "why": "The classic proof that the square root of 2 is irrational is a proof by contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primes", "type": "uses", "to": "algorithm", "why": "Finding primes, such as by the sieve of Eratosthenes, is one of the oldest algorithms.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-properties", "type": "same-idea", "to": "primes", "why": "Primes are named directly in the school topic on factors and primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-gcd", "type": "kind-of", "to": "algorithm", "why": "Euclid's method is the textbook example of an algorithm: a precise recipe that always finishes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-gcd", "type": "uses", "to": "big-o", "why": "Its running time grows only with the number of digits, which is why it stays fast for huge numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-theory", "type": "same-maths", "to": "euclid-gcd", "why": "The remainder method taught in school number work goes back to Euclid.", "status": "draft", "by": "auto-2026-12"}
+{"from": "unique-factorisation", "type": "needs", "to": "primes", "why": "The theorem says primes are the building blocks of every number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "unique-factorisation", "type": "needs", "to": "euclid-gcd", "why": "The standard proof of uniqueness uses a result from Euclid's algorithm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "unique-factorisation", "type": "uses", "to": "reductio", "why": "Uniqueness is often proved by contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-properties", "type": "same-maths", "to": "unique-factorisation", "why": "Prime factor trees in school are the existence half of this theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infinitely-many-primes", "type": "needs", "to": "unique-factorisation", "why": "The proof uses only that every whole number above 1 has a prime factor, so it rests on primes themselves.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infinitely-many-primes", "type": "confused-with", "to": "cardinality", "why": "Infinitely many primes is a different claim from the primes being a larger infinity than the whole numbers; they are not.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-proof", "type": "same-maths", "to": "infinitely-many-primes", "why": "The best-known worked proof about primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modular-arithmetic", "type": "uses", "to": "euclid-gcd", "why": "Finding inverses in modular arithmetic uses Euclid's algorithm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modular-arithmetic", "type": "made-real-by", "to": "crypto", "why": "Public-key encryption such as RSA computes with remainders, and hash functions also wrap numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-number-theory", "type": "same-idea", "to": "modular-arithmetic", "why": "Remainders and clock sums in school are modular arithmetic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "needs", "to": "modular-arithmetic", "why": "The statement is a result about powers when only remainders are kept.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "needs", "to": "unique-factorisation", "why": "Standard proofs use that a prime dividing a product must divide one of the factors.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "uses", "to": "primes", "why": "The theorem is about prime moduli, and the Fermat primality test is built on it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fermat-little", "type": "made-real-by", "to": "crypto", "why": "Modern encryption does its sums with remainders and powers like these.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "needs", "to": "fermat-little", "why": "Decryption works because of Euler's generalisation of Fermat's little theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "needs", "to": "unique-factorisation", "why": "Its security rests on there being only one way to split the public product into primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "made-real-by", "to": "crypto", "why": "Public-key encryption is how secure web connections are set up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rsa-maths", "type": "uses", "to": "complexity", "why": "Its safety rests on factoring being believed hard, not proved hard.", "status": "draft", "by": "auto-2026-12"}
+{"from": "permutations-combinations", "type": "needs", "to": "sets-basics", "why": "Counting is counting the members of sets.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-series", "type": "same-maths", "to": "permutations-combinations", "why": "Counting appears in the school topic on series, binomials and counting.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pigeonhole", "type": "needs", "to": "permutations-combinations", "why": "It is the simplest counting argument, learnt beside counting.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pigeonhole", "type": "made-real-by", "to": "crypto", "why": "Hash collisions are the pigeonhole principle in practice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "binomial-coefficients", "type": "needs", "to": "permutations-combinations", "why": "Each entry is a count of choices.", "status": "draft", "by": "auto-2026-12"}
+{"from": "binomial-coefficients", "type": "made-real-by", "to": "dist-zoo", "why": "The binomial distribution in the field guide of distributions is built from these coefficients.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-series", "type": "same-idea", "to": "binomial-coefficients", "why": "The binomial expansion is part of the school series topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "recurrence-relations", "type": "needs", "to": "math-induction", "why": "Formulas for recurrences are usually checked by induction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-sequences", "type": "same-idea", "to": "recurrence-relations", "why": "Term-to-term rules in school sequences are simple recurrences.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-series", "type": "same-idea", "to": "series-sums", "why": "Arithmetic and geometric series are the core of the school series topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "same-idea", "to": "limit-sequence", "why": "Limits and convergence in school begin here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "epsilon-delta", "type": "needs", "to": "limit-sequence", "why": "The definition for functions mirrors the one for sequences.", "status": "draft", "by": "auto-2026-12"}
+{"from": "epsilon-delta", "type": "needs", "to": "function", "why": "It is a statement about how a function behaves.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "same-idea", "to": "epsilon-delta", "why": "This is the exact version of the limits idea in school.", "status": "draft", "by": "auto-2026-12"}
+{"from": "continuity", "type": "needs", "to": "epsilon-delta", "why": "Continuity is defined with epsilon and delta.", "status": "draft", "by": "auto-2026-12"}
+{"from": "completeness-reals", "type": "needs", "to": "irrational-numbers", "why": "Irrational numbers are the gaps that fractions leave and the reals fill.", "status": "draft", "by": "auto-2026-12"}
+{"from": "completeness-reals", "type": "needs", "to": "limit-sequence", "why": "Completeness is what makes sequences that squeeze together have a limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "convergence-series", "type": "needs", "to": "limit-sequence", "why": "A series converges when its sequence of partial sums has a limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "convergence-series", "type": "needs", "to": "series-sums", "why": "Geometric series are the first example of an infinite sum that converges.", "status": "draft", "by": "auto-2026-12"}
+{"from": "convergence-series", "type": "made-real-by", "to": "taylor", "why": "Taylor series are infinite series whose usefulness depends on convergence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "same-idea", "to": "convergence-series", "why": "Convergence of infinite sums is the next step of the school limits topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "needs", "to": "continuity", "why": "The calculus theorem is stated for continuous functions.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "needs", "to": "limit-sequence", "why": "Both derivative and integral are limits.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "uses", "to": "integrals", "why": "It is the rule that links integrals to antiderivatives.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ftc", "type": "uses", "to": "derivative", "why": "It says differentiating an integral returns the original function.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-integration", "type": "same-idea", "to": "ftc", "why": "School integration is taught as the reverse of differentiation by this theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "needs", "to": "exp-log", "why": "It connects the exponential function to angles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "needs", "to": "radians", "why": "The angle is measured in radians.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "made-real-by", "to": "fourier", "why": "The Fourier transform is built from complex exponentials of exactly this form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "eulers-formula", "type": "uses", "to": "complex-numbers", "why": "It gives the complex plane its meaning as rotation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-complex", "type": "same-maths", "to": "eulers-formula", "why": "Polar form of complex numbers in school is a special case.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "needs", "to": "eulers-formula", "why": "Working with complex functions starts from Euler's formula.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "needs", "to": "ftc", "why": "Contour integrals extend the link between slope and area to the complex plane.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "uses", "to": "fourier", "why": "Many Fourier integrals are evaluated with residues.", "status": "draft", "by": "auto-2026-12"}
+{"from": "complex-analytic", "type": "uses", "to": "complex-numbers", "why": "It studies functions of a complex variable.", "status": "draft", "by": "auto-2026-12"}
+{"from": "radians", "type": "needs", "to": "function", "why": "Sine and cosine are functions of an angle.", "status": "draft", "by": "auto-2026-12"}
+{"from": "radians", "type": "made-real-by", "to": "fourier", "why": "Waves of sine and cosine are the parts the Fourier transform finds.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-trigonometry", "type": "same-maths", "to": "radians", "why": "School trigonometry on triangles extends to the unit circle.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-circles", "type": "same-maths", "to": "radians", "why": "Radians come from the length of a circle's arc.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ode-basics", "type": "needs", "to": "derivative", "why": "The equation is written in terms of derivatives.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ode-basics", "type": "needs", "to": "exp-log", "why": "Many solutions are exponentials or logarithms.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ode-basics", "type": "uses", "to": "linear-systems", "why": "Linear systems are the equations whose solutions simply add up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-differential-equations", "type": "same-idea", "to": "ode-basics", "why": "Solving growth, decay and oscillation equations is school differential equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "phase-portraits", "type": "needs", "to": "ode-basics", "why": "Phase portraits are drawn from differential equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "phase-portraits", "type": "needs", "to": "eigen", "why": "Eigenvalues of the linearised system decide stability.", "status": "draft", "by": "auto-2026-12"}
+{"from": "phase-portraits", "type": "made-real-by", "to": "predator-prey", "why": "Predator and prey numbers trace a loop in a phase portrait.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "needs", "to": "limit-sequence", "why": "Whether iteration settles is a question about the limit of a sequence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "needs", "to": "function", "why": "Iterating needs a function from a set to itself.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "made-real-by", "to": "value-iteration", "why": "Value iteration is a fixed-point method that converges because it shrinks differences.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fixed-point-iteration", "type": "made-real-by", "to": "gradient-descent", "why": "Each descent step is an iterated map.", "status": "draft", "by": "auto-2026-12"}
+{"from": "numerical-error", "type": "needs", "to": "limit-sequence", "why": "Truncation error is about how close a finite approximation is to the limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "numerical-error", "type": "made-real-by", "to": "floating-point", "why": "Floating-point numbers are the source of rounding error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "numerical-error", "type": "made-real-by", "to": "mixed-precision", "why": "Training in 16-bit numbers balances speed against this error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-estimation", "type": "works-like", "to": "numerical-error", "why": "Rounding and estimating in school are the small version of controlling error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "needs", "to": "fixed-point-iteration", "why": "Each method is an iteration whose fixed point is the answer.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "needs", "to": "derivative", "why": "Newton-Raphson uses the slope at the current guess.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "made-real-by", "to": "newton", "why": "Second-order optimisation applies the same step to the gradient.", "status": "draft", "by": "auto-2026-12"}
+{"from": "root-finding", "type": "uses", "to": "numerical-error", "why": "Stopping rules depend on rounding and truncation error.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-differentiation", "type": "same-maths", "to": "root-finding", "why": "Newton-Raphson is a school use of the derivative.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-axioms", "type": "needs", "to": "proof-direct", "why": "Geometry proofs are chains of direct deductions from earlier results.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-angles", "type": "same-idea", "to": "euclid-axioms", "why": "Angle facts in school are theorems of Euclid's geometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "non-euclidean", "type": "needs", "to": "euclid-axioms", "why": "It starts by dropping one of Euclid's rules.", "status": "draft", "by": "auto-2026-12"}
+{"from": "non-euclidean", "type": "made-real-by", "to": "general-relativity", "why": "Gravity as curved spacetime is the main physical use of such geometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "non-euclidean", "type": "made-real-by", "to": "embedding", "why": "Some embeddings place data in hyperbolic space to fit hierarchies.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-angles", "type": "false-friend", "to": "non-euclidean", "why": "The rule that triangle angles total 180 degrees holds only on a flat surface.", "status": "draft", "by": "auto-2026-12"}
+{"from": "topology-intro", "type": "needs", "to": "continuity", "why": "Deforming without tearing is continuity of maps.", "status": "draft", "by": "auto-2026-12"}
+{"from": "topology-intro", "type": "needs", "to": "sets-basics", "why": "A topology is defined by choosing which sets count as open.", "status": "draft", "by": "auto-2026-12"}
+{"from": "topology-intro", "type": "uses", "to": "graphs", "why": "Networks are the simplest topological objects, with only connections kept.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "needs", "to": "topology-intro", "why": "A manifold is a topological space with a locally flat structure.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "needs", "to": "derivative", "why": "Smooth structure means derivatives make sense on it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "made-real-by", "to": "autoencoders", "why": "An autoencoder's small code is a coordinate system on the data's surface.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "uses", "to": "embedding", "why": "Embeddings place things on such a surface.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manifolds", "type": "uses", "to": "non-euclidean", "why": "Curved manifolds need non-Euclidean geometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "needs", "to": "sets-basics", "why": "A group is a set with a rule for combining its members.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "needs", "to": "function", "why": "Group elements often act as functions that can be reversed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "made-real-by", "to": "symmetry-conservation", "why": "The continuous symmetries of the laws of nature form groups, and Noether's theorem links each to a conserved quantity.", "status": "draft", "by": "auto-2026-12"}
+{"from": "groups", "type": "uses", "to": "matrix", "why": "Matrices give groups of rotations and reflections a concrete form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-transformations", "type": "same-maths", "to": "groups", "why": "Turns and reflections in school form the simplest groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "group-actions", "type": "needs", "to": "groups", "why": "Equivariance is defined for a group acting on data.", "status": "draft", "by": "auto-2026-12"}
+{"from": "group-actions", "type": "made-real-by", "to": "convolution", "why": "A convolution layer is the equivariant layer for the group of shifts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "group-actions", "type": "uses", "to": "symmetry-conservation", "why": "The same group idea underlies conservation laws in physics.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rings-fields", "type": "needs", "to": "groups", "why": "A ring and a field are built from groups with extra rules.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rings-fields", "type": "needs", "to": "modular-arithmetic", "why": "Whole numbers modulo a prime form the simplest finite fields.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rings-fields", "type": "made-real-by", "to": "crypto", "why": "Elliptic-curve and block-cipher cryptography compute in finite fields.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "needs", "to": "line", "why": "Constraints and the quantity to maximise are straight lines or planes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "uses", "to": "convexity", "why": "The feasible region is convex, so a local best is the global best.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "uses", "to": "lagrange", "why": "The dual variables of a linear programme act like Lagrange multipliers: prices on the constraints.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-programming", "type": "made-real-by", "to": "scheduling-time", "why": "Some resource-allocation problems are solved as linear programmes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-optimisation", "type": "works-like", "to": "linear-programming", "why": "School maximum and minimum problems are the one-variable version of choosing the best under several linear limits.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cardinality", "type": "needs", "to": "sets-basics", "why": "Size is compared by pairing off members of sets.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cardinality", "type": "uses", "to": "reductio", "why": "The diagonal proof is by contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-limits", "type": "false-friend", "to": "cardinality", "why": "Infinity as a limit that is approached differs from infinity as a completed size.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "needs", "to": "cardinality", "why": "The proof uses a diagonal argument like Cantor's.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "needs", "to": "algorithm", "why": "The question is about what any algorithm can do.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "uses", "to": "godel-limits", "why": "Both rest on the same diagonal self-reference.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "uses", "to": "verification", "why": "Rice's theorem means no tool can decide every non-trivial question about what programs do, so verifiers must be partial.", "status": "draft", "by": "auto-2026-12"}
+{"from": "computability", "type": "confused-with", "to": "complexity", "why": "Undecidable means no algorithm at all; hard means one exists but is slow.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "needs", "to": "brownian-motion", "why": "Brownian motion is what random walks with tiny steps become.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "needs", "to": "ode-basics", "why": "A stochastic equation is a differential equation plus a noise term.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "needs", "to": "measure-theory", "why": "Making sense of random paths needs measure theory.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "made-real-by", "to": "diffusion", "why": "Generative diffusion models are built on these equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stochastic-calculus", "type": "uses", "to": "gaussian", "why": "Brownian increments are normally distributed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "measure-theory", "type": "needs", "to": "integrals", "why": "The Lebesgue integral rebuilds integration on measures.", "status": "draft", "by": "auto-2026-12"}
+{"from": "measure-theory", "type": "needs", "to": "completeness-reals", "why": "Measures are defined on sets of real numbers and need completeness.", "status": "draft", "by": "auto-2026-12"}
+{"from": "measure-theory", "type": "needs", "to": "cardinality", "why": "Handling uncountable sets leads to measure theory.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modelling-cycle", "type": "kind-of", "to": "models-idealisation", "why": "Mathematical modelling is a case of simplifying on purpose.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-estimation", "type": "works-like", "to": "modelling-cycle", "why": "Estimating with stated assumptions is a small version of this.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "needs", "to": "primes", "why": "Many of the best-known open questions are about primes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "needs", "to": "proof-direct", "why": "Understanding what is missing needs the idea of proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "uses", "to": "complexity", "why": "P versus NP is one of the seven Millennium Prize Problems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "open-problems", "type": "uses", "to": "godel-limits", "why": "Some open questions might be unprovable from the usual axioms, which Godel makes possible.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "needs", "to": "formal-systems", "why": "A proof assistant is software for working inside a formal system.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "needs", "to": "proof-direct", "why": "What it checks is the chain of steps of a proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "uses", "to": "theorem-proving", "why": "Automated proof search is used alongside the checker.", "status": "draft", "by": "auto-2026-12"}
+{"from": "proof-assistants", "type": "made-real-by", "to": "verification", "why": "Proof assistants are used to verify software and hardware.", "status": "draft", "by": "auto-2026-12"}
+{"from": "math-induction", "type": "confused-with", "to": "problem-of-induction", "why": "Mathematical induction is deduction; the everyday problem of induction is about guessing from past cases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infinitely-many-primes", "type": "uses", "to": "reductio", "why": "A common retelling assumes the list of primes is complete and reaches a contradiction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "probability", "type": "uses", "to": "sets-basics", "why": "Events in probability are sets of outcomes, joined by union and intersection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "probability", "type": "uses", "to": "permutations-combinations", "why": "Chances of equally likely outcomes are found by counting.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vector-spaces", "type": "uses", "to": "rings-fields", "why": "A vector space needs a field of scalars to scale by.", "status": "draft", "by": "auto-2026-12"}
+{"from": "densities", "type": "uses", "to": "measure-theory", "why": "A probability density gives a measure by its areas under the curve.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rl-verifiable", "type": "uses", "to": "proof-assistants", "why": "A proof checker gives an exact, automatic reward for reinforcement learning on maths.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sets-basics", "type": "needs", "to": "function", "why": "Learners meet functions first as input-output rules; sets then give the exact language for what goes in and out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primes", "type": "needs", "to": "sets-basics", "why": "Divisibility and primes are first stated about the set of whole numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-gcd", "type": "needs", "to": "algorithm", "why": "The method is an algorithm, so the idea of a precise recipe comes first.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modular-arithmetic", "type": "needs", "to": "function", "why": "Reducing a number to its remainder is a function from the whole numbers to a small set of values.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sequence-nets", "type": "uses", "to": "recurrence-relations", "why": "A recurrent network updates its state from the previous one, which is a recurrence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "series-sums", "type": "needs", "to": "function", "why": "A sequence is a function of the term number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "limit-sequence", "type": "needs", "to": "function", "why": "A sequence is a function of the term number, and the limit is about its behaviour far along.", "status": "draft", "by": "auto-2026-12"}
+{"from": "continuity", "type": "needs", "to": "function", "why": "Continuity is a property of a function.", "status": "draft", "by": "auto-2026-12"}
+{"from": "integrals", "type": "uses", "to": "completeness-reals", "why": "The integral of a continuous function exists because the real numbers have no gaps.", "status": "draft", "by": "auto-2026-12"}
+{"from": "euclid-axioms", "type": "uses", "to": "deduction-induction", "why": "Every later result is deduced from the starting rules.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modelling-cycle", "type": "needs", "to": "models-idealisation", "why": "Simplifying on purpose comes first, because every model leaves detail out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterexample", "type": "needs", "to": "deduction-induction", "why": "Why examples can never prove a general claim comes from the difference between deduction and induction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "codebreaking-computers", "type": "needs", "to": "cryptography-history", "why": "The wartime machines were built to break the machine ciphers that earlier secret writing had led to.", "status": "draft", "by": "auto-2026-12"}
+{"from": "codebreaking-computers", "type": "uses", "to": "computer", "why": "Colossus and ENIAC were early electronic machines that calculated at electronic speed, but they were rewired for each job rather than running stored programs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "codebreaking-computers", "type": "uses", "to": "godel-limits", "why": "Alan Turing's work on what can be computed came from questions in logic about the limits of proof.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dartmouth-1956", "type": "needs", "to": "codebreaking-computers", "why": "Early AI used the digital computers that wartime and postwar projects had built.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dartmouth-1956", "type": "uses", "to": "turing-test", "why": "Turing's 1950 paper on machine thinking framed the questions the early researchers took up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dartmouth-1956", "type": "uses", "to": "logic", "why": "Early AI leaned on logic and search to make machines reason.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ai-winters", "type": "needs", "to": "dartmouth-1956", "why": "The cycle of promise and disappointment began with the claims made in the early years.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ai-winters", "type": "uses", "to": "expert-systems", "why": "The second downturn followed the rise and costly failure of 1980s expert systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-codebreaking", "type": "same-idea", "to": "codebreaking-computers", "why": "The school topic covers Bletchley Park and the first electronic computers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-computing-history", "type": "same-idea", "to": "codebreaking-computers", "why": "The school history of computers includes Colossus and the first electronic machines.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primes", "type": "made-real-by", "to": "crypto", "why": "Public-key encryption such as RSA is built on large primes and on how hard it is to factor their product.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-process", "type": "needs", "to": "requirements", "why": "A design process starts by writing down what the thing must do, which is what requirements are.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-design", "type": "same-idea", "to": "design-process", "why": "The school design process of brief, research, prototype, test and improve is the engineering design cycle.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-measures", "type": "same-idea", "to": "units-dimensions", "why": "Careful work with units in school sums grows into dimensional checking in engineering.", "status": "draft", "by": "auto-2026-12"}
+{"from": "free-body-diagram", "type": "needs", "to": "newton-laws", "why": "The diagram is a picture of the forces that Newton's laws add up.", "status": "draft", "by": "auto-2026-12"}
+{"from": "free-body-diagram", "type": "needs", "to": "scalars-vectors", "why": "Each arrow is a vector, so forces are added with direction as well as size.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-forces", "type": "works-like", "to": "free-body-diagram", "why": "Force arrows in a school diagram are the same arrows an engineer draws on a free-body diagram.", "status": "draft", "by": "auto-2026-12"}
+{"from": "static-equilibrium", "type": "needs", "to": "free-body-diagram", "why": "You find the balance conditions by writing down the forces shown on the diagram.", "status": "draft", "by": "auto-2026-12"}
+{"from": "static-equilibrium", "type": "needs", "to": "rotation-torque", "why": "Balance needs both forces and turning effects to cancel, and torque is the turning effect.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-moments", "type": "same-idea", "to": "static-equilibrium", "why": "The principle of moments for a lever is the turning balance used to analyse every static structure.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-pressure", "type": "works-like", "to": "stress-strain", "why": "Pressure is force over an area, and stress is the same idea applied to the inside of a solid.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stiffness-hookes-law", "type": "needs", "to": "stress-strain", "why": "The modulus is defined as stress divided by strain.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stiffness-hookes-law", "type": "made-real-by", "to": "oscillations", "why": "A spring's stiffness sets the rhythm of its oscillation, so the same law shows up in springs and pendulum-like systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain-curve", "type": "needs", "to": "stiffness-hookes-law", "why": "The first straight part of the curve is Hooke's law.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain-curve", "type": "uses", "to": "crystals-lattices", "why": "In metals, yielding happens when layers of atoms in the crystal slip past each other.", "status": "draft", "by": "auto-2026-12"}
+{"from": "factor-of-safety", "type": "needs", "to": "stress-strain-curve", "why": "The margin is measured against the strength found from the stress-strain curve.", "status": "draft", "by": "auto-2026-12"}
+{"from": "factor-of-safety", "type": "needs", "to": "measurement-error", "why": "The margin exists because loads, materials and measurements are never known exactly.", "status": "draft", "by": "auto-2026-12"}
+{"from": "factor-of-safety", "type": "uses", "to": "risk-ethics", "why": "Choosing how big a margin to use is a decision about how much risk to impose on other people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "beam-bending", "type": "needs", "to": "static-equilibrium", "why": "Shear forces and bending moments come from cutting the beam and balancing each piece.", "status": "draft", "by": "auto-2026-12"}
+{"from": "beam-bending", "type": "needs", "to": "stress-strain", "why": "Bending causes stretching and squashing stress that varies across the beam.", "status": "draft", "by": "auto-2026-12"}
+{"from": "beam-bending", "type": "uses", "to": "integrals", "why": "Deflection of a beam is found by adding up (integrating) the curvature along its length.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-integration", "type": "same-maths", "to": "beam-bending", "why": "Integration turns the load along a beam into shear force, then bending moment, then deflection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "needs", "to": "static-equilibrium", "why": "Each joint is solved by making the bar forces balance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "needs", "to": "free-body-diagram", "why": "You isolate each joint or section with its own diagram.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "uses", "to": "scalars-vectors", "why": "Bar forces are vectors, resolved into horizontal and vertical parts at each joint.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trusses", "type": "part-of", "to": "civil-structures", "why": "Trusses are a common frame in bridges, roofs and cranes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "needs", "to": "beam-bending", "why": "Buckling is bending that grows as the load pushes the column further out of line.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "needs", "to": "stiffness-hookes-law", "why": "How early a column buckles depends on its stiffness and length.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "uses", "to": "materials-science", "why": "How a material stiffens or yields sets where a column buckles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "buckling", "type": "confused-with", "to": "stress-strain-curve", "why": "Buckling is a sudden loss of shape, not the material reaching its strength.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-concentration", "type": "needs", "to": "stress-strain", "why": "The local stress is a multiple of the average stress.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-concentration", "type": "uses", "to": "pde-fields", "why": "The stress field around a hole is found by solving equations for how stress varies across space.", "status": "draft", "by": "auto-2026-12"}
+{"from": "metal-fatigue", "type": "needs", "to": "stress-concentration", "why": "Fatigue cracks nearly always start at a stress concentration.", "status": "draft", "by": "auto-2026-12"}
+{"from": "metal-fatigue", "type": "needs", "to": "stress-strain-curve", "why": "Fatigue life is compared against the strength found in a single pull.", "status": "draft", "by": "auto-2026-12"}
+{"from": "metal-fatigue", "type": "confused-with", "to": "flow-fatigue", "why": "Metal fatigue is cracking from repeated loading, not tiredness in a person.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fracture-cracks", "type": "needs", "to": "stress-concentration", "why": "A crack tip is the sharpest stress concentration there is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fracture-cracks", "type": "uses", "to": "chemical-bonds", "why": "Cracking is the breaking of bonds between atoms, so toughness depends on how they are bonded.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vibration-damping", "type": "needs", "to": "oscillations", "why": "Damping adds an energy-losing force to the simple oscillator.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vibration-damping", "type": "needs", "to": "resonance", "why": "Damping decides how big the response gets at resonance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "vibration-damping", "type": "uses", "to": "friction-drag", "why": "Damping is a friction-like force that turns motion into heat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fluid-pressure", "type": "needs", "to": "newton-laws", "why": "Pressure differences are forces, and the fluid obeys Newton's laws.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fluid-pressure", "type": "needs", "to": "conservation-of-energy", "why": "Bernoulli's principle is energy conservation for a flowing fluid.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-pressure", "type": "same-idea", "to": "fluid-pressure", "why": "Pressure, floating and flying in school physics is hydrostatics and Bernoulli in engineering.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pipe-flow", "type": "needs", "to": "fluid-pressure", "why": "A pump must supply the pressure lost along the pipe.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pipe-flow", "type": "needs", "to": "friction-drag", "why": "Pressure is lost mainly to drag against the pipe wall.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pipe-flow", "type": "made-real-by", "to": "cooling", "why": "Liquid cooling of chips is pipe flow carrying heat away.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fluid-flow", "type": "made-real-by", "to": "pipe-flow", "why": "Fluid flow and turbulence are put to work when engineers size pumps and pipes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "carnot-limit", "type": "needs", "to": "heat-engines", "why": "The limit is the best any heat engine can do.", "status": "draft", "by": "auto-2026-12"}
+{"from": "carnot-limit", "type": "needs", "to": "second-law", "why": "It follows from the second law of thermodynamics.", "status": "draft", "by": "auto-2026-12"}
+{"from": "carnot-limit", "type": "uses", "to": "power-efficiency", "why": "It sets the ceiling for efficiency in engines and power stations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "thermal-resistance", "type": "needs", "to": "heat-transfer", "why": "The method adds up conduction, convection and radiation paths.", "status": "draft", "by": "auto-2026-12"}
+{"from": "thermal-resistance", "type": "needs", "to": "series-parallel", "why": "Layers add like resistors in series and parallel.", "status": "draft", "by": "auto-2026-12"}
+{"from": "thermal-resistance", "type": "made-real-by", "to": "cooling", "why": "Heat sinks and fans on a chip are the design of a thermal path.", "status": "draft", "by": "auto-2026-12"}
+{"from": "feedback-control", "type": "needs", "to": "systems-feedback", "why": "Control is feedback designed on purpose to hold a target.", "status": "draft", "by": "auto-2026-12"}
+{"from": "feedback-control", "type": "confused-with", "to": "feedback-loops", "why": "Control feedback is chosen and tuned, while feedback loops in data happen unplanned.", "status": "draft", "by": "auto-2026-12"}
+{"from": "homeostasis", "type": "kind-of", "to": "feedback-control", "why": "The body holds its temperature and sugar steady by negative feedback, which is a control loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cs-robotics", "type": "works-like", "to": "feedback-control", "why": "A robot that senses and corrects its movement is running a feedback loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "needs", "to": "feedback-control", "why": "PID is the most common form of feedback control.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "needs", "to": "integrals", "why": "The integral term sums the error over time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "uses", "to": "derivative", "why": "The derivative term predicts where the error is heading.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "needs", "to": "feedback-control", "why": "Stability is the first question to ask of any control loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "needs", "to": "linear-systems", "why": "The tests for stability are clearest for linear systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "uses", "to": "dynamical-attractors", "why": "A stable loop settles to an attractor and an unstable one runs away from it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "impulse-response", "type": "needs", "to": "linear-systems", "why": "Adding up scaled and delayed copies only works for linear systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "impulse-response", "type": "needs", "to": "integrals", "why": "The output is an integral of the input against the flipped response.", "status": "draft", "by": "auto-2026-12"}
+{"from": "transfer-functions", "type": "needs", "to": "impulse-response", "why": "The transfer function is the transform of the impulse response.", "status": "draft", "by": "auto-2026-12"}
+{"from": "transfer-functions", "type": "needs", "to": "complex-numbers", "why": "Frequencies are handled as complex numbers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-differential-equations", "type": "same-maths", "to": "transfer-functions", "why": "The transform turns a differential equation of a system into simple algebra.", "status": "draft", "by": "auto-2026-12"}
+{"from": "frequency-response", "type": "needs", "to": "transfer-functions", "why": "The response is read from the transfer function at each frequency.", "status": "draft", "by": "auto-2026-12"}
+{"from": "frequency-response", "type": "needs", "to": "fourier", "why": "Fourier ideas let any signal be treated as a mix of frequencies.", "status": "draft", "by": "auto-2026-12"}
+{"from": "signal-filters", "type": "needs", "to": "frequency-response", "why": "A filter is designed by choosing its frequency response.", "status": "draft", "by": "auto-2026-12"}
+{"from": "signal-filters", "type": "needs", "to": "noise-signal", "why": "Filters exist to separate signal from noise.", "status": "draft", "by": "auto-2026-12"}
+{"from": "signal-filters", "type": "uses", "to": "capacitors", "why": "A simple analogue filter is a resistor and a capacitor.", "status": "draft", "by": "auto-2026-12"}
+{"from": "state-estimation", "type": "needs", "to": "noise-signal", "why": "Noisy readings are the reason an estimate is needed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "state-estimation", "type": "needs", "to": "bayes", "why": "Updating a belief with a new reading is Bayes' rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "kalman", "type": "kind-of", "to": "state-estimation", "why": "The Kalman filter is the standard way to estimate state when the noise is close to Gaussian.", "status": "draft", "by": "auto-2026-12"}
+{"from": "state-estimation", "type": "uses", "to": "gaussian", "why": "Many estimators assume errors follow the normal distribution.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensors-actuators", "type": "needs", "to": "charge-current", "why": "Signals from sensors are small currents and voltages.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensors-actuators", "type": "made-real-by", "to": "motors-generators", "why": "A motor is the commonest actuator.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-electronics", "type": "works-like", "to": "sensors-actuators", "why": "The light-dependent resistors and thermistors in school are sensors.", "status": "draft", "by": "auto-2026-12"}
+{"from": "analogue-to-digital", "type": "needs", "to": "sampling-theorem", "why": "How often to measure comes from the sampling theorem.", "status": "draft", "by": "auto-2026-12"}
+{"from": "analogue-to-digital", "type": "needs", "to": "bits", "why": "The number of bits sets the finest step the converter can tell apart.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cs-binary", "type": "works-like", "to": "analogue-to-digital", "why": "Writing a measurement in binary is the last step of conversion.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sequential-logic", "type": "needs", "to": "logic-gates-phys", "why": "Flip-flops are made by wiring gates in a loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sequential-logic", "type": "part-of", "to": "cpu", "why": "Registers, counters and the control unit in a processor are built from clocked logic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "embedded-systems", "type": "needs", "to": "sensors-actuators", "why": "It reads sensors and drives actuators.", "status": "draft", "by": "auto-2026-12"}
+{"from": "embedded-systems", "type": "needs", "to": "analogue-to-digital", "why": "Analogue readings must be converted before the program can use them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "embedded-systems", "type": "uses", "to": "cpu", "why": "A microcontroller is a small processor with memory and inputs on one chip.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cs-robotics", "type": "works-like", "to": "embedded-systems", "why": "The microcontroller boards used for school robots are embedded systems.", "status": "draft", "by": "auto-2026-12"}
+{"from": "power-transmission", "type": "needs", "to": "ac-power", "why": "Transformers only work with alternating current, which makes stepping the voltage up and down possible.", "status": "draft", "by": "auto-2026-12"}
+{"from": "power-transmission", "type": "needs", "to": "electrical-power", "why": "Heating in a wire grows with the square of the current.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-power", "type": "same-idea", "to": "power-transmission", "why": "The power and heating rule for a wire explains why the grid uses high voltage.", "status": "draft", "by": "auto-2026-12"}
+{"from": "grid-balance", "type": "needs", "to": "feedback-control", "why": "Generators adjust output automatically in a control loop based on the grid frequency.", "status": "draft", "by": "auto-2026-12"}
+{"from": "grid-balance", "type": "uses", "to": "solvers", "why": "Operators use optimisation solvers to decide which plants to run.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-renewables", "type": "works-like", "to": "grid-balance", "why": "Wind and solar vary with the weather, so the grid has to adapt to them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "es-energy-sources", "type": "same-idea", "to": "grid-balance", "why": "The mix of power sources has to be balanced against use at each moment.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modulation", "type": "needs", "to": "waves-frequency", "why": "A carrier is a wave with a frequency that the message changes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "modulation", "type": "needs", "to": "fourier-physics", "why": "The signal's frequencies determine how much bandwidth it takes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ph-spectrum", "type": "works-like", "to": "modulation", "why": "Radio waves are the carriers that modulation puts a message on.", "status": "draft", "by": "auto-2026-12"}
+{"from": "channel-capacity", "type": "needs", "to": "information", "why": "Capacity is measured in the bits of information that get through.", "status": "draft", "by": "auto-2026-12"}
+{"from": "channel-capacity", "type": "needs", "to": "noise-signal", "why": "Noise is what limits the rate.", "status": "draft", "by": "auto-2026-12"}
+{"from": "channel-capacity", "type": "uses", "to": "probability", "why": "Capacity is worked out from the probabilities of what is sent and what arrives.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "needs", "to": "bits", "why": "Codes are rules for adding and checking bits.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "protects-against", "to": "noise-signal", "why": "Coding guards messages against noise in the channel.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reliability-redundancy", "type": "needs", "to": "probability", "why": "Reliability is a probability: parts in series multiply, and spares in parallel combine as the chance that all of them fail.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reliability-redundancy", "type": "made-real-by", "to": "distributed", "why": "Copies of data on many machines are redundancy in software.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reliability-redundancy", "type": "protects-against", "to": "failures", "why": "Spare parts keep a system running when one part fails.", "status": "draft", "by": "auto-2026-12"}
+{"from": "failure-modes-analysis", "type": "needs", "to": "reliability-redundancy", "why": "Likelihoods in the analysis come from reliability figures.", "status": "draft", "by": "auto-2026-12"}
+{"from": "failure-modes-analysis", "type": "needs", "to": "risk-uncertainty", "why": "It ranks failures by risk, weighing chance against harm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systems-engineering", "type": "needs", "to": "design-process", "why": "It is the design process applied to something large.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systems-engineering", "type": "needs", "to": "requirements", "why": "Every part traces back to a requirement.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tolerances-fits", "type": "needs", "to": "measurement-error", "why": "A tolerance is an agreed allowance for the error in making and measuring.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tolerances-fits", "type": "needs", "to": "design-process", "why": "Tolerances are decided during design and drawn on the plans.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tolerances-fits", "type": "uses", "to": "distribution", "why": "Variation in a batch follows a distribution, which sets how many parts are rejected.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manufacturing-methods", "type": "needs", "to": "materials-science", "why": "What can be made depends on how the material behaves when worked.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manufacturing-methods", "type": "needs", "to": "tolerances-fits", "why": "Each method can hold a different tolerance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "needs", "to": "stress-strain", "why": "Each small piece obeys the stress and strain relations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "needs", "to": "matrix", "why": "The pieces are joined into one large matrix equation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "uses", "to": "pde-fields", "why": "It solves differential equations for a field over space by chopping space into pieces.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "uses", "to": "inverse", "why": "The matrix equation is a large set of linear equations, the problem the inverse idea is about.", "status": "draft", "by": "auto-2026-12"}
+{"from": "robot-kinematics", "type": "needs", "to": "matrix", "why": "Each joint is a rotation, and rotations are matrices that multiply along the arm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "robot-kinematics", "type": "uses", "to": "jacobian", "why": "The Jacobian relates joint speeds to hand speed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ma-trigonometry", "type": "same-maths", "to": "robot-kinematics", "why": "Finding the joint angles of a two-link arm uses the same sine and cosine rules as school trigonometry.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mass-energy-balance", "type": "needs", "to": "conservation-of-energy", "why": "Energy balance is conservation of energy applied to a plant.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mass-energy-balance", "type": "needs", "to": "stoichiometry", "why": "Mass balance uses the reacting amounts from the equations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ch-moles", "type": "same-idea", "to": "mass-energy-balance", "why": "The mole sums learned in school chemistry are the first step of a mass balance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chemical-process", "type": "needs", "to": "mass-energy-balance", "why": "Every unit in the plant is checked with a balance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chemical-process", "type": "needs", "to": "reaction-rates", "why": "How big the reactor must be depends on how fast the reaction goes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chemical-process", "type": "uses", "to": "equilibrium-chem", "why": "Conditions are chosen to push the reaction towards product.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ch-industry", "type": "same-idea", "to": "chemical-process", "why": "The Haber process and other large-scale school examples are process plants.", "status": "draft", "by": "auto-2026-12"}
+{"from": "civil-structures", "type": "needs", "to": "beam-bending", "why": "Floors and decks are beams.", "status": "draft", "by": "auto-2026-12"}
+{"from": "civil-structures", "type": "needs", "to": "factor-of-safety", "why": "Codes apply safety margins to both the loads and the strengths of materials.", "status": "draft", "by": "auto-2026-12"}
+{"from": "civil-structures", "type": "uses", "to": "materials-science", "why": "Steel, concrete and timber are chosen for how they carry load.", "status": "draft", "by": "auto-2026-12"}
+{"from": "safety-and-ethics-cases", "type": "needs", "to": "failure-modes-analysis", "why": "The argument rests on the hazards and failures found by analysis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "safety-and-ethics-cases", "type": "needs", "to": "risk-ethics", "why": "Deciding what risk is acceptable is an ethical question.", "status": "draft", "by": "auto-2026-12"}
+{"from": "safety-and-ethics-cases", "type": "uses", "to": "ethics", "why": "Professional ethics set the duty that safety cases carry out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "impulse-response", "type": "uses", "to": "convolution", "why": "A system's output is its input convolved with the impulse response, the same slide-and-add that image networks use.", "status": "draft", "by": "auto-2026-12"}
+{"from": "qec", "type": "uses", "to": "error-correcting-codes", "why": "Quantum error correction borrows the idea of spreading information over extra bits, with extra tricks because qubits cannot be copied.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-process", "type": "made-real-by", "to": "system-design", "why": "System design is the design cycle for software, with components and trade-offs drawn up before building.", "status": "draft", "by": "auto-2026-12"}
+{"from": "manufacturing-methods", "type": "made-real-by", "to": "chip-design", "why": "Chip fabrication is manufacturing at nanometre scale, adding and etching away layers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain", "type": "needs", "to": "static-equilibrium", "why": "Stress is found by cutting a part in imagination and balancing the forces on each piece.", "status": "draft", "by": "auto-2026-12"}
+{"from": "stress-strain", "type": "uses", "to": "materials-science", "why": "How a material responds to stress depends on its atoms and bonds.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "uses", "to": "channel-capacity", "why": "Good codes approach the capacity limit.", "status": "draft", "by": "auto-2026-12"}
+{"from": "units-dimensions", "type": "needs", "to": "measurement-error", "why": "A measurement is a number with a unit and an uncertainty, so knowing what a measurement is comes first.", "status": "draft", "by": "auto-2026-12"}
+{"from": "frequency-response", "type": "uses", "to": "eulers-formula", "why": "A sine wave input is written as e to the power i omega t, so the response at each frequency is a single complex number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "transfer-functions", "type": "uses", "to": "complex-analytic", "why": "The poles of a transfer function are points in the complex plane, and where they lie decides whether the system is stable.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pid-control", "type": "uses", "to": "ode-basics", "why": "The controlled system is described by a differential equation, and the three PID terms change that equation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "uses", "to": "phase-portraits", "why": "A phase portrait shows at a glance whether a feedback loop settles, spirals outwards or cycles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "error-correcting-codes", "type": "uses", "to": "rings-fields", "why": "Strong codes such as Reed-Solomon do their arithmetic in finite fields.", "status": "draft", "by": "auto-2026-12"}
+{"from": "finite-element-analysis", "type": "uses", "to": "numerical-error", "why": "Results depend on mesh size and rounding, so engineers check how the answer changes as the mesh is refined.", "status": "draft", "by": "auto-2026-12"}
+{"from": "control-stability", "type": "needs", "to": "systems-feedback", "why": "A loop runs away when its correction comes back too late or too strongly, the question systems thinking asks of every loop.", "status": "draft", "by": "auto-2026-12"}
+{"from": "heart-pump", "type": "needs", "to": "breathing-circulation", "why": "The heart is the pump that drives the blood round the circuit described in breathing and blood.", "status": "draft", "by": "auto-2026-12"}
+{"from": "heart-pump", "type": "uses", "to": "blood-components", "why": "The blood the heart pumps is a liquid carrying cells and chemicals to every tissue.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-components", "type": "needs", "to": "biomolecules", "why": "Plasma carries proteins, sugars and fats, and red cells are packed with a protein called haemoglobin.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-components", "type": "part-of", "to": "breathing-circulation", "why": "Blood is the fluid half of the circulatory system that lungs, heart and vessels serve.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-pressure", "type": "needs", "to": "heart-pump", "why": "Pressure in the arteries comes from the heart squeezing blood into them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-pressure", "type": "uses", "to": "homeostasis", "why": "The body holds pressure steady by sensing it and adjusting vessel width and heart rate.", "status": "draft", "by": "auto-2026-12"}
+{"from": "gas-exchange-lungs", "type": "needs", "to": "breathing-circulation", "why": "This goes into the detail of the first half of breathing and blood.", "status": "draft", "by": "auto-2026-12"}
+{"from": "gas-exchange-lungs", "type": "needs", "to": "cell-membrane", "why": "Gases cross the thin sac walls by moving from high to low concentration through cell membranes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "muscle-contraction", "type": "needs", "to": "respiration", "why": "Contraction uses energy released by cell respiration, and tired muscle makes lactic acid without oxygen.", "status": "draft", "by": "auto-2026-12"}
+{"from": "muscle-contraction", "type": "needs", "to": "action-potential", "why": "A nerve impulse reaching the muscle is what starts the contraction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "muscle-contraction", "type": "needs", "to": "protein-roles", "why": "Muscle shortens through the movement of protein filaments.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ecg-heart-signal", "type": "needs", "to": "heart-pump", "why": "The trace shows the electrical wave that triggers each heartbeat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ecg-heart-signal", "type": "needs", "to": "action-potential", "why": "Each heartbeat is set off by a spreading wave of electrical impulses in heart cells.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ecg-heart-signal", "type": "uses", "to": "noise-signal", "why": "A trace is a small signal mixed with noise from muscle and movement, which has to be filtered out.", "status": "draft", "by": "auto-2026-12"}
+{"from": "wound-healing", "type": "needs", "to": "inflammation", "why": "After the clot forms, the next stage of healing is the inflammation that clears germs and damaged cells.", "status": "draft", "by": "auto-2026-12"}
+{"from": "wound-healing", "type": "uses", "to": "stem-cells", "why": "Some new tissue, such as skin, is rebuilt by stem cells.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-clotting", "type": "needs", "to": "blood-components", "why": "Platelets and plasma proteins make the clot.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-clotting", "type": "part-of", "to": "wound-healing", "why": "Clotting seals the wound and is the first step of repair.", "status": "draft", "by": "auto-2026-12"}
+{"from": "blood-clotting", "type": "needs", "to": "enzymes", "why": "Clotting is a chain of enzyme steps, each switching on the next.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fever", "type": "needs", "to": "temperature-control", "why": "A fever is the body's thermostat being set higher for a time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fever", "type": "part-of", "to": "innate-adaptive", "why": "Fever is one of the body's general defences against infection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sepsis", "type": "needs", "to": "pathogens", "why": "Sepsis starts with a serious infection by bacteria or other germs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sepsis", "type": "needs", "to": "inflammation", "why": "Sepsis is inflammation that spreads through the whole body and harms organs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infection-control", "type": "protects-against", "to": "pathogens", "why": "Hygiene breaks the route by which germs move between people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "infection-control", "type": "needs", "to": "public-health", "why": "Clean hands and clean water are public health in its simplest form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "outbreak-investigation", "type": "uses", "to": "epidemic-models", "why": "Models show how spread should look, and investigators compare a real outbreak with that.", "status": "draft", "by": "auto-2026-12"}
+{"from": "outbreak-investigation", "type": "needs", "to": "incidence-prevalence", "why": "Investigators start by counting cases against what would normally be expected.", "status": "draft", "by": "auto-2026-12"}
+{"from": "outbreak-investigation", "type": "uses", "to": "contagion", "why": "Tracing contacts follows the links along which an infection passed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "zoonoses-one-health", "type": "needs", "to": "viruses", "why": "Many outbreaks begin when a virus from animals manages to infect people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "zoonoses-one-health", "type": "needs", "to": "pathogens", "why": "Germs from animals cause illness in people in the same ways as other germs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "needs", "to": "dose-response", "why": "Dose-response says how much drug gives what effect; this adds how the amount in the body changes over time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "needs", "to": "enzymes", "why": "Liver enzymes change most drugs into forms the body can remove.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "uses", "to": "kidneys", "why": "The kidneys clear many drugs, so poor kidney function can make a drug stay longer.", "status": "draft", "by": "auto-2026-12"}
+{"from": "drug-interactions", "type": "needs", "to": "pharmacokinetics", "why": "Many interactions happen because one drug changes how another is broken down.", "status": "draft", "by": "auto-2026-12"}
+{"from": "drug-interactions", "type": "needs", "to": "side-effects", "why": "Interactions are a main way an otherwise safe medicine causes harm.", "status": "draft", "by": "auto-2026-12"}
+{"from": "antimicrobial-stewardship", "type": "needs", "to": "antibiotic-resistance", "why": "Stewardship exists because use of antibiotics selects for resistant germs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "antimicrobial-stewardship", "type": "needs", "to": "antibiotics-antivirals", "why": "Using the right drug for the right germ is the starting point.", "status": "draft", "by": "auto-2026-12"}
+{"from": "antimicrobial-stewardship", "type": "protects-against", "to": "antibiotic-resistance", "why": "Careful prescribing slows the rise of resistant strains.", "status": "draft", "by": "auto-2026-12"}
+{"from": "anaesthesia-basics", "type": "needs", "to": "touch-pain", "why": "Pain relief works by blocking the pain signals on their way to the brain or the brain's awareness of them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "anaesthesia-basics", "type": "needs", "to": "drug-action", "why": "Anaesthetic drugs act on proteins in nerve cells, such as ion channels and receptors.", "status": "draft", "by": "auto-2026-12"}
+{"from": "surgery-basics", "type": "needs", "to": "wound-healing", "why": "Every operation makes a wound that has to heal.", "status": "draft", "by": "auto-2026-12"}
+{"from": "surgery-basics", "type": "needs", "to": "anaesthesia-basics", "why": "Most operations depend on safe anaesthesia.", "status": "draft", "by": "auto-2026-12"}
+{"from": "surgery-basics", "type": "uses", "to": "medical-imaging", "why": "Scans show surgeons what is wrong before and during an operation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-history", "type": "needs", "to": "health-disease", "why": "Knowing the many causes of disease tells a doctor what to ask about.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-history", "type": "part-of", "to": "diagnosis-tests", "why": "Taking a history is the first step in how doctors reach a diagnosis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "physical-examination", "type": "needs", "to": "clinical-history", "why": "The history decides what to look for in the examination.", "status": "draft", "by": "auto-2026-12"}
+{"from": "physical-examination", "type": "part-of", "to": "diagnosis-tests", "why": "Examination findings are among the clues doctors combine.", "status": "draft", "by": "auto-2026-12"}
+{"from": "differential-diagnosis", "type": "needs", "to": "base-rates", "why": "A rare cause is less likely than a common one with the same signs, so how common each is guides the ranking.", "status": "draft", "by": "auto-2026-12"}
+{"from": "differential-diagnosis", "type": "needs", "to": "physical-examination", "why": "The list is built from the history and the signs found.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prognosis", "type": "needs", "to": "health-disease", "why": "Prognosis follows from what the disease is and how it usually runs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensitivity-specificity", "type": "needs", "to": "screening", "why": "They put numbers on the false-alarm problem raised in screening.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensitivity-specificity", "type": "needs", "to": "base-rates", "why": "How trustworthy a positive result is depends on both these figures and how common the illness is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sensitivity-specificity", "type": "needs", "to": "diagnosis-tests", "why": "They are the standard ways to describe how good a test is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "incidence-prevalence", "type": "needs", "to": "sampling-stats", "why": "Both are estimated by counting a sample of a population.", "status": "draft", "by": "auto-2026-12"}
+{"from": "incidence-prevalence", "type": "needs", "to": "public-health", "why": "Public health begins with measuring how much illness there is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "needs", "to": "selection-bias", "why": "Both designs can be misled by how people ended up in the groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "needs", "to": "confounders", "why": "Without randomising, other differences between groups can explain the result.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "needs", "to": "incidence-prevalence", "why": "The designs measure and compare rates of disease in exposed and unexposed groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "placebo-blinding", "type": "needs", "to": "clinical-trial", "why": "Placebo and blinding are the main tools that make a trial fair.", "status": "draft", "by": "auto-2026-12"}
+{"from": "placebo-blinding", "type": "uses", "to": "confirmation-bias", "why": "Blinding stops the hopes of patients and researchers from steering what they notice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "relative-absolute-risk", "type": "needs", "to": "base-rates", "why": "The starting risk decides how much a relative change matters in real terms.", "status": "draft", "by": "auto-2026-12"}
+{"from": "relative-absolute-risk", "type": "uses", "to": "statistical-evidence", "why": "Reading a study means asking how big the effect is as well as whether it is real.", "status": "draft", "by": "auto-2026-12"}
+{"from": "number-needed-to-treat", "type": "needs", "to": "relative-absolute-risk", "why": "It is calculated from the absolute difference in risk.", "status": "draft", "by": "auto-2026-12"}
+{"from": "number-needed-to-treat", "type": "uses", "to": "cost-benefit", "why": "It lets benefits be weighed against cost and harm per person treated.", "status": "draft", "by": "auto-2026-12"}
+{"from": "evidence-hierarchy", "type": "needs", "to": "scientific-method", "why": "The ranking follows how well each design guards against being fooled.", "status": "draft", "by": "auto-2026-12"}
+{"from": "evidence-hierarchy", "type": "needs", "to": "clinical-trial", "why": "Randomised trials sit near the top because chance, not choice, makes the groups.", "status": "draft", "by": "auto-2026-12"}
+{"from": "evidence-hierarchy", "type": "uses", "to": "peer-review", "why": "Published studies are checked by other experts, which adds some trust but is not a guarantee.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systematic-reviews", "type": "needs", "to": "evidence-hierarchy", "why": "Reviews of trials sit at the top of the ranking.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systematic-reviews", "type": "needs", "to": "confidence-intervals", "why": "Combining studies usually narrows the range of the estimated effect.", "status": "draft", "by": "auto-2026-12"}
+{"from": "systematic-reviews", "type": "uses", "to": "replication-crisis", "why": "A review can show whether a striking result has been repeated.", "status": "draft", "by": "auto-2026-12"}
+{"from": "overdiagnosis", "type": "needs", "to": "screening", "why": "Overdiagnosis is a cost of screening that is hard to see.", "status": "draft", "by": "auto-2026-12"}
+{"from": "overdiagnosis", "type": "needs", "to": "sensitivity-specificity", "why": "Overdiagnosis is not a false alarm: the test is right that the abnormality is there, but it would never have caused harm. Tests that find ever smaller abnormalities find more of it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "overdiagnosis", "type": "uses", "to": "bioethics", "why": "Deciding how much to look for weighs possible benefit against harm to healthy people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prevention-levels", "type": "needs", "to": "public-health", "why": "Prevention is the main business of public health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prevention-levels", "type": "needs", "to": "health-disease", "why": "Which level applies depends on the stage and cause of the disease.", "status": "draft", "by": "auto-2026-12"}
+{"from": "prevention-levels", "type": "uses", "to": "screening", "why": "Screening is the commonest form of secondary prevention.", "status": "draft", "by": "auto-2026-12"}
+{"from": "balanced-diet", "type": "needs", "to": "digestion", "why": "Food is useful only after the gut breaks it down and absorbs it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "balanced-diet", "type": "needs", "to": "biomolecules", "why": "The main food groups are carbohydrates, fats and proteins.", "status": "draft", "by": "auto-2026-12"}
+{"from": "balanced-diet", "type": "uses", "to": "blood-sugar", "why": "Both too much and too little energy intake show up in how the body handles sugar.", "status": "draft", "by": "auto-2026-12"}
+{"from": "noncommunicable-disease", "type": "needs", "to": "health-disease", "why": "This is the group of diseases that are not caused by a germ passing between people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "noncommunicable-disease", "type": "uses", "to": "genetic-variation", "why": "Inherited differences change the risk, though habits and surroundings add to it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "exercise-physiology", "type": "needs", "to": "muscle-contraction", "why": "Training changes muscle and the systems that feed it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "exercise-physiology", "type": "needs", "to": "homeostasis", "why": "Exercise tests the body's control of temperature, sugar and breathing.", "status": "draft", "by": "auto-2026-12"}
+{"from": "exercise-physiology", "type": "uses", "to": "blood-sugar", "why": "Active muscle takes up more sugar from the blood.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sleep-health", "type": "needs", "to": "sleep-stages", "why": "Knowing what sleep is made of helps in understanding what is lost when it is cut short.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sleep-health", "type": "uses", "to": "circadian", "why": "Shift work and late light disturb the body clock and are linked with worse health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "sleep-health", "type": "uses", "to": "mental-health-basics", "why": "Sleep problems and mood problems often go together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-course-health", "type": "needs", "to": "ageing", "why": "Ageing is the later part of the long pathway this idea follows.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-course-health", "type": "needs", "to": "neural-development", "why": "Early years shape the developing brain and body, with effects that last.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-course-health", "type": "uses", "to": "confounders", "why": "Linking early life to later illness is hard because many other things change in between.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-health", "type": "needs", "to": "public-health", "why": "Global health is public health across countries with very different resources.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-health", "type": "needs", "to": "life-expectancy", "why": "Differences in life expectancy and causes of death are the starting evidence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-health", "type": "uses", "to": "inequality", "why": "Income gaps, within and between countries, track gaps in health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-inequalities", "type": "needs", "to": "public-health", "why": "Reducing gaps is a main aim of public health.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-inequalities", "type": "needs", "to": "inequality", "why": "Health differences follow differences in income and living conditions.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-systems", "type": "needs", "to": "public-health", "why": "Health systems carry out public health and also treat individuals.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-systems", "type": "uses", "to": "cost-benefit", "why": "Systems decide what to fund by comparing benefits with costs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "patient-safety", "type": "needs", "to": "heuristics-biases", "why": "Common errors of judgement lie behind many mistakes in care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "medical-devices", "type": "needs", "to": "regulation", "why": "Devices are controlled by regulators who ask for evidence before use.", "status": "draft", "by": "auto-2026-12"}
+{"from": "medical-devices", "type": "needs", "to": "medical-ethics", "why": "Device makers and users owe patients safety and honesty about risks.", "status": "draft", "by": "auto-2026-12"}
+{"from": "medical-devices", "type": "uses", "to": "medical-imaging", "why": "Scanners are among the most complex medical devices.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-records", "type": "needs", "to": "medical-ethics", "why": "Confidentiality is one of the oldest rules of medicine.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-records", "type": "needs", "to": "databases", "why": "Records are stored and found in databases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "health-records", "type": "uses", "to": "consent", "why": "Using records beyond a patient's own care raises questions of consent.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-risk-scores", "type": "needs", "to": "prognosis", "why": "Scores turn the idea of prognosis into a number.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-risk-scores", "type": "uses", "to": "logistic", "why": "Many scores come from logistic or Cox regression fitted to patient data, or are simplified into points tables.", "status": "draft", "by": "auto-2026-12"}
+{"from": "clinical-risk-scores", "type": "uses", "to": "calibration", "why": "A score is useful only if its stated chances match what happens.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hospital-data-shift", "type": "needs", "to": "clinical-risk-scores", "why": "Scores and models are built on one set of patients and then applied to others.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hospital-data-shift", "type": "needs", "to": "drift", "why": "This is a spatial form of the same mismatch between training and use.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hospital-data-shift", "type": "uses", "to": "data-bias", "why": "Differences in who attends a hospital are one cause of the shift.", "status": "draft", "by": "auto-2026-12"}
+{"from": "palliative-care", "type": "needs", "to": "medical-ethics", "why": "Decisions at the end of life rest on consent, dignity and the patient's wishes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "palliative-care", "type": "needs", "to": "prognosis", "why": "Knowing the likely course helps plan care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "palliative-care", "type": "uses", "to": "touch-pain", "why": "Controlling pain is a main part of palliative care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-expectancy", "type": "needs", "to": "average", "why": "Life expectancy is an average over a population, and averages hide who dies when.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-expectancy", "type": "uses", "to": "population-growth", "why": "Falling death rates changed the shape of populations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "life-expectancy", "type": "uses", "to": "public-health", "why": "Clean water, vaccines, better food and later medicines are all part of the rise, and historians still argue over how much each counted.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-body-systems", "type": "same-idea", "to": "heart-pump", "why": "The school topic on body systems teaches the heart and lungs as organs that this idea explains in detail.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-body-systems", "type": "same-idea", "to": "gas-exchange-lungs", "why": "The school topic on body systems introduces the lungs that this idea explains in detail.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pe-muscles", "type": "same-idea", "to": "muscle-contraction", "why": "The school topic on muscles covers how muscles work and tire, which this idea explains at cell level.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pe-heart", "type": "works-like", "to": "ecg-heart-signal", "why": "Heart rate data and the ECG both measure the heart beat by beat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-health", "type": "same-idea", "to": "noncommunicable-disease", "why": "The school topic on health and disease covers lifestyle diseases such as heart disease and diabetes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-nutrition", "type": "same-idea", "to": "balanced-diet", "why": "The school topic on diet and nutrition is this idea.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pe-fitness", "type": "same-idea", "to": "exercise-physiology", "why": "The school topic on fitness covers what training does to the body.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ps-sleep", "type": "works-like", "to": "sleep-health", "why": "The sleep topic covers why we sleep, and this idea carries that on to what happens to health when sleep is cut short.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-immune", "type": "same-idea", "to": "fever", "why": "The school topic on the immune system covers the body's defences, of which fever is one.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-health", "type": "works-like", "to": "sensitivity-specificity", "why": "The health topic covers how diseases are found, and this idea puts numbers on how far a test result can be trusted.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bi-homeostasis", "type": "same-idea", "to": "blood-pressure", "why": "Blood pressure is one of the body variables kept steady by feedback.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cohort-case-control", "type": "uses", "to": "relative-absolute-risk", "why": "Cohort studies report risk ratios, and case-control studies report odds ratios.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-medicine-history", "type": "same-idea", "to": "infection-control", "why": "The history of medicine tells how hand washing and clean practice came to be accepted, which is the idea of infection control.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cancer", "type": "kind-of", "to": "noncommunicable-disease", "why": "Cancer builds up over years through genes, habits and surroundings, and it is counted among the long-term diseases.", "status": "draft", "by": "auto-2026-12"}
+{"from": "triage", "type": "uses", "to": "differential-diagnosis", "why": "Both weigh how likely and how dangerous a problem is, but triage does it in a minute.", "status": "draft", "by": "auto-2026-12"}
+{"from": "triage", "type": "needs", "to": "prognosis", "why": "Triage ranks patients by how fast they are likely to get worse, which is a quick, short-term prognosis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "heart-pump", "type": "needs", "to": "muscle-contraction", "why": "The heart is a muscle that contracts in the same way.", "status": "draft", "by": "auto-2026-12"}
+{"from": "triage", "type": "uses", "to": "diagnosis-tests", "why": "A triage nurse takes quick measurements such as pulse, breathing rate and temperature, the simplest of the clues doctors use to reach a diagnosis.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pharmacokinetics", "type": "uses", "to": "ode-basics", "why": "When the body clears a fixed fraction of a drug each hour, a simple differential equation gives exponential decay and a steady half-life.", "status": "draft", "by": "auto-2026-12"}
+{"from": "elements-of-art", "type": "needs", "to": "gestalt-grouping", "why": "Lines and shapes only read as figures because the mind groups marks and separates figure from ground.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-mixing", "type": "needs", "to": "colour-vision", "why": "Additive mixing follows from three kinds of cone; paint mixing follows from which wavelengths the pigments absorb, which the eye then sees.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-mixing", "type": "made-real-by", "to": "images", "why": "On a screen each pixel's colour is stored as red, green and blue numbers, which is additive mixing in practice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-harmony", "type": "needs", "to": "colour-mixing", "why": "You need to know how colours are made before you can choose which ones go together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colour-harmony", "type": "uses", "to": "colour-vision", "why": "Warm and cool contrast and complementary pairs rely on how the eye and brain compare colours.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-perspective", "type": "needs", "to": "elements-of-art", "why": "Perspective is a way of arranging line and shape so they suggest depth.", "status": "draft", "by": "auto-2026-12"}
+{"from": "linear-perspective", "type": "uses", "to": "optics-lenses", "why": "The same straight-line travel of light that makes a camera image makes distant things look smaller.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composition-balance", "type": "needs", "to": "elements-of-art", "why": "Composition is the arrangement of the basic visual elements within a frame.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composition-balance", "type": "uses", "to": "gestalt-grouping", "why": "Balance and focal points work because viewers group shapes and are drawn to contrast.", "status": "draft", "by": "auto-2026-12"}
+{"from": "visual-pattern", "type": "needs", "to": "elements-of-art", "why": "A pattern is a shape, line or colour unit repeated on purpose.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-media-techniques", "type": "needs", "to": "elements-of-art", "why": "Each material changes how line, tone and texture can be made.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-media-techniques", "type": "uses", "to": "materials-science", "why": "The way a pigment, clay or metal behaves comes from the properties of the material.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-exposure", "type": "needs", "to": "optics-lenses", "why": "A camera is a lens that focuses light onto a sensor, exactly as lenses do in the eye.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-exposure", "type": "uses", "to": "images", "why": "A digital photograph is a grid of numbers per pixel that software can then change.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-truth", "type": "needs", "to": "photo-exposure", "why": "You need to know how a photo is made to see where choices and edits enter.", "status": "draft", "by": "auto-2026-12"}
+{"from": "photo-truth", "type": "uses", "to": "propaganda-media", "why": "Selected, cropped or staged photographs have long been used to persuade.", "status": "draft", "by": "auto-2026-12"}
+{"from": "typography", "type": "needs", "to": "writing-systems", "why": "Type is the designed shape given to the letters of a writing system.", "status": "draft", "by": "auto-2026-12"}
+{"from": "typography", "type": "uses", "to": "printing-press", "why": "Setting type for print gave the craft its vocabulary of fonts, spacing and layout.", "status": "draft", "by": "auto-2026-12"}
+{"from": "graphic-design", "type": "needs", "to": "typography", "why": "Type is one of the main tools of a designer.", "status": "draft", "by": "auto-2026-12"}
+{"from": "graphic-design", "type": "needs", "to": "colour-harmony", "why": "Colour choice carries mood and attention in a layout.", "status": "draft", "by": "auto-2026-12"}
+{"from": "graphic-design", "type": "uses", "to": "propaganda-media", "why": "Persuasive posters are one major use of the same tools of emotion, repetition and selection.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-iteration", "type": "needs", "to": "elements-of-art", "why": "Sketching ideas relies on the basic visual elements.", "status": "draft", "by": "auto-2026-12"}
+{"from": "architecture-art", "type": "needs", "to": "composition-balance", "why": "Architects balance mass, void and light in the way painters balance a picture.", "status": "draft", "by": "auto-2026-12"}
+{"from": "architecture-art", "type": "uses", "to": "materials-science", "why": "What a building can look like depends on what its materials can bear.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-movements-style", "type": "needs", "to": "elements-of-art", "why": "A style is a consistent way of using the basic elements.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-movements-style", "type": "needs", "to": "colour-harmony", "why": "Many movements, such as Impressionism, are defined partly by new ways of using colour.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-criticism", "type": "needs", "to": "art-movements-style", "why": "Judging a work needs a sense of the styles and traditions it sits in.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-criticism", "type": "uses", "to": "meaning-as-use", "why": "What a work 'means' is often settled by how a community of viewers uses and talks about it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pitch-intervals", "type": "needs", "to": "sound", "why": "Pitch is the frequency of a sound wave as heard by the ear.", "status": "draft", "by": "auto-2026-12"}
+{"from": "pitch-intervals", "type": "uses", "to": "exp-log", "why": "Equal steps in pitch are equal ratios of frequency, so pitch follows a logarithmic scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scales-keys", "type": "needs", "to": "pitch-intervals", "why": "A scale is a chosen set of intervals above a home note.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scales-keys", "type": "uses", "to": "statistical-learning", "why": "Listeners learn which notes belong in a key from hearing them often, without being told.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "needs", "to": "pitch-intervals", "why": "Tuning is about exact frequency ratios between notes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "needs", "to": "standing-waves", "why": "Simple ratios come from the harmonics of a vibrating string or air column.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "uses", "to": "exp-log", "why": "Equal temperament divides the octave into twelve equal frequency ratios, which needs powers and roots.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "needs", "to": "timbre-overtones", "why": "Blending and roughness depend on which overtones of two notes line up or beat.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "needs", "to": "tuning-systems", "why": "Which ratios count as 'in tune' depends on the tuning system.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "uses", "to": "hearing-brain", "why": "The ear splits sound into frequency bands, and rough sounds come from nearby bands interfering.", "status": "draft", "by": "auto-2026-12"}
+{"from": "consonance-dissonance", "type": "uses", "to": "culture-psychology", "why": "How pleasant listeners find an interval varies with their musical background.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chords-harmony", "type": "needs", "to": "scales-keys", "why": "Chords are built from the notes of a scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chords-harmony", "type": "needs", "to": "consonance-dissonance", "why": "Why chords sound stable or tense comes from consonance and dissonance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tension-resolution", "type": "needs", "to": "chords-harmony", "why": "Tension and release are made by moving between chords.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tension-resolution", "type": "uses", "to": "predictive-processing", "why": "One account says the pleasure comes from the brain's predictions being met or surprised.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tension-resolution", "type": "uses", "to": "surprise", "why": "How unexpected a chord is can be measured as surprise, which has been tested against listeners' responses.", "status": "draft", "by": "auto-2026-12"}
+{"from": "timbre-overtones", "type": "needs", "to": "standing-waves", "why": "A string or air column vibrates in several patterns at once, and each adds an overtone.", "status": "draft", "by": "auto-2026-12"}
+{"from": "timbre-overtones", "type": "needs", "to": "fourier-physics", "why": "Any tone can be seen as a sum of sine waves, which is how its overtone mix is described.", "status": "draft", "by": "auto-2026-12"}
+{"from": "timbre-overtones", "type": "uses", "to": "hearing-brain", "why": "The ear measures how much energy sits at each frequency, which the brain hears as tone colour.", "status": "draft", "by": "auto-2026-12"}
+{"from": "melody-motif", "type": "needs", "to": "scales-keys", "why": "A melody is built from the notes of a scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "melody-motif", "type": "needs", "to": "rhythm-metre", "why": "A melody is notes arranged in time, so rhythm shapes it as much as pitch.", "status": "draft", "by": "auto-2026-12"}
+{"from": "musical-form", "type": "needs", "to": "melody-motif", "why": "Sections of a piece are made from repeated and changed melodic material.", "status": "draft", "by": "auto-2026-12"}
+{"from": "musical-form", "type": "uses", "to": "pattern", "why": "Form is repetition and contrast at the scale of a whole piece.", "status": "draft", "by": "auto-2026-12"}
+{"from": "music-notation", "type": "needs", "to": "pitch-intervals", "why": "Each note symbol on the staff stands for a pitch.", "status": "draft", "by": "auto-2026-12"}
+{"from": "music-notation", "type": "needs", "to": "rhythm-metre", "why": "Note shapes show how long each sound lasts within the metre.", "status": "draft", "by": "auto-2026-12"}
+{"from": "music-notation", "type": "uses", "to": "encoding", "why": "A score turns sound into a small set of symbols that can be stored and passed on, as encoding does for other data.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterpoint", "type": "needs", "to": "chords-harmony", "why": "Independent lines must still fit together as chords at each moment.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterpoint", "type": "needs", "to": "melody-motif", "why": "Every voice in counterpoint is a melody in its own right.", "status": "draft", "by": "auto-2026-12"}
+{"from": "improvisation", "type": "needs", "to": "scales-keys", "why": "Improvisers choose notes from the scale that fits the chord.", "status": "draft", "by": "auto-2026-12"}
+{"from": "improvisation", "type": "needs", "to": "chords-harmony", "why": "The chord changes are the framework a solo is made on.", "status": "draft", "by": "auto-2026-12"}
+{"from": "improvisation", "type": "uses", "to": "creativity", "why": "Improvising shows creative thinking as search through learned material under time pressure.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-audio-editing", "type": "needs", "to": "sound", "why": "Recording captures a pressure wave in the air.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-audio-editing", "type": "needs", "to": "sampling-theorem", "why": "How often the wave is measured decides which frequencies are kept.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-audio-editing", "type": "uses", "to": "encoding", "why": "Once recorded, sound is a list of numbers like any other data.", "status": "draft", "by": "auto-2026-12"}
+{"from": "synthesis", "type": "needs", "to": "timbre-overtones", "why": "A synthesiser sets the overtone mix and how it changes over time.", "status": "draft", "by": "auto-2026-12"}
+{"from": "synthesis", "type": "uses", "to": "oscillations", "why": "The basic sound source is an oscillator repeating a wave shape at a set frequency.", "status": "draft", "by": "auto-2026-12"}
+{"from": "narrative-structure", "type": "needs", "to": "self-narrative", "why": "People make sense of events by arranging them into stories, which is why plot works.", "status": "draft", "by": "auto-2026-12"}
+{"from": "narrative-structure", "type": "uses", "to": "pattern", "why": "Plot shapes recur across stories, so readers learn what usually follows.", "status": "draft", "by": "auto-2026-12"}
+{"from": "point-of-view", "type": "needs", "to": "narrative-structure", "why": "Choosing a narrator is a choice about how the story is told.", "status": "draft", "by": "auto-2026-12"}
+{"from": "point-of-view", "type": "uses", "to": "theory-of-mind", "why": "Doubting a narrator needs us to model what they know, want and might hide.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genre-convention", "type": "needs", "to": "narrative-structure", "why": "Genres are families of plot shapes and expectations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genre-convention", "type": "uses", "to": "pragmatics", "why": "Genre tells readers how to take what is said, as context does in conversation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "poetic-form", "type": "needs", "to": "syllables-stress", "why": "Metre in verse counts stressed and unstressed syllables.", "status": "draft", "by": "auto-2026-12"}
+{"from": "poetic-form", "type": "needs", "to": "phonemes", "why": "Rhyme and alliteration depend on repeated speech sounds.", "status": "draft", "by": "auto-2026-12"}
+{"from": "poetic-form", "type": "uses", "to": "language-structure", "why": "Verse bends the normal order of words and sentences and arranges sounds for effect.", "status": "draft", "by": "auto-2026-12"}
+{"from": "imagery-symbolism", "type": "needs", "to": "metaphor", "why": "Comparison is one of the main ways images carry meaning.", "status": "draft", "by": "auto-2026-12"}
+{"from": "intertextuality", "type": "needs", "to": "genre-convention", "why": "Echoes of earlier works are easiest to hear when forms and genres are shared.", "status": "draft", "by": "auto-2026-12"}
+{"from": "literary-translation", "type": "needs", "to": "imagery-symbolism", "why": "A translator must decide how to carry images and sound into another language.", "status": "draft", "by": "auto-2026-12"}
+{"from": "literary-translation", "type": "needs", "to": "poetic-form", "why": "Verse form is often the hardest thing to keep across languages.", "status": "draft", "by": "auto-2026-12"}
+{"from": "literary-translation", "type": "uses", "to": "translation-indeterminacy", "why": "Quine argued that several translations can fit all the evidence equally well; literary translators meet a practical version of that.", "status": "draft", "by": "auto-2026-12"}
+{"from": "close-reading", "type": "uses", "to": "imagery-symbolism", "why": "Close reading looks at how images and word choice create effects.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reader-meaning", "type": "needs", "to": "close-reading", "why": "You need to have read closely before arguing what a text can mean.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reader-meaning", "type": "uses", "to": "meaning-as-use", "why": "One view says meaning comes from how words are used by a community, not from the author's head.", "status": "draft", "by": "auto-2026-12"}
+{"from": "reader-meaning", "type": "uses", "to": "speech-acts", "why": "Asking what a writer was doing with the words ties interpretation to speech acts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "performance-character", "type": "needs", "to": "narrative-structure", "why": "A performer serves a story and a character's place in it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "performance-character", "type": "uses", "to": "theory-of-mind", "why": "Acting needs a working model of what a character believes and wants.", "status": "draft", "by": "auto-2026-12"}
+{"from": "performance-character", "type": "uses", "to": "play", "why": "Pretend play may be one of the childhood roots of performing.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cinematography", "type": "needs", "to": "photo-exposure", "why": "A film camera works by the same lens and exposure principles as a still camera.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cinematography", "type": "needs", "to": "composition-balance", "why": "Each frame is composed like a picture.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cinematography", "type": "uses", "to": "perceptual-illusions", "why": "Film itself works because still frames shown quickly are seen as motion.", "status": "draft", "by": "auto-2026-12"}
+{"from": "film-editing", "type": "needs", "to": "cinematography", "why": "Editing arranges the shots that the camera has produced.", "status": "draft", "by": "auto-2026-12"}
+{"from": "film-editing", "type": "needs", "to": "narrative-structure", "why": "Cutting decides the order and pace in which a story is told.", "status": "draft", "by": "auto-2026-12"}
+{"from": "film-editing", "type": "uses", "to": "attention-mind", "why": "Cuts guide where the viewer looks and what they notice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "aesthetics-beauty", "type": "needs", "to": "emotion-theory", "why": "Many accounts tie beauty to the feelings a work stirs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "aesthetics-beauty", "type": "uses", "to": "evolution-psychology", "why": "Some argue that tastes for faces, landscapes or symmetry have evolved; others say culture dominates.", "status": "draft", "by": "auto-2026-12"}
+{"from": "aesthetics-beauty", "type": "uses", "to": "reward-circuit", "why": "Brain imaging links liked music and images to reward areas, though this does not explain taste.", "status": "draft", "by": "auto-2026-12"}
+{"from": "authorship-originality", "type": "needs", "to": "art-movements-style", "why": "Influence and imitation within styles raise the question of originality.", "status": "draft", "by": "auto-2026-12"}
+{"from": "authorship-originality", "type": "uses", "to": "creativity", "why": "Many accounts define creative work as new and valuable combinations of existing ideas.", "status": "draft", "by": "auto-2026-12"}
+{"from": "copyright-creators", "type": "needs", "to": "authorship-originality", "why": "Copyright protects an author's original expression, so it depends on what counts as both.", "status": "draft", "by": "auto-2026-12"}
+{"from": "copyright-creators", "type": "needs", "to": "property-rights", "why": "Copyright is a kind of property right over a creative work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-market", "type": "needs", "to": "property-rights", "why": "A market in art needs clear ownership of works.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-market", "type": "uses", "to": "signalling", "why": "Famous names, galleries and prices act as signals of quality when buyers cannot judge for themselves.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-market", "type": "uses", "to": "information-asymmetry", "why": "Sellers, dealers and experts often know more about a work than buyers do.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-and-power", "type": "needs", "to": "art-criticism", "why": "Reading what an image is for needs the skill of reading it in context.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-and-power", "type": "uses", "to": "propaganda-media", "why": "Rulers have used images, music and stories to shape opinion.", "status": "draft", "by": "auto-2026-12"}
+{"from": "art-and-power", "type": "uses", "to": "censorship", "why": "Banned and restricted art shows where societies draw the limits of expression.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-colour", "type": "same-idea", "to": "colour-mixing", "why": "Mixing paint and light is exactly the colour mixing taught here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-perspective", "type": "same-idea", "to": "linear-perspective", "why": "Both are about drawing depth on a flat page.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-composition", "type": "same-idea", "to": "composition-balance", "why": "The school topic is the arrangement of shapes and balance named here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-pattern", "type": "same-idea", "to": "visual-pattern", "why": "Pattern, shape and texture in art are the repeating units described here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-drawing", "type": "same-idea", "to": "art-media-techniques", "why": "Drawing and painting are the materials and techniques covered here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-making", "type": "same-idea", "to": "art-media-techniques", "why": "Printmaking, sculpture and textiles are further materials and techniques.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-graphics", "type": "works-like", "to": "graphic-design", "why": "Graphic design is the part of this topic about image, type and message; illustration and animation go further.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-design", "type": "same-idea", "to": "design-iteration", "why": "Brief, research, prototype, test, improve is the design process.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-movements", "type": "same-idea", "to": "art-movements-style", "why": "Art movements are groups who shared a style.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-artists", "type": "works-like", "to": "art-movements-style", "why": "Studying artists' styles and influences is the heart of this idea.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-critique", "type": "same-idea", "to": "art-criticism", "why": "Describing and judging artworks is the same topic.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-pitch", "type": "same-idea", "to": "pitch-intervals", "why": "High and low notes are pitch.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-rhythm", "type": "same-idea", "to": "rhythm-metre", "why": "Beats and patterns in music are rhythm and metre.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-notation", "type": "same-idea", "to": "music-notation", "why": "Writing music as symbols is notation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-melody", "type": "same-idea", "to": "scales-keys", "why": "Melodies are built from the notes of a scale.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-melody", "type": "same-idea", "to": "chords-harmony", "why": "Harmony is what happens when notes sound together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-form", "type": "same-idea", "to": "musical-form", "why": "Sections that repeat or return are musical form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-composition", "type": "works-like", "to": "improvisation", "why": "Composing and improvising both make up new music, but one is planned and revised and the other is made in the moment.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-technology", "type": "same-idea", "to": "digital-audio-editing", "why": "Recording software and MIDI are covered here.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-technology", "type": "same-idea", "to": "synthesis", "why": "Synthesisers are part of music technology.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-instruments", "type": "works-like", "to": "timbre-overtones", "why": "Each instrument family has its own overtone mix, which is why they sound different.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-drama", "type": "same-idea", "to": "performance-character", "why": "Becoming a character and speaking as them is performance.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-poetry", "type": "same-idea", "to": "poetic-form", "why": "Rhyme, rhythm and fixed forms are poetic form.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-stories", "type": "same-idea", "to": "narrative-structure", "why": "People, plot and setting make up narrative.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-stories", "type": "same-idea", "to": "genre-convention", "why": "Kinds of story from fairy tale to tragedy are genres.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-analysis", "type": "works-like", "to": "close-reading", "why": "Both back a point with evidence from the text, though close reading is about attending to how the words work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-figurative", "type": "same-idea", "to": "imagery-symbolism", "why": "Metaphors, similes and analogies are imagery.", "status": "draft", "by": "auto-2026-12"}
+{"from": "en-translation", "type": "works-like", "to": "literary-translation", "why": "Translating between languages meets the same trade-offs as literary translation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "copyright", "type": "uses", "to": "copyright-creators", "why": "The data question for model training is this law applied to datasets.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "needs", "to": "musical-form", "why": "A composer decides how sections repeat and return.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "needs", "to": "melody-motif", "why": "Pieces grow from motifs that are repeated and changed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "needs", "to": "chords-harmony", "why": "A composer chooses the chords that support the melody.", "status": "draft", "by": "auto-2026-12"}
+{"from": "mu-composition", "type": "same-idea", "to": "composing-music", "why": "Making up new music includes composing.", "status": "draft", "by": "auto-2026-12"}
+{"from": "ar-filters", "type": "works-like", "to": "photo-exposure", "why": "Taking the photo is exposure; the filters then edit the picture it produced.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rhythm-metre", "type": "needs", "to": "syllables-stress", "why": "Strong and weak beats are first met in the stress patterns of speech.", "status": "draft", "by": "auto-2026-12"}
+{"from": "close-reading", "type": "needs", "to": "semantics", "why": "A close reader works from what the words mean and how they combine.", "status": "draft", "by": "auto-2026-12"}
+{"from": "visual-pattern", "type": "uses", "to": "gestalt-grouping", "why": "Repeated units are seen as a group because the mind groups things that look alike.", "status": "draft", "by": "auto-2026-12"}
+{"from": "design-iteration", "type": "uses", "to": "creativity", "why": "Sketching several ideas before choosing one is creative thinking at work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "text-to-image", "type": "uses", "to": "art-movements-style", "why": "Prompts for image generators often name a style, treated as something that can be applied to any subject.", "status": "draft", "by": "auto-2026-12"}
+{"from": "melody-motif", "type": "uses", "to": "statistical-learning", "why": "Listeners pick up recurring note patterns just by hearing them, which is how motifs become familiar.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chords-harmony", "type": "uses", "to": "hearing-brain", "why": "The ear splits sound into frequency bands, so chords are heard as blends or clashes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterpoint", "type": "uses", "to": "hearing-brain", "why": "The brain separates several lines sounding at once, which is what lets a listener follow each voice.", "status": "draft", "by": "auto-2026-12"}
+{"from": "intertextuality", "type": "uses", "to": "discourse", "why": "Meaning also comes from links between texts, beyond the sentences within one.", "status": "draft", "by": "auto-2026-12"}
+{"from": "composing-music", "type": "uses", "to": "creativity", "why": "Composing is creative thinking carried out over several drafts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "visual-pattern", "type": "uses", "to": "groups", "why": "The symmetries of a repeating pattern form a group, and mathematicians have shown there are exactly 17 kinds of flat wallpaper pattern.", "status": "draft", "by": "auto-2026-12"}
+{"from": "tuning-systems", "type": "uses", "to": "unique-factorisation", "why": "A power of 3 can never equal a power of 2, so stacking pure fifths can never land exactly on an octave.", "status": "draft", "by": "auto-2026-12"}
+{"from": "what-is-history", "type": "uses", "to": "scientific-method", "why": "History is an evidence-based discipline like science, though it cannot repeat the past to run experiments.", "status": "draft", "by": "auto-2026-12"}
+{"from": "historical-questions", "type": "needs", "to": "what-is-history", "why": "A historical question only makes sense once you see that history is an account built from evidence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "historical-questions", "type": "uses", "to": "abduction", "why": "Historians often reason to the best explanation of scattered evidence, which is the kind of inference called abduction.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primary-secondary", "type": "needs", "to": "what-is-history", "why": "Telling first-hand from later accounts depends on seeing history as built from surviving evidence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "primary-secondary", "type": "uses", "to": "testimony-trust", "why": "Both kinds of source are things people tell us, so judging them draws on how we decide whom to trust.", "status": "draft", "by": "auto-2026-12"}
+{"from": "material-culture", "type": "needs", "to": "primary-secondary", "why": "Objects, buildings and images are primary sources of a different kind from written ones.", "status": "draft", "by": "auto-2026-12"}
+{"from": "material-culture", "type": "uses", "to": "observation-theory", "why": "What an object shows depends on the questions the observer brings to it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "provenance", "type": "needs", "to": "primary-secondary", "why": "You can only check where a source came from once you know what sort of source it is.", "status": "draft", "by": "auto-2026-12"}
+{"from": "provenance", "type": "uses", "to": "testimony-trust", "why": "Provenance supplies the grounds for trusting or doubting what a source tells us.", "status": "draft", "by": "auto-2026-12"}
+{"from": "corroboration", "type": "needs", "to": "provenance", "why": "You must know whether two sources are independent before their agreement counts for anything.", "status": "draft", "by": "auto-2026-12"}
+{"from": "corroboration", "type": "uses", "to": "evidence-confirmation", "why": "Agreement between independent sources raises confidence in a claim in the same way that evidence confirms a theory.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bias-perspective", "type": "needs", "to": "provenance", "why": "Seeing a source's purpose and viewpoint comes from asking who made it and why.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bias-perspective", "type": "uses", "to": "data-bias", "why": "A closely related problem: what is recorded reflects who did the recording.", "status": "draft", "by": "auto-2026-12"}
+{"from": "bias-perspective", "type": "confused-with", "to": "anachronism-empathy", "why": "Judging a source biased is about its maker's position, not about whether the past believed things we now reject.", "status": "draft", "by": "auto-2026-12"}
+{"from": "archive-silences", "type": "needs", "to": "bias-perspective", "why": "Gaps in the record follow from who made records and who kept them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "archive-silences", "type": "uses", "to": "libraries-archives", "why": "The archive is where the record survives or is lost, and what it keeps shapes what can be written.", "status": "draft", "by": "auto-2026-12"}
+{"from": "archive-silences", "type": "uses", "to": "selection-bias", "why": "A surviving record is a sample selected by who wrote and who kept, which is selection bias.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chronology", "type": "needs", "to": "what-is-history", "why": "Ordering events in time is the first step of building an account from evidence.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chronology", "type": "uses", "to": "dating-methods", "why": "Fixing events in time often relies on scientific dating of objects and layers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "periodisation", "type": "needs", "to": "chronology", "why": "Period labels are drawn on top of a time order that has already been established.", "status": "draft", "by": "auto-2026-12"}
+{"from": "causes-triggers", "type": "needs", "to": "chronology", "why": "A cause must come before its effect, so order in time comes first.", "status": "draft", "by": "auto-2026-12"}
+{"from": "causes-triggers", "type": "uses", "to": "explaining-history", "why": "This is the working side of how historians and social scientists look for causes in one-off events.", "status": "draft", "by": "auto-2026-12"}
+{"from": "causes-triggers", "type": "uses", "to": "causation-meaning", "why": "Saying one thing caused another raises the general question of what causing means.", "status": "draft", "by": "auto-2026-12"}
+{"from": "causes-triggers", "type": "confused-with", "to": "correlation-cause", "why": "Events that happen together or one after another are not therefore cause and effect.", "status": "draft", "by": "auto-2026-12"}
+{"from": "change-continuity", "type": "needs", "to": "chronology", "why": "Judging what changed and what stayed the same needs events placed in order.", "status": "draft", "by": "auto-2026-12"}
+{"from": "change-continuity", "type": "uses", "to": "economic-history", "why": "Long economic records show change that is slow for centuries and then sharp, which is a case study for pace of change.", "status": "draft", "by": "auto-2026-12"}
+{"from": "historical-significance", "type": "needs", "to": "change-continuity", "why": "Whether something mattered depends on what it changed and for whom.", "status": "draft", "by": "auto-2026-12"}
+{"from": "historical-significance", "type": "uses", "to": "disagreement", "why": "Fair-minded historians can disagree about what mattered most, which is the situation the philosophical idea of disagreement studies.", "status": "draft", "by": "auto-2026-12"}
+{"from": "interpretations", "type": "needs", "to": "bias-perspective", "why": "Different accounts come partly from different viewpoints, even among historians.", "status": "draft", "by": "auto-2026-12"}
+{"from": "interpretations", "type": "needs", "to": "causes-triggers", "why": "Many famous debates between historians are about how to weigh causes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "interpretations", "type": "uses", "to": "underdetermination", "why": "The same surviving evidence can fit more than one account, which is why debates continue.", "status": "draft", "by": "auto-2026-12"}
+{"from": "interpretations", "type": "uses", "to": "disagreement", "why": "Disagreement between historians is a worked example of reasonable disagreement among informed people.", "status": "draft", "by": "auto-2026-12"}
+{"from": "historiography", "type": "needs", "to": "interpretations", "why": "The history of history writing is the history of changing interpretations and the questions behind them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "historiography", "type": "uses", "to": "paradigms", "why": "Shifts between schools of history resemble Kuhn's frameworks that replace each other, though history has no single winning method.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterfactual-history", "type": "needs", "to": "causes-triggers", "why": "A what-if tests how much a cause mattered, so it needs the idea of causes first.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterfactual-history", "type": "uses", "to": "counterfactuals", "why": "Historians' what-ifs are applications of the philosophers' idea that to cause is to make a difference.", "status": "draft", "by": "auto-2026-12"}
+{"from": "counterfactual-history", "type": "confused-with", "to": "possible-worlds", "why": "Historians imagine plausible alternative paths, not every logically possible world.", "status": "draft", "by": "auto-2026-12"}
+{"from": "anachronism-empathy", "type": "needs", "to": "bias-perspective", "why": "Avoiding anachronism is part of reading a source on its maker's own terms.", "status": "draft", "by": "auto-2026-12"}
+{"from": "anachronism-empathy", "type": "confused-with", "to": "moral-relativism", "why": "Understanding past people on their own terms is a method, not the claim that all moral standards are equal.", "status": "draft", "by": "auto-2026-12"}
+{"from": "oral-history", "type": "needs", "to": "primary-secondary", "why": "An interview recorded later is a primary source with its own limits.", "status": "draft", "by": "auto-2026-12"}
+{"from": "oral-history", "type": "confused-with", "to": "oral-cultures", "why": "Oral history is recorded interviews about living memory; oral tradition is knowledge passed on by memory in cultures without much writing.", "status": "draft", "by": "auto-2026-12"}
+{"from": "oral-history", "type": "uses", "to": "reconstructive-memory", "why": "Remembered accounts are rebuilt each time, so they need to be checked and read with care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "oral-history", "type": "uses", "to": "eyewitness-memory", "why": "Eyewitness research shows why even sincere memories can be wrong in detail.", "status": "draft", "by": "auto-2026-12"}
+{"from": "archaeology-evidence", "type": "needs", "to": "material-culture", "why": "Archaeology is the systematic study of material remains.", "status": "draft", "by": "auto-2026-12"}
+{"from": "archaeology-evidence", "type": "uses", "to": "deep-time", "why": "Fossils and layers give archaeology and geology a shared way to read time from the ground.", "status": "draft", "by": "auto-2026-12"}
+{"from": "archaeology-evidence", "type": "uses", "to": "human-evolution", "why": "Stone tools and bones are the main evidence for how early humans lived.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dating-methods", "type": "needs", "to": "archaeology-evidence", "why": "Finds are dated to place them in the story of a site.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dating-methods", "type": "uses", "to": "radioactivity", "why": "Radiocarbon dating works because radioactive carbon decays at a steady rate with a known half-life.", "status": "draft", "by": "auto-2026-12"}
+{"from": "dating-methods", "type": "uses", "to": "isotopes", "why": "Radiocarbon dating compares the amounts of different carbon isotopes in a sample.", "status": "draft", "by": "auto-2026-12"}
+{"from": "quantitative-history", "type": "needs", "to": "primary-secondary", "why": "Records such as censuses and tax rolls are primary sources that can be counted.", "status": "draft", "by": "auto-2026-12"}
+{"from": "quantitative-history", "type": "uses", "to": "sampling-stats", "why": "Surviving records are usually a sample, so historians ask how far they represent everyone.", "status": "draft", "by": "auto-2026-12"}
+{"from": "quantitative-history", "type": "uses", "to": "statistical-evidence", "why": "Numbers support a historical claim only as far as the records and the method allow.", "status": "draft", "by": "auto-2026-12"}
+{"from": "quantitative-history", "type": "uses", "to": "gdp", "why": "Figures for national income in past centuries are estimates built from scraps of evidence, so they are used with care.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-history", "type": "needs", "to": "archive-silences", "why": "Digitising an archive adds a new layer of selection to what already survived.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-history", "type": "needs", "to": "quantitative-history", "why": "Counting words across millions of pages is counting applied to text.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-history", "type": "uses", "to": "topic-models", "why": "Topic models find themes across large collections of old newspapers and letters.", "status": "draft", "by": "auto-2026-12"}
+{"from": "digital-history", "type": "uses", "to": "corpus-linguistics", "why": "Digital historians use the same methods as linguists who study large text collections.", "status": "draft", "by": "auto-2026-12"}
+{"from": "public-memory", "type": "needs", "to": "interpretations", "why": "Public memory is another way of telling the past, often different from historians' accounts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "public-memory", "type": "uses", "to": "self-narrative", "why": "Societies, like people, make a story of themselves to hold an identity together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "public-memory", "type": "uses", "to": "collective-responsibility", "why": "Arguments over memorials are often arguments over who today owes what for the past.", "status": "draft", "by": "auto-2026-12"}
+{"from": "public-memory", "type": "uses", "to": "propaganda-media", "why": "Governments have shaped public memory on purpose, so the line between memory and propaganda can blur.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-comparative", "type": "needs", "to": "periodisation", "why": "Comparing societies exposes how period labels from one region fit others badly.", "status": "draft", "by": "auto-2026-12"}
+{"from": "global-comparative", "type": "uses", "to": "trade", "why": "Trade and migration are among the links that connect histories.", "status": "draft", "by": "auto-2026-12"}
+{"from": "neolithic-farming", "type": "needs", "to": "archaeology-evidence", "why": "What we know of the first farmers comes from seeds, bones and houses recovered by archaeologists.", "status": "draft", "by": "auto-2026-12"}
+{"from": "neolithic-farming", "type": "uses", "to": "human-evolution", "why": "Farming began in the last small part of the human story, long after our species had appeared.", "status": "draft", "by": "auto-2026-12"}
+{"from": "neolithic-farming", "type": "uses", "to": "productivity", "why": "Farming raised the food from a given area and so allowed a surplus.", "status": "draft", "by": "auto-2026-12"}
+{"from": "first-cities-states", "type": "needs", "to": "neolithic-farming", "why": "Cities needed a farming surplus to feed people who did not grow food.", "status": "draft", "by": "auto-2026-12"}
+{"from": "first-cities-states", "type": "needs", "to": "origin-writing", "why": "Early states used writing to count grain, taxes and debts.", "status": "draft", "by": "auto-2026-12"}
+{"from": "first-cities-states", "type": "uses", "to": "division-labour", "why": "Cities supported specialists such as scribes, potters and soldiers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "first-cities-states", "type": "uses", "to": "institutions", "why": "Rulers, courts and temples were among the first lasting institutions.", "status": "draft", "by": "auto-2026-12"}
+{"from": "law-codes", "type": "needs", "to": "first-cities-states", "why": "Written laws came with states big enough to need public rules.", "status": "draft", "by": "auto-2026-12"}
+{"from": "law-codes", "type": "uses", "to": "origin-writing", "why": "Laws could only be fixed on stone and clay once writing existed.", "status": "draft", "by": "auto-2026-12"}
+{"from": "law-codes", "type": "uses", "to": "precedent-law", "why": "Written law and judicial precedent are two ways of making rules stable and public.", "status": "draft", "by": "auto-2026-12"}
+{"from": "law-codes", "type": "uses", "to": "rule-law", "why": "A public written law is a step towards the rule of law, though early codes often treated ranks unequally.", "status": "draft", "by": "auto-2026-12"}
+{"from": "empires-rise-fall", "type": "needs", "to": "first-cities-states", "why": "Empires grew from cities and states that learned to rule beyond their home area.", "status": "draft", "by": "auto-2026-12"}
+{"from": "empires-rise-fall", "type": "uses", "to": "institutions", "why": "Empires lasted where roads, laws, taxes and officials held many peoples together.", "status": "draft", "by": "auto-2026-12"}
+{"from": "empires-rise-fall", "type": "uses", "to": "legitimacy", "why": "An empire's rule depends on its subjects accepting its right to rule, at least enough to avoid constant revolt.", "status": "draft", "by": "auto-2026-12"}
+{"from": "empires-rise-fall", "type": "uses", "to": "economies-of-scale", "why": "Large empires gained from wide markets and shared costs of defence, but could grow too costly to hold.", "status": "draft", "by": "auto-2026-12"}
+{"from": "religion-and-states", "type": "needs", "to": "empires-rise-fall", "why": "Rulers of large, mixed empires looked to shared religions to bind their peoples.", "status": "draft", "by": "auto-2026-12"}
+{"from": "religion-and-states", "type": "uses", "to": "legitimacy", "why": "Religion has often supplied a ruler's claim to rightful rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "religion-and-states", "type": "uses", "to": "ethics-religion", "why": "Religious ideas about right and wrong shaped the laws and duties of many states.", "status": "draft", "by": "auto-2026-12"}
+{"from": "religion-and-states", "type": "uses", "to": "printing-press", "why": "The Reformation spread partly through cheap printed pamphlets and Bibles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trade-networks", "type": "uses", "to": "empires-rise-fall", "why": "Some empires built roads, ships and protection that helped trade, but much trade grew without them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trade-networks", "type": "uses", "to": "trade", "why": "This is international trade seen as a long human story, not only a model.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trade-networks", "type": "uses", "to": "comparative-advantage", "why": "Regions swapped what each could make or grow cheaply, which gave them a reason to trade.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trade-networks", "type": "uses", "to": "epidemic-models", "why": "Trade routes also carried disease, and the Black Death is generally thought to have spread along them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trade-networks", "type": "uses", "to": "money", "why": "Long trade needed coins, credit and shared units of account.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scientific-revolution", "type": "needs", "to": "printing-press", "why": "Printed books let new findings and diagrams reach many readers and be checked.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scientific-revolution", "type": "uses", "to": "trade-networks", "why": "Some historians stress that trade and exploration brought new instruments, plants and questions to European scholars.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scientific-revolution", "type": "uses", "to": "scientific-method", "why": "In this period observation, measurement and experiment became more central to how many scholars tried to test claims.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scientific-revolution", "type": "uses", "to": "paradigms", "why": "Kuhn's account of scientific revolutions drew largely on episodes like Copernicus and Newton, though historians dispute his reading.", "status": "draft", "by": "auto-2026-12"}
+{"from": "scientific-revolution", "type": "uses", "to": "newton-laws", "why": "Newton's laws are the best-known result of the period.", "status": "draft", "by": "auto-2026-12"}
+{"from": "enlightenment", "type": "needs", "to": "scientific-revolution", "why": "Enlightenment writers hoped to apply the methods of the new science to society.", "status": "draft", "by": "auto-2026-12"}
+{"from": "enlightenment", "type": "uses", "to": "rights", "why": "Natural rights were among the main Enlightenment claims.", "status": "draft", "by": "auto-2026-12"}
+{"from": "enlightenment", "type": "uses", "to": "social-contract", "why": "Enlightenment thinkers developed contract theories of government.", "status": "draft", "by": "auto-2026-12"}
+{"from": "enlightenment", "type": "uses", "to": "free-speech", "why": "Writers argued for open debate, and the period's argument for free speech remains in use.", "status": "draft", "by": "auto-2026-12"}
+{"from": "industrial-revolution", "type": "uses", "to": "scientific-revolution", "why": "Some steam engineers drew on earlier work on air pressure and heat, though historians dispute how much early industry owed to science.", "status": "draft", "by": "auto-2026-12"}
+{"from": "industrial-revolution", "type": "needs", "to": "economic-history", "why": "Historians use long economic series to show how sharp the rise in output was.", "status": "draft", "by": "auto-2026-12"}
+{"from": "industrial-revolution", "type": "uses", "to": "general-purpose-tech", "why": "Steam power is a standard example of a general-purpose technology.", "status": "draft", "by": "auto-2026-12"}
+{"from": "industrial-revolution", "type": "uses", "to": "division-labour", "why": "Factories split work into steps done by specialised workers and machines.", "status": "draft", "by": "auto-2026-12"}
+{"from": "industrial-revolution", "type": "uses", "to": "heat-engines", "why": "The steam engine is a heat engine that turns burning coal into work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "industrial-revolution", "type": "uses", "to": "carbon-cycle", "why": "Burning coal at scale began the rise in carbon dioxide in the air.", "status": "draft", "by": "auto-2026-12"}
+{"from": "luddites", "type": "needs", "to": "industrial-revolution", "why": "Machine breaking was a response to the new factory system.", "status": "draft", "by": "auto-2026-12"}
+{"from": "luddites", "type": "uses", "to": "automation-jobs", "why": "The Luddite case is the oldest and best-known example in the debate on how machines change work.", "status": "draft", "by": "auto-2026-12"}
+{"from": "luddites", "type": "uses", "to": "labour-market", "why": "Weavers' wages and bargaining power were what the protest was about, as historians read it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "atlantic-slavery", "type": "uses", "to": "human-dignity", "why": "Slavery is the plainest denial of human dignity, and abolitionists argued from it.", "status": "draft", "by": "auto-2026-12"}
+{"from": "atlantic-slavery", "type": "uses", "to": "economic-history", "why": "Historians argue over how far profits from slavery fed British and American growth.", "status": "draft", "by": "auto-2026-12"}
+{"from": "atlantic-slavery", "type": "uses", "to": "collective-responsibility", "why": "Debates on reparations ask whether later generations carry responsibility for past wrongs.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colonialism", "type": "kind-of", "to": "empires-rise-fall", "why": "Colonial rule is one form of empire, using the tools of conquest and administration.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colonialism", "type": "uses", "to": "development-econ", "why": "Whether colonial rule helped or harmed later growth is a live debate among economists and historians.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colonialism", "type": "uses", "to": "language-contact", "why": "Colonial rule spread languages and created pidgins and creoles.", "status": "draft", "by": "auto-2026-12"}
+{"from": "revolutions", "type": "needs", "to": "enlightenment", "why": "The American and French revolutions drew on ideas of rights and government by consent.", "status": "draft", "by": "auto-2026-12"}
+{"from": "revolutions", "type": "uses", "to": "social-contract", "why": "Revolutionaries often argued that a government that broke the contract could be replaced.", "status": "draft", "by": "auto-2026-12"}
+{"from": "revolutions", "type": "uses", "to": "legitimacy", "why": "A revolution contests who has the right to rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "revolutions", "type": "uses", "to": "collective-action", "why": "Mass uprisings face the problem of getting many people to act together despite risk.", "status": "draft", "by": "auto-2026-12"}
+{"from": "nationalism", "type": "needs", "to": "printing-press", "why": "Benedict Anderson argued that print in everyday languages helped strangers imagine themselves as one nation, though historians dispute how much print mattered.", "status": "draft", "by": "auto-2026-12"}
+{"from": "nationalism", "type": "needs", "to": "revolutions", "why": "Modern nationalism grew alongside the American and French revolutions.", "status": "draft", "by": "auto-2026-12"}
+{"from": "nationalism", "type": "uses", "to": "language-change", "why": "Standard national languages were often shaped on purpose as part of building a nation.", "status": "draft", "by": "auto-2026-12"}
+{"from": "nationalism", "type": "uses", "to": "newspapers", "why": "Newspapers let readers share daily news with people they never met.", "status": "draft", "by": "auto-2026-12"}
+{"from": "world-wars", "type": "needs", "to": "nationalism", "why": "Rival nationalisms and alliances are central to many accounts of 1914.", "status": "draft", "by": "auto-2026-12"}
+{"from": "world-wars", "type": "needs", "to": "industrial-revolution", "why": "Industrial output and rail and steel made war on this scale possible.", "status": "draft", "by": "auto-2026-12"}
+{"from": "world-wars", "type": "uses", "to": "international-law", "why": "The wars led to the League of Nations, the United Nations and new laws of war.", "status": "draft", "by": "auto-2026-12"}
+{"from": "world-wars", "type": "uses", "to": "propaganda-media", "why": "Governments ran large propaganda campaigns in both wars.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genocide-holocaust", "type": "needs", "to": "world-wars", "why": "The mass murder grew from years of persecution from 1933 and escalated during the Second World War.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genocide-holocaust", "type": "needs", "to": "propaganda-media", "why": "Persecution was prepared by years of propaganda that portrayed Jews as enemies.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genocide-holocaust", "type": "uses", "to": "collective-responsibility", "why": "Historians study how officials, soldiers and neighbours took part, which raises questions of shared guilt.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genocide-holocaust", "type": "uses", "to": "international-law", "why": "The crime of genocide was named and defined in international law after the war.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genocide-holocaust", "type": "uses", "to": "equality-discrimination", "why": "Persecution grew from laws that treated groups unequally and ended in murder.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cold-war", "type": "needs", "to": "world-wars", "why": "The Cold War grew from the alliances and ruins left by the Second World War.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cold-war", "type": "uses", "to": "prisoners-dilemma", "why": "Arms-race reasoning is often explained with the prisoner's dilemma, though the analogy is loose.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cold-war", "type": "uses", "to": "repeated-games", "why": "Nuclear deterrence is often studied as a repeated game in which each side expects the other to answer.", "status": "draft", "by": "auto-2026-12"}
+{"from": "cold-war", "type": "uses", "to": "propaganda-media", "why": "Both sides ran information campaigns to win support at home and abroad.", "status": "draft", "by": "auto-2026-12"}
+{"from": "decolonisation", "type": "needs", "to": "colonialism", "why": "Independence movements were responses to colonial rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "decolonisation", "type": "needs", "to": "world-wars", "why": "The wars weakened European powers and strengthened independence movements.", "status": "draft", "by": "auto-2026-12"}
+{"from": "decolonisation", "type": "uses", "to": "nationalism", "why": "Independence movements usually used the language of national self-rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rights-movements", "type": "needs", "to": "enlightenment", "why": "Campaigners appealed to natural rights and equality that Enlightenment writers had stated.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rights-movements", "type": "uses", "to": "civil-disobedience", "why": "Many movements broke unjust laws openly to change them.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rights-movements", "type": "uses", "to": "equality-discrimination", "why": "They campaigned against laws that treated groups unequally.", "status": "draft", "by": "auto-2026-12"}
+{"from": "rights-movements", "type": "uses", "to": "rights", "why": "The rights people claimed were at the centre of the argument.", "status": "draft", "by": "auto-2026-12"}
+{"from": "globalisation", "type": "needs", "to": "trade-networks", "why": "Modern globalisation extends older trade links.", "status": "draft", "by": "auto-2026-12"}
+{"from": "globalisation", "type": "needs", "to": "industrial-revolution", "why": "Steamships, railways and the telegraph shrank distances in the nineteenth century.", "status": "draft", "by": "auto-2026-12"}
+{"from": "globalisation", "type": "uses", "to": "supply-chains", "why": "Today's production is spread across countries through supply chains.", "status": "draft", "by": "auto-2026-12"}
+{"from": "globalisation", "type": "uses", "to": "internet-web", "why": "The internet moved information and money across borders almost instantly.", "status": "draft", "by": "auto-2026-12"}
+{"from": "globalisation", "type": "uses", "to": "inequality", "why": "Historians and economists argue over who gained and lost within and between countries.", "status": "draft", "by": "auto-2026-12"}
+{"from": "codebreaking-computers", "type": "needs", "to": "world-wars", "why": "Wartime need drove the funding and secrecy behind the first electronic computers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-sources", "type": "same-idea", "to": "primary-secondary", "why": "The school topic on sources and evidence is where pupils first meet primary and secondary sources.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-sources", "type": "same-idea", "to": "provenance", "why": "Asking who made a source and why is source criticism at school level.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-chronology", "type": "same-idea", "to": "chronology", "why": "Placing events in order is the school form of chronology.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-causes", "type": "same-idea", "to": "causes-triggers", "why": "School work on causes and consequences covers long-term causes and triggers.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-interpretations", "type": "same-idea", "to": "interpretations", "why": "Why historians tell the same story differently is the school form of competing interpretations.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-significance", "type": "same-idea", "to": "change-continuity", "why": "The school topic asks what changed and what stayed the same.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-significance", "type": "same-idea", "to": "historical-significance", "why": "The school topic asks which events and people really mattered.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-industrial", "type": "same-idea", "to": "industrial-revolution", "why": "The school topic is the Industrial Revolution itself.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-propaganda", "type": "works-like", "to": "public-memory", "why": "Shaping what people believed leads on to the question of how societies remember.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-world-wars", "type": "same-idea", "to": "world-wars", "why": "The school topic is the two world wars.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-dictators", "type": "same-idea", "to": "genocide-holocaust", "why": "The school topic ends with how the Nazis carried out the Holocaust.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-cold-war-crises", "type": "same-idea", "to": "cold-war", "why": "The school topic covers the Cold War.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-revolutions", "type": "same-idea", "to": "revolutions", "why": "The school topic covers the American, French and Russian revolutions.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-revolutions", "type": "same-idea", "to": "enlightenment", "why": "The school topic includes the new ideas about rights and government.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-ancient-world", "type": "same-idea", "to": "first-cities-states", "why": "The school topic's Egypt and Mesopotamia are among the first cities and states.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-empire", "type": "same-idea", "to": "colonialism", "why": "The school topic covers how European powers built and ruled empires.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-empire", "type": "same-idea", "to": "atlantic-slavery", "why": "The school topic covers the slave trade.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-rights-movements", "type": "same-idea", "to": "rights-movements", "why": "The school topic is the rights and equality movements.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-renaissance", "type": "origin", "to": "scientific-revolution", "why": "Historians debate how far the new learning of the Renaissance and the Islamic world led to the Scientific Revolution.", "status": "draft", "by": "auto-2026-12"}
+{"from": "colonialism", "type": "needs", "to": "trade-networks", "why": "European overseas empires grew out of long-distance trade and the search for new trade routes.", "status": "draft", "by": "auto-2026-12"}
+{"from": "trade-networks", "type": "needs", "to": "first-cities-states", "why": "Long-distance trade grew from cities and states that had surplus goods to exchange.", "status": "draft", "by": "auto-2026-12"}
+{"from": "atlantic-slavery", "type": "needs", "to": "colonialism", "why": "Plantation colonies in the Americas created the demand for enslaved labour.", "status": "draft", "by": "auto-2026-12"}
+{"from": "periodisation", "type": "uses", "to": "economic-history", "why": "Historians test labels such as the Industrial Revolution against long economic records, which show whether change was sudden or gradual.", "status": "draft", "by": "auto-2026-12"}
+{"from": "chronology", "type": "uses", "to": "deep-time", "why": "Geologists first order rock layers and only later give them dates, much as historians put events in order before fixing calendar dates.", "status": "draft", "by": "auto-2026-12"}
+{"from": "what-is-history", "type": "needs", "to": "testimony-trust", "why": "History rests on accounts that people give of the past, so it builds on how we decide whom to trust.", "status": "draft", "by": "auto-2026-12"}
+{"from": "decolonisation", "type": "uses", "to": "legitimacy", "why": "Independence movements challenged the colonial rulers' right to rule.", "status": "draft", "by": "auto-2026-12"}
+{"from": "classical-greece-rome", "type": "needs", "to": "empires-rise-fall", "why": "Rome's rule over the Mediterranean is one of the best-known cases of an empire rising and falling.", "status": "draft", "by": "auto-2026-12"}
+{"from": "classical-greece-rome", "type": "needs", "to": "law-codes", "why": "Rome's Twelve Tables, set down around 450 BCE, were an early public written law, though Roman society was ranked and kept slaves.", "status": "draft", "by": "auto-2026-12"}
+{"from": "classical-greece-rome", "type": "uses", "to": "institutions", "why": "The Athenian assembly and the Roman senate were lasting institutions of public decision making.", "status": "draft", "by": "auto-2026-12"}
+{"from": "classical-greece-rome", "type": "uses", "to": "rule-law", "why": "Roman law influenced later European legal systems and the idea that rulers too should obey law.", "status": "draft", "by": "auto-2026-12"}
+{"from": "islamic-learning", "type": "needs", "to": "empires-rise-fall", "why": "The Abbasid caliphate gave scholars patronage and a large area in which to travel and exchange books.", "status": "draft", "by": "auto-2026-12"}
+{"from": "islamic-learning", "type": "needs", "to": "trade-networks", "why": "Paper-making, books and ideas travelled along trade routes between China, India, the Middle East and Europe.", "status": "draft", "by": "auto-2026-12"}
+{"from": "islamic-learning", "type": "uses", "to": "scientific-method", "why": "Ibn al-Haytham, about 1000 CE, tested claims about vision with experiments, which some historians count as an early step in scientific method.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fascism-dictatorship", "type": "needs", "to": "world-wars", "why": "Fascist movements grew from the anger, debt and disorder left by the First World War.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fascism-dictatorship", "type": "needs", "to": "nationalism", "why": "Fascism took extreme nationalism and made the nation and its leader the centre of politics.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fascism-dictatorship", "type": "uses", "to": "propaganda-media", "why": "These regimes used mass rallies, radio and posters to win support and shape belief.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fascism-dictatorship", "type": "uses", "to": "censorship", "why": "They controlled the press and silenced critics to keep power.", "status": "draft", "by": "auto-2026-12"}
+{"from": "genocide-holocaust", "type": "needs", "to": "fascism-dictatorship", "why": "The Nazi persecution of the Jews was carried out by a dictatorship whose ideology centred on race.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-ancient-world", "type": "same-idea", "to": "classical-greece-rome", "why": "The school topic covers Greece and Rome.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-renaissance", "type": "same-idea", "to": "islamic-learning", "why": "The school topic covers the Islamic Golden Age.", "status": "draft", "by": "auto-2026-12"}
+{"from": "hi-dictators", "type": "same-idea", "to": "fascism-dictatorship", "why": "The school topic covers how Hitler, Mussolini and Stalin gained and kept power.", "status": "draft", "by": "auto-2026-12"}
+{"from": "fascism-dictatorship", "type": "uses", "to": "art-and-power", "why": "Fascist regimes staged architecture, art and rallies to display power, and banned art they condemned.", "status": "draft", "by": "auto-2026-12"}
+{"from": "quantitative-history", "type": "uses", "to": "life-expectancy", "why": "Counting births and burials in old registers lets historians estimate how long people lived in the past.", "status": "draft", "by": "auto-2026-12"}

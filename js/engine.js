@@ -294,6 +294,9 @@ function create(graph){
     const cs = climbs(id, 2);
     if (cs.length){ a.path = cs[0].path; cs.forEach(c => a.say('climb', `It is a step on the way to ${c.landmark.name}: ${c.path.map(ref).join(' → ')}.`, c.path.slice(1).map((y, i) => needEdge(c.path[i], y)), {landmark: c.landmark.id})); }
     else { const opens = neededBy(id).sort((x, y) => importance(y) - importance(x)).slice(0, 4); if (opens.length) a.say('opens', `It opens the way to ${list(opens)}.`, opens.map(o => needEdge(id, o))); }
+    /* Where the idea is put to work: the reason it matters, for ideas outside AI as much as in it. */
+    const real = out[id].filter(e => e.type === 'made-real-by').slice(0, 3);
+    if (real.length) a.say('real', `It is put to work in ${list(real.map(e => e.to))}.`, real.map(e => e.id));
     a.followups.push(`What do I need before ${n.title.toLowerCase()}?`, `What does ${n.title.toLowerCase()} lead to?`);
     return a;
   }
@@ -320,6 +323,8 @@ function create(graph){
     const opens = neededBy(id).sort((x, y) => importance(y) - importance(x));
     a.say('head', `${ref(id)}: ${n.sentence}`);
     if (opens.length) a.say('opens', `It opens the way to ${list(opens.slice(0, 5))}${opens.length > 5 ? `, and ${opens.length - 5} more` : ''}.`, opens.slice(0, 5).map(o => needEdge(id, o)));
+    const real = out[id].filter(e => e.type === 'made-real-by').slice(0, 3);
+    if (real.length) a.say('real', `It is put to work in ${list(real.map(e => e.to))}.`, real.map(e => e.id));
     const cs = climbs(id, 3);
     if (cs.length){ a.path = cs[0].path; cs.forEach(c => a.say('climb', `On the way to ${c.landmark.name}: ${c.path.map(ref).join(' → ')}.`, c.path.slice(1).map((y, i) => needEdge(c.path[i], y)), {landmark: c.landmark.id})); }
     const d = descendants(id).size;

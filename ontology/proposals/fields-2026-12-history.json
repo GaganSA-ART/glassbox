@@ -1,0 +1,2708 @@
+{
+ "field": "history",
+ "title": "History",
+ "proposedBase": {
+  "id": "hist",
+  "name": "History",
+  "short": "History",
+  "q": "How do we know what happened in the past, and why does it matter?",
+  "strand": "systems",
+  "glyph": "H"
+ },
+ "status": "proposal: not reviewed, not in the store",
+ "by": "auto-2026-12",
+ "date": "2026-12-09",
+ "sources": [
+  {
+   "title": "QAA Subject Benchmark Statement: History (2014)",
+   "url": "https://dera.ioe.ac.uk//21792/1/SBS-history-2014.pdf",
+   "what": "What UK history graduates should be able to do: work critically with primary sources, know historiography, build arguments, and handle continuity and change over long periods."
+  },
+  {
+   "title": "National curriculum in England: history programmes of study",
+   "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study",
+   "what": "Key stage 3 content from medieval Britain to the present, a world study, and the concepts of cause, change, significance, evidence and interpretation."
+  },
+  {
+   "title": "HIS1101 Historical Sources and Methods, Newcastle University",
+   "url": "https://www.ncl.ac.uk/module-catalogue/module.php?code=HIS1101",
+   "what": "A first-year module on kinds of primary source, archives, material and visual culture, and how survival and selection shape the record."
+  },
+  {
+   "title": "Cambridge International AS and A Level History 9489",
+   "url": "https://cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-history-9489",
+   "what": "Confirms an international A level covering the nineteenth and twentieth centuries; the page text read was too short to say more."
+  }
+ ],
+ "coverage": "A strong school course teaches sources, cause, change, significance and interpretation alongside a survey from medieval Britain to the present and at least one world study. A first-degree course adds source criticism in depth, historiography, oral, quantitative and digital methods, and comparison across societies. The first 24 ideas here cover the discipline in that order. The rest are the big arcs, from farming and the first cities to the Cold War, decolonisation and the history of computing and AI, each framed as an idea with its debates, not a list of dates.",
+ "alreadyInGlassbox": [
+  "explaining-history",
+  "printing-press",
+  "information-revolutions",
+  "economic-history",
+  "origin-writing",
+  "alphabets-history",
+  "writing-systems",
+  "libraries-archives",
+  "cryptography-history",
+  "paradigms",
+  "propaganda-media",
+  "oral-cultures",
+  "literacy",
+  "newspapers",
+  "telegraph",
+  "censorship",
+  "testimony-trust",
+  "counterfactuals",
+  "automation-jobs",
+  "general-purpose-tech",
+  "precedent-law",
+  "rule-law",
+  "public-health",
+  "vaccines-programmes",
+  "human-evolution",
+  "deep-time",
+  "radioactivity"
+ ],
+ "gaps": "No British-only national story, medicine or science histories (those belong with the medicine and science fields), religion's beliefs as such, or the history of art and music (left to the arts field). Regional histories such as Africa, India or China are treated through the comparison and arc ideas, not one idea per region. Communism and the Soviet state are covered only through revolutions and the Cold War.",
+ "nodes": [
+  {
+   "id": "what-is-history",
+   "type": "idea",
+   "title": "What history is",
+   "aka": [
+    "the past and history"
+   ],
+   "kind": "idea",
+   "sentence": "The past is everything that happened, but history is the account people build from the evidence that survives, so it can be argued over and revised.",
+   "turn": null,
+   "base": "hist",
+   "question": "Is history just a list of facts about the past, or is it something people argue about?"
+  },
+  {
+   "id": "historical-questions",
+   "type": "idea",
+   "title": "Asking a historical question",
+   "aka": [
+    "enquiry",
+    "historical enquiry"
+   ],
+   "kind": "method",
+   "sentence": "Historians start with a focused question, such as why a town grew or why a war began, because a good question decides which evidence is worth gathering.",
+   "turn": null,
+   "base": "hist",
+   "question": "Where does a historian actually begin: with a pile of sources or with a question?"
+  },
+  {
+   "id": "primary-secondary",
+   "type": "idea",
+   "title": "Primary and secondary sources",
+   "aka": [
+    "first-hand and second-hand sources"
+   ],
+   "kind": "idea",
+   "sentence": "A primary source was made at the time being studied or by someone who took part, like a letter, a coin or a diary, while a secondary source, like a textbook, is written later by someone studying the evidence, and which it counts as can depend on the question.",
+   "turn": null,
+   "base": "hist",
+   "question": "What is the difference between a primary and a secondary source, and can one be both?"
+  },
+  {
+   "id": "material-culture",
+   "type": "idea",
+   "title": "Objects, buildings and landscapes",
+   "aka": [
+    "material culture",
+    "visual sources"
+   ],
+   "kind": "idea",
+   "sentence": "Tools, houses, paintings, maps and fields are evidence too, and they often show things that nobody thought worth writing down.",
+   "turn": null,
+   "base": "hist",
+   "question": "Can a pot or a field boundary tell us as much as a diary?"
+  },
+  {
+   "id": "provenance",
+   "type": "idea",
+   "title": "Provenance and source criticism",
+   "aka": [
+    "source criticism",
+    "who made this source"
+   ],
+   "kind": "method",
+   "sentence": "Source criticism asks who made a source, when, for whom and why, and how it reached us, before deciding how far to trust it.",
+   "turn": null,
+   "base": "hist",
+   "question": "How do historians decide whether a source can be trusted?"
+  },
+  {
+   "id": "corroboration",
+   "type": "idea",
+   "title": "Corroboration",
+   "aka": [
+    "cross-checking sources"
+   ],
+   "kind": "method",
+   "sentence": "A claim is stronger when independent sources agree, but two sources that both copied from one earlier account count as only one.",
+   "turn": null,
+   "base": "hist",
+   "question": "If two old documents say the same thing, does that prove it happened?"
+  },
+  {
+   "id": "bias-perspective",
+   "type": "idea",
+   "title": "Bias and viewpoint in sources",
+   "aka": [
+    "perspective",
+    "reliability"
+   ],
+   "kind": "idea",
+   "sentence": "Every source is made by someone with a position, so a biased source can still be very useful once you know what it was trying to do.",
+   "turn": null,
+   "base": "hist",
+   "question": "If a source is biased, should a historian just throw it away?"
+  },
+  {
+   "id": "archive-silences",
+   "type": "idea",
+   "title": "What survives and what is lost",
+   "aka": [
+    "gaps in the record",
+    "archival silence"
+   ],
+   "kind": "idea",
+   "sentence": "The record is a small, uneven leftover of the past: the powerful, the literate and the lucky are over-represented, and others leave few traces.",
+   "turn": null,
+   "base": "hist",
+   "question": "Whose voices are missing from the history we read, and how can we find them?"
+  },
+  {
+   "id": "chronology",
+   "type": "idea",
+   "title": "Chronology and dating events",
+   "aka": [
+    "timelines",
+    "calendars"
+   ],
+   "kind": "idea",
+   "sentence": "Putting events in order, and fixing them to a calendar, is the first step towards asking which could have caused which.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why does getting events in the right order matter so much?"
+  },
+  {
+   "id": "periodisation",
+   "type": "idea",
+   "title": "Periodisation",
+   "aka": [
+    "the Middle Ages",
+    "historical periods",
+    "eras"
+   ],
+   "kind": "idea",
+   "sentence": "Labels such as Middle Ages or Industrial Age are names historians give to stretches of time, useful for thinking but not natural divisions, and different historians draw the lines differently.",
+   "turn": null,
+   "base": "hist",
+   "question": "Did people in the Middle Ages know they were living in the Middle Ages?"
+  },
+  {
+   "id": "causes-triggers",
+   "type": "idea",
+   "title": "Long-term causes and triggers",
+   "aka": [
+    "causation in history",
+    "causes and consequences"
+   ],
+   "kind": "idea",
+   "sentence": "Historians separate deep, slow causes from the sudden trigger and weigh how much each mattered, and they often disagree on the weighting.",
+   "turn": null,
+   "base": "hist",
+   "question": "Was the assassination in Sarajevo the cause of the First World War, or just the spark?"
+  },
+  {
+   "id": "change-continuity",
+   "type": "idea",
+   "title": "Change and continuity",
+   "aka": [
+    "turning points",
+    "pace of change"
+   ],
+   "kind": "idea",
+   "sentence": "Things change at different speeds in the same period, so historians ask what changed, what stayed the same and whether a change was a turning point.",
+   "turn": null,
+   "base": "hist",
+   "question": "Was life really different after a famous event, or did most people carry on as before?"
+  },
+  {
+   "id": "historical-significance",
+   "type": "idea",
+   "title": "Historical significance",
+   "aka": [
+    "why events matter",
+    "importance"
+   ],
+   "kind": "idea",
+   "sentence": "An event or person is called significant for how many people it affected, how deeply, for how long and how far it still shapes later accounts, and these judgements change with each generation.",
+   "turn": null,
+   "base": "hist",
+   "question": "Who decides which events count as important enough to be taught?"
+  },
+  {
+   "id": "interpretations",
+   "type": "idea",
+   "title": "Competing interpretations",
+   "aka": [
+    "historical debates",
+    "why historians disagree"
+   ],
+   "kind": "idea",
+   "sentence": "Historians given the same evidence can reach different accounts because they ask different questions, weigh causes differently or value different things.",
+   "turn": null,
+   "base": "hist",
+   "question": "If the evidence is the same, why do historians still disagree?"
+  },
+  {
+   "id": "historiography",
+   "type": "idea",
+   "title": "Historiography",
+   "aka": [
+    "history of history writing",
+    "schools of history"
+   ],
+   "kind": "idea",
+   "sentence": "Historiography studies how history has been written, from chronicles and national stories to histories from below, women's history, and global and cultural approaches.",
+   "turn": null,
+   "base": "hist",
+   "question": "How has the way people write history changed over time?"
+  },
+  {
+   "id": "counterfactual-history",
+   "type": "idea",
+   "title": "What if? Counterfactual history",
+   "aka": [
+    "alternate history",
+    "what-if history"
+   ],
+   "kind": "method",
+   "sentence": "Asking what would have happened if one thing had gone differently is a way to test how much a cause really mattered, though the answer can never be checked.",
+   "turn": null,
+   "base": "hist",
+   "question": "Is it useful to ask what would have happened if Germany had won the war?"
+  },
+  {
+   "id": "anachronism-empathy",
+   "type": "idea",
+   "title": "Understanding the past on its own terms",
+   "aka": [
+    "anachronism",
+    "historical empathy",
+    "presentism"
+   ],
+   "kind": "idea",
+   "sentence": "Judging past people by today's values or assuming they thought as we do leads to mistakes, so historians try to reconstruct what people then knew, believed and could do.",
+   "turn": null,
+   "base": "hist",
+   "question": "Is it fair to judge people in the past by the standards of today?"
+  },
+  {
+   "id": "oral-history",
+   "type": "idea",
+   "title": "Oral history",
+   "aka": [
+    "interviews",
+    "testimony as evidence"
+   ],
+   "kind": "method",
+   "sentence": "Oral historians record people's own accounts of their lives, which reach people who left no documents but are shaped by memory, the interviewer and the years since.",
+   "turn": null,
+   "base": "hist",
+   "question": "How can an old person's memories count as evidence?"
+  },
+  {
+   "id": "archaeology-evidence",
+   "type": "idea",
+   "title": "Archaeology",
+   "aka": [
+    "digging up the past",
+    "excavation"
+   ],
+   "kind": "method",
+   "sentence": "Archaeologists reconstruct past lives from what is left in the ground, recording exactly where each find lay because the layer and context carry meaning.",
+   "turn": null,
+   "base": "hist",
+   "question": "How can digging up broken pots tell us how people lived?"
+  },
+  {
+   "id": "dating-methods",
+   "type": "idea",
+   "title": "Dating the past",
+   "aka": [
+    "radiocarbon dating",
+    "dendrochronology",
+    "tree rings"
+   ],
+   "kind": "method",
+   "sentence": "Radiocarbon dating measures how much of a radioactive carbon form is left in once-living material, and tree rings give a year-by-year calendar that can check and correct it.",
+   "turn": null,
+   "base": "hist",
+   "question": "How do scientists know a wooden object is two thousand years old?"
+  },
+  {
+   "id": "quantitative-history",
+   "type": "idea",
+   "title": "Counting the past",
+   "aka": [
+    "cliometrics",
+    "historical statistics",
+    "demography"
+   ],
+   "kind": "method",
+   "sentence": "Censuses, parish registers, tax rolls and prices can be counted to show patterns, such as how long people lived or how wages moved, that no single story shows.",
+   "turn": null,
+   "base": "hist",
+   "question": "Can numbers from old records tell us something that stories cannot?"
+  },
+  {
+   "id": "digital-history",
+   "type": "idea",
+   "title": "Digital history",
+   "aka": [
+    "digital humanities",
+    "text mining",
+    "mapping the past"
+   ],
+   "kind": "method",
+   "sentence": "Historians now search digitised archives, count words across millions of pages and map events, which finds patterns fast but depends on what was scanned and how well the text was read.",
+   "turn": null,
+   "base": "hist",
+   "question": "How does a computer help a historian read more than one person could in a lifetime?"
+  },
+  {
+   "id": "public-memory",
+   "type": "idea",
+   "title": "Public memory and heritage",
+   "aka": [
+    "collective memory",
+    "commemoration",
+    "museums and monuments"
+   ],
+   "kind": "idea",
+   "sentence": "Societies keep memories of the past through monuments, anniversaries, museums and school lessons, which can differ from what historians conclude and are often argued over.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why do people fight over statues and anniversaries?"
+  },
+  {
+   "id": "global-comparative",
+   "type": "idea",
+   "title": "Comparative and global history",
+   "aka": [
+    "world history",
+    "connected history"
+   ],
+   "kind": "method",
+   "sentence": "Historians compare societies and trace the links between them, such as trade, migration and disease, to avoid explaining one place as if it were sealed off.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why study the history of the world rather than just one country?"
+  },
+  {
+   "id": "neolithic-farming",
+   "type": "idea",
+   "title": "The farming revolution",
+   "aka": [
+    "Neolithic revolution",
+    "origins of agriculture"
+   ],
+   "kind": "idea",
+   "sentence": "From about ten thousand years ago, people in several parts of the world began to plant crops and keep animals, which let more people live in one place but did not obviously make each person better off.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why did people give up hunting and gathering to farm?"
+  },
+  {
+   "id": "first-cities-states",
+   "type": "idea",
+   "title": "The first cities and states",
+   "aka": [
+    "Mesopotamia",
+    "early civilisations",
+    "Indus valley"
+   ],
+   "kind": "idea",
+   "sentence": "Where farming produced a surplus, cities grew with rulers, priests, officials and tax collectors, as in Mesopotamia, Egypt, the Indus valley and China.",
+   "turn": null,
+   "base": "hist",
+   "question": "How did villages turn into cities with kings and governments?"
+  },
+  {
+   "id": "law-codes",
+   "type": "idea",
+   "title": "Law codes",
+   "aka": [
+    "Hammurabi",
+    "Roman law",
+    "written laws"
+   ],
+   "kind": "idea",
+   "sentence": "Early rulers wrote laws on stone and clay, like the code of Hammurabi, so that rules were public, though they often treated people unequally by rank.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why did early rulers write their laws down?"
+  },
+  {
+   "id": "empires-rise-fall",
+   "type": "idea",
+   "title": "How empires rise and fall",
+   "aka": [
+    "imperial history",
+    "Rome",
+    "Mongols"
+   ],
+   "kind": "idea",
+   "sentence": "Empires hold many peoples under one ruler using armies, roads, taxes and shared institutions, and historians debate whether they fall from outside blows, inner decay or both.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why did great empires like Rome collapse?"
+  },
+  {
+   "id": "classical-greece-rome",
+   "type": "idea",
+   "title": "Ancient Greece and Rome",
+   "aka": [
+    "classical world",
+    "Athens",
+    "Roman Republic"
+   ],
+   "kind": "idea",
+   "sentence": "In the first millennium BCE the Greek city states, such as Athens with its assembly of male citizens, and then Rome, first a republic and later an empire, developed ideas of citizenship, law and public debate that later Europeans borrowed and argued over.",
+   "turn": null,
+   "base": "hist",
+   "question": "What did ancient Greece and Rome invent, and what did later people only say they inherited?"
+  },
+  {
+   "id": "religion-and-states",
+   "type": "idea",
+   "title": "Religion and the state",
+   "aka": [
+    "Ashoka",
+    "Constantine",
+    "Reformation",
+    "caliphate"
+   ],
+   "kind": "idea",
+   "sentence": "Rulers have used religions to unite their subjects and religions have used rulers to spread, and the two have also clashed, from the early caliphates to the Reformation.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why have rulers so often tied themselves to a religion?"
+  },
+  {
+   "id": "trade-networks",
+   "type": "idea",
+   "title": "Trade networks",
+   "aka": [
+    "Silk Roads",
+    "Indian Ocean trade"
+   ],
+   "kind": "idea",
+   "sentence": "Long routes across land and sea moved goods, ideas, religions and diseases between distant peoples long before modern shipping, and made some cities very rich.",
+   "turn": null,
+   "base": "hist",
+   "question": "How did goods and ideas travel across the world before steamships?"
+  },
+  {
+   "id": "islamic-learning",
+   "type": "idea",
+   "title": "Learning in the Islamic world",
+   "aka": [
+    "Islamic Golden Age",
+    "House of Wisdom",
+    "Abbasid science"
+   ],
+   "kind": "idea",
+   "sentence": "From about the eighth to the thirteenth century, scholars writing in Arabic in cities such as Baghdad, Cairo and Cordoba translated Greek, Indian and Persian works and added to medicine, astronomy and mathematics, though historians debate the name Golden Age and its dates.",
+   "turn": null,
+   "base": "hist",
+   "question": "How did scholars in the Islamic world keep and extend ancient learning, and what did Europe later take from it?"
+  },
+  {
+   "id": "scientific-revolution",
+   "type": "idea",
+   "title": "The Scientific Revolution",
+   "aka": [
+    "Copernicus",
+    "Galileo",
+    "Newton"
+   ],
+   "kind": "idea",
+   "sentence": "In the sixteenth and seventeenth centuries, Europeans overturned old accounts of the heavens and nature using observation, mathematics and experiment, though some historians doubt it was a single sudden revolution.",
+   "turn": null,
+   "base": "hist",
+   "question": "Was there really a Scientific Revolution, or did science change slowly?"
+  },
+  {
+   "id": "enlightenment",
+   "type": "idea",
+   "title": "The Enlightenment",
+   "aka": [
+    "Age of Reason"
+   ],
+   "kind": "idea",
+   "sentence": "Writers in the eighteenth century argued that reason, evidence and open debate should guide government and society, and that people have natural rights, though historians dispute how far these ideas reached.",
+   "turn": null,
+   "base": "hist",
+   "question": "Where did ideas like human rights and free speech come from?"
+  },
+  {
+   "id": "industrial-revolution",
+   "type": "idea",
+   "title": "Why industry began in Britain",
+   "aka": [
+    "factories",
+    "steam power",
+    "industrialisation"
+   ],
+   "kind": "idea",
+   "sentence": "From the late eighteenth century, Britain moved towards machines, steam power and factories, and historians argue over why it happened there first, pointing to coal, wages, trade and institutions.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why did the Industrial Revolution begin in Britain?"
+  },
+  {
+   "id": "luddites",
+   "type": "idea",
+   "title": "The Luddites and machine breaking",
+   "aka": [
+    "Luddism",
+    "Captain Ludd"
+   ],
+   "kind": "idea",
+   "sentence": "In 1811 to 1816 groups of English textile workers broke machines and workshops, and most historians argue that they were protesting over wages and conditions, not hating technology, although today the word Luddite is used as an insult for anyone who dislikes new technology.",
+   "turn": null,
+   "base": "hist",
+   "question": "Were the Luddites against machines, or against how machines were being used?"
+  },
+  {
+   "id": "atlantic-slavery",
+   "type": "idea",
+   "title": "The transatlantic slave trade",
+   "aka": [
+    "slavery",
+    "abolition",
+    "middle passage"
+   ],
+   "kind": "idea",
+   "sentence": "From the sixteenth to the nineteenth century, millions of Africans were forcibly shipped across the Atlantic to the Americas in ships from Europe and the Americas, and its profits and legacies are still studied and argued over.",
+   "turn": null,
+   "base": "hist",
+   "question": "How did the slave trade work, and why did it end?"
+  },
+  {
+   "id": "colonialism",
+   "type": "idea",
+   "title": "Colonial rule",
+   "aka": [
+    "imperialism",
+    "British Empire",
+    "empire and colonies"
+   ],
+   "kind": "idea",
+   "sentence": "European states took control of lands overseas, ruling and taxing people there, and historians debate its economic effects and long legacies.",
+   "turn": null,
+   "base": "hist",
+   "question": "What did colonial rule actually do to the people who lived under it?"
+  },
+  {
+   "id": "revolutions",
+   "type": "idea",
+   "title": "Revolutions",
+   "aka": [
+    "French Revolution",
+    "American Revolution",
+    "Russian Revolution"
+   ],
+   "kind": "idea",
+   "sentence": "A revolution is a rapid overthrow of a government or order, and historians compare the American, French and Russian cases to ask what makes them happen and what they change.",
+   "turn": null,
+   "base": "hist",
+   "question": "What makes a revolution happen, and does it ever change as much as people hoped?"
+  },
+  {
+   "id": "nationalism",
+   "type": "idea",
+   "title": "Nations and nationalism",
+   "aka": [
+    "imagined communities",
+    "nation-building"
+   ],
+   "kind": "idea",
+   "sentence": "Nationalism is the belief that people who share a nation should rule themselves, and scholars disagree on whether nations are ancient communities or were built in the last few centuries.",
+   "turn": null,
+   "base": "hist",
+   "question": "Are nations natural, or did people invent them?"
+  },
+  {
+   "id": "fascism-dictatorship",
+   "type": "idea",
+   "title": "Fascism and dictatorship",
+   "aka": [
+    "totalitarianism",
+    "Mussolini",
+    "Nazi rule"
+   ],
+   "kind": "idea",
+   "sentence": "In the 1920s and 1930s movements led by Mussolini in Italy and Hitler in Germany glorified the nation and its leader, attacked opponents and ended free elections, and historians debate how far the two regimes belong under one label, fascism.",
+   "turn": null,
+   "base": "hist",
+   "question": "How did dictators like Mussolini and Hitler gain and keep power in countries that had had elections?"
+  },
+  {
+   "id": "world-wars",
+   "type": "idea",
+   "title": "Total war and its causes",
+   "aka": [
+    "total war",
+    "First World War",
+    "Second World War"
+   ],
+   "kind": "idea",
+   "sentence": "In both world wars, states mobilised whole economies and populations, and historians still debate their causes: for the First, how far one country or a chain of alliances was to blame, and for the Second, how much came from the peace settlement, the Depression and failed appeasement.",
+   "turn": null,
+   "base": "hist",
+   "question": "What caused the First World War, and who was to blame?"
+  },
+  {
+   "id": "genocide-holocaust",
+   "type": "idea",
+   "title": "Genocide and the Holocaust",
+   "aka": [
+    "Shoah",
+    "Nazi genocide"
+   ],
+   "kind": "idea",
+   "sentence": "The Nazi regime and its helpers murdered about six million Jews, along with many others, and historians study how ordinary institutions, propaganda and local people took part.",
+   "turn": null,
+   "base": "hist",
+   "question": "How could such a thing happen in a modern, educated society?"
+  },
+  {
+   "id": "cold-war",
+   "type": "idea",
+   "title": "The Cold War",
+   "aka": [
+    "superpower rivalry",
+    "nuclear standoff"
+   ],
+   "kind": "idea",
+   "sentence": "From the late 1940s to about 1991 the USA and USSR competed without fighting each other directly, and historians debate who was responsible for how it began.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why did the USA and USSR never go to war, and who started the Cold War?"
+  },
+  {
+   "id": "decolonisation",
+   "type": "idea",
+   "title": "Decolonisation",
+   "aka": [
+    "end of empire",
+    "independence movements"
+   ],
+   "kind": "idea",
+   "sentence": "After 1945, one empire after another gave way to independent states, from India in 1947 to many in Africa, sometimes by negotiation and sometimes by war.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why did European empires end so quickly after 1945?"
+  },
+  {
+   "id": "rights-movements",
+   "type": "idea",
+   "title": "Rights movements",
+   "aka": [
+    "suffrage",
+    "civil rights",
+    "anti-apartheid"
+   ],
+   "kind": "idea",
+   "sentence": "Campaigners for votes, civil rights and an end to apartheid used protest, law and persuasion, and historians debate how far change came from below or from governments.",
+   "turn": null,
+   "base": "hist",
+   "question": "How did ordinary people win rights that governments had refused?"
+  },
+  {
+   "id": "globalisation",
+   "type": "idea",
+   "title": "Globalisation",
+   "aka": [
+    "global economy",
+    "global integration"
+   ],
+   "kind": "idea",
+   "sentence": "Trade, money, people and ideas have been linking the world more tightly, in waves, and historians disagree on when it began and who gained.",
+   "turn": null,
+   "base": "hist",
+   "question": "Is globalisation new, or has the world been connected for centuries?"
+  },
+  {
+   "id": "codebreaking-computers",
+   "type": "idea",
+   "title": "Codebreaking and the first computers",
+   "aka": [
+    "Bletchley Park",
+    "Colossus",
+    "ENIAC"
+   ],
+   "kind": "idea",
+   "sentence": "In the Second World War, engineers built the first large electronic digital machines: Colossus in Britain, used at Bletchley Park to help break the Lorenz cipher, and ENIAC in the USA to calculate artillery tables, forerunners of later computers though neither stored its program as modern ones do.",
+   "turn": null,
+   "base": "hist",
+   "question": "How did codebreaking lead to the first computers?"
+  },
+  {
+   "id": "dartmouth-1956",
+   "type": "idea",
+   "title": "The birth of artificial intelligence",
+   "aka": [
+    "Dartmouth workshop",
+    "early AI"
+   ],
+   "kind": "idea",
+   "sentence": "In 1955 four researchers proposed a summer workshop at Dartmouth College for 1956 to study how machines might simulate learning and other parts of intelligence, and the proposal gave the field its name, artificial intelligence.",
+   "turn": null,
+   "base": "hist",
+   "question": "When and how did the idea of artificial intelligence begin?"
+  },
+  {
+   "id": "ai-winters",
+   "type": "idea",
+   "title": "AI winters",
+   "aka": [
+    "hype cycles",
+    "funding collapses in AI"
+   ],
+   "kind": "idea",
+   "sentence": "After 1956 there were two main downturns, in the mid-1970s and from the late 1980s to the early 1990s, when large promises about AI went unmet and funders pulled back, though historians differ on how deep the second one was.",
+   "turn": null,
+   "base": "hist",
+   "question": "Why did people lose faith in AI before, and could it happen again?"
+  }
+ ],
+ "edges": [
+  {
+   "from": "what-is-history",
+   "type": "uses",
+   "to": "scientific-method",
+   "why": "History is an evidence-based discipline like science, though it cannot repeat the past to run experiments.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "historical-questions",
+   "type": "needs",
+   "to": "what-is-history",
+   "why": "A historical question only makes sense once you see that history is an account built from evidence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "historical-questions",
+   "type": "uses",
+   "to": "abduction",
+   "why": "Historians often reason to the best explanation of scattered evidence, which is the kind of inference called abduction.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "primary-secondary",
+   "type": "needs",
+   "to": "what-is-history",
+   "why": "Telling first-hand from later accounts depends on seeing history as built from surviving evidence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "primary-secondary",
+   "type": "uses",
+   "to": "testimony-trust",
+   "why": "Both kinds of source are things people tell us, so judging them draws on how we decide whom to trust.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "material-culture",
+   "type": "needs",
+   "to": "primary-secondary",
+   "why": "Objects, buildings and images are primary sources of a different kind from written ones.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "material-culture",
+   "type": "uses",
+   "to": "observation-theory",
+   "why": "What an object shows depends on the questions the observer brings to it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "provenance",
+   "type": "needs",
+   "to": "primary-secondary",
+   "why": "You can only check where a source came from once you know what sort of source it is.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "provenance",
+   "type": "uses",
+   "to": "testimony-trust",
+   "why": "Provenance supplies the grounds for trusting or doubting what a source tells us.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "corroboration",
+   "type": "needs",
+   "to": "provenance",
+   "why": "You must know whether two sources are independent before their agreement counts for anything.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "corroboration",
+   "type": "uses",
+   "to": "evidence-confirmation",
+   "why": "Agreement between independent sources raises confidence in a claim in the same way that evidence confirms a theory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bias-perspective",
+   "type": "needs",
+   "to": "provenance",
+   "why": "Seeing a source's purpose and viewpoint comes from asking who made it and why.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bias-perspective",
+   "type": "uses",
+   "to": "data-bias",
+   "why": "A closely related problem: what is recorded reflects who did the recording.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bias-perspective",
+   "type": "confused-with",
+   "to": "anachronism-empathy",
+   "why": "Judging a source biased is about its maker's position, not about whether the past believed things we now reject.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "archive-silences",
+   "type": "needs",
+   "to": "bias-perspective",
+   "why": "Gaps in the record follow from who made records and who kept them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "archive-silences",
+   "type": "uses",
+   "to": "libraries-archives",
+   "why": "The archive is where the record survives or is lost, and what it keeps shapes what can be written.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "archive-silences",
+   "type": "uses",
+   "to": "selection-bias",
+   "why": "A surviving record is a sample selected by who wrote and who kept, which is selection bias.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "chronology",
+   "type": "needs",
+   "to": "what-is-history",
+   "why": "Ordering events in time is the first step of building an account from evidence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "chronology",
+   "type": "uses",
+   "to": "dating-methods",
+   "why": "Fixing events in time often relies on scientific dating of objects and layers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "periodisation",
+   "type": "needs",
+   "to": "chronology",
+   "why": "Period labels are drawn on top of a time order that has already been established.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "causes-triggers",
+   "type": "needs",
+   "to": "chronology",
+   "why": "A cause must come before its effect, so order in time comes first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "causes-triggers",
+   "type": "uses",
+   "to": "explaining-history",
+   "why": "This is the working side of how historians and social scientists look for causes in one-off events.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "causes-triggers",
+   "type": "uses",
+   "to": "causation-meaning",
+   "why": "Saying one thing caused another raises the general question of what causing means.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "causes-triggers",
+   "type": "confused-with",
+   "to": "correlation-cause",
+   "why": "Events that happen together or one after another are not therefore cause and effect.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "change-continuity",
+   "type": "needs",
+   "to": "chronology",
+   "why": "Judging what changed and what stayed the same needs events placed in order.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "change-continuity",
+   "type": "uses",
+   "to": "economic-history",
+   "why": "Long economic records show change that is slow for centuries and then sharp, which is a case study for pace of change.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "historical-significance",
+   "type": "needs",
+   "to": "change-continuity",
+   "why": "Whether something mattered depends on what it changed and for whom.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "historical-significance",
+   "type": "uses",
+   "to": "disagreement",
+   "why": "Fair-minded historians can disagree about what mattered most, which is the situation the philosophical idea of disagreement studies.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "interpretations",
+   "type": "needs",
+   "to": "bias-perspective",
+   "why": "Different accounts come partly from different viewpoints, even among historians.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "interpretations",
+   "type": "needs",
+   "to": "causes-triggers",
+   "why": "Many famous debates between historians are about how to weigh causes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "interpretations",
+   "type": "uses",
+   "to": "underdetermination",
+   "why": "The same surviving evidence can fit more than one account, which is why debates continue.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "interpretations",
+   "type": "uses",
+   "to": "disagreement",
+   "why": "Disagreement between historians is a worked example of reasonable disagreement among informed people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "historiography",
+   "type": "needs",
+   "to": "interpretations",
+   "why": "The history of history writing is the history of changing interpretations and the questions behind them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "historiography",
+   "type": "uses",
+   "to": "paradigms",
+   "why": "Shifts between schools of history resemble Kuhn's frameworks that replace each other, though history has no single winning method.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "counterfactual-history",
+   "type": "needs",
+   "to": "causes-triggers",
+   "why": "A what-if tests how much a cause mattered, so it needs the idea of causes first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "counterfactual-history",
+   "type": "uses",
+   "to": "counterfactuals",
+   "why": "Historians' what-ifs are applications of the philosophers' idea that to cause is to make a difference.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "counterfactual-history",
+   "type": "confused-with",
+   "to": "possible-worlds",
+   "why": "Historians imagine plausible alternative paths, not every logically possible world.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "anachronism-empathy",
+   "type": "needs",
+   "to": "bias-perspective",
+   "why": "Avoiding anachronism is part of reading a source on its maker's own terms.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "anachronism-empathy",
+   "type": "confused-with",
+   "to": "moral-relativism",
+   "why": "Understanding past people on their own terms is a method, not the claim that all moral standards are equal.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "oral-history",
+   "type": "needs",
+   "to": "primary-secondary",
+   "why": "An interview recorded later is a primary source with its own limits.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "oral-history",
+   "type": "confused-with",
+   "to": "oral-cultures",
+   "why": "Oral history is recorded interviews about living memory; oral tradition is knowledge passed on by memory in cultures without much writing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "oral-history",
+   "type": "uses",
+   "to": "reconstructive-memory",
+   "why": "Remembered accounts are rebuilt each time, so they need to be checked and read with care.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "oral-history",
+   "type": "uses",
+   "to": "eyewitness-memory",
+   "why": "Eyewitness research shows why even sincere memories can be wrong in detail.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "archaeology-evidence",
+   "type": "needs",
+   "to": "material-culture",
+   "why": "Archaeology is the systematic study of material remains.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "archaeology-evidence",
+   "type": "uses",
+   "to": "deep-time",
+   "why": "Fossils and layers give archaeology and geology a shared way to read time from the ground.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "archaeology-evidence",
+   "type": "uses",
+   "to": "human-evolution",
+   "why": "Stone tools and bones are the main evidence for how early humans lived.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dating-methods",
+   "type": "needs",
+   "to": "archaeology-evidence",
+   "why": "Finds are dated to place them in the story of a site.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dating-methods",
+   "type": "uses",
+   "to": "radioactivity",
+   "why": "Radiocarbon dating works because radioactive carbon decays at a steady rate with a known half-life.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dating-methods",
+   "type": "uses",
+   "to": "isotopes",
+   "why": "Radiocarbon dating compares the amounts of different carbon isotopes in a sample.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "quantitative-history",
+   "type": "needs",
+   "to": "primary-secondary",
+   "why": "Records such as censuses and tax rolls are primary sources that can be counted.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "quantitative-history",
+   "type": "uses",
+   "to": "sampling-stats",
+   "why": "Surviving records are usually a sample, so historians ask how far they represent everyone.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "quantitative-history",
+   "type": "uses",
+   "to": "statistical-evidence",
+   "why": "Numbers support a historical claim only as far as the records and the method allow.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "quantitative-history",
+   "type": "uses",
+   "to": "gdp",
+   "why": "Figures for national income in past centuries are estimates built from scraps of evidence, so they are used with care.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "digital-history",
+   "type": "needs",
+   "to": "archive-silences",
+   "why": "Digitising an archive adds a new layer of selection to what already survived.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "digital-history",
+   "type": "needs",
+   "to": "quantitative-history",
+   "why": "Counting words across millions of pages is counting applied to text.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "digital-history",
+   "type": "uses",
+   "to": "topic-models",
+   "why": "Topic models find themes across large collections of old newspapers and letters.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "digital-history",
+   "type": "uses",
+   "to": "corpus-linguistics",
+   "why": "Digital historians use the same methods as linguists who study large text collections.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "public-memory",
+   "type": "needs",
+   "to": "interpretations",
+   "why": "Public memory is another way of telling the past, often different from historians' accounts.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "public-memory",
+   "type": "uses",
+   "to": "self-narrative",
+   "why": "Societies, like people, make a story of themselves to hold an identity together.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "public-memory",
+   "type": "uses",
+   "to": "collective-responsibility",
+   "why": "Arguments over memorials are often arguments over who today owes what for the past.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "public-memory",
+   "type": "uses",
+   "to": "propaganda-media",
+   "why": "Governments have shaped public memory on purpose, so the line between memory and propaganda can blur.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "global-comparative",
+   "type": "needs",
+   "to": "periodisation",
+   "why": "Comparing societies exposes how period labels from one region fit others badly.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "global-comparative",
+   "type": "uses",
+   "to": "trade",
+   "why": "Trade and migration are among the links that connect histories.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "neolithic-farming",
+   "type": "needs",
+   "to": "archaeology-evidence",
+   "why": "What we know of the first farmers comes from seeds, bones and houses recovered by archaeologists.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "neolithic-farming",
+   "type": "uses",
+   "to": "human-evolution",
+   "why": "Farming began in the last small part of the human story, long after our species had appeared.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "neolithic-farming",
+   "type": "uses",
+   "to": "productivity",
+   "why": "Farming raised the food from a given area and so allowed a surplus.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "first-cities-states",
+   "type": "needs",
+   "to": "neolithic-farming",
+   "why": "Cities needed a farming surplus to feed people who did not grow food.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "first-cities-states",
+   "type": "needs",
+   "to": "origin-writing",
+   "why": "Early states used writing to count grain, taxes and debts.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "first-cities-states",
+   "type": "uses",
+   "to": "division-labour",
+   "why": "Cities supported specialists such as scribes, potters and soldiers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "first-cities-states",
+   "type": "uses",
+   "to": "institutions",
+   "why": "Rulers, courts and temples were among the first lasting institutions.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "law-codes",
+   "type": "needs",
+   "to": "first-cities-states",
+   "why": "Written laws came with states big enough to need public rules.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "law-codes",
+   "type": "uses",
+   "to": "origin-writing",
+   "why": "Laws could only be fixed on stone and clay once writing existed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "law-codes",
+   "type": "uses",
+   "to": "precedent-law",
+   "why": "Written law and judicial precedent are two ways of making rules stable and public.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "law-codes",
+   "type": "uses",
+   "to": "rule-law",
+   "why": "A public written law is a step towards the rule of law, though early codes often treated ranks unequally.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "empires-rise-fall",
+   "type": "needs",
+   "to": "first-cities-states",
+   "why": "Empires grew from cities and states that learned to rule beyond their home area.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "empires-rise-fall",
+   "type": "uses",
+   "to": "institutions",
+   "why": "Empires lasted where roads, laws, taxes and officials held many peoples together.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "empires-rise-fall",
+   "type": "uses",
+   "to": "legitimacy",
+   "why": "An empire's rule depends on its subjects accepting its right to rule, at least enough to avoid constant revolt.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "empires-rise-fall",
+   "type": "uses",
+   "to": "economies-of-scale",
+   "why": "Large empires gained from wide markets and shared costs of defence, but could grow too costly to hold.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "religion-and-states",
+   "type": "needs",
+   "to": "empires-rise-fall",
+   "why": "Rulers of large, mixed empires looked to shared religions to bind their peoples.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "religion-and-states",
+   "type": "uses",
+   "to": "legitimacy",
+   "why": "Religion has often supplied a ruler's claim to rightful rule.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "religion-and-states",
+   "type": "uses",
+   "to": "ethics-religion",
+   "why": "Religious ideas about right and wrong shaped the laws and duties of many states.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "religion-and-states",
+   "type": "uses",
+   "to": "printing-press",
+   "why": "The Reformation spread partly through cheap printed pamphlets and Bibles.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trade-networks",
+   "type": "uses",
+   "to": "empires-rise-fall",
+   "why": "Some empires built roads, ships and protection that helped trade, but much trade grew without them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trade-networks",
+   "type": "uses",
+   "to": "trade",
+   "why": "This is international trade seen as a long human story, not only a model.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trade-networks",
+   "type": "uses",
+   "to": "comparative-advantage",
+   "why": "Regions swapped what each could make or grow cheaply, which gave them a reason to trade.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trade-networks",
+   "type": "uses",
+   "to": "epidemic-models",
+   "why": "Trade routes also carried disease, and the Black Death is generally thought to have spread along them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trade-networks",
+   "type": "uses",
+   "to": "money",
+   "why": "Long trade needed coins, credit and shared units of account.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "scientific-revolution",
+   "type": "needs",
+   "to": "printing-press",
+   "why": "Printed books let new findings and diagrams reach many readers and be checked.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "scientific-revolution",
+   "type": "uses",
+   "to": "trade-networks",
+   "why": "Some historians stress that trade and exploration brought new instruments, plants and questions to European scholars.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "scientific-revolution",
+   "type": "uses",
+   "to": "scientific-method",
+   "why": "In this period observation, measurement and experiment became more central to how many scholars tried to test claims.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "scientific-revolution",
+   "type": "uses",
+   "to": "paradigms",
+   "why": "Kuhn's account of scientific revolutions drew largely on episodes like Copernicus and Newton, though historians dispute his reading.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "scientific-revolution",
+   "type": "uses",
+   "to": "newton-laws",
+   "why": "Newton's laws are the best-known result of the period.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "enlightenment",
+   "type": "needs",
+   "to": "scientific-revolution",
+   "why": "Enlightenment writers hoped to apply the methods of the new science to society.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "enlightenment",
+   "type": "uses",
+   "to": "rights",
+   "why": "Natural rights were among the main Enlightenment claims.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "enlightenment",
+   "type": "uses",
+   "to": "social-contract",
+   "why": "Enlightenment thinkers developed contract theories of government.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "enlightenment",
+   "type": "uses",
+   "to": "free-speech",
+   "why": "Writers argued for open debate, and the period's argument for free speech remains in use.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "industrial-revolution",
+   "type": "uses",
+   "to": "scientific-revolution",
+   "why": "Some steam engineers drew on earlier work on air pressure and heat, though historians dispute how much early industry owed to science.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "industrial-revolution",
+   "type": "needs",
+   "to": "economic-history",
+   "why": "Historians use long economic series to show how sharp the rise in output was.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "industrial-revolution",
+   "type": "uses",
+   "to": "general-purpose-tech",
+   "why": "Steam power is a standard example of a general-purpose technology.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "industrial-revolution",
+   "type": "uses",
+   "to": "division-labour",
+   "why": "Factories split work into steps done by specialised workers and machines.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "industrial-revolution",
+   "type": "uses",
+   "to": "heat-engines",
+   "why": "The steam engine is a heat engine that turns burning coal into work.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "industrial-revolution",
+   "type": "uses",
+   "to": "carbon-cycle",
+   "why": "Burning coal at scale began the rise in carbon dioxide in the air.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "luddites",
+   "type": "needs",
+   "to": "industrial-revolution",
+   "why": "Machine breaking was a response to the new factory system.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "luddites",
+   "type": "uses",
+   "to": "automation-jobs",
+   "why": "The Luddite case is the oldest and best-known example in the debate on how machines change work.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "luddites",
+   "type": "uses",
+   "to": "labour-market",
+   "why": "Weavers' wages and bargaining power were what the protest was about, as historians read it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "atlantic-slavery",
+   "type": "uses",
+   "to": "human-dignity",
+   "why": "Slavery is the plainest denial of human dignity, and abolitionists argued from it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "atlantic-slavery",
+   "type": "uses",
+   "to": "economic-history",
+   "why": "Historians argue over how far profits from slavery fed British and American growth.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "atlantic-slavery",
+   "type": "uses",
+   "to": "collective-responsibility",
+   "why": "Debates on reparations ask whether later generations carry responsibility for past wrongs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "colonialism",
+   "type": "kind-of",
+   "to": "empires-rise-fall",
+   "why": "Colonial rule is one form of empire, using the tools of conquest and administration.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "colonialism",
+   "type": "uses",
+   "to": "development-econ",
+   "why": "Whether colonial rule helped or harmed later growth is a live debate among economists and historians.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "colonialism",
+   "type": "uses",
+   "to": "language-contact",
+   "why": "Colonial rule spread languages and created pidgins and creoles.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "revolutions",
+   "type": "needs",
+   "to": "enlightenment",
+   "why": "The American and French revolutions drew on ideas of rights and government by consent.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "revolutions",
+   "type": "uses",
+   "to": "social-contract",
+   "why": "Revolutionaries often argued that a government that broke the contract could be replaced.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "revolutions",
+   "type": "uses",
+   "to": "legitimacy",
+   "why": "A revolution contests who has the right to rule.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "revolutions",
+   "type": "uses",
+   "to": "collective-action",
+   "why": "Mass uprisings face the problem of getting many people to act together despite risk.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nationalism",
+   "type": "needs",
+   "to": "printing-press",
+   "why": "Benedict Anderson argued that print in everyday languages helped strangers imagine themselves as one nation, though historians dispute how much print mattered.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nationalism",
+   "type": "needs",
+   "to": "revolutions",
+   "why": "Modern nationalism grew alongside the American and French revolutions.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nationalism",
+   "type": "uses",
+   "to": "language-change",
+   "why": "Standard national languages were often shaped on purpose as part of building a nation.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nationalism",
+   "type": "uses",
+   "to": "newspapers",
+   "why": "Newspapers let readers share daily news with people they never met.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "world-wars",
+   "type": "needs",
+   "to": "nationalism",
+   "why": "Rival nationalisms and alliances are central to many accounts of 1914.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "world-wars",
+   "type": "needs",
+   "to": "industrial-revolution",
+   "why": "Industrial output and rail and steel made war on this scale possible.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "world-wars",
+   "type": "uses",
+   "to": "international-law",
+   "why": "The wars led to the League of Nations, the United Nations and new laws of war.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "world-wars",
+   "type": "uses",
+   "to": "propaganda-media",
+   "why": "Governments ran large propaganda campaigns in both wars.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "genocide-holocaust",
+   "type": "needs",
+   "to": "world-wars",
+   "why": "The mass murder grew from years of persecution from 1933 and escalated during the Second World War.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "genocide-holocaust",
+   "type": "needs",
+   "to": "propaganda-media",
+   "why": "Persecution was prepared by years of propaganda that portrayed Jews as enemies.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "genocide-holocaust",
+   "type": "uses",
+   "to": "collective-responsibility",
+   "why": "Historians study how officials, soldiers and neighbours took part, which raises questions of shared guilt.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "genocide-holocaust",
+   "type": "uses",
+   "to": "international-law",
+   "why": "The crime of genocide was named and defined in international law after the war.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "genocide-holocaust",
+   "type": "uses",
+   "to": "equality-discrimination",
+   "why": "Persecution grew from laws that treated groups unequally and ended in murder.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cold-war",
+   "type": "needs",
+   "to": "world-wars",
+   "why": "The Cold War grew from the alliances and ruins left by the Second World War.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cold-war",
+   "type": "uses",
+   "to": "prisoners-dilemma",
+   "why": "Arms-race reasoning is often explained with the prisoner's dilemma, though the analogy is loose.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cold-war",
+   "type": "uses",
+   "to": "repeated-games",
+   "why": "Nuclear deterrence is often studied as a repeated game in which each side expects the other to answer.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cold-war",
+   "type": "uses",
+   "to": "propaganda-media",
+   "why": "Both sides ran information campaigns to win support at home and abroad.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decolonisation",
+   "type": "needs",
+   "to": "colonialism",
+   "why": "Independence movements were responses to colonial rule.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decolonisation",
+   "type": "needs",
+   "to": "world-wars",
+   "why": "The wars weakened European powers and strengthened independence movements.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decolonisation",
+   "type": "uses",
+   "to": "nationalism",
+   "why": "Independence movements usually used the language of national self-rule.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rights-movements",
+   "type": "needs",
+   "to": "enlightenment",
+   "why": "Campaigners appealed to natural rights and equality that Enlightenment writers had stated.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rights-movements",
+   "type": "uses",
+   "to": "civil-disobedience",
+   "why": "Many movements broke unjust laws openly to change them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rights-movements",
+   "type": "uses",
+   "to": "equality-discrimination",
+   "why": "They campaigned against laws that treated groups unequally.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "rights-movements",
+   "type": "uses",
+   "to": "rights",
+   "why": "The rights people claimed were at the centre of the argument.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "globalisation",
+   "type": "needs",
+   "to": "trade-networks",
+   "why": "Modern globalisation extends older trade links.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "globalisation",
+   "type": "needs",
+   "to": "industrial-revolution",
+   "why": "Steamships, railways and the telegraph shrank distances in the nineteenth century.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "globalisation",
+   "type": "uses",
+   "to": "supply-chains",
+   "why": "Today's production is spread across countries through supply chains.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "globalisation",
+   "type": "uses",
+   "to": "internet-web",
+   "why": "The internet moved information and money across borders almost instantly.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "globalisation",
+   "type": "uses",
+   "to": "inequality",
+   "why": "Historians and economists argue over who gained and lost within and between countries.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "codebreaking-computers",
+   "type": "needs",
+   "to": "world-wars",
+   "why": "Wartime need drove the funding and secrecy behind the first electronic computers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "codebreaking-computers",
+   "type": "needs",
+   "to": "cryptography-history",
+   "why": "The wartime machines were built to break the machine ciphers that earlier secret writing had led to.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "codebreaking-computers",
+   "type": "uses",
+   "to": "computer",
+   "why": "Colossus and ENIAC were early electronic machines that calculated at electronic speed, but they were rewired for each job rather than running stored programs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "codebreaking-computers",
+   "type": "uses",
+   "to": "godel-limits",
+   "why": "Alan Turing's work on what can be computed came from questions in logic about the limits of proof.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dartmouth-1956",
+   "type": "needs",
+   "to": "codebreaking-computers",
+   "why": "Early AI used the digital computers that wartime and postwar projects had built.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dartmouth-1956",
+   "type": "uses",
+   "to": "turing-test",
+   "why": "Turing's 1950 paper on machine thinking framed the questions the early researchers took up.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dartmouth-1956",
+   "type": "uses",
+   "to": "logic",
+   "why": "Early AI leaned on logic and search to make machines reason.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ai-winters",
+   "type": "needs",
+   "to": "dartmouth-1956",
+   "why": "The cycle of promise and disappointment began with the claims made in the early years.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ai-winters",
+   "type": "uses",
+   "to": "expert-systems",
+   "why": "The second downturn followed the rise and costly failure of 1980s expert systems.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-sources",
+   "type": "same-idea",
+   "to": "primary-secondary",
+   "why": "The school topic on sources and evidence is where pupils first meet primary and secondary sources.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-sources",
+   "type": "same-idea",
+   "to": "provenance",
+   "why": "Asking who made a source and why is source criticism at school level.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-chronology",
+   "type": "same-idea",
+   "to": "chronology",
+   "why": "Placing events in order is the school form of chronology.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-causes",
+   "type": "same-idea",
+   "to": "causes-triggers",
+   "why": "School work on causes and consequences covers long-term causes and triggers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-interpretations",
+   "type": "same-idea",
+   "to": "interpretations",
+   "why": "Why historians tell the same story differently is the school form of competing interpretations.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-significance",
+   "type": "same-idea",
+   "to": "change-continuity",
+   "why": "The school topic asks what changed and what stayed the same.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-significance",
+   "type": "same-idea",
+   "to": "historical-significance",
+   "why": "The school topic asks which events and people really mattered.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-industrial",
+   "type": "same-idea",
+   "to": "industrial-revolution",
+   "why": "The school topic is the Industrial Revolution itself.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-codebreaking",
+   "type": "same-idea",
+   "to": "codebreaking-computers",
+   "why": "The school topic covers Bletchley Park and the first electronic computers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-propaganda",
+   "type": "works-like",
+   "to": "public-memory",
+   "why": "Shaping what people believed leads on to the question of how societies remember.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-world-wars",
+   "type": "same-idea",
+   "to": "world-wars",
+   "why": "The school topic is the two world wars.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-dictators",
+   "type": "same-idea",
+   "to": "genocide-holocaust",
+   "why": "The school topic ends with how the Nazis carried out the Holocaust.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-cold-war-crises",
+   "type": "same-idea",
+   "to": "cold-war",
+   "why": "The school topic covers the Cold War.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-revolutions",
+   "type": "same-idea",
+   "to": "revolutions",
+   "why": "The school topic covers the American, French and Russian revolutions.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-revolutions",
+   "type": "same-idea",
+   "to": "enlightenment",
+   "why": "The school topic includes the new ideas about rights and government.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-ancient-world",
+   "type": "same-idea",
+   "to": "first-cities-states",
+   "why": "The school topic's Egypt and Mesopotamia are among the first cities and states.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-empire",
+   "type": "same-idea",
+   "to": "colonialism",
+   "why": "The school topic covers how European powers built and ruled empires.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-empire",
+   "type": "same-idea",
+   "to": "atlantic-slavery",
+   "why": "The school topic covers the slave trade.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-rights-movements",
+   "type": "same-idea",
+   "to": "rights-movements",
+   "why": "The school topic is the rights and equality movements.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-computing-history",
+   "type": "same-idea",
+   "to": "codebreaking-computers",
+   "why": "The school history of computers includes Colossus and the first electronic machines.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-renaissance",
+   "type": "origin",
+   "to": "scientific-revolution",
+   "why": "Historians debate how far the new learning of the Renaissance and the Islamic world led to the Scientific Revolution.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "colonialism",
+   "type": "needs",
+   "to": "trade-networks",
+   "why": "European overseas empires grew out of long-distance trade and the search for new trade routes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "trade-networks",
+   "type": "needs",
+   "to": "first-cities-states",
+   "why": "Long-distance trade grew from cities and states that had surplus goods to exchange.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "atlantic-slavery",
+   "type": "needs",
+   "to": "colonialism",
+   "why": "Plantation colonies in the Americas created the demand for enslaved labour.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "periodisation",
+   "type": "uses",
+   "to": "economic-history",
+   "why": "Historians test labels such as the Industrial Revolution against long economic records, which show whether change was sudden or gradual.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "chronology",
+   "type": "uses",
+   "to": "deep-time",
+   "why": "Geologists first order rock layers and only later give them dates, much as historians put events in order before fixing calendar dates.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "what-is-history",
+   "type": "needs",
+   "to": "testimony-trust",
+   "why": "History rests on accounts that people give of the past, so it builds on how we decide whom to trust.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decolonisation",
+   "type": "uses",
+   "to": "legitimacy",
+   "why": "Independence movements challenged the colonial rulers' right to rule.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "classical-greece-rome",
+   "type": "needs",
+   "to": "empires-rise-fall",
+   "why": "Rome's rule over the Mediterranean is one of the best-known cases of an empire rising and falling.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "classical-greece-rome",
+   "type": "needs",
+   "to": "law-codes",
+   "why": "Rome's Twelve Tables, set down around 450 BCE, were an early public written law, though Roman society was ranked and kept slaves.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "classical-greece-rome",
+   "type": "uses",
+   "to": "institutions",
+   "why": "The Athenian assembly and the Roman senate were lasting institutions of public decision making.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "classical-greece-rome",
+   "type": "uses",
+   "to": "rule-law",
+   "why": "Roman law influenced later European legal systems and the idea that rulers too should obey law.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "islamic-learning",
+   "type": "needs",
+   "to": "empires-rise-fall",
+   "why": "The Abbasid caliphate gave scholars patronage and a large area in which to travel and exchange books.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "islamic-learning",
+   "type": "needs",
+   "to": "trade-networks",
+   "why": "Paper-making, books and ideas travelled along trade routes between China, India, the Middle East and Europe.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "islamic-learning",
+   "type": "uses",
+   "to": "scientific-method",
+   "why": "Ibn al-Haytham, about 1000 CE, tested claims about vision with experiments, which some historians count as an early step in scientific method.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fascism-dictatorship",
+   "type": "needs",
+   "to": "world-wars",
+   "why": "Fascist movements grew from the anger, debt and disorder left by the First World War.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fascism-dictatorship",
+   "type": "needs",
+   "to": "nationalism",
+   "why": "Fascism took extreme nationalism and made the nation and its leader the centre of politics.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fascism-dictatorship",
+   "type": "uses",
+   "to": "propaganda-media",
+   "why": "These regimes used mass rallies, radio and posters to win support and shape belief.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fascism-dictatorship",
+   "type": "uses",
+   "to": "censorship",
+   "why": "They controlled the press and silenced critics to keep power.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "genocide-holocaust",
+   "type": "needs",
+   "to": "fascism-dictatorship",
+   "why": "The Nazi persecution of the Jews was carried out by a dictatorship whose ideology centred on race.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-ancient-world",
+   "type": "same-idea",
+   "to": "classical-greece-rome",
+   "why": "The school topic covers Greece and Rome.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-renaissance",
+   "type": "same-idea",
+   "to": "islamic-learning",
+   "why": "The school topic covers the Islamic Golden Age.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hi-dictators",
+   "type": "same-idea",
+   "to": "fascism-dictatorship",
+   "why": "The school topic covers how Hitler, Mussolini and Stalin gained and kept power.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  }
+ ],
+ "review": [
+  {
+   "id": "what-is-history",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "historical-questions",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "primary-secondary",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Training data are like secondary sources: model answers repeat accounts written about the world, not the world itself, which is loose because models do not weigh sources."
+  },
+  {
+   "id": "material-culture",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "provenance",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Provenance is what [ai-bom] and [model-cards] record for models and data, and what [deepfakes] and [watermarking] try to restore; the likeness is real but the evidence differs."
+  },
+  {
+   "id": "corroboration",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Checking claims against independent sources is the idea behind [hallucination-checks]; the analogy breaks where sources are not independent."
+  },
+  {
+   "id": "bias-perspective",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "[data-bias] is a close relative: a dataset reflects who collected it, so reading it critically comes from the same habit."
+  },
+  {
+   "id": "archive-silences",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "[selection-bias] and [data-bias] describe the same gap: a model learns only what was recorded, and who is missing shapes what it learns."
+  },
+  {
+   "id": "chronology",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "periodisation",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "causes-triggers",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Causal reasoning from [causality] and [causal-graphs] is used in AI, but history cannot run experiments, so the link is loose."
+  },
+  {
+   "id": "change-continuity",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "historical-significance",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "interpretations",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "historiography",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "counterfactual-history",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Counterfactuals are central to causal inference in [causality]; historians' what-ifs are loose because they cannot be tested."
+  },
+  {
+   "id": "anachronism-empathy",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "oral-history",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Transcribing and searching recorded speech uses [speech] models, and AI is now used on oral-history archives."
+  },
+  {
+   "id": "archaeology-evidence",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "[vision] models are used to find sites in aerial images and to classify pottery, though the discipline is mostly fieldwork."
+  },
+  {
+   "id": "dating-methods",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "quantitative-history",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Counting records is data analysis, as in [tables] and [sampling-stats]; the maths is the same but little machine learning is involved."
+  },
+  {
+   "id": "digital-history",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Text mining uses [topic-models], [corpus-linguistics] and handwriting and text recognition on scanned archives, and digitised archives are one source of [web-text]."
+  },
+  {
+   "id": "public-memory",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "global-comparative",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "neolithic-farming",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "first-cities-states",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "law-codes",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "empires-rise-fall",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "classical-greece-rome",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Aristotle's syllogisms were an early form of the formal [logic] later used in symbolic AI; the link is a distant ancestor, not a working tie."
+  },
+  {
+   "id": "religion-and-states",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "trade-networks",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "islamic-learning",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "The word [algorithm] comes from the Latinised name of al-Khwarizmi, a ninth-century scholar in Baghdad; the link is one of name and origin, not method."
+  },
+  {
+   "id": "scientific-revolution",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "enlightenment",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Debates on rights and reason in the Enlightenment are cited in current arguments over [alignment] and [governance], though the link is thematic."
+  },
+  {
+   "id": "industrial-revolution",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "[general-purpose-tech] and [automation-jobs] compare AI with steam power, an analogy economists argue over."
+  },
+  {
+   "id": "luddites",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "[automation-jobs] is the live version of the Luddite question: who gains and loses when machines take over tasks."
+  },
+  {
+   "id": "atlantic-slavery",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "colonialism",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "revolutions",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "nationalism",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "fascism-dictatorship",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "world-wars",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "genocide-holocaust",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "cold-war",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "decolonisation",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "rights-movements",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "globalisation",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "codebreaking-computers",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Turing's ideas lead to [computer] and [turing-test], but the wartime machines were not themselves AI; see [cryptography-history]."
+  },
+  {
+   "id": "dartmouth-1956",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "This is the founding episode of the field that includes [perceptron], [expert-systems] and [turing-test]."
+  },
+  {
+   "id": "ai-winters",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "The cycles of hype and collapse in AI are tied to [expert-systems]; some researchers say later progress came mainly from more data and compute, as in [scaling], though this is disputed."
+  }
+ ],
+ "aiSummary": {
+  "strongest": [
+   "digital-history",
+   "dartmouth-1956",
+   "ai-winters",
+   "codebreaking-computers",
+   "provenance",
+   "bias-perspective",
+   "archive-silences",
+   "luddites",
+   "corroboration",
+   "islamic-learning"
+  ],
+  "none": [
+   "what-is-history",
+   "historical-questions",
+   "material-culture",
+   "chronology",
+   "periodisation",
+   "change-continuity",
+   "historical-significance",
+   "interpretations",
+   "historiography",
+   "anachronism-empathy",
+   "dating-methods",
+   "public-memory",
+   "global-comparative",
+   "neolithic-farming",
+   "first-cities-states",
+   "law-codes",
+   "empires-rise-fall",
+   "religion-and-states",
+   "trade-networks",
+   "scientific-revolution",
+   "atlantic-slavery",
+   "colonialism",
+   "revolutions",
+   "nationalism",
+   "fascism-dictatorship",
+   "world-wars",
+   "genocide-holocaust",
+   "cold-war",
+   "decolonisation",
+   "rights-movements",
+   "globalisation"
+  ],
+  "note": "Most history ideas honestly do not meet AI. The strongest meetings are the history of computing and AI itself, digital methods, and source criticism, which matches the questions now asked about training data and model outputs."
+ }
+}
