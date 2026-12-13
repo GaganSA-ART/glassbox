@@ -101,3 +101,38 @@
 
 /* Section labels sit on the moving map, so each gets a quiet backing of paper to stay readable */
 .strata > header small,.strata > header span,.dvlocal .lrow > small{display:inline-flex;width:max-content;padding:3px 9px;margin-left:-2px;border-radius:999px;background:rgba(250,250,247,.92);box-shadow:0 0 0 1px rgba(250,250,247,.92)}
+
+/* Wide screens: the layers get a full-height reading sheet of their own, and the map flies in the
+   space left beside it, so the idea and its column are the page rather than a card floating on it. */
+@media (min-width:960px){
+  .dive{--sheet:clamp(420px,42vw,640px)}
+  .dive:not(.picking):not(.deepopen) .dvstage,.dive:not(.picking):not(.deepopen) .dvhud{right:auto;width:calc(100% - var(--sheet))}
+  .dive:not(.picking):not(.deepopen) .dvcap{width:min(540px,calc(100% - var(--sheet) - 48px))}
+  .dvlocal{top:0;right:0;bottom:0;transform:none;width:var(--sheet);max-height:none;gap:22px;padding:84px clamp(24px,3vw,44px) 48px;
+    background:rgba(255,255,255,.93);backdrop-filter:blur(18px) saturate(1.1);-webkit-backdrop-filter:blur(18px) saturate(1.1);
+    border-left:1px solid var(--line);box-shadow:-30px 0 60px -50px rgba(20,24,31,.35);scrollbar-gutter:stable}
+  /* The idea heads the sheet like a page title, not a card */
+  .dvlocal .lme{padding:0 0 20px;border:0;border-radius:0;background:transparent!important;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid var(--line)}
+  .dvlocal .lme b{font-size:clamp(1.7rem,2.2vw,2.15rem);margin-bottom:8px}
+  .dvlocal .lme > span{font-size:1rem;line-height:1.55;max-width:56ch}
+  .dvlocal .lstat{border-top:0;padding-top:0;margin-top:16px;grid-template-columns:repeat(3,max-content);gap:28px}
+  .dvlocal .lstat em{font-size:1.6rem}
+  /* Section labels no longer need a backing: the sheet is paper already */
+  .strata > header small,.strata > header span,.dvlocal .lrow > small{background:none;box-shadow:none;padding:0;margin-left:0}
+  /* Each layer reads as one row: its name on the left, its ideas beside it */
+  .strata ol{gap:8px}
+  .sbody{display:grid;grid-template-columns:96px 1fr;gap:4px 14px;align-items:start;padding:12px 14px}
+  .slabel{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2px;margin:3px 0 0}
+  .slabel small{text-align:left}
+  .snum{margin-top:9px}
+  /* The other links sit two to a row */
+  .dvlocal .lrow > div{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+  .dvlocal .lchip{height:100%}
+  /* The top bar fades only over the map, never across the sheet */
+  .dive:not(.picking):not(.deepopen) .dvtop{background:linear-gradient(var(--ink) 55%,transparent) 0 0/calc(100% - var(--sheet)) 100% no-repeat}
+  .sbody{padding:10px 12px}
+}
+@media (min-width:960px) and (max-width:1180px){
+  .sbody{grid-template-columns:1fr}
+  .slabel{flex-direction:row;align-items:baseline;justify-content:space-between;margin:0 0 4px}
+}
