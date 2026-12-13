@@ -33,15 +33,15 @@ const base = process.argv[2];
     t(off.paused === 'paused' && off.stuck, `${label} field pauses off screen (${off.paused}); depth bar still sticks (${off.stuck})`);
     t(!reqs.some(u => /hero|field/i.test(u)), `${label} no extra files fetched for the hero`);
     t(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth) <= 0, `${label} no sideways scroll`);
-    // every title fits: open all 1,560 idea pages the way a reader would, and measure the title
+    // every title fits: open every idea page the way a reader would, and measure the title
     const fit = await p.evaluate(async () => { const bad = []; let min = 1e9, n = 0;
       for (const c of GBO.concepts){ location.hash = '#idea/' + c.id;
         let h1 = null; for (let k = 0; k < 200; k++){ h1 = document.querySelector('.view.on .chero h1'); if (h1 && h1.textContent === c.t) break; await new Promise(r => setTimeout(r, 10)); }
         if (!h1 || h1.textContent !== c.t){ bad.push(c.id + ' did not render'); continue; }
         n++; const r = h1.getBoundingClientRect(), s = parseFloat(getComputedStyle(h1).fontSize); min = Math.min(min, s);
         if (h1.scrollWidth > h1.clientWidth + 1 || r.right > innerWidth) bad.push(c.t + ' ' + Math.round(s) + 'px'); }
-      return {bad: bad.slice(0, 8), n: bad.length, seen: n, min: Math.round(min)}; });
-    t(!fit.n && fit.seen === 1560, `${label} all ${fit.seen} idea titles fit without overflow (smallest ${fit.min}px) ${fit.n ? JSON.stringify(fit.bad) : ''}`);
+      return {bad: bad.slice(0, 8), n: bad.length, seen: n, all: GBO.concepts.length, min: Math.round(min)}; });
+    t(!fit.n && fit.seen === fit.all, `${label} all ${fit.seen} idea titles fit without overflow (smallest ${fit.min}px) ${fit.n ? JSON.stringify(fit.bad) : ''}`);
     // a starting point (nothing before it) and an idea from another field still render
     for (const id of ['information', 'entropy-physics']){
       await p.goto(base + '/#idea/' + id); await p.waitForTimeout(1500);
