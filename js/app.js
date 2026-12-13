@@ -1255,11 +1255,18 @@ function divePicker(){
   const card = k => { if (C[k]){ const st = stageOf(k); return `<button class="dvpc" data-dive="${k}" style="--c:${colorOf(k)}"><i></i><span><b>${esc(C[k].t)}</b><small>Turn ${st.n} · ${esc(baseOf(k).name)}</small></span></button>`; }
     const t = WL.byId[k], sj = WL.subjectById[t.s]; return `<button class="dvpc" data-dive="${k}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span><b>${esc(t.t)}</b><small>${esc(sj.name)} · <span class="nw">${yearsOf(t)}</span></small></span></button>`; };
   pk.onscroll = () => bar.classList.toggle('solid', pk.scrollTop > 8);
+  const promise = (icon, title, line, k) => `<li style="--i:${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg><b>${title}</b><span>${line}</span></li>`;
   pk.innerHTML = `<div class="dvpickin">
     <p class="dveye">A free, open map of AI</p>
-    <h1>Dive into anything you know.</h1>
-    <p>Pick something from school, or an idea from AI. The map will fly you in, show you what it stands on, what it opens, and let you read it as deep as you like.</p>
+    <h1>Nothing you learn is wasted.</h1>
+    <p>Every idea behind AI rests on something you meet at school. glassbox shows you the path, one layer at a time, and every step says why.</p>
+    <div class="jny" id="jny" aria-live="polite"></div>
     <form class="dvsearch" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="Fractions, backprop, ChatGPT…" aria-label="Dive into"><ul id="dvRes" role="listbox"></ul></form>
+    <ol class="promises">
+      ${promise('<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>', 'Start from what you know', 'Type anything from a lesson, from fractions to the periodic table, and fly to where it leads.', 0)}
+      ${promise('<path d="M4 6h16M6 11h12M8 16h8M10 21h4"/>', 'See every layer', 'Each idea shows what it stands on, down to school, and what it opens next. Every link gives its reason.', 1)}
+      ${promise('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="2"/>', 'Read at your depth', 'Up to five depths for each idea, from a first look to the research frontier, each with a moving figure.', 2)}
+    </ol>
     <div class="dvrow"><small>Start from school</small><div>${DIVE_START.kids.filter(k => WL && WL.byId[k]).map(card).join('')}</div></div>
     <div class="dvrow"><small>Go straight into the engine</small><div>${DIVE_START.deep.filter(k => C[k]).map(card).join('')}</div></div>
     <p class="dvfoot">${G.ids.length.toLocaleString('en-GB')} ideas and ${WL ? WL.concepts.length : 0} school topics, joined by links that each say why they hold. Everything here is an AI-assisted draft until a teacher has checked it. Free and <a href="https://github.com/GaganSA-ART/glassbox" target="_blank" rel="noopener">open source</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
@@ -1274,7 +1281,58 @@ function divePicker(){
   };
   inp.addEventListener('input', hits);
   f.addEventListener('submit', e => { e.preventDefault(); const r = hits(); if (r[0]) location.hash = '#dive/' + r[0]; });
-  setTimeout(() => { if (!matchMedia('(hover: none)').matches) inp.focus(); }, 60);
+  setTimeout(() => { if (!matchMedia('(hover: none)').matches) inp.focus({preventScroll: true}); }, 60);
+  journeys($('#jny', pk));
+}
+
+/* The landing's moving proof: real paths from a school topic up to an idea in AI. The first step is
+   the bridge from the topic; every step after it is a builds-on link, so each path is one a reader can fly. */
+const JOURNEYS = [['ma-fractions', 'language-model'], ['bi-neurons', 'backprop'], ['ps-memory', 'rag'], ['ma-vectors', 'attention'], ['ch-periodic-table', 'rlhf']];
+function schoolPath(topic, target){
+  const t = WL && WL.byId[topic]; if (!t || !C[target]) return null;
+  const par = new Map(), q = [];
+  (t.b || []).forEach(([g, ty]) => { if (ty !== 'false' && C[g] && !par.has(g)){ par.set(g, null); q.push(g); } });
+  while (q.length){
+    const x = q.shift();
+    if (x === target){ const out = []; for (let y = x; y; y = par.get(y)) out.unshift(y); return out; }
+    G.leadsTo(x).forEach(n => { if (!par.has(n)){ par.set(n, x); q.push(n); } });
+  }
+  return null;
+}
+let journeyRun = 0;
+function journeys(host){
+  if (!host || !WL) return;
+  const run = ++journeyRun, alive = () => run === journeyRun && host.isConnected;   // only the newest landing keeps playing
+  let timer = null;
+  const list = JOURNEYS.map(([t, g]) => ({t, g, p: schoolPath(t, g)})).filter(j => j.p && j.p.length > 1 && j.p.length < 7);
+  if (!list.length){ host.remove(); return; }
+  const still = reduce(); let i = 0, held = false, chosen = false;
+  /* The dots are built once, so a reader's focus stays put; only the path and its caption are redrawn */
+  host.innerHTML = `<div class="jbox"></div><div class="jdots" role="tablist" aria-label="Paths from school to AI">${list.map((x, k) => `<button role="tab" data-j="${k}" aria-label="${esc(WL.byId[x.t].t)} to ${esc(C[x.g].t)}"><i></i></button>`).join('')}</div>`;
+  const box = $('.jbox', host), dots = $$('.jdots button', host);
+  const paint = () => {
+    clearTimeout(timer);
+    if (!alive()) return;
+    const j = list[i], tp = WL.byId[j.t], sj = WL.subjectById[tp.s], col = WL.FIELDS[sj.field].color, n = j.p.length;
+    const step = (x, k) => `<span class="jstep"><span class="jar" style="--k:${k}" aria-hidden="true"></span><button class="jn${k === n - 1 ? ' end' : ''}" data-dive="${x}" style="--k:${k + 1};--c:${colorOf(x)}"><i></i>${esc(C[x].t)}${k === n - 1 ? '<small>In AI</small>' : ''}</button></span>`;
+    box.innerHTML = `<div class="jtrack${still ? ' still' : ''}" style="--n:${n + 1}">
+        <button class="jn school" data-dive="${j.t}" style="--k:0;--c:${col}"><i></i>${esc(tp.t)}<small>${esc(sj.name)}</small></button>${j.p.map(step).join('')}</div>
+      <p class="jcap" style="--n:${n + 1}">From <b>${esc(tp.t)}</b> in ${esc(sj.name)} to <b>${esc(lc(C[j.g].t))}</b>, in ${n} step${n === 1 ? '' : 's'}. <a href="#dive/${j.g}">Fly this path <span class="ar">→</span></a></p>`;
+    dots.forEach((d, k) => d.setAttribute('aria-selected', k === i));
+    if (!still && !chosen) timer = setTimeout(next, 150 + (n + 1) * 420 + 4200);   // draw it, then let it be read
+  };
+  const next = () => {
+    if (!alive() || chosen) return;
+    if (held || document.hidden || !$('.dive.picking')){ timer = setTimeout(next, 1200); return; }
+    host.classList.add('out'); timer = setTimeout(() => { host.classList.remove('out'); i = (i + 1) % list.length; paint(); }, 380);
+  };
+  /* Once a reader picks a path, it stays until they pick another */
+  dots.forEach((d, k) => d.addEventListener('click', () => { chosen = true; host.classList.remove('out'); i = k; paint(); }));
+  host.addEventListener('pointerenter', () => { held = true; });
+  host.addEventListener('pointerleave', () => { held = false; });
+  host.addEventListener('focusin', () => { held = true; });
+  host.addEventListener('focusout', () => { held = false; });
+  paint();
 }
 
 
