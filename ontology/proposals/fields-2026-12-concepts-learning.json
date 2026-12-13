@@ -1,0 +1,2663 @@
+{
+ "field": "concepts-learning",
+ "title": "Learning, decisions and everyday psychology",
+ "proposedBase": {
+  "id": "mixed",
+  "name": "Ideas filed in existing fields",
+  "short": "Mixed",
+  "q": "Each idea sits in the field that fits it best.",
+  "strand": "science",
+  "glyph": "·"
+ },
+ "status": "proposal: not reviewed, built into the store only after the owner merges the PR",
+ "by": "auto-2026-12",
+ "date": "2026-12-11",
+ "sources": [
+  {
+   "title": "Owner's tier list of psychology and behaviour concepts",
+   "url": "supplied by the owner on 11 December 2026 (image)",
+   "what": "Five tiers: life changing, everyday tools, weird but useful, overhyped, myths; about 110 concepts."
+  },
+  {
+   "title": "Owner's nine 'Life changing' cards",
+   "url": "supplied by the owner on 11 December 2026 (images)",
+   "what": "Cognitive biases, habits, sleep, regret, the Harvard happiness study, probability, motivation, influence and stress, each with an idea, three takeaways and the studies behind them."
+  }
+ ],
+ "coverage": "The first plan file holds the 'Life changing', 'Everyday tools' and 'Weird but useful' concepts that glassbox did not already have (45 ideas). About 35 other concepts on the list already have a page (for example loss aversion, spacing, the Big Five, Goodhart's law) and are listed in the README with the page that covers them. Each idea links to the existing ideas on how people learn and, where it is honest, on how machines learn.",
+ "alreadyInGlassbox": [],
+ "gaps": "Concepts already covered are not repeated. Where a tier-list item is a name for part of an existing page, it was added as a search name instead.",
+ "nodes": [
+  {
+   "id": "deliberate-practice",
+   "type": "idea",
+   "title": "Deliberate practice",
+   "aka": [
+    "purposeful practice",
+    "Ericsson's deliberate practice",
+    "the 10,000 hour rule",
+    "practice with feedback"
+   ],
+   "kind": "practice",
+   "sentence": "Deliberate practice is effort aimed at a specific weakness, just beyond what you can do now, with quick feedback; it is not the same as simply putting in many hours, and 10,000 hours is not a rule.",
+   "turn": null,
+   "base": "mind",
+   "question": "What makes practice really improve a skill, and is it true that 10,000 hours makes an expert?"
+  },
+  {
+   "id": "habit-timeline",
+   "type": "idea",
+   "title": "How long a habit takes",
+   "aka": [
+    "how long to form a habit",
+    "21 days to make a habit",
+    "66 days to form a habit",
+    "habit formation time"
+   ],
+   "kind": "idea",
+   "sentence": "In one study of 96 volunteers, a new daily habit took about 66 days on average to feel automatic, ranging from 18 to a predicted 254 days; missing one day did little harm, and the popular 21 days has no habit study behind it.",
+   "turn": null,
+   "base": "mind",
+   "question": "How long does it really take to form a habit, and is it true that it takes 21 days?"
+  },
+  {
+   "id": "sleep-debt",
+   "type": "idea",
+   "title": "Sleep debt and catching up",
+   "aka": [
+    "sleep deprivation",
+    "catching up on sleep",
+    "weekend catch-up sleep",
+    "sleep debt"
+   ],
+   "kind": "idea",
+   "sentence": "After 17 to 19 hours awake some tests of reaction and coordination fall to the level seen at about 0.05 percent blood alcohol, and in one small lab study weekend catch-up sleep did not undo the metabolic effects of short weekday sleep.",
+   "turn": null,
+   "base": "health",
+   "question": "Can you catch up on lost sleep at the weekend?"
+  },
+  {
+   "id": "exercise-brain",
+   "type": "idea",
+   "title": "Exercise and the brain",
+   "aka": [
+    "exercise and memory",
+    "aerobic exercise and the brain",
+    "BDNF and exercise",
+    "exercise and brain health"
+   ],
+   "kind": "idea",
+   "sentence": "In a one-year trial of 120 older adults, brisk walking raised hippocampus size by about 2 percent, but reviews of many trials find only small and uncertain gains in thinking and memory for healthy people.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does exercise really make your brain work better?"
+  },
+  {
+   "id": "compound-growth",
+   "type": "idea",
+   "title": "Compound interest",
+   "aka": [
+    "compound growth",
+    "compounding",
+    "rule of 72",
+    "interest on interest",
+    "exponential growth of savings"
+   ],
+   "kind": "maths",
+   "sentence": "With compound interest you earn interest on your earlier interest, so a balance grows as P times (1 plus r) to the power n, and the rule of 72 says money doubles in about 72 divided by the percentage rate, in years.",
+   "turn": null,
+   "base": "soc",
+   "question": "How does compound interest work, and why do small steady amounts grow so large?"
+  },
+  {
+   "id": "spotlight-effect",
+   "type": "idea",
+   "title": "The spotlight effect",
+   "aka": [
+    "the spotlight effect",
+    "illusion of transparency",
+    "everyone is looking at me",
+    "egocentric bias"
+   ],
+   "kind": "idea",
+   "sentence": "People overestimate how much others notice them: in a 2000 study, students made to wear an embarrassing T-shirt guessed that about twice as many people would notice it as actually did.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do other people really notice my mistakes and embarrassing moments as much as I think they do?"
+  },
+  {
+   "id": "hedonic-adaptation",
+   "type": "idea",
+   "title": "Hedonic adaptation",
+   "aka": [
+    "hedonic treadmill",
+    "lottery winners and happiness",
+    "happiness set point",
+    "getting used to things"
+   ],
+   "kind": "idea",
+   "sentence": "After good or bad events, people tend to drift back towards their usual level of happiness, but this is partial and uneven: people adapt quickly to some changes and much less to others, such as long-term unemployment or illness.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do new things stop making me happy, and do we always return to the same level?"
+  },
+  {
+   "id": "regret",
+   "type": "idea",
+   "title": "Regret",
+   "aka": [
+    "World Regret Survey",
+    "regret of inaction",
+    "action versus inaction regret",
+    "counterfactual regret"
+   ],
+   "kind": "idea",
+   "sentence": "Regret is the sting of thinking things could have gone better; in studies people regret actions more in the short run but inactions more over a lifetime, and large surveys sort regrets into a few kinds.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we regret what we did not do, and is regret useful?"
+  },
+  {
+   "id": "harvard-adult-study",
+   "type": "idea",
+   "title": "The Harvard Study of Adult Development",
+   "aka": [
+    "Grant Study",
+    "Glueck Study",
+    "Harvard happiness study",
+    "longest study of happiness"
+   ],
+   "kind": "idea",
+   "sentence": "Started in 1938 with 268 Harvard students and later joined by 456 men from inner-city Boston, this long study found that satisfaction in close relationships at 50 predicted health at 80 better than cholesterol did.",
+   "turn": null,
+   "base": "mind",
+   "question": "What did the longest study of happiness and health find?"
+  },
+  {
+   "id": "self-determination-theory",
+   "type": "idea",
+   "title": "Self-determination theory",
+   "aka": [
+    "SDT",
+    "autonomy competence relatedness",
+    "Deci and Ryan",
+    "autonomous motivation"
+   ],
+   "kind": "idea",
+   "sentence": "Self-determination theory says people are most motivated and do best when they feel in charge of their choices (autonomy), able (competence) and connected to others (relatedness), and that acting for your own reasons beats acting under pressure.",
+   "turn": null,
+   "base": "mind",
+   "question": "What do people need to stay motivated, and why does pressure often backfire?"
+  },
+  {
+   "id": "progress-principle",
+   "type": "idea",
+   "title": "The progress principle",
+   "aka": [
+    "small wins",
+    "sense of progress",
+    "Amabile and Kramer",
+    "inner work life"
+   ],
+   "kind": "idea",
+   "sentence": "In diaries kept by 238 office workers in seven companies, the best days at work were those on which people felt they made progress in work that mattered to them, even by small steps.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do small wins make us feel so motivated?"
+  },
+  {
+   "id": "influence-principles",
+   "type": "idea",
+   "title": "Cialdini's principles of influence",
+   "aka": [
+    "principles of persuasion",
+    "Influence by Cialdini",
+    "weapons of influence",
+    "reciprocity and social proof"
+   ],
+   "kind": "idea",
+   "sentence": "Robert Cialdini described six ways people are nudged to say yes: reciprocity, commitment and consistency, social proof, authority, liking and scarcity, with unity added later; they can be used honestly or to manipulate.",
+   "turn": null,
+   "base": "mind",
+   "question": "What are the main ways people are persuaded, and when does it become manipulation?"
+  },
+  {
+   "id": "compliance-sequences",
+   "type": "idea",
+   "title": "Foot in the door and door in the face",
+   "aka": [
+    "foot in the door",
+    "door in the face",
+    "sequential requests",
+    "compliance techniques"
+   ],
+   "kind": "idea",
+   "sentence": "Agreeing to a small request can make a bigger one more likely to be accepted (foot in the door), and refusing a big request can make a smaller one likelier to be accepted (door in the face), but reviews find these effects small and dependent on conditions.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does agreeing to a small favour really make you likely to agree to a bigger one?"
+  },
+  {
+   "id": "allostatic-load",
+   "type": "idea",
+   "title": "Allostatic load",
+   "aka": [
+    "wear and tear of stress",
+    "chronic stress and the body",
+    "allostasis",
+    "McEwen stress model"
+   ],
+   "kind": "idea",
+   "sentence": "Allostatic load is the wear on the body when the stress response is switched on again and again or does not switch off, with lasting changes in stress hormones, blood pressure and immunity, though short bursts of stress help us cope.",
+   "turn": null,
+   "base": "mind",
+   "question": "How does long-lasting stress wear the body down?"
+  },
+  {
+   "id": "stress-reappraisal",
+   "type": "idea",
+   "title": "Rethinking stress",
+   "aka": [
+    "stress is enhancing",
+    "reappraising arousal",
+    "nervous or excited",
+    "stress mindset"
+   ],
+   "kind": "idea",
+   "sentence": "In small experiments, students told that a racing heart helps performance did better on a stressful test than others, and this reframing is promising but still being tested, so it is no promise of calm or success.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can telling yourself that nerves help you perform actually make you do better?"
+  },
+  {
+   "id": "decisions-vs-outcomes",
+   "type": "idea",
+   "title": "Good decisions and good outcomes",
+   "aka": [
+    "resulting",
+    "Thinking in Bets",
+    "decision journal",
+    "luck versus skill",
+    "outcome bias"
+   ],
+   "kind": "idea",
+   "sentence": "A good decision can turn out badly and a bad one can turn out well, so judging a choice only by its result, which Annie Duke calls resulting, confuses luck with skill; ask what was known and how likely each outcome was.",
+   "turn": null,
+   "base": "know",
+   "question": "Does a bad result mean I made a bad decision?"
+  },
+  {
+   "id": "planning-fallacy",
+   "type": "idea",
+   "title": "The planning fallacy",
+   "aka": [
+    "why projects run late",
+    "underestimating time",
+    "outside view",
+    "optimism bias in planning"
+   ],
+   "kind": "idea",
+   "sentence": "People underestimate how long their own tasks will take, even when similar ones ran late before: in one study, thesis students predicted about 34 days and needed about 56, and checking how long similar jobs took (the outside view) helps.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do I always think a task will take less time than it does?"
+  },
+  {
+   "id": "sunk-cost-fallacy",
+   "type": "idea",
+   "title": "The sunk cost fallacy",
+   "aka": [
+    "sunk cost",
+    "throwing good money after bad",
+    "escalation of commitment",
+    "Concorde fallacy"
+   ],
+   "kind": "idea",
+   "sentence": "The sunk cost fallacy is letting money, time or effort you cannot get back push you to carry on: season-ticket buyers who paid full price went to more early plays than those given a discount, though the money was gone either way.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why is it so hard to stop doing something I have already put a lot into?"
+  },
+  {
+   "id": "negotiation",
+   "type": "idea",
+   "title": "Negotiation",
+   "aka": [
+    "BATNA",
+    "Getting to Yes",
+    "interests versus positions",
+    "zone of possible agreement",
+    "principled negotiation"
+   ],
+   "kind": "method",
+   "sentence": "Negotiation is reaching agreement by looking at each side's real interests and not just stated positions, knowing your best alternative if talks fail (BATNA), and noticing that the first number named often pulls the final price towards it.",
+   "turn": null,
+   "base": "soc",
+   "question": "How do you negotiate well without just giving in or fighting?"
+  },
+  {
+   "id": "automation-bias",
+   "type": "idea",
+   "title": "Automation bias",
+   "aka": [
+    "over-trusting automation",
+    "automation complacency",
+    "overreliance on AI",
+    "trusting the computer"
+   ],
+   "kind": "risk",
+   "sentence": "Automation bias is trusting advice from an automated system too much, so that people accept its errors and miss problems it fails to flag, even when other information shows it is wrong.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do people follow a computer's advice even when it is wrong?"
+  },
+  {
+   "id": "viral-spread",
+   "type": "idea",
+   "title": "Why things go viral",
+   "aka": [
+    "going viral",
+    "virality",
+    "why fake news spreads",
+    "emotional content spreads"
+   ],
+   "kind": "idea",
+   "sentence": "Content spreads more when it stirs high-energy feelings such as awe, anger or anxiety, and on Twitter false news travelled further and faster than true news, mainly because people, not bots, kept passing it on.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do some posts and rumours spread so far and fast online?"
+  },
+  {
+   "id": "stories-and-memory",
+   "type": "idea",
+   "title": "Stories and memory",
+   "aka": [
+    "storytelling and memory",
+    "narrative memory",
+    "why stories stick",
+    "story method for memory"
+   ],
+   "kind": "idea",
+   "sentence": "Facts told as a story, with people, goals and cause and effect, are often easier to remember and more persuasive than a list, though a good story can also make a weak claim feel true.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we remember stories better than lists of facts?"
+  },
+  {
+   "id": "switch-cost",
+   "type": "idea",
+   "title": "The cost of task switching",
+   "aka": [
+    "multitasking myth",
+    "attention residue",
+    "task switching cost",
+    "context switching"
+   ],
+   "kind": "idea",
+   "sentence": "Switching between tasks costs time and causes errors because the mind must reload its goals, and part of your attention can stay on the unfinished task, so heavy multitasking is mostly rapid switching, not doing two things at once.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is multitasking really bad for me, and why does switching tasks feel so tiring?"
+  },
+  {
+   "id": "curse-of-knowledge",
+   "type": "idea",
+   "title": "The curse of knowledge",
+   "aka": [
+    "curse of expertise",
+    "expert blind spot",
+    "tappers and listeners",
+    "why experts explain badly"
+   ],
+   "kind": "idea",
+   "sentence": "Once you know something, it is hard to remember what it was like not to know it, so experts often explain things badly without noticing.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do people who know a subject well often explain it badly to beginners?"
+  },
+  {
+   "id": "halo-effect",
+   "type": "idea",
+   "title": "The halo effect",
+   "aka": [
+    "halo bias",
+    "halo error",
+    "attractiveness halo",
+    "the horn effect"
+   ],
+   "kind": "idea",
+   "sentence": "One good trait, such as looks or confidence, tends to colour how we judge a person on other traits, even when the traits have nothing to do with each other.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does one good quality make us rate a person well on everything else?"
+  },
+  {
+   "id": "negativity-bias",
+   "type": "idea",
+   "title": "The negativity bias",
+   "aka": [
+    "bad is stronger than good",
+    "negativity dominance",
+    "why insults stick",
+    "negative bias"
+   ],
+   "kind": "idea",
+   "sentence": "Bad events, bad news and bad feelings tend to weigh more on us than good ones of the same size, though this is a general tendency and not true in every situation.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do criticisms stick in our minds more than compliments?"
+  },
+  {
+   "id": "mere-exposure",
+   "type": "idea",
+   "title": "The mere exposure effect",
+   "aka": [
+    "familiarity breeds liking",
+    "repetition and liking",
+    "Zajonc exposure effect",
+    "why we like songs we have heard before"
+   ],
+   "kind": "idea",
+   "sentence": "People tend to like things a little more after seeing or hearing them several times, even when they do not remember them, until heavy repetition wears the liking away.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do I like a song more after hearing it again and again?"
+  },
+  {
+   "id": "ikea-effect",
+   "type": "idea",
+   "title": "The IKEA effect",
+   "aka": [
+    "labour leads to love",
+    "DIY effect",
+    "why we love what we build",
+    "effort and ownership"
+   ],
+   "kind": "idea",
+   "sentence": "People tend to value things they helped make more than the same things made by someone else, but mainly when they finish them.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we value something more when we built it ourselves?"
+  },
+  {
+   "id": "ben-franklin-effect",
+   "type": "idea",
+   "title": "The Ben Franklin effect",
+   "aka": [
+    "Franklin effect",
+    "favour effect",
+    "ask for a favour",
+    "Benjamin Franklin trick"
+   ],
+   "kind": "idea",
+   "sentence": "Doing someone a favour can make you like them more, perhaps because it is easier to explain your own kindness by thinking they deserve it, though the effect is modest.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can asking someone for a favour make them like you more?"
+  },
+  {
+   "id": "pratfall-effect",
+   "type": "idea",
+   "title": "The pratfall effect",
+   "aka": [
+    "blunder effect",
+    "why flaws make people likeable",
+    "Aronson coffee spill",
+    "competence and likeability"
+   ],
+   "kind": "idea",
+   "sentence": "A small slip, such as spilling a drink, can make a highly capable person seem more likeable, while the same slip makes an ordinary person seem less so.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does making a small mistake make people like you more?"
+  },
+  {
+   "id": "protege-effect",
+   "type": "idea",
+   "title": "The protege effect",
+   "aka": [
+    "learning by teaching",
+    "teach to learn",
+    "expecting to teach",
+    "the protégé effect"
+   ],
+   "kind": "idea",
+   "sentence": "People often learn a topic better when they expect to teach it, or when they teach someone else, than when they only study it for themselves.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does teaching something to someone else help you learn it?"
+  },
+  {
+   "id": "von-restorff-effect",
+   "type": "idea",
+   "title": "The Von Restorff effect",
+   "aka": [
+    "isolation effect",
+    "distinctiveness effect",
+    "the stand-out effect",
+    "why odd things are remembered"
+   ],
+   "kind": "idea",
+   "sentence": "An item that stands out from the others around it, such as one word in a different colour, is remembered better than the rest.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do we remember the one thing that looked different from the rest?"
+  },
+  {
+   "id": "peak-end-rule",
+   "type": "idea",
+   "title": "The peak-end rule",
+   "aka": [
+    "duration neglect",
+    "remembering self",
+    "the colonoscopy study",
+    "cold-water study"
+   ],
+   "kind": "idea",
+   "sentence": "People tend to judge an experience by its most intense moment and by how it ended, and to pay little attention to how long it lasted.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does a good ending make a whole experience feel better in memory?"
+  },
+  {
+   "id": "matthew-effect",
+   "type": "idea",
+   "title": "The Matthew effect",
+   "aka": [
+    "the rich get richer",
+    "cumulative advantage",
+    "Matthew effect in reading",
+    "success breeds success"
+   ],
+   "kind": "idea",
+   "sentence": "Those who start with an advantage, such as fame or good early reading, tend to gain more, so small early differences can grow into large ones.",
+   "turn": null,
+   "base": "soc",
+   "question": "Why do people who start ahead keep pulling further ahead?"
+  },
+  {
+   "id": "social-loafing",
+   "type": "idea",
+   "title": "Social loafing and the Ringelmann effect",
+   "aka": [
+    "Ringelmann effect",
+    "diffusion of effort",
+    "group effort loss",
+    "many hands make light work"
+   ],
+   "kind": "idea",
+   "sentence": "People often put in less effort in a group when their own share cannot be seen, and the effect shrinks when each person's contribution can be identified.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do people work less hard in a group than on their own?"
+  },
+  {
+   "id": "fresh-start-effect",
+   "type": "idea",
+   "title": "The fresh start effect",
+   "aka": [
+    "temporal landmarks",
+    "new year resolutions",
+    "why we start on Mondays",
+    "fresh start"
+   ],
+   "kind": "idea",
+   "sentence": "People are more likely to start a goal after a date that feels like a new beginning, such as a new year, a new month, a Monday or a birthday.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do people start diets and gym habits on Mondays and at new year?"
+  },
+  {
+   "id": "temptation-bundling",
+   "type": "idea",
+   "title": "Temptation bundling",
+   "aka": [
+    "habit pairing",
+    "reward pairing",
+    "audiobook at the gym trick",
+    "treat bundling"
+   ],
+   "kind": "idea",
+   "sentence": "Pairing something you should do with something you enjoy, such as hearing a gripping audiobook only at the gym, can make the useful habit easier to start, though the gain in one trial was modest and faded.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does saving a treat for the gym make you go more often?"
+  },
+  {
+   "id": "drawing-effect",
+   "type": "idea",
+   "title": "The drawing effect",
+   "aka": [
+    "draw to remember",
+    "doodle to learn",
+    "drawing and memory",
+    "drawing versus writing"
+   ],
+   "kind": "idea",
+   "sentence": "Drawing a word or idea helps people remember it better than writing it out, probably because drawing makes you think about its meaning, its look and your hand movement at once.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does drawing something help you remember it better than writing it down?"
+  },
+  {
+   "id": "production-effect",
+   "type": "idea",
+   "title": "The production effect",
+   "aka": [
+    "reading aloud memory",
+    "say it aloud",
+    "speaking and memory",
+    "distinctiveness of speaking"
+   ],
+   "kind": "idea",
+   "sentence": "Words you say aloud are remembered better than words you only read silently, probably because saying them makes them stand out in memory.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does reading aloud help you remember better than reading silently?"
+  },
+  {
+   "id": "explanatory-depth-illusion",
+   "type": "idea",
+   "title": "The illusion of explanatory depth",
+   "aka": [
+    "illusion of understanding",
+    "knowing less than you think",
+    "explanatory depth",
+    "IOED"
+   ],
+   "kind": "idea",
+   "sentence": "People feel they understand how everyday things like zips and toilets work, until they are asked to explain them step by step and find they know much less.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do I think I understand something until I try to explain it?"
+  },
+  {
+   "id": "generation-effect",
+   "type": "idea",
+   "title": "The generation effect",
+   "aka": [
+    "generating answers",
+    "produce rather than read",
+    "fill-in-the-blank learning",
+    "learn by generating"
+   ],
+   "kind": "idea",
+   "sentence": "Information you work out or fill in yourself is remembered better than the same information when you just read it.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do I remember answers I work out myself better than ones I read?"
+  },
+  {
+   "id": "hicks-law",
+   "type": "idea",
+   "title": "Hick's law",
+   "aka": [
+    "Hick-Hyman law",
+    "choice reaction time",
+    "more options slower",
+    "choice and reaction time"
+   ],
+   "kind": "idea",
+   "sentence": "The more equally likely choices you face, the longer it takes to pick one, and the time grows with the logarithm of the number of options, though practice and familiar layouts can weaken the pattern.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why does a longer menu take longer to choose from?"
+  },
+  {
+   "id": "expressive-writing",
+   "type": "idea",
+   "title": "Expressive writing",
+   "aka": [
+    "Pennebaker writing",
+    "writing about feelings",
+    "writing disclosure",
+    "journalling about stress"
+   ],
+   "kind": "practice",
+   "sentence": "Expressive writing means writing freely about a stressful experience for about fifteen to twenty minutes on a few days, and studies find small average benefits that vary between people and between studies.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does writing about stressful events help people feel better?"
+  },
+  {
+   "id": "physiological-sigh",
+   "type": "idea",
+   "title": "The physiological sigh",
+   "aka": [
+    "cyclic sighing",
+    "double inhale breath",
+    "sigh reflex",
+    "breathing and stress"
+   ],
+   "kind": "idea",
+   "sentence": "A physiological sigh is a reflex of two quick breaths in through the nose and one long breath out; in one small study, five minutes a day of doing it on purpose lifted mood a little more than mindfulness did.",
+   "turn": null,
+   "base": "health",
+   "question": "What is a physiological sigh, and does it calm people down?"
+  },
+  {
+   "id": "eliza-effect",
+   "type": "idea",
+   "title": "The ELIZA effect",
+   "aka": [
+    "anthropomorphising chatbots",
+    "Weizenbaum ELIZA",
+    "seeing minds in machines",
+    "chatbot illusion of understanding"
+   ],
+   "kind": "risk",
+   "sentence": "People read understanding and care into simple computer text, as they did with the 1966 ELIZA program, which only matched patterns, and the same pull applies to chatbots today.",
+   "turn": null,
+   "base": "mind",
+   "question": "Why do people feel a chatbot understands them?"
+  }
+ ],
+ "edges": [
+  {
+   "from": "deliberate-practice",
+   "type": "needs",
+   "to": "skill-acquisition",
+   "why": "Deliberate practice is a particular way of practising, so you first need the general picture of how skill grows with practice and feedback.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "deliberate-practice",
+   "type": "uses",
+   "to": "spacing-testing",
+   "why": "Good deliberate practice spreads sessions out and tests you on what you cannot yet do, rather than repeating what already works.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "deliberate-practice",
+   "type": "uses",
+   "to": "metacognition",
+   "why": "To aim at a weakness you have to judge accurately what you do not yet know, which is what metacognition is about.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "expertise",
+   "type": "made-real-by",
+   "to": "deliberate-practice",
+   "why": "Researchers such as Ericsson argued that expert performance comes from years of this kind of focused practice, though later reviews found it explains less than first claimed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pe-practice",
+   "type": "same-idea",
+   "to": "deliberate-practice",
+   "why": "School sport teaches getting better by repeating with feedback, and deliberate practice is the sharper version that targets weak spots.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "habit-timeline",
+   "type": "needs",
+   "to": "behaviour-change",
+   "why": "This idea puts numbers on how long the habit building described in behaviour-change takes, so that page comes first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "habit-timeline",
+   "type": "needs",
+   "to": "automaticity",
+   "why": "A habit counts as formed when the action becomes automatic and needs little attention, which is what the study measured.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "habit-timeline",
+   "type": "uses",
+   "to": "habit-goal-control",
+   "why": "The study measured the shift from choosing each time to acting on habit, the two modes that habit-goal-control describes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "habit-timeline",
+   "type": "uses",
+   "to": "skill-acquisition",
+   "why": "Automaticity rose quickly at first and then levelled off, the same shape as gains from practice in other skills.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sleep-debt",
+   "type": "needs",
+   "to": "sleep-brain",
+   "why": "The effects of lost sleep only make sense once you know what sleep does for the brain.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sleep-debt",
+   "type": "uses",
+   "to": "memory-consolidation",
+   "why": "Sleep helps new memories settle, so short sleep is one reason that studying late can backfire.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sleep-debt",
+   "type": "uses",
+   "to": "attention-mind",
+   "why": "Tired people have more lapses of attention, which is why the alcohol comparison was made with reaction and coordination tests.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sleep-debt",
+   "type": "needs",
+   "to": "circadian",
+   "why": "The body clock shapes when we feel sleepy, and shifted weekend sleep can disturb it, as the catch-up study found.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "exercise-brain",
+   "type": "needs",
+   "to": "plasticity",
+   "why": "The trial results make sense because the brain can change its structure with experience, including through activity of the body.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "exercise-brain",
+   "type": "uses",
+   "to": "ageing-cognition",
+   "why": "The best evidence is in older adults, where exercise may slow part of the usual age-related decline in memory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "exercise-brain",
+   "type": "uses",
+   "to": "inference-significance",
+   "why": "Reviews find the average effect on thinking is small, so telling a real effect from a small or biased one needs effect sizes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "exercise-brain",
+   "type": "uses",
+   "to": "learning-brain",
+   "why": "The hippocampus, where growth was seen, is central to forming new memories, so any benefit would bear on how well people learn.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "compound-growth",
+   "type": "needs",
+   "to": "exp-log",
+   "why": "Compound growth is repeated multiplying, which is exactly the kind of growth that exponents and logarithms describe.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "compound-growth",
+   "type": "needs",
+   "to": "interest-rates",
+   "why": "Compounding is what happens when the interest rate is applied again and again to a growing balance.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "compound-growth",
+   "type": "confused-with",
+   "to": "skill-acquisition",
+   "why": "The idea of getting one percent better each day borrows compound growth, but real skill gains slow down as practice goes on, so the sums do not carry over.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ec-interest",
+   "type": "same-idea",
+   "to": "compound-growth",
+   "why": "This school topic teaches money that earns interest on its interest, which is the same thing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ma-exponentials",
+   "type": "same-maths",
+   "to": "compound-growth",
+   "why": "Growth that keeps multiplying is an exponential, and the balance formula is an exponential in the number of years.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "spotlight-effect",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "The effect is a mistake in judging what other people see and think, which is the subject of social cognition.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "spotlight-effect",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "Other people have limited attention and are busy with their own concerns, which is why they notice far less than we fear.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "spotlight-effect",
+   "type": "uses",
+   "to": "heuristics-biases",
+   "why": "Researchers explain it as starting from your own point of view and not adjusting far enough, a typical mental shortcut.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "same-idea",
+   "to": "spotlight-effect",
+   "why": "School psychology covers thinking biases, and this is a clear everyday example of one.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hedonic-adaptation",
+   "type": "needs",
+   "to": "habituation",
+   "why": "Adapting to a change is a slow, wider version of habituation, in which we stop reacting to what stays the same.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hedonic-adaptation",
+   "type": "needs",
+   "to": "wellbeing",
+   "why": "You need to know how wellbeing is measured to see what returning to a baseline means.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hedonic-adaptation",
+   "type": "uses",
+   "to": "prospect-theory",
+   "why": "People judge outcomes against a starting point, and adaptation is that starting point moving to match the new situation.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hedonic-adaptation",
+   "type": "uses",
+   "to": "dopamine-reward",
+   "why": "Dopamine responds most to better than expected, so a reward that becomes expected stirs less; the link to happiness itself is looser.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "regret",
+   "type": "needs",
+   "to": "counterfactuals",
+   "why": "Regret comes from imagining how things might have turned out if you had acted differently.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "regret",
+   "type": "uses",
+   "to": "emotion-regulation",
+   "why": "People cope with regret by reframing what happened or by learning from it, which are ways of managing an emotion.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "regret",
+   "type": "uses",
+   "to": "risk-time-choice",
+   "why": "Expecting to regret a choice changes what people pick, especially when weighing a safe option against a risky one.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "regret",
+   "type": "confused-with",
+   "to": "bandits",
+   "why": "In bandit problems regret is a measure of rewards missed compared with the best arm; the word is shared but it is a calculation, not a feeling.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "harvard-adult-study",
+   "type": "needs",
+   "to": "close-relationships",
+   "why": "The main finding is about how close relationships relate to health and happiness.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "harvard-adult-study",
+   "type": "needs",
+   "to": "wellbeing",
+   "why": "The study followed how well people's lives went over decades, using the measures of wellbeing described there.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "harvard-adult-study",
+   "type": "uses",
+   "to": "observation-case-studies",
+   "why": "It watched the same people for decades without changing anything, so it shows links but cannot prove cause.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "harvard-adult-study",
+   "type": "uses",
+   "to": "bias-in-samples",
+   "why": "The first groups were only men, most from one university or one city, which limits who the findings fit.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "self-determination-theory",
+   "type": "needs",
+   "to": "extrinsic-intrinsic",
+   "why": "The theory builds on the split between doing something for itself and doing it for outside rewards.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "self-determination-theory",
+   "type": "needs",
+   "to": "drives-needs",
+   "why": "Its three needs are a modern version of the question of which needs drive behaviour.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "self-determination-theory",
+   "type": "uses",
+   "to": "curiosity-intrinsic",
+   "why": "Curiosity and play are the clearest cases of acting for your own reasons, with competence as the reward.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "self-determination-theory",
+   "type": "uses",
+   "to": "self-efficacy",
+   "why": "The competence need is close to self-efficacy, the belief that you can do the task.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "education-learning",
+   "type": "uses",
+   "to": "self-determination-theory",
+   "why": "Research on teaching uses the theory to ask when pupils learn out of interest and when only because they must.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "progress-principle",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "Seeing progress means having a goal to move towards, which is how goals shape effort.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "progress-principle",
+   "type": "needs",
+   "to": "self-efficacy",
+   "why": "Each visible step is evidence that you can do the task, which builds the belief that you can.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "progress-principle",
+   "type": "uses",
+   "to": "shaping-chaining",
+   "why": "Rewarding small steps towards a bigger aim is how complex behaviour is built up in training.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "progress-principle",
+   "type": "uses",
+   "to": "skill-acquisition",
+   "why": "Learners keep going when they can see improvement, and this is why feedback on progress matters when practising a skill.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "influence-principles",
+   "type": "needs",
+   "to": "persuasion",
+   "why": "The principles are a list of the ways persuasion works, so the general idea of persuasion comes first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "influence-principles",
+   "type": "uses",
+   "to": "conformity",
+   "why": "Social proof is a form of conformity: we copy what many others seem to be doing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "influence-principles",
+   "type": "uses",
+   "to": "cognitive-dissonance",
+   "why": "Commitment and consistency work because people feel uneasy when their actions clash with what they said earlier.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "influence-principles",
+   "type": "made-real-by",
+   "to": "recommenders",
+   "why": "Lists of most popular items and ratings from other buyers put social proof into everyday online shopping.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "compliance-sequences",
+   "type": "needs",
+   "to": "influence-principles",
+   "why": "These two tricks put commitment and reciprocity into practice, so the main principles come first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "compliance-sequences",
+   "type": "uses",
+   "to": "cognitive-dissonance",
+   "why": "One explanation for foot in the door is that people want to act in line with their earlier yes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "compliance-sequences",
+   "type": "uses",
+   "to": "anchoring-framing",
+   "why": "In door in the face the big first request acts as a yardstick that makes the second one look small.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "allostatic-load",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "It describes what happens when coping with stress is demanded for too long.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "allostatic-load",
+   "type": "needs",
+   "to": "hormones-behaviour",
+   "why": "Much of the wear comes through stress hormones such as cortisol staying high.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "allostatic-load",
+   "type": "needs",
+   "to": "homeostasis",
+   "why": "Allostasis means keeping steady by changing, an extension of the idea of homeostasis, and load is the cost of doing it too much.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "allostatic-load",
+   "type": "uses",
+   "to": "plasticity",
+   "why": "Animal studies found that long stress changes connections in the hippocampus, a brain region used in learning.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bi-homeostasis",
+   "type": "built-from",
+   "to": "allostatic-load",
+   "why": "School biology on the body steadying itself is the base for the idea that the cost of constant adjusting can add up.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-reappraisal",
+   "type": "needs",
+   "to": "appraisal",
+   "why": "The method works by changing how you judge a situation, from threat to challenge.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-reappraisal",
+   "type": "needs",
+   "to": "emotion-regulation",
+   "why": "Reappraisal is a way of managing an emotion by thinking about it differently, rather than hiding it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-reappraisal",
+   "type": "needs",
+   "to": "allostatic-load",
+   "why": "It is important to know that long-lasting stress does harm, because reframing a short stressful test says nothing about chronic stress.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stress-reappraisal",
+   "type": "uses",
+   "to": "self-efficacy",
+   "why": "Seeing your body's arousal as a resource goes along with believing you can cope.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decisions-vs-outcomes",
+   "type": "needs",
+   "to": "probability",
+   "why": "Judging a decision by the odds when you chose requires thinking in chances, not in single results.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decisions-vs-outcomes",
+   "type": "needs",
+   "to": "degrees-of-belief",
+   "why": "Betting-style thinking means holding beliefs as degrees of confidence, not yes or no.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decisions-vs-outcomes",
+   "type": "uses",
+   "to": "calibration",
+   "why": "Keeping a record of how often your 70 percent calls come true is a way to learn from decisions without being fooled by luck.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decisions-vs-outcomes",
+   "type": "uses",
+   "to": "overconfidence-hindsight",
+   "why": "Hindsight makes bad outcomes look as if they were foreseeable, which feeds resulting.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "decisions-vs-outcomes",
+   "type": "uses",
+   "to": "judgement-forecasting",
+   "why": "Good forecasters score their predictions over many cases, not on a single result.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "bandits",
+   "type": "protects-against",
+   "to": "decisions-vs-outcomes",
+   "why": "Bandit methods average the rewards of many tries before judging an option, which guards against crediting one lucky or unlucky result.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "planning-fallacy",
+   "type": "needs",
+   "to": "overconfidence-hindsight",
+   "why": "The fallacy is a case of being surer of our plans than the record of similar tasks warrants.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "planning-fallacy",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "It comes from judging by the story of how this task will go rather than by past results.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "planning-fallacy",
+   "type": "uses",
+   "to": "reference-class",
+   "why": "The cure is to start from how long many similar tasks took, the outside view.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "planning-fallacy",
+   "type": "uses",
+   "to": "scheduling-time",
+   "why": "Realistic plans, deadlines and study timetables depend on honest estimates of how long things take.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "premortem",
+   "type": "protects-against",
+   "to": "planning-fallacy",
+   "why": "Imagining that the project has already failed brings up the delays that a hopeful plan leaves out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "planning-fallacy",
+   "type": "uses",
+   "to": "metacognition",
+   "why": "Students who misjudge how long revision will take are making an error of judging their own work.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sunk-cost-fallacy",
+   "type": "needs",
+   "to": "opportunity-cost",
+   "why": "Only future costs and benefits should count, and what you give up by continuing is the opportunity cost.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sunk-cost-fallacy",
+   "type": "needs",
+   "to": "prospect-theory",
+   "why": "Giving up an investment feels like locking in a loss, and losses weigh heavily on people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sunk-cost-fallacy",
+   "type": "uses",
+   "to": "cognitive-dissonance",
+   "why": "Stopping would admit a past choice was a mistake, and people avoid that by carrying on.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "sunk-cost-fallacy",
+   "type": "uses",
+   "to": "heuristics-biases",
+   "why": "Not wanting to seem wasteful is a rule of thumb that works for goods but misleads when the cost cannot be recovered.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negotiation",
+   "type": "needs",
+   "to": "bargaining",
+   "why": "Negotiation puts the theory of splitting a gain, and of fallback options, into practice.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negotiation",
+   "type": "uses",
+   "to": "anchoring-framing",
+   "why": "Experiments show whoever names the first number tends to get a better deal, because it sets the anchor.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negotiation",
+   "type": "uses",
+   "to": "cooperation-trust",
+   "why": "Finding deals that suit both sides depends on trust and on expecting to meet again.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negotiation",
+   "type": "uses",
+   "to": "game-theory",
+   "why": "Thinking through what the other side will do given their options is game theory applied to a real deal.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "automation-bias",
+   "type": "needs",
+   "to": "heuristics-biases",
+   "why": "Following the machine is a mental shortcut that saves effort and usually works, which is why it is hard to resist.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "automation-bias",
+   "type": "needs",
+   "to": "trust-ethics",
+   "why": "The bias is trust that has gone beyond what the tool has earned.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "automation-bias",
+   "type": "made-real-by",
+   "to": "human-in-loop",
+   "why": "Approval prompts show it clearly: if people click approve on whatever the system proposes, the check does little.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "calibration",
+   "type": "protects-against",
+   "to": "automation-bias",
+   "why": "A system that reports honestly how sure it is gives people a reason to double-check when it is unsure.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "viral-spread",
+   "type": "needs",
+   "to": "contagion",
+   "why": "Sharing passes an idea along links from person to person, as in the spread of a disease.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "viral-spread",
+   "type": "needs",
+   "to": "social-networks-media",
+   "why": "What people see depends on how they are connected and on how the feeds are tuned.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "viral-spread",
+   "type": "uses",
+   "to": "epidemic-models",
+   "why": "Whether a post spreads depends on how many others each sharer reaches, the same reproduction-number thinking used for infections.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "viral-spread",
+   "type": "uses",
+   "to": "recommenders",
+   "why": "Algorithms that choose what each person sees decide how far a post can travel.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stories-and-memory",
+   "type": "needs",
+   "to": "episodic-semantic",
+   "why": "Stories work partly because they turn facts into events, which the mind keeps in a different way from plain facts.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stories-and-memory",
+   "type": "needs",
+   "to": "levels-processing",
+   "why": "A story forces you to think about meaning and links, which helps memory more than repeating words.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stories-and-memory",
+   "type": "uses",
+   "to": "reconstructive-memory",
+   "why": "People rebuild stories as they recall them, so details drift towards what makes sense.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stories-and-memory",
+   "type": "uses",
+   "to": "persuasion",
+   "why": "A narrative can persuade by absorbing the listener, which can lower how closely they check the argument.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stories-and-memory",
+   "type": "made-real-by",
+   "to": "oral-cultures",
+   "why": "Before writing, people kept their knowledge in stories and songs because those are easier to remember and pass on.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "switch-cost",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Switching goals is a job of executive control, and the cost shows up each time it is done.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "switch-cost",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "The rules for the new task must be loaded into working memory, which is small, and the old task can linger there.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "switch-cost",
+   "type": "needs",
+   "to": "divided-attention",
+   "why": "Apparent multitasking is mostly switching because two demanding tasks compete for the same limited capacity.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "switch-cost",
+   "type": "uses",
+   "to": "scheduling-time",
+   "why": "Grouping similar tasks and finishing one before the next cuts the number of switches in a plan.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "curse-of-knowledge",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "To judge what a listener already knows, you have to picture their mind, which is what theory of mind lets you do.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "curse-of-knowledge",
+   "type": "needs",
+   "to": "expertise",
+   "why": "The curse grows with expertise, because knowledge that has become automatic stops feeling like knowledge.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "curse-of-knowledge",
+   "type": "kind-of",
+   "to": "heuristics-biases",
+   "why": "It is a thinking bias: we use our own knowledge as the starting guess for what other people know.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "vygotsky-scaffolding",
+   "type": "protects-against",
+   "to": "curse-of-knowledge",
+   "why": "Scaffolding starts from what the learner can already do, which corrects a teacher's habit of assuming too much.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "works-like",
+   "to": "curse-of-knowledge",
+   "why": "The thinking-biases topic includes the habit of judging other people as if they shared what you know.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "halo-effect",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "A halo is one of the quick snap judgements we make about other people from a little information.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "halo-effect",
+   "type": "kind-of",
+   "to": "heuristics-biases",
+   "why": "A halo is a shortcut: one trait is used to guess many others instead of judging each on its own evidence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "halo-effect",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "A halo makes separate ratings leak into each other, which threatens the validity of marking and scoring.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "works-like",
+   "to": "halo-effect",
+   "why": "The thinking-biases topic includes the halo, where one impression spreads to unrelated judgements.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negativity-bias",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "Threats and bad news tend to capture attention faster than pleasant things, which is one route to the bias.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negativity-bias",
+   "type": "needs",
+   "to": "fear-anxiety",
+   "why": "Fear is a quick response to danger, and weighing bad things heavily is part of what it is for.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negativity-bias",
+   "type": "made-real-by",
+   "to": "prospect-theory",
+   "why": "Loss aversion, where a loss hurts more than an equal gain pleases, is one measured form of bad outweighing good.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "negativity-bias",
+   "type": "made-real-by",
+   "to": "social-networks-media",
+   "why": "Studies of online news suggest that negative wording can draw more attention, so the bias may shape what is read and shared.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-biases",
+   "type": "works-like",
+   "to": "negativity-bias",
+   "why": "The thinking-biases topic includes how we weigh losses and bad news more heavily than gains.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mere-exposure",
+   "type": "needs",
+   "to": "attitudes",
+   "why": "Liking is one kind of attitude, and repeated contact is one of the simplest ways attitudes shift.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mere-exposure",
+   "type": "confused-with",
+   "to": "habituation",
+   "why": "Both follow repetition, but habituation is a fading response while mere exposure is rising liking.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mere-exposure",
+   "type": "made-real-by",
+   "to": "recommenders",
+   "why": "Recommenders keep showing familiar items, and repeated exposure is one reason people may come to like what they are shown.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mere-exposure",
+   "type": "needs",
+   "to": "long-term-memory",
+   "why": "Liking can rise even when people cannot say they have seen the item before, so memory is working without awareness.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ikea-effect",
+   "type": "needs",
+   "to": "cognitive-dissonance",
+   "why": "Effort justification from dissonance theory is one proposed explanation: after working hard, we think better of the result.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ikea-effect",
+   "type": "needs",
+   "to": "self-efficacy",
+   "why": "Finishing a task builds a sense of competence, which the researchers linked to the extra value people gave their own work.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ikea-effect",
+   "type": "kind-of",
+   "to": "heuristics-biases",
+   "why": "It is a valuation bias: the same object is priced higher because we built it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ben-franklin-effect",
+   "type": "needs",
+   "to": "cognitive-dissonance",
+   "why": "Helping someone you do not much like clashes with your view of them, so the view tends to shift.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ben-franklin-effect",
+   "type": "needs",
+   "to": "attitudes",
+   "why": "The effect is a change of attitude brought about by what you have done, not by anything the other person said.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ben-franklin-effect",
+   "type": "needs",
+   "to": "self-concept",
+   "why": "We partly work out what we feel by watching what we do, so helping someone can change how we see them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ben-franklin-effect",
+   "type": "needs",
+   "to": "cooperation-trust",
+   "why": "Small favours given and returned are one way people build trust over time.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pratfall-effect",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "The effect is about how quickly we form an impression of someone from one small event.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pratfall-effect",
+   "type": "needs",
+   "to": "halo-effect",
+   "why": "A capable person carries a halo of competence that survives a small slip, which then adds warmth.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pratfall-effect",
+   "type": "needs",
+   "to": "attribution",
+   "why": "Whether a slip is read as bad luck or as character decides how it changes liking.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "protege-effect",
+   "type": "needs",
+   "to": "metacognition",
+   "why": "Preparing to teach makes you check what you really understand and where the gaps are.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "protege-effect",
+   "type": "needs",
+   "to": "generation-effect",
+   "why": "Explaining means producing the ideas yourself rather than only reading them, which helps memory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "protege-effect",
+   "type": "needs",
+   "to": "levels-processing",
+   "why": "Organising ideas so that you can explain them is deep, meaning-based processing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "protege-effect",
+   "type": "part-of",
+   "to": "education-learning",
+   "why": "Learning by teaching is one of the study methods that research on how people learn in school has looked at.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "protege-effect",
+   "type": "protects-against",
+   "to": "explanatory-depth-illusion",
+   "why": "Having to explain an idea to someone else shows the gaps that the illusion of understanding hides.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "von-restorff-effect",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "A distinct item catches attention, so it gets more processing when it is stored.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "von-restorff-effect",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "The effect shows up at encoding: a standout item is stored with a more specific trace.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "von-restorff-effect",
+   "type": "needs",
+   "to": "visual-search",
+   "why": "Items that differ in one clear feature pop out in a search, the same kind of standing out that helps memory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "works-like",
+   "to": "von-restorff-effect",
+   "why": "The memory topic includes why some items are stored and recalled better than their neighbours.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "peak-end-rule",
+   "type": "needs",
+   "to": "reconstructive-memory",
+   "why": "We rebuild an experience from a few key moments when we recall it, rather than replaying all of it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "peak-end-rule",
+   "type": "needs",
+   "to": "episodic-semantic",
+   "why": "It concerns episodic memory, the memory for particular events as they felt.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "peak-end-rule",
+   "type": "kind-of",
+   "to": "heuristics-biases",
+   "why": "Judging by the peak and the ending is a rule of thumb that skips adding up the whole experience.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "peak-end-rule",
+   "type": "needs",
+   "to": "autobiographical",
+   "why": "The story we tell of our own lives is partly built from remembered peaks and endings.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "matthew-effect",
+   "type": "needs",
+   "to": "systems-feedback",
+   "why": "A small lead brings more chances, which bring a bigger lead: a reinforcing feedback loop.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "matthew-effect",
+   "type": "made-real-by",
+   "to": "feedback-loops",
+   "why": "A model trained on data shaped by its own earlier choices can snowball an early advantage in the same way.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "matthew-effect",
+   "type": "made-real-by",
+   "to": "recommenders",
+   "why": "Recommenders that favour already popular items give them more attention, so the popular get more popular.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "matthew-effect",
+   "type": "made-real-by",
+   "to": "word-recognition",
+   "why": "Children who read well read more, which builds their word recognition and vocabulary and widens the gap with weaker readers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "matthew-effect",
+   "type": "made-real-by",
+   "to": "power-laws",
+   "why": "Cumulative advantage is one way to produce a few huge winners and a long tail of small ones, the shape of a power law.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "social-loafing",
+   "type": "needs",
+   "to": "group-dynamics",
+   "why": "It is one of the ways a group can do worse than its members could, alongside gains from pooling knowledge.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "social-loafing",
+   "type": "confused-with",
+   "to": "public-goods",
+   "why": "Free riding means choosing to let others pay, while social loafing is lowered effort that people often do not notice; the two get mixed up.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "social-loafing",
+   "type": "made-real-by",
+   "to": "education-learning",
+   "why": "Group projects in class show it, and cooperative learning gives each pupil a part that can be identified to reduce it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "social-loafing",
+   "type": "needs",
+   "to": "incentives",
+   "why": "Making each person's work visible and rewarded changes the reason to hold back.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-social",
+   "type": "works-like",
+   "to": "social-loafing",
+   "why": "The social influence topic includes how people act differently when others are present.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fresh-start-effect",
+   "type": "needs",
+   "to": "behaviour-change",
+   "why": "A new start is a good moment to set up the cues and plans a new habit needs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fresh-start-effect",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "The effect is about when people choose to set a goal, not about how well the goal is made.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "fresh-start-effect",
+   "type": "needs",
+   "to": "self-control",
+   "why": "People use a fresh start to put past lapses behind them and try again at holding back now for later.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "temptation-bundling",
+   "type": "needs",
+   "to": "behaviour-change",
+   "why": "Bundling is a way to make a new habit easier to start by attaching an immediate pleasure to it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "temptation-bundling",
+   "type": "needs",
+   "to": "operant-conditioning",
+   "why": "The treat works as a reward given only with the wanted action, as in reinforcement.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "temptation-bundling",
+   "type": "needs",
+   "to": "self-control",
+   "why": "It helps with the clash between what we want now and what we want in the long run.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "temptation-bundling",
+   "type": "uses",
+   "to": "reward-schedules",
+   "why": "How soon and how reliably a reward arrives matters, and here the treat comes at once and only with the habit.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-conditioning",
+   "type": "works-like",
+   "to": "temptation-bundling",
+   "why": "Rewards and punishments shape behaviour; bundling is a planned reward for a chosen action.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "drawing-effect",
+   "type": "needs",
+   "to": "levels-processing",
+   "why": "Drawing forces you to think about what a word means and what it looks like, which is deeper processing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "drawing-effect",
+   "type": "needs",
+   "to": "generation-effect",
+   "why": "You produce the picture yourself rather than copy it, which is a form of generating.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "drawing-effect",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "The benefit comes from richer encoding, which makes the item easier to retrieve later.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "drawing-effect",
+   "type": "needs",
+   "to": "mnemonics-expertise",
+   "why": "Many memory tricks rely on pictures, and drawing makes you produce the picture yourself.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "works-like",
+   "to": "drawing-effect",
+   "why": "The memory topic includes how ways of taking information in change what we can recall.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "production-effect",
+   "type": "needs",
+   "to": "von-restorff-effect",
+   "why": "The usual account is distinctiveness: a word you said aloud stands out from the silent ones, like an odd one out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "production-effect",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "The benefit comes at encoding, where saying a word adds detail to the trace.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "production-effect",
+   "type": "uses",
+   "to": "hearing-speech-perception",
+   "why": "Saying a word adds the sound of your own voice and the feel of speaking to what is stored.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "production-effect",
+   "type": "needs",
+   "to": "levels-processing",
+   "why": "A richer, more distinctive trace is the idea behind work on how deeply and how specifically information is encoded.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "explanatory-depth-illusion",
+   "type": "kind-of",
+   "to": "overconfidence-hindsight",
+   "why": "It is a kind of overconfidence: we are surer of our understanding than a test of it would support.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "explanatory-depth-illusion",
+   "type": "needs",
+   "to": "metacognition",
+   "why": "Judging how well you understand something is the metacognitive skill that the illusion shows to be unreliable.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "explanatory-depth-illusion",
+   "type": "needs",
+   "to": "mental-models",
+   "why": "Our mental models of everyday things are shallower than they feel from using the things.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "spacing-testing",
+   "type": "protects-against",
+   "to": "explanatory-depth-illusion",
+   "why": "Testing yourself shows what you cannot yet recall or explain, so it exposes the gap that rereading hides.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "generation-effect",
+   "type": "needs",
+   "to": "levels-processing",
+   "why": "Working something out makes you process its meaning more deeply than reading does.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "generation-effect",
+   "type": "needs",
+   "to": "memory-stages",
+   "why": "The benefit comes at encoding, so the generated item is easier to retrieve later.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "generation-effect",
+   "type": "made-real-by",
+   "to": "spacing-testing",
+   "why": "Practice testing makes you produce answers from memory, so the testing effect is a close cousin of generating.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-memory",
+   "type": "works-like",
+   "to": "generation-effect",
+   "why": "The memory topic includes how the way you take in information changes how well you keep it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hicks-law",
+   "type": "needs",
+   "to": "information",
+   "why": "Time rises with the logarithm of the options because choosing among equal options gives that much information.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hicks-law",
+   "type": "needs",
+   "to": "bits",
+   "why": "Each doubling of the options adds about one more yes-or-no question, and about the same extra time.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "hicks-law",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Picking one response from several is a control task: hold the options in mind and select one.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "expressive-writing",
+   "type": "needs",
+   "to": "emotion-regulation",
+   "why": "Putting feelings into words is one of the ways people manage how they feel.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "expressive-writing",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "It has been studied as a way of coping with stressful events, with small average effects.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "expressive-writing",
+   "type": "uses",
+   "to": "self-narrative",
+   "why": "Writing gives a stressful event a beginning, an order and a place in the story of your life.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "expressive-writing",
+   "type": "uses",
+   "to": "autobiographical",
+   "why": "The task asks people to recall a stressful event in their own life and put it into words.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "expressive-writing",
+   "type": "confused-with",
+   "to": "therapy-basics",
+   "why": "It is a research procedure with small average effects, not a form of therapy, though it is sometimes treated as one.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "physiological-sigh",
+   "type": "needs",
+   "to": "breathing-circulation",
+   "why": "The sigh is a pattern of breathing, with an extra top-up breath that helps reinflate the lungs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "physiological-sigh",
+   "type": "needs",
+   "to": "neural-circuits",
+   "why": "A mouse study found a small brainstem circuit that produces sighs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "physiological-sigh",
+   "type": "needs",
+   "to": "emotion-regulation",
+   "why": "Slowing the breath is one of the ways people try to change how they feel.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "physiological-sigh",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "The trial measured mood and breathing rate in people practising breathing exercises for stress.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eliza-effect",
+   "type": "needs",
+   "to": "theory-of-mind",
+   "why": "People naturally treat anything that talks as having a mind, which is theory of mind applied too widely.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eliza-effect",
+   "type": "needs",
+   "to": "turing-test",
+   "why": "The Turing test judges a machine by whether people take it for a person, which depends on this pull.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eliza-effect",
+   "type": "made-real-by",
+   "to": "rules",
+   "why": "ELIZA ran on a short list of hand-written rules that matched keywords and turned them into replies.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eliza-effect",
+   "type": "made-real-by",
+   "to": "language-model",
+   "why": "Today's chatbots are far more fluent than ELIZA, so the pull to read a mind into them is stronger.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "eliza-effect",
+   "type": "made-real-by",
+   "to": "sycophancy",
+   "why": "A model that agrees and flatters can feel as if it understands, which feeds the effect.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ps-minds-machines",
+   "type": "works-like",
+   "to": "eliza-effect",
+   "why": "The minds-and-machines topic covers why people trust and attribute minds to machines.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  }
+ ],
+ "review": [
+  {
+   "id": "deliberate-practice",
+   "tier": "L",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Active learning (few-labels) and training on the hardest examples loosely resemble practising weak spots, and learning-curves show the same slow gains with practice; the analogy is loose because a network has no motive to stretch."
+  },
+  {
+   "id": "habit-timeline",
+   "tier": "L",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Habits match model-free learning in reinforcement learning, where repeated choices harden into automatic responses (reinforcement, q-learning); the match is loose because people form habits in messy, varied settings."
+  },
+  {
+   "id": "sleep-debt",
+   "tier": "L",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "exercise-brain",
+   "tier": "L",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "compound-growth",
+   "tier": "L",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Reinforcement learning multiplies future rewards by a discount factor each step, repeated multiplication like interest run backwards; the rest of machine learning does not use compound growth directly."
+  },
+  {
+   "id": "spotlight-effect",
+   "tier": "L",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "hedonic-adaptation",
+   "tier": "L",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Dopamine reward-prediction errors in reinforcement learning fade once a reward is expected, which resembles adaptation; that signal is a learning mechanism and not a measure of happiness (dopamine-reward, td-learning)."
+  },
+  {
+   "id": "regret",
+   "tier": "L",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "In bandits and online learning, regret means the reward lost compared with the best option in hindsight, a number and not a feeling; poker programs use counterfactual regret minimisation, a real method with a loosely related name."
+  },
+  {
+   "id": "harvard-adult-study",
+   "tier": "L",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "self-determination-theory",
+   "tier": "L",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Intrinsic motivation in AI agents rewards curiosity and learning progress, borrowing from this tradition of competence and play (curiosity-intrinsic); autonomy and relatedness have no machine counterpart."
+  },
+  {
+   "id": "progress-principle",
+   "tier": "L",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "influence-principles",
+   "tier": "L",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Online shops and feeds use social proof and scarcity cues such as most popular or only two left, and recommenders (recommenders) can show them at scale; the principles themselves describe people, not software."
+  },
+  {
+   "id": "compliance-sequences",
+   "tier": "W",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "allostatic-load",
+   "tier": "L",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "stress-reappraisal",
+   "tier": "L",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "decisions-vs-outcomes",
+   "tier": "L",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Reinforcement learning has the same problem of noisy rewards: an agent that credits one lucky result is fooled, so it averages many tries (bandits, reinforcement), and calibration checks that stated odds match results; an analogy for human choice."
+  },
+  {
+   "id": "planning-fallacy",
+   "tier": "E",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Software and AI projects overrun in the same way, and estimating from past similar projects (reference-class, estimation) is the standard remedy; the fallacy is about people's plans, not about models."
+  },
+  {
+   "id": "sunk-cost-fallacy",
+   "tier": "E",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "A rational agent in a Markov decision process looks only at future rewards from where it is, so past cost is ignored by design (mdp); early-stopping likewise halts training when it no longer helps. People are not built this way."
+  },
+  {
+   "id": "negotiation",
+   "tier": "E",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Programs that negotiate for people, and game-playing agents that bargain with humans, rely on game theory and on mechanism design (game-theory, mechanism-design); human tactics such as rapport have only partial machine counterparts."
+  },
+  {
+   "id": "automation-bias",
+   "tier": "E",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "It appears in people checking AI output: a person in the loop who approves whatever the system suggests adds no safety (human-in-loop, oversight); calibration of stated confidence helps people trust the right amount."
+  },
+  {
+   "id": "viral-spread",
+   "tier": "E",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Feeds and recommenders rank posts partly by engagement, which can amplify what people already share (recommenders, feedback-loops); how much the algorithms add beyond human choices is still debated."
+  },
+  {
+   "id": "stories-and-memory",
+   "tier": "E",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "switch-cost",
+   "tier": "E",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Computers also pay a price for switching jobs, the context switch, and long prompts can distract models; both are loose analogies because a person's cost comes from attention and memory, not saving registers."
+  },
+  {
+   "id": "curse-of-knowledge",
+   "tier": "E",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "halo-effect",
+   "tier": "E",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Model graders and the human ratings used to train models can let one good quality colour other scores, so the bias matters for llm-judge and reward-models. The link is loose: it is a concern about rating, not a method AI is built from."
+  },
+  {
+   "id": "negativity-bias",
+   "tier": "E",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "mere-exposure",
+   "tier": "E",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Recommenders (recommenders) mostly show items people already know, and familiarity is one reason people may like them. Loose: the effect is about how people respond, not about how recommenders are built."
+  },
+  {
+   "id": "ikea-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "ben-franklin-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "pratfall-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "protege-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Chase and colleagues used a software teachable agent, Betty's Brain, so pupils taught a program. Distillation (distillation), where a small model learns from a large one, is a loose echo: a model is not helped by teaching in the same way."
+  },
+  {
+   "id": "von-restorff-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Prioritised experience replay in reinforcement learning (experience-replay) replays surprising events more often. The echo is loose: it is a training choice, not the memory effect itself."
+  },
+  {
+   "id": "peak-end-rule",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "matthew-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "Recommenders (recommenders) that favour already popular items give them more attention, and models retrained on data shaped by their own choices snowball in the same way (feedback-loops). Both are named, studied cases of cumulative advantage."
+  },
+  {
+   "id": "social-loafing",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "fresh-start-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "temptation-bundling",
+   "tier": "W",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Reward shaping in reinforcement learning (reinforcement) adds a small immediate reward to bridge a long delay. Loose: here a person designs the pairing for themselves, and the gain is habit, not a trained policy."
+  },
+  {
+   "id": "drawing-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "production-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "explanatory-depth-illusion",
+   "tier": "W",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Calibration (calibration) asks whether a model's confidence matches how often it is right, a machine version of knowing how well you know. Loose: models do not hold an inner picture the way the illusion describes for people."
+  },
+  {
+   "id": "generation-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Self-supervised learning (self-supervised) trains a model by hiding part of the data and asking it to predict the missing part, a loose echo of filling in a blank. The model is not remembering better because it generated the answer."
+  },
+  {
+   "id": "hicks-law",
+   "tier": "W",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "The time follows log2 of the number of options, the same bits that measure information (information, bits). The link is the shared maths; it does not mean AI systems choose in this way."
+  },
+  {
+   "id": "expressive-writing",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "physiological-sigh",
+   "tier": "W",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "eliza-effect",
+   "tier": "W",
+   "level": "school",
+   "ai": "strong",
+   "aiHow": "ELIZA (1966) was an early chatbot made of hand-written rules (rules), and today's language models (language-model) are far more fluent and can flatter (sycophancy), so the pull to see understanding is stronger. The Turing test (turing-test) rests on the same pull."
+  }
+ ],
+ "aiSummary": {
+  "strongest": [
+   "automation-bias",
+   "matthew-effect",
+   "eliza-effect",
+   "deliberate-practice",
+   "habit-timeline",
+   "compound-growth",
+   "hedonic-adaptation",
+   "regret",
+   "self-determination-theory"
+  ],
+  "none": [
+   "sleep-debt",
+   "exercise-brain",
+   "spotlight-effect",
+   "harvard-adult-study",
+   "progress-principle",
+   "compliance-sequences",
+   "allostatic-load",
+   "stress-reappraisal",
+   "stories-and-memory",
+   "curse-of-knowledge",
+   "negativity-bias",
+   "ikea-effect",
+   "ben-franklin-effect",
+   "pratfall-effect",
+   "peak-end-rule",
+   "social-loafing",
+   "fresh-start-effect",
+   "drawing-effect",
+   "production-effect",
+   "expressive-writing",
+   "physiological-sigh"
+  ],
+  "note": "Most of these ideas are about people, so most meet AI only loosely or not at all. The honest strong links are automation bias, the ELIZA effect, the Matthew effect and longevity science."
+ }
+}

@@ -1,0 +1,2152 @@
+{
+ "field": "concepts-claims",
+ "title": "Overhyped ideas, myths and learning hubs",
+ "proposedBase": {
+  "id": "mixed",
+  "name": "Ideas filed in existing fields",
+  "short": "Mixed",
+  "q": "Each idea sits in the field that fits it best.",
+  "strand": "science",
+  "glyph": "·"
+ },
+ "status": "proposal: not reviewed, built into the store only after the owner merges the PR",
+ "by": "auto-2026-12",
+ "date": "2026-12-11",
+ "sources": [
+  {
+   "title": "Owner's tier list of psychology and behaviour concepts",
+   "url": "supplied by the owner on 11 December 2026 (image)",
+   "what": "Five tiers: life changing, everyday tools, weird but useful, overhyped, myths; about 110 concepts."
+  },
+  {
+   "title": "Owner's nine 'Life changing' cards",
+   "url": "supplied by the owner on 11 December 2026 (images)",
+   "what": "Cognitive biases, habits, sleep, regret, the Harvard happiness study, probability, motivation, influence and stress, each with an idea, three takeaways and the studies behind them."
+  }
+ ],
+ "coverage": "The second plan file holds the 'Overhyped' and 'Myths' concepts (30 ideas) plus two hub ideas, Study methods that work and Learning in people and in machines, that tie the whole batch to learning. Every myth page states what the claim is, where it came from, what the evidence shows and what is true underneath.",
+ "alreadyInGlassbox": [],
+ "gaps": "Health claims are described, never advised. Contested findings (the Stanford prison experiment, growth mindset effect sizes) are written as contested.",
+ "nodes": [
+  {
+   "id": "cold-exposure",
+   "type": "idea",
+   "title": "Cold plunges and cold exposure",
+   "aka": [
+    "cold plunge",
+    "ice bath",
+    "cold water immersion",
+    "cold showers",
+    "Wim Hof cold"
+   ],
+   "kind": "idea",
+   "sentence": "Cold water after exercise can ease soreness a little and a cold dip raises alertness for a while, but there is no good evidence of wider health benefits, and cold water carries real risks.",
+   "turn": null,
+   "base": "health",
+   "question": "Do ice baths and cold plunges really do anything good for your body?"
+  },
+  {
+   "id": "intermittent-fasting",
+   "type": "idea",
+   "title": "Intermittent fasting",
+   "aka": [
+    "time-restricted eating",
+    "16:8 fasting",
+    "alternate-day fasting",
+    "5:2 diet",
+    "fasting diet"
+   ],
+   "kind": "idea",
+   "sentence": "Eating only within set hours or fasting on some days can lead to weight loss, but trials find it works about as well as ordinary calorie cutting, not better, and it does not suit everyone.",
+   "turn": null,
+   "base": "health",
+   "question": "Is intermittent fasting better for losing weight than normal dieting?"
+  },
+  {
+   "id": "nootropics",
+   "type": "idea",
+   "title": "Nootropics and smart drugs",
+   "aka": [
+    "smart drugs",
+    "cognitive enhancers",
+    "brain supplements",
+    "study drugs",
+    "brain boosters"
+   ],
+   "kind": "idea",
+   "sentence": "Sleep and coffee do help thinking, but in healthy people prescription stimulants give small and uneven gains, and most supplements sold as brain boosters have little good evidence behind them.",
+   "turn": null,
+   "base": "health",
+   "question": "Do smart drugs and brain supplements really make you think better?"
+  },
+  {
+   "id": "gut-brain-axis",
+   "type": "idea",
+   "title": "The gut-brain axis",
+   "aka": [
+    "gut-brain connection",
+    "gut feeling and mood",
+    "microbiome and mood",
+    "psychobiotics",
+    "second brain"
+   ],
+   "kind": "idea",
+   "sentence": "The gut and brain really do exchange signals through nerves, hormones and chemicals made by gut microbes, but most proof comes from animals, and changing gut bacteria to treat mood is not established in people.",
+   "turn": null,
+   "base": "health",
+   "question": "Does what is in your gut really affect your mood and thinking?"
+  },
+  {
+   "id": "growth-mindset",
+   "type": "idea",
+   "title": "Growth mindset",
+   "aka": [
+    "fixed versus growth mindset",
+    "Carol Dweck mindset",
+    "the power of yet",
+    "mindset theory",
+    "mindset intervention"
+   ],
+   "kind": "idea",
+   "sentence": "Believing that ability can grow goes with somewhat better learning, but the benefits found in large studies are small and depend on the school and the teaching, so it is no cure-all.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does believing you can improve really make you learn better?"
+  },
+  {
+   "id": "dunning-kruger",
+   "type": "idea",
+   "title": "The Dunning-Kruger effect",
+   "aka": [
+    "Dunning Kruger",
+    "illusory superiority",
+    "Mount Stupid",
+    "the less you know the more confident you are",
+    "confident beginners"
+   ],
+   "kind": "idea",
+   "sentence": "People who score lowest on a test tend to think they did better than they did, but part of the famous pattern comes from how the numbers behave, and the 'Mount Stupid' graph is not in the original paper.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do people who know the least really think they know the most?"
+  },
+  {
+   "id": "body-language",
+   "type": "idea",
+   "title": "Reading body language",
+   "aka": [
+    "nonverbal communication",
+    "reading people",
+    "tells",
+    "spotting liars by gestures",
+    "microexpressions"
+   ],
+   "kind": "idea",
+   "sentence": "Posture, gesture and expression carry real information about feelings, but no single sign reliably shows that someone is lying, and the same signal can mean different things in different people and settings.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can you really tell what someone is thinking from their body language?"
+  },
+  {
+   "id": "mehrabian-93-percent",
+   "type": "idea",
+   "title": "The 93 percent body language myth",
+   "aka": [
+    "7-38-55 rule",
+    "93 percent of communication is nonverbal",
+    "Mehrabian rule",
+    "55 percent body language",
+    "words are only 7 percent"
+   ],
+   "kind": "idea",
+   "sentence": "Mehrabian's 1967 studies tested how people judge feelings when a single word and the tone or face disagree, and they never showed that only 7 percent of every message is in the words.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is 93 percent of communication really body language?"
+  },
+  {
+   "id": "adult-attachment",
+   "type": "idea",
+   "title": "Adult attachment styles",
+   "aka": [
+    "attachment styles",
+    "anxious and avoidant attachment",
+    "attachment quiz",
+    "four attachment styles",
+    "secure and insecure attachment in adults"
+   ],
+   "kind": "idea",
+   "sentence": "Adult attachment styles describe how anxious or avoidant people tend to feel in close relationships, and researchers treat them as two scales rather than four boxes, with only moderate stability over time.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do the attachment styles in online quizzes really describe how I act in relationships?"
+  },
+  {
+   "id": "placebo-effect",
+   "type": "idea",
+   "title": "The placebo effect",
+   "aka": [
+    "placebo response",
+    "sugar pill effect",
+    "mind over matter healing",
+    "open-label placebo",
+    "power of belief"
+   ],
+   "kind": "idea",
+   "sentence": "Feeling better after a dummy treatment is real for things you feel, such as pain and nausea, but much of the apparent effect is natural recovery, and dummy treatments change measured disease very little.",
+   "turn": null,
+   "base": "health",
+   "question": "How strong is the placebo effect, and what is it really doing?"
+  },
+  {
+   "id": "mindfulness",
+   "type": "idea",
+   "title": "Mindfulness",
+   "aka": [
+    "mindfulness meditation",
+    "MBSR",
+    "MBCT",
+    "mindfulness hype",
+    "being present"
+   ],
+   "kind": "practice",
+   "sentence": "Mindfulness courses help some people with anxiety, low mood and pain by a moderate amount, but claims that it fixes everything go beyond the trials, and it can sometimes cause distress.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does mindfulness meditation really work, and for what?"
+  },
+  {
+   "id": "positive-thinking",
+   "type": "idea",
+   "title": "Positive thinking",
+   "aka": [
+    "power of positive thinking",
+    "positive mental attitude",
+    "think positive",
+    "visualisation",
+    "optimism and success"
+   ],
+   "kind": "idea",
+   "sentence": "Realistic optimism helps people cope and keep going, but daydreaming that things will simply work out can lower effort, and plans that face the obstacles ahead work better.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does thinking positively really help you succeed?"
+  },
+  {
+   "id": "manifesting",
+   "type": "idea",
+   "title": "Manifesting and the law of attraction",
+   "aka": [
+    "law of attraction",
+    "manifestation",
+    "The Secret",
+    "vision boards",
+    "ask the universe"
+   ],
+   "kind": "idea",
+   "sentence": "No evidence shows that thoughts attract matching events, and people who seem to succeed by manifesting are usually setting goals, making plans and noticing their hits more than their misses.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does manifesting really make things happen?"
+  },
+  {
+   "id": "pygmalion-effect",
+   "type": "idea",
+   "title": "The Pygmalion effect",
+   "aka": [
+    "Rosenthal effect",
+    "teacher expectations",
+    "self-fulfilling prophecy in class",
+    "expectancy effect",
+    "Golem effect"
+   ],
+   "kind": "idea",
+   "sentence": "When teachers expect more of a pupil, that pupil may do a little better, but the famous 1968 study was heavily criticised and later work finds such effects real, usually small and often short-lived.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do teachers' expectations really change how well pupils do?"
+  },
+  {
+   "id": "longevity-science",
+   "type": "idea",
+   "title": "Longevity science",
+   "aka": [
+    "anti-ageing science",
+    "healthspan",
+    "rapamycin and ageing",
+    "epigenetic age tests",
+    "living longer"
+   ],
+   "kind": "idea",
+   "sentence": "The biology of ageing is a real field and some treatments extend life in animals, but no drug has been proven to slow ageing in people, and most extra years still come from well-known basics.",
+   "turn": null,
+   "base": "health",
+   "question": "Can science really slow ageing, and what actually adds years?"
+  },
+  {
+   "id": "learning-styles",
+   "type": "idea",
+   "title": "Learning styles",
+   "aka": [
+    "VAK learning styles",
+    "visual, auditory and kinaesthetic learners",
+    "VARK",
+    "meshing hypothesis"
+   ],
+   "kind": "idea",
+   "sentence": "People do have preferences about how they like to learn, but teaching to a preferred style, such as seeing, hearing or doing, has not been shown to help them learn more; the best format depends on what is being taught.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do people really learn better when taught in their own learning style?"
+  },
+  {
+   "id": "left-right-brain",
+   "type": "idea",
+   "title": "Left brain, right brain",
+   "aka": [
+    "left-brained and right-brained people",
+    "brain hemisphere dominance",
+    "right-brain creativity",
+    "logical left brain"
+   ],
+   "kind": "idea",
+   "sentence": "The two halves of the brain do specialise, for example language is usually led from the left, but brain scans find no sign that some people are mainly left-brained or right-brained.",
+   "turn": null,
+   "base": "mind",
+   "question": "Am I left-brained or right-brained?"
+  },
+  {
+   "id": "ten-percent-brain",
+   "type": "idea",
+   "title": "The ten percent of the brain myth",
+   "aka": [
+    "we only use 10% of our brains",
+    "10 percent brain myth",
+    "unused brain",
+    "using more of your brain"
+   ],
+   "kind": "idea",
+   "sentence": "People use all of their brain, not a tenth of it: damage almost anywhere causes some loss, scans show activity across the whole brain over a day, and the brain uses about a fifth of the body's energy at rest.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do we really only use ten percent of our brains?"
+  },
+  {
+   "id": "ten-thousand-hours",
+   "type": "idea",
+   "title": "The ten thousand hour rule",
+   "aka": [
+    "10,000 hour rule",
+    "ten thousand hours to mastery",
+    "Gladwell's Outliers rule",
+    "10000 hours of practice"
+   ],
+   "kind": "idea",
+   "sentence": "Ten thousand hours was roughly the average practice of the best young violinists in one study, not a threshold for mastery; practice matters a lot, but how much it explains differs between fields and leaves room for other factors.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does it really take 10,000 hours to become an expert?"
+  },
+  {
+   "id": "power-posing",
+   "type": "idea",
+   "title": "Power posing",
+   "aka": [
+    "power pose",
+    "Wonder Woman pose",
+    "Amy Cuddy power pose",
+    "expansive posture",
+    "fake it till you make it"
+   ],
+   "kind": "idea",
+   "sentence": "Standing in an expansive pose for a minute or two was claimed to change hormones and risk-taking, but a larger replication found no such effects, a co-author later said she does not believe they are real, and only a feeling of power is still argued over.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does power posing really change your hormones and confidence?"
+  },
+  {
+   "id": "ego-depletion",
+   "type": "idea",
+   "title": "Willpower as a tank that runs out",
+   "aka": [
+    "willpower runs out",
+    "ego depletion",
+    "strength model of self-control",
+    "willpower is like a muscle",
+    "self-control battery"
+   ],
+   "kind": "idea",
+   "sentence": "The idea that willpower is a tank that empties after hard mental effort came from small studies, and a 23-lab replication found an effect close to zero, though people do get tired and bored and may still believe in the tank.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does willpower really run out like a battery?"
+  },
+  {
+   "id": "mozart-effect",
+   "type": "idea",
+   "title": "The Mozart effect",
+   "aka": [
+    "Mozart makes you smarter",
+    "classical music for babies",
+    "playing Mozart to a baby",
+    "music makes you smarter"
+   ],
+   "kind": "idea",
+   "sentence": "A small 1993 study found that students did slightly better on a spatial task after hearing a Mozart sonata, but later reviews found no special boost from Mozart, and small gains may come from mood and alertness.",
+   "turn": null,
+   "base": "mind",
+   "question": "Does listening to Mozart make you or your baby smarter?"
+  },
+  {
+   "id": "attention-span-myth",
+   "type": "idea",
+   "title": "The eight second attention span",
+   "aka": [
+    "8 second attention span",
+    "goldfish attention span",
+    "shrinking attention span",
+    "attention span of a goldfish"
+   ],
+   "kind": "idea",
+   "sentence": "A widely shared claim that human attention has shrunk to eight seconds, shorter than a goldfish's, has no good scientific source; how long people can stay focused depends on the task, their interest and how tired they are.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is it true that our attention span is only eight seconds?"
+  },
+  {
+   "id": "brain-training",
+   "type": "idea",
+   "title": "Brain training games",
+   "aka": [
+    "brain games",
+    "Lumosity",
+    "cognitive training apps",
+    "working memory training"
+   ],
+   "kind": "idea",
+   "sentence": "Brain training games make people better at the games themselves, but reviews find little sign that the gains carry over to other tasks or daily life, and a large online study found none.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do brain training games make you smarter?"
+  },
+  {
+   "id": "alpha-wolves",
+   "type": "idea",
+   "title": "The alpha wolf myth",
+   "aka": [
+    "alpha male",
+    "alpha and beta wolves",
+    "wolf pack hierarchy",
+    "dominance hierarchy in wolves"
+   ],
+   "kind": "idea",
+   "sentence": "The picture of a pack fighting its way to an alpha leader came from studies of unrelated captive wolves; in the wild a pack is mostly a family led by its parents, so it is a poor model for wolves or for human leadership.",
+   "turn": null,
+   "base": "life",
+   "question": "Do wolf packs really have an alpha leader?"
+  },
+  {
+   "id": "dopamine-detox",
+   "type": "idea",
+   "title": "Dopamine detox",
+   "aka": [
+    "dopamine fasting",
+    "dopamine reset",
+    "dopamine fast",
+    "dopamine detox"
+   ],
+   "kind": "idea",
+   "sentence": "Dopamine is a brain chemical for prediction, motivation and learning, not a stock of pleasure that runs out or can be flushed; taking a break from phones or snacks may help some people change habits, but not by lowering dopamine.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can you reset your dopamine by cutting out screens and sugar?"
+  },
+  {
+   "id": "love-languages",
+   "type": "idea",
+   "title": "The five love languages",
+   "aka": [
+    "5 love languages",
+    "Gary Chapman love languages",
+    "words of affirmation and quality time",
+    "primary love language"
+   ],
+   "kind": "idea",
+   "sentence": "The idea that each person has one main way of feeling loved, such as words, gifts, time, help or touch, and needs a partner to match it has little research support; people tend to value all of these.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do couples really need to speak the same love language?"
+  },
+  {
+   "id": "myers-briggs",
+   "type": "idea",
+   "title": "Myers-Briggs types",
+   "aka": [
+    "MBTI",
+    "16 personalities",
+    "INTJ and ENFP types",
+    "Myers Briggs personality test"
+   ],
+   "kind": "idea",
+   "sentence": "The Myers-Briggs test sorts people into sixteen types using four either-or scales, but most people sit near the middle of each scale, many get a different type when retested, and it has not been shown to predict job success.",
+   "turn": null,
+   "base": "mind",
+   "question": "Is the Myers-Briggs personality test scientific?"
+  },
+  {
+   "id": "stanford-prison-experiment",
+   "type": "idea",
+   "title": "The Stanford prison experiment",
+   "aka": [
+    "Zimbardo prison study",
+    "Stanford prison study",
+    "the Lucifer effect",
+    "Zimbardo experiment"
+   ],
+   "kind": "idea",
+   "sentence": "In 1971 students playing guards in a mock prison treated prisoners cruelly, which was taken to show that roles corrupt people; later archive work suggests the guards were coached, a BBC repeat found no such slide, and the lesson is contested.",
+   "turn": null,
+   "base": "mind",
+   "question": "Did the Stanford prison experiment really prove that power makes people cruel?"
+  },
+  {
+   "id": "polygraph",
+   "type": "idea",
+   "title": "Lie detectors",
+   "aka": [
+    "lie detector",
+    "polygraph test",
+    "lie detector test",
+    "truth machine"
+   ],
+   "kind": "idea",
+   "sentence": "A polygraph records heart rate, breathing and sweat, which change with stress and not with lying alone; a major US review found it does better than chance but is far from reliable, especially for screening, and it can be beaten with practice.",
+   "turn": null,
+   "base": "mind",
+   "question": "Can a lie detector really tell if someone is lying?"
+  },
+  {
+   "id": "study-methods-that-work",
+   "type": "idea",
+   "title": "Study methods that work",
+   "aka": [
+    "how to study",
+    "learning how to learn",
+    "evidence-based study tips",
+    "effective revision"
+   ],
+   "kind": "practice",
+   "sentence": "The study methods with the best evidence are testing yourself, spacing practice out, making your own answers, teaching what you learn and sleeping well, while rereading and highlighting do little.",
+   "turn": null,
+   "base": "mind",
+   "question": "Which study methods actually work, and which are a waste of time?"
+  },
+  {
+   "id": "learning-in-people-and-machines",
+   "type": "idea",
+   "title": "Learning in people and in machines",
+   "aka": [
+    "human learning and machine learning",
+    "how brains and AI learn",
+    "brains versus neural networks learning"
+   ],
+   "kind": "idea",
+   "sentence": "People and machines both learn from experience, reward and replay, and some ideas travel between them, but how each learns differs a great deal, so every comparison is a loose analogy.",
+   "turn": null,
+   "base": "mind",
+   "question": "Do people and AI learn in the same way?"
+  }
+ ],
+ "edges": [
+  {
+   "from": "cold-exposure",
+   "type": "needs",
+   "to": "temperature-control",
+   "why": "Cold water works on the body only through the way it senses cold and tries to hold its temperature, so that comes first.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cold-exposure",
+   "type": "needs",
+   "to": "hormones",
+   "why": "Sudden cold sets off a burst of stress hormones such as adrenaline, which explains the alert, buzzing feeling people report.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cold-exposure",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "A cold dip is a short, chosen stress, so how the body and mind respond to stress helps explain the claimed benefits and the limits.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "cold-exposure",
+   "type": "uses",
+   "to": "clinical-trial",
+   "why": "Whether cold water helps recovery or health can only be judged by fair comparisons, and the best ones are small and short.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "intermittent-fasting",
+   "type": "needs",
+   "to": "metabolism",
+   "why": "What fasting does depends on how the body switches between using food and using stored fuel.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "intermittent-fasting",
+   "type": "needs",
+   "to": "blood-sugar",
+   "why": "Fasting changes blood sugar and insulin, which is why researchers expected benefits beyond weight loss.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "intermittent-fasting",
+   "type": "needs",
+   "to": "digestion",
+   "why": "Timing of meals only makes sense once you know how food is digested and the body fed between meals.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "intermittent-fasting",
+   "type": "uses",
+   "to": "clinical-trial",
+   "why": "Trials that compare fasting plans with ordinary dieting found similar weight loss, which is why the hype is judged smaller than the claims.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "intermittent-fasting",
+   "type": "uses",
+   "to": "confounders",
+   "why": "People who fast by choice often also change what and how much they eat, so simple comparisons can credit fasting for other changes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nootropics",
+   "type": "needs",
+   "to": "drug-action",
+   "why": "Any pill that changes thinking works by acting on particular proteins in the brain, which is also why it can have side effects.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nootropics",
+   "type": "needs",
+   "to": "dose-response",
+   "why": "More of a stimulant does not mean better thinking: effects depend on the amount and on the person, and too much harms.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nootropics",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "Most small gains from stimulants show up as steadier attention, so how attention works helps to read the trials.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nootropics",
+   "type": "needs",
+   "to": "sleep-brain",
+   "why": "Sleep is the best-supported way to protect thinking and memory, so it is the first thing any pill has to beat.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nootropics",
+   "type": "needs",
+   "to": "learning-brain",
+   "why": "To judge whether a pill helps people learn you must know what already does: spaced practice, feedback and sleep.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "nootropics",
+   "type": "uses",
+   "to": "clinical-trial",
+   "why": "Claims about brain supplements need fair trials with healthy volunteers, and most products have none worth trusting.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "gut-brain-axis",
+   "type": "needs",
+   "to": "microbiome",
+   "why": "The idea rests on the microbes in the gut and the chemicals they make.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "gut-brain-axis",
+   "type": "needs",
+   "to": "hormones",
+   "why": "Gut hormones carry signals about food and stress to the brain, one of the better-established routes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "gut-brain-axis",
+   "type": "needs",
+   "to": "neurotransmitters",
+   "why": "Gut microbes help make some of the chemicals the nervous system uses, though how far these reach the brain is debated.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "gut-brain-axis",
+   "type": "needs",
+   "to": "mental-health-basics",
+   "why": "Claims about mood and gut bacteria are only useful once you know how conditions such as depression and anxiety are described and studied.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "gut-brain-axis",
+   "type": "uses",
+   "to": "correlation-cause",
+   "why": "Most human studies compare people whose gut bacteria differ, which cannot show which way the cause runs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "growth-mindset",
+   "type": "needs",
+   "to": "education-learning",
+   "why": "The idea is meant to change how pupils respond to difficulty in school, so it is judged by school results.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "growth-mindset",
+   "type": "needs",
+   "to": "plasticity",
+   "why": "The belief draws on the real finding that the brain changes with practice, though believing this is not the same as learning faster.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "growth-mindset",
+   "type": "confused-with",
+   "to": "self-efficacy",
+   "why": "Both are beliefs that shape effort, but mindset is about whether ability can grow and self-efficacy is about whether you can do one particular task.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "growth-mindset",
+   "type": "uses",
+   "to": "inference-significance",
+   "why": "The debate is about effect size: results can be statistically real yet too small to matter much for a pupil.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "growth-mindset",
+   "type": "uses",
+   "to": "replication-crisis",
+   "why": "Early striking results were not always matched in later, larger studies, which is why the field now tests the idea where it is expected to work.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dunning-kruger",
+   "type": "needs",
+   "to": "metacognition",
+   "why": "The effect is a claim about how well people judge their own knowledge and skill.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dunning-kruger",
+   "type": "needs",
+   "to": "overconfidence-hindsight",
+   "why": "It is one form of being surer than the facts allow, but not the only one, since most people rate themselves above average.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dunning-kruger",
+   "type": "needs",
+   "to": "regression-to-mean",
+   "why": "Part of the pattern appears even with random guesses, because extreme scores drift towards the middle when guesses and results are only loosely related.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dunning-kruger",
+   "type": "uses",
+   "to": "calibration",
+   "why": "Calibration is how machine learning asks the same question: whether stated confidence matches how often the answer is right.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "body-language",
+   "type": "needs",
+   "to": "emotion-expression",
+   "why": "Body language is mostly how feelings show in the face, voice and body, which are ambiguous and vary by context and culture.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "body-language",
+   "type": "needs",
+   "to": "social-cognition",
+   "why": "People read others quickly from faces, voices and posture, and these first impressions are sometimes wrong.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "body-language",
+   "type": "uses",
+   "to": "thresholds-signal-detection",
+   "why": "Spotting a lie by a gesture is a signal-detection problem, and the cues are so weak that observers get it right only a little more often than chance.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "body-language",
+   "type": "uses",
+   "to": "honesty-deception",
+   "why": "Studies of catching liars show people do only a little better than chance, which is why gesture-reading is a poor test of honesty.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mehrabian-93-percent",
+   "type": "needs",
+   "to": "body-language",
+   "why": "The myth is a distortion of real findings that tone and expression matter when judging feelings.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mehrabian-93-percent",
+   "type": "needs",
+   "to": "emotion-expression",
+   "why": "The original studies were about how people judge liking and disliking from words, tone and faces, not about meaning in general.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mehrabian-93-percent",
+   "type": "needs",
+   "to": "language-comprehension",
+   "why": "Understanding ordinary speech depends mostly on the words and sentences, which is the opposite of the slogan.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mehrabian-93-percent",
+   "type": "uses",
+   "to": "experiments-design",
+   "why": "The numbers came from two small lab experiments with single recorded words, so they cannot be stretched to everyday talk.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "adult-attachment",
+   "type": "needs",
+   "to": "attachment",
+   "why": "Adult styles were borrowed from the study of how babies bond with carers, though the link across the years is looser than quizzes suggest.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "adult-attachment",
+   "type": "needs",
+   "to": "close-relationships",
+   "why": "Adult attachment is about how people feel and act with partners, which is the part of relationship research it describes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "adult-attachment",
+   "type": "uses",
+   "to": "personality-measurement",
+   "why": "Attachment is measured with questionnaires, so it has the same issues as personality tests: self-report, scales and cut-offs.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "adult-attachment",
+   "type": "uses",
+   "to": "reliability-validity",
+   "why": "Putting people into boxes loses information, and scores change between tests, so how reliable and valid the types are matters.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "placebo-effect",
+   "type": "needs",
+   "to": "clinical-trial",
+   "why": "The placebo effect is measured by comparing a dummy treatment with no treatment and with the real one, in fair trials.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "placebo-effect",
+   "type": "needs",
+   "to": "experiments-design",
+   "why": "Comparing groups with no treatment is the only way to tell a placebo effect from natural recovery.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "placebo-effect",
+   "type": "needs",
+   "to": "regression-to-mean",
+   "why": "People seek help when symptoms are at their worst, so they tend to improve anyway, which looks like a placebo effect.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "placebo-effect",
+   "type": "needs",
+   "to": "touch-pain",
+   "why": "Pain is where the clearest placebo effects appear, because how much pain is felt depends partly on expectation.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "placebo-effect",
+   "type": "uses",
+   "to": "classical-conditioning",
+   "why": "Part of the response seems to be learned: a pill or ritual that went with real relief can start to bring relief on its own.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mindfulness",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "Mindfulness is training attention to rest on the present moment and to notice when it wanders.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mindfulness",
+   "type": "needs",
+   "to": "emotion-regulation",
+   "why": "Courses aim to change how people relate to difficult feelings, rather than to remove them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mindfulness",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "Many programmes began as ways to cope with long illness and stress, and are still tested mainly for that.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mindfulness",
+   "type": "needs",
+   "to": "therapy-basics",
+   "why": "Mindfulness-based cognitive therapy sits among the talking therapies and is compared with them and with medicine in trials.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mindfulness",
+   "type": "needs",
+   "to": "metacognition",
+   "why": "Learning to notice thoughts as thoughts is a form of watching your own thinking, which overlaps with metacognition.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "positive-thinking",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "Plans with clear goals and obstacles do better than hope alone, which is the main lesson from the research.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "positive-thinking",
+   "type": "needs",
+   "to": "self-efficacy",
+   "why": "Belief that you can do a task helps effort, which is different from expecting that things will simply work out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "positive-thinking",
+   "type": "needs",
+   "to": "wellbeing",
+   "why": "Optimism goes with feeling better and coping well, but that is not the same as changing how events turn out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "positive-thinking",
+   "type": "needs",
+   "to": "behaviour-change",
+   "why": "If-then plans that follow imagining the obstacles help people change habits more than positive imagery alone.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "positive-thinking",
+   "type": "needs",
+   "to": "stress-coping",
+   "why": "Optimists tend to cope with setbacks by facing the problem, which is where the real benefit appears.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifesting",
+   "type": "needs",
+   "to": "positive-thinking",
+   "why": "Manifesting is the extreme form of positive thinking, claiming that thoughts alone bring events, which the research does not support.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifesting",
+   "type": "needs",
+   "to": "confirmation-bias",
+   "why": "Believers notice the times a wish came true and forget the many times it did not.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifesting",
+   "type": "needs",
+   "to": "selection-bias",
+   "why": "We hear stories from the people it seemed to work for, not from the many who tried it and nothing happened.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifesting",
+   "type": "needs",
+   "to": "goal-setting",
+   "why": "What works underneath is setting goals and making plans, which are well supported.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "manifesting",
+   "type": "needs",
+   "to": "pseudoscience",
+   "why": "To see why the claim fails you need the difference between a testable idea and one that explains every result.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pygmalion-effect",
+   "type": "needs",
+   "to": "education-learning",
+   "why": "The effect is a claim about how what teachers expect shapes what pupils learn.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pygmalion-effect",
+   "type": "needs",
+   "to": "self-efficacy",
+   "why": "Pupils who feel believed in may expect more of themselves and try harder, which is one way expectations could pass on.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pygmalion-effect",
+   "type": "needs",
+   "to": "stereotypes-prejudice",
+   "why": "Teacher expectations often start from stereotypes, so the largest effects are reported for groups who are stereotyped.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pygmalion-effect",
+   "type": "needs",
+   "to": "experiments-design",
+   "why": "The 1968 study is a lesson in how weak testing and measuring can make a result look stronger than it was.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "pygmalion-effect",
+   "type": "made-real-by",
+   "to": "feedback-loops",
+   "why": "A model whose decisions shape the data it later learns from can lock in its own predictions, much like a self-fulfilling expectation.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "longevity-science",
+   "type": "needs",
+   "to": "ageing",
+   "why": "Longevity science asks which of the ways cells wear down and repair themselves can be slowed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "longevity-science",
+   "type": "needs",
+   "to": "epigenetics",
+   "why": "Epigenetic clocks estimate biological age from chemical marks on DNA, and are used as research tools, not as proof that ageing slowed.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "longevity-science",
+   "type": "needs",
+   "to": "clinical-trial",
+   "why": "Treatments that extend life in mice have to be tested in people before anyone knows they work.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "longevity-science",
+   "type": "needs",
+   "to": "public-health",
+   "why": "Most extra years in populations came from public health steps such as clean water, vaccines and less smoking.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "longevity-science",
+   "type": "needs",
+   "to": "personalised-medicine",
+   "why": "Advice tailored to a person's own biology is often promised in longevity clinics but is mostly unproven.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "longevity-science",
+   "type": "uses",
+   "to": "regression",
+   "why": "Epigenetic clocks are built by fitting a prediction of age from hundreds of measurements.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-styles",
+   "type": "needs",
+   "to": "education-learning",
+   "why": "The style claim is a popular idea about teaching, so it makes most sense after what research does show about practice, feedback and prior knowledge.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-styles",
+   "type": "needs",
+   "to": "spacing-testing",
+   "why": "Spacing out study and testing yourself help almost everyone, which shows that how you study matters more than a supposed style.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-styles",
+   "type": "needs",
+   "to": "experiments-design",
+   "why": "A fair test of the idea gives people different formats and checks whether each does best in their own style, and reviews found few such tests supported it.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-styles",
+   "type": "needs",
+   "to": "metacognition",
+   "why": "Learners often feel that one way suits them best, but those feelings about learning are poor guides to what actually works.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-styles",
+   "type": "confused-with",
+   "to": "multiple-intelligences",
+   "why": "Both are used to say that each pupil needs teaching of a different kind, yet one is about abilities and the other about preferred formats, and neither has good support for tailoring lessons.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "left-right-brain",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "The true part of the story is that different regions take the lead in different jobs, and the two sides are not identical.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "left-right-brain",
+   "type": "needs",
+   "to": "lesion-studies",
+   "why": "Split-brain and damage studies showed that the halves can specialise, which is where the popular story began.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "left-right-brain",
+   "type": "needs",
+   "to": "brain-imaging",
+   "why": "A scan study of over a thousand people tested whether anyone relies mostly on one side and found no such person.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "left-right-brain",
+   "type": "confused-with",
+   "to": "creativity",
+   "why": "The myth says creative people are right-brained, but creative thinking draws on many regions working together.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-percent-brain",
+   "type": "needs",
+   "to": "brain-regions",
+   "why": "Every region has jobs, which is why no large area of the brain is left idle.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-percent-brain",
+   "type": "needs",
+   "to": "lesion-studies",
+   "why": "Damage to almost any part of the brain causes some loss of ability, which would not happen if most of it were spare.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-percent-brain",
+   "type": "needs",
+   "to": "brain-energy",
+   "why": "An organ that uses about a fifth of the body's energy at rest would be a costly waste if nine tenths of it did nothing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-percent-brain",
+   "type": "needs",
+   "to": "brain-imaging",
+   "why": "Scans show activity in all regions over a day, though they give only an indirect picture of what the brain is doing.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-percent-brain",
+   "type": "needs",
+   "to": "plasticity",
+   "why": "What is true underneath is that the brain keeps changing with experience, so learning rewires used areas rather than switching on unused ones.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-thousand-hours",
+   "type": "needs",
+   "to": "skill-acquisition",
+   "why": "The rule is a claim about how skill grows with practice, which is the topic it tries to put a number on.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-thousand-hours",
+   "type": "needs",
+   "to": "expertise",
+   "why": "The study behind it compared the best violinists with less accomplished ones, and expertise research asks what else separates experts.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-thousand-hours",
+   "type": "needs",
+   "to": "iq-heritability",
+   "why": "Heritability reminds us that talk of 'what explains skill' means differences within a group, and that genes and environment both play a part.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-thousand-hours",
+   "type": "needs",
+   "to": "inference-significance",
+   "why": "Saying practice explains a share of the differences in performance is an effect size, and it ranged from a large share in games to under one percent in some professions.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "power-posing",
+   "type": "needs",
+   "to": "replication-crisis",
+   "why": "It became a well-known case of a striking finding that did not hold up when another team repeated it with more people.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "power-posing",
+   "type": "needs",
+   "to": "inference-significance",
+   "why": "The first study was small, and small samples can give a significant result that overstates how big or real an effect is.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "power-posing",
+   "type": "needs",
+   "to": "multiple-testing",
+   "why": "One of the original authors later said the work involved trying many analyses, which makes chance findings more likely.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "power-posing",
+   "type": "needs",
+   "to": "hormones-behaviour",
+   "why": "The original claim was that posture changed testosterone and cortisol, hormones that affect stress and behaviour, which the replication did not find.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ego-depletion",
+   "type": "needs",
+   "to": "self-control",
+   "why": "The tank idea is a theory of why self-control sometimes fails, so it builds on what is known about holding back for later reward.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ego-depletion",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Holding goals in mind and resisting distraction takes effort, but the effort does not seem to deplete a single store.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ego-depletion",
+   "type": "needs",
+   "to": "replication-crisis",
+   "why": "It is one of the best-known effects that large multi-lab replications failed to find.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ego-depletion",
+   "type": "needs",
+   "to": "flow-fatigue",
+   "why": "What is true underneath is that sustained effort tires us and absorbing tasks feel easy, though why is still argued.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ego-depletion",
+   "type": "needs",
+   "to": "habit-goal-control",
+   "why": "If effortful choices are the problem, habits and cues let people act without relying on willpower in the moment.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mozart-effect",
+   "type": "needs",
+   "to": "transfer-of-learning",
+   "why": "The claim is that a short experience of music helps with a different kind of thinking, which is far transfer and is seldom found.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mozart-effect",
+   "type": "needs",
+   "to": "replication-crisis",
+   "why": "A single small study was turned into a large claim, and later reviews did not confirm the special effect.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mozart-effect",
+   "type": "needs",
+   "to": "prenatal-infancy",
+   "why": "The story was sold to parents as a way to boost babies, but the original study tested college students for a few minutes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mozart-effect",
+   "type": "needs",
+   "to": "pseudoscience",
+   "why": "The baby-music claims spread through products and policy faster than the evidence for them.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "attention-span-myth",
+   "type": "needs",
+   "to": "attention-mind",
+   "why": "The real subject is how attention picks a few things to process, which does not come in one fixed length of time.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "attention-span-myth",
+   "type": "needs",
+   "to": "divided-attention",
+   "why": "People switching between phone and task do worse, which is a real problem that differs from a shrinking span.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "attention-span-myth",
+   "type": "needs",
+   "to": "flow-fatigue",
+   "why": "People can stay absorbed in a well-matched task for hours, which a fixed eight second limit cannot explain.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "attention-span-myth",
+   "type": "needs",
+   "to": "social-networks-media",
+   "why": "The claim is aimed at phones and feeds, which do compete for attention, but that is a separate question from a shrinking span.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "attention-span-myth",
+   "type": "needs",
+   "to": "peer-review",
+   "why": "The figure came from a consumer report that was not checked by other scientists, which is why it should not be trusted.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "brain-training",
+   "type": "needs",
+   "to": "transfer-of-learning",
+   "why": "The question is whether practice on one task carries over to others, and the evidence is that near tasks gain a little and far ones almost not at all.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "brain-training",
+   "type": "needs",
+   "to": "working-memory",
+   "why": "Many games train working memory, and people get better at the trained task without a general gain in memory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "brain-training",
+   "type": "needs",
+   "to": "plasticity",
+   "why": "The brain does change with practice, but what changes is tied to what is practised.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "brain-training",
+   "type": "needs",
+   "to": "cognitive-control",
+   "why": "Games are sold as strengthening focus and control, which reviews have not shown to carry beyond the game.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "brain-training",
+   "type": "needs",
+   "to": "experiments-design",
+   "why": "Weak studies lacked fair control groups, which is why careful trials matter for judging such claims.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "goodharts-law",
+   "type": "made-real-by",
+   "to": "brain-training",
+   "why": "The game score becomes the target, so people improve at the score without gaining the broad ability it was meant to stand for.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "alpha-wolves",
+   "type": "needs",
+   "to": "cooperation-evolution",
+   "why": "A wolf pack works as a family whose members help raise young and hunt together, which fits how helping kin can pay off in evolution.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "alpha-wolves",
+   "type": "needs",
+   "to": "group-dynamics",
+   "why": "The alpha story was borrowed to explain human groups and leaders, though groups of people differ from wolf families.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "alpha-wolves",
+   "type": "needs",
+   "to": "animal-communication",
+   "why": "Signals such as showing submission look like rank battles among captive strangers, but in a family pack they fit young animals and their parents.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "alpha-wolves",
+   "type": "needs",
+   "to": "social-learning",
+   "why": "In a family pack young animals grow up among adults, one way animals pick up skills by watching what others do.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "alpha-wolves",
+   "type": "needs",
+   "to": "evolution-psychology",
+   "why": "Claims about 'alpha' behaviour in people use animals as a guide to human nature, a kind of story that is hard to test.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dopamine-detox",
+   "type": "needs",
+   "to": "dopamine-reward",
+   "why": "Dopamine cells signal when something is better than expected, so they teach the brain what to repeat and are not a tank of pleasure.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dopamine-detox",
+   "type": "needs",
+   "to": "reward-circuit",
+   "why": "Wanting something and enjoying it rest on partly different systems, so dopamine is not simply 'pleasure'.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dopamine-detox",
+   "type": "needs",
+   "to": "habituation",
+   "why": "Getting used to a constant signal is real, and it is the better explanation for why some things stop feeling special.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dopamine-detox",
+   "type": "needs",
+   "to": "reward-schedules",
+   "why": "Phones and feeds give rewards at unpredictable moments, which is what keeps people checking, with no need to drain a chemical.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dopamine-detox",
+   "type": "needs",
+   "to": "habit-goal-control",
+   "why": "A break may work by removing cues for a habit and letting goal-directed choice take over, which is a change of habit, not of chemistry.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "dopamine-detox",
+   "type": "needs",
+   "to": "behaviour-change",
+   "why": "The sensible part of the idea is the usual advice about cues and easy next steps.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "love-languages",
+   "type": "needs",
+   "to": "close-relationships",
+   "why": "The claim is about what makes couples satisfied, which research links to responsiveness, support and shared time.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "love-languages",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "A forced-choice quiz that sorts people into one type is only useful if it is repeatable and measures what it says it measures.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "love-languages",
+   "type": "needs",
+   "to": "confirmation-bias",
+   "why": "People easily see themselves in a short description of types and then notice the times it fits.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "love-languages",
+   "type": "needs",
+   "to": "measurement-validity",
+   "why": "A review of ten studies found none supported the main claims, so the quiz does not capture a real need to be matched.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "myers-briggs",
+   "type": "needs",
+   "to": "personality-traits",
+   "why": "Psychologists describe personality with a few continuous traits such as the Big Five, which predict more than types do.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "myers-briggs",
+   "type": "needs",
+   "to": "personality-measurement",
+   "why": "The test is a questionnaire, so its worth depends on repeatable, valid and honest answers.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "myers-briggs",
+   "type": "needs",
+   "to": "reliability-validity",
+   "why": "Retest studies found many people moved to another type, which is a problem of reliability, and the test has little proof of validity.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stanford-prison-experiment",
+   "type": "needs",
+   "to": "obedience",
+   "why": "Like the shock studies, it was used to argue that situations push ordinary people into harm, and both have been questioned.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stanford-prison-experiment",
+   "type": "needs",
+   "to": "group-dynamics",
+   "why": "The question is how roles and group pressure shape behaviour, and the BBC repeat suggests that leadership and shared identity matter.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stanford-prison-experiment",
+   "type": "needs",
+   "to": "ethics-research",
+   "why": "The study was stopped early after distress and is a standard case in discussions of consent and protection from harm.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stanford-prison-experiment",
+   "type": "needs",
+   "to": "replication-crisis",
+   "why": "It was never repeated exactly, and the later archive and BBC work show why repeats and open records matter.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "stanford-prison-experiment",
+   "type": "needs",
+   "to": "experiments-design",
+   "why": "Participants who guess what is wanted may act it out, so a study with no control and coached guards cannot show that roles alone caused the cruelty.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "polygraph",
+   "type": "needs",
+   "to": "thresholds-signal-detection",
+   "why": "Deciding how strong a reaction counts as a lie trades missed liars against wrongly accused honest people, which is the trade signal detection describes.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "polygraph",
+   "type": "needs",
+   "to": "base-rates",
+   "why": "When few people tested are guilty, even a fairly accurate test flags many innocent people for every liar it catches.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "polygraph",
+   "type": "needs",
+   "to": "emotion-expression",
+   "why": "The machine reads arousal, and fear of being doubted looks the same as the guilt it is meant to find.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "polygraph",
+   "type": "needs",
+   "to": "honesty-deception",
+   "why": "Lying covers everything from white lies to fraud, so there is no single bodily mark for a machine to find.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "polygraph",
+   "type": "needs",
+   "to": "confusion-matrix",
+   "why": "Counting liars caught, liars missed and honest people accused shows how a test with decent accuracy can still do harm.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "study-methods-that-work",
+   "type": "needs",
+   "to": "spacing-testing",
+   "why": "Testing yourself and spacing practice out are the two best-supported methods, so the guide to study methods builds on that page.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "study-methods-that-work",
+   "type": "needs",
+   "to": "education-learning",
+   "why": "The guide applies what learning science has found about how people learn in school.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "study-methods-that-work",
+   "type": "needs",
+   "to": "metacognition",
+   "why": "Choosing a method well depends on judging honestly what you do and do not yet know.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "generation-effect",
+   "type": "part-of",
+   "to": "study-methods-that-work",
+   "why": "Working out an answer yourself, not just reading it, is one of the methods that helps memory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "drawing-effect",
+   "type": "part-of",
+   "to": "study-methods-that-work",
+   "why": "Drawing a concept is a study method that helps recall more than writing it out.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "production-effect",
+   "type": "part-of",
+   "to": "study-methods-that-work",
+   "why": "Saying material aloud is a cheap study method that helps memory.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "protege-effect",
+   "type": "part-of",
+   "to": "study-methods-that-work",
+   "why": "Preparing to teach what you are learning is a study method with decent evidence.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "deliberate-practice",
+   "type": "part-of",
+   "to": "study-methods-that-work",
+   "why": "Practice aimed at a weakness with feedback is the method behind most skill learning.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "spacing-testing",
+   "type": "part-of",
+   "to": "study-methods-that-work",
+   "why": "Spacing and self-testing are the best-supported study methods.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "mnemonics-expertise",
+   "type": "part-of",
+   "to": "study-methods-that-work",
+   "why": "Memory techniques such as the method of loci are study tools for lists and sequences.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "study-methods-that-work",
+   "type": "uses",
+   "to": "sleep-debt",
+   "why": "Memory settles during sleep, so cutting sleep to study more tends to defeat its own purpose.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "study-methods-that-work",
+   "type": "uses",
+   "to": "exercise-brain",
+   "why": "Regular exercise is among the habits linked with better mood and thinking, though effects on learning are modest.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-styles",
+   "type": "confused-with",
+   "to": "study-methods-that-work",
+   "why": "People often take good study advice to mean matching material to a favourite style, which has not been shown to help.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "brain-training",
+   "type": "confused-with",
+   "to": "study-methods-that-work",
+   "why": "Brain games promise to train thinking in general, while the methods with evidence train a particular skill or subject.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "ten-thousand-hours",
+   "type": "confused-with",
+   "to": "deliberate-practice",
+   "why": "The ten thousand hour rule is often taken to mean any long practice works, but it is the focused, feedback-rich kind that counts.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "learning",
+   "why": "The comparison starts from what a machine learning system does when it learns from examples.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "memory-consolidation",
+   "why": "Sleep-time consolidation of memories is one of the human processes that machine learning has borrowed from.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "experience-replay",
+   "why": "Replaying stored experiences is the machine counterpart of consolidation, with loose resemblance only.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "td-learning",
+   "why": "Reward prediction error in the brain's dopamine system matches the error signal in temporal-difference learning.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "dopamine-reward",
+   "why": "Dopamine cells signal better-than-expected outcomes, the biological twin of a learning signal.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "habit-goal-control",
+   "why": "Habitual versus planned choice has been modelled with model-free versus model-based reinforcement learning.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "few-example-learning",
+   "why": "Children learn words from a few examples, which machine learning still struggles to match.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "needs",
+   "to": "spacing-testing",
+   "why": "Spacing and testing help human memory, while machines are trained on repeated passes over data with no forgetting curve.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  },
+  {
+   "from": "learning-in-people-and-machines",
+   "type": "uses",
+   "to": "study-methods-that-work",
+   "why": "Study advice shows where human learning differs from training a model: people need rest, feedback and meaning.",
+   "status": "draft",
+   "by": "auto-2026-12"
+  }
+ ],
+ "review": [
+  {
+   "id": "cold-exposure",
+   "tier": "H",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "intermittent-fasting",
+   "tier": "H",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "nootropics",
+   "tier": "H",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "gut-brain-axis",
+   "tier": "H",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Machine learning is often used to predict health from gut-microbe data (supervised, overfitting), where small samples make false patterns easy to find; the link is to the method, not to the gut-brain idea itself."
+  },
+  {
+   "id": "growth-mindset",
+   "tier": "H",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "dunning-kruger",
+   "tier": "H",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Calibration asks the same question of a model: does its stated confidence match how often it is right? The analogy is loose, since models have no beliefs about their own skill in the human sense."
+  },
+  {
+   "id": "body-language",
+   "tier": "H",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Emotion-recognition software is a supervised model trained on labelled faces (supervised, labels) and meets the same problem: the same expression does not reliably mean the same feeling."
+  },
+  {
+   "id": "mehrabian-93-percent",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "adult-attachment",
+   "tier": "H",
+   "level": "degree",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "placebo-effect",
+   "tier": "H",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "The controlled comparison used to separate placebo from real effects is the same logic as an A/B test (ab-test); the link is loose because a model has no expectations to change."
+  },
+  {
+   "id": "mindfulness",
+   "tier": "H",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "positive-thinking",
+   "tier": "H",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "manifesting",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "pygmalion-effect",
+   "tier": "H",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "A model whose predictions change what happens next, and so the data it later learns from, repeats the self-fulfilling pattern (feedback-loops); the analogy is loose because no model holds expectations."
+  },
+  {
+   "id": "longevity-science",
+   "tier": "H",
+   "level": "degree",
+   "ai": "strong",
+   "aiHow": "Epigenetic age clocks are penalised regression models fitted to chemical marks on DNA to predict age (regression, regularisation, supervised)."
+  },
+  {
+   "id": "learning-styles",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "left-right-brain",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "ten-percent-brain",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "ten-thousand-hours",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "power-posing",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "ego-depletion",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "mozart-effect",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "attention-span-myth",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "brain-training",
+   "tier": "M",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Machine transfer learning works when the new task shares structure with the old one, the same condition under which game practice would carry over to people; the analogy is loose, and the Goodhart link is about measures and targets, not about how machines learn."
+  },
+  {
+   "id": "alpha-wolves",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "dopamine-detox",
+   "tier": "M",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "The true part, dopamine as a signal of better-than-expected reward, inspired temporal-difference learning in AI (td-learning, reinforcement); the detox claim itself has no link to AI, and the brain-chemical picture is much looser than the algorithm."
+  },
+  {
+   "id": "love-languages",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "myers-briggs",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "stanford-prison-experiment",
+   "tier": "M",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "polygraph",
+   "tier": "M",
+   "level": "school",
+   "ai": "some",
+   "aiHow": "Choosing how strong a signal counts as a lie is the same threshold choice a classifier makes, with the same trade-off between false alarms and misses (confusion-matrix, precision-recall, cost-sensitive); the polygraph itself is not a machine learning system, so the link is a shared idea."
+  },
+  {
+   "id": "study-methods-that-work",
+   "tier": "L",
+   "level": "school",
+   "ai": "none",
+   "aiHow": ""
+  },
+  {
+   "id": "learning-in-people-and-machines",
+   "tier": "L",
+   "level": "degree",
+   "ai": "some",
+   "aiHow": "Replay in learning, prediction-error learning (td-learning) and model-free versus model-based choice were borrowed in both directions, but human learning differs in many ways, so each comparison is loose."
+  }
+ ],
+ "aiSummary": {
+  "strongest": [
+   "longevity-science",
+   "gut-brain-axis",
+   "dunning-kruger",
+   "body-language",
+   "placebo-effect",
+   "pygmalion-effect",
+   "brain-training"
+  ],
+  "none": [
+   "cold-exposure",
+   "intermittent-fasting",
+   "nootropics",
+   "growth-mindset",
+   "mehrabian-93-percent",
+   "adult-attachment",
+   "mindfulness",
+   "positive-thinking",
+   "manifesting",
+   "learning-styles",
+   "left-right-brain",
+   "ten-percent-brain",
+   "ten-thousand-hours",
+   "power-posing",
+   "ego-depletion",
+   "mozart-effect",
+   "attention-span-myth",
+   "alpha-wolves",
+   "love-languages",
+   "myers-briggs",
+   "stanford-prison-experiment",
+   "study-methods-that-work"
+  ],
+  "note": "Most of these ideas are about people, so most meet AI only loosely or not at all. The honest strong links are automation bias, the ELIZA effect, the Matthew effect and longevity science."
+ }
+}

@@ -7,7 +7,9 @@
      node tools/discover/check-fields.mjs <file.json> [...]     just these files
 
    A file passes when:
-   - it has 30 to 50 new ideas, each with id, title, kind, sentence, question and a review note;
+   - it has 30 to 50 new ideas, each with id, title, kind, sentence, question and a review note
+     (a draft piece marked "fragment": true may be smaller and skips the count, sources and summary checks);
+   - its ideas share the file's proposed base, or, when the proposed base id is "mixed", each sits in a base that already exists;
    - no id or title clashes with an idea or school topic already in glassbox, or with another file;
    - every link uses a link type from ontology/vocab/link-types.json, is not a derived type,
      and points at something that exists (an idea in the store, or a new idea in the same file);
@@ -25,6 +27,7 @@ const LT = Object.fromEntries(S.vocab.linkTypes.map(t => [t.id, t]));
 const storeIdeas = new Map(S.ideas.map(n => [n.id, n]));
 const storeTopics = new Map(S.topics.map(n => [n.id, n]));
 const KINDS = Object.keys(S.vocab.kinds);
+const BASES = (Array.isArray(S.vocab.bases) ? S.vocab.bases.map(b => b.id) : Object.keys(S.vocab.bases));
 const BAN = /\b(crucial|essential|fundamental|leverage[sd]?|underpin\w*|delve\w*|robust\w*|seamless\w*|pivotal|vital|cornerstone|game-changing|revolutioni[sz]\w*|tapestry|realm)\b|it's worth noting|in today's world|\bunlock\w*/i;
 const norm = s => String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ').trim();
 
@@ -46,8 +49,9 @@ for (const file of files){
   const nodes = Array.isArray(d.nodes) ? d.nodes : [], edges = Array.isArray(d.edges) ? d.edges : [], review = Array.isArray(d.review) ? d.review : [];
   if (!d.field) bad('no "field"');
   if (!d.proposedBase || !d.proposedBase.id) bad('no "proposedBase" with an id');
-  if (!Array.isArray(d.sources) || d.sources.length < 2) bad('needs at least two research sources in "sources"');
-  if (nodes.length < 30 || nodes.length > 50) bad(`has ${nodes.length} ideas; want 30 to 50`);
+  const frag = d.fragment === true;
+  if (!frag && (!Array.isArray(d.sources) || d.sources.length < 2)) bad('needs at least two research sources in "sources"');
+  if (!frag && (nodes.length < 30 || nodes.length > 50)) bad(`has ${nodes.length} ideas; want 30 to 50`);
 
   const newIds = new Set(), admittedIds = new Set();
   for (const n of nodes){
@@ -71,7 +75,9 @@ for (const file of files){
     if (!n.sentence || n.sentence.length < 20 || n.sentence.length > 300) bad(`${at}: sentence must be 20 to 300 characters`);
     if (!n.question || !n.question.trim().endsWith('?')) bad(`${at}: needs a learner's question ending in "?"`);
     if (n.turn !== null) bad(`${at}: turn must be null`);
-    if (d.proposedBase && n.base !== d.proposedBase.id) bad(`${at}: base "${n.base}" differs from the file's proposed base "${d.proposedBase.id}"`);
+    if (d.proposedBase && d.proposedBase.id === 'mixed'){
+      if (!BASES.includes(n.base)) bad(`${at}: base "${n.base}" is not a base in bases.json`);
+    } else if (d.proposedBase && n.base !== d.proposedBase.id) bad(`${at}: base "${n.base}" differs from the file's proposed base "${d.proposedBase.id}"`);
     for (const k of ['title', 'sentence', 'question']){
       if (String(n[k] || '').includes('—')) bad(`${at}: em dash in ${k}`);
       const m = String(n[k] || '').match(BAN); if (m) bad(`${at}: banned word "${m[0]}" in ${k}`);
@@ -148,7 +154,7 @@ for (const file of files){
   const noneRated = review.filter(r => r.ai === 'none').map(r => r.id).sort();
   const noneListed = [...(sum.none || [])].sort();
   if (noneRated.join() !== noneListed.join()) bad(`aiSummary.none should list exactly the ideas rated none (${noneRated.length}), not ${noneListed.length}`);
-  if (!Array.isArray(sum.strongest) || !sum.strongest.length) bad('aiSummary.strongest is empty');
+  if (!frag && (!Array.isArray(sum.strongest) || !sum.strongest.length)) bad('aiSummary.strongest is empty');
   for (const id of sum.strongest || []){
     if (!newIds.has(id)) bad(`aiSummary.strongest names ${id}, which is not a new idea here`);
     else if (rev.get(id) && rev.get(id).ai === 'none') bad(`aiSummary.strongest names ${id}, which is rated none`);
