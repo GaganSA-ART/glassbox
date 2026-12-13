@@ -106,3 +106,10 @@
 {"id": "m1206f", "who": "Year 13 pupil", "q": "roots of unity", "expect": {"focus": "ma-complex"}}
 {"id": "m1206g", "who": "Year 12 pupil", "q": "unit circle", "expect": {"focus": "ma-trigonometry"}}
 {"id": "m1206h", "who": "Year 10 pupil", "q": "laws of indices", "expect": {"focus": "ma-exponentials"}}
+{"id": "w1212a", "who": "Year 10 pupil", "q": "how are fuels connected to the greenhouse effect", "expect": {"intent": "connect", "path": ["ch-fuels", "greenhouse"], "max_steps": 1}}
+{"id": "w1212b", "who": "Year 10 pupil", "q": "What do I need before momentum?", "expect": {"intent": "before", "focus": "momentum", "mentions": ["speed-velocity"]}}
+{"id": "w1212c", "who": "Year 12 pupil", "q": "What do I need before synaptic plasticity?", "expect": {"intent": "before", "focus": "synaptic-plasticity", "mentions": ["synapse"]}}
+{"id": "w1212d", "who": "Year 8 pupil", "q": "how are percentages connected to inflation", "expect": {"intent": "connect", "path": ["ma-percentages", "inflation"], "max_steps": 1}}
+{"id": "w1212e", "who": "Year 11 pupil", "q": "how are quadratics connected to projectile motion", "expect": {"intent": "connect", "path": ["ma-quadratics", "projectiles"], "max_steps": 1}}
+{"id": "w1212f", "who": "Year 11 pupil", "q": "DNA replication", "expect": {"focus": "dna-replication"}}
+{"id": "w1212g", "who": "Year 10 pupil", "q": "communicable diseases", "expect": {"focus": "bi-health"}}
