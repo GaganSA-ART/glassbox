@@ -4,6 +4,7 @@
      GET  /api/ask?q=…      a grounded answer as JSON; &style=young asks a model to reword it,
                             and the rewording is only returned if it passes the checks below
      POST /api/signal       opt-in, anonymous learning signals (no ids, no IP, daily counts)
+     POST /api/gap          a question glassbox could not answer, sent only when the reader taps Send
      /auth/*, /api/me, /api/progress   sign in with Google or Apple and keep progress (accounts.mjs)
    This file has no imports of the graph or engine, so it can be tested in Node; index.mjs
    wires them in at deploy time. */
@@ -98,6 +99,37 @@ export async function signal(body, env){
   return new Response(null, {status: 204, headers: CORS});
 }
 
+/* ---------- Questions glassbox could not answer ----------
+   Sent only when a reader taps "Send this question" under an answer that missed. Only the words
+   are kept, scrubbed of anything that looks like contact details, with the day and the idea the
+   engine landed on nearest. No account, device, cookie or IP address. tools/learn/gaps.mjs reads
+   them each week; nothing reaches the map until a person has checked it. */
+export function scrub(q){
+  return String(q || '')
+    .replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, ' ')                       // email addresses
+    .replace(/\b(?:https?:\/\/|www\.)\S+/gi, ' ')                           // links
+    .replace(/(^|\s)@\w+/g, '$1')                                          // @handles
+    .replace(/\+?\d[\d\s().-]{4,}\d/g, m => (m.replace(/\D/g, '').length >= 5 ? ' ' : m))   // phone and other long numbers
+    .replace(/\b[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b/gi, ' ')               // UK postcodes
+    .replace(/\s+/g, ' ').trim().slice(0, 200).trim();
+}
+export const GAP_SCHEMA = 'CREATE TABLE IF NOT EXISTS gaps (day TEXT NOT NULL, q TEXT NOT NULL, near TEXT NOT NULL DEFAULT \'\', n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, q))';
+const GAPS_PER_DAY = 3000;   // a ceiling, so a flood cannot fill the database
+let gapReady = null;
+export async function gap(body, env){
+  const q = body && typeof body.q === 'string' ? scrub(body.q).toLowerCase() : '';
+  const near = body && typeof body.near === 'string' && /^[a-z0-9-]{1,48}$/.test(body.near) ? body.near : '';
+  if (q.length < 4 || !/[a-z]{2}/.test(q)) return json({error: 'Send a question of a few words.'}, 400);
+  if (!env || !env.DB) return json({stored: false});
+  try {
+    await (gapReady = gapReady || env.DB.prepare(GAP_SCHEMA).run().catch(e => { gapReady = null; throw e; }));
+    const day = new Date().toISOString().slice(0, 10);
+    await env.DB.prepare('INSERT INTO gaps (day, q, near, n) SELECT ?1, ?2, ?3, 1 WHERE (SELECT COUNT(*) FROM gaps WHERE day = ?1) < ?4 ON CONFLICT(day, q) DO UPDATE SET n = n + 1')
+      .bind(day, q, near, GAPS_PER_DAY).run();
+    return json({stored: true});
+  } catch (e) { console.error('question not stored:', e && e.message); return json({stored: false}); }
+}
+
 /* ---------- Router ---------- */
 export function makeHandler({E, graph, fetchImpl}){
   const nodeDoc = nodeIndex(graph);
@@ -140,6 +172,10 @@ export function makeHandler({E, graph, fetchImpl}){
         links: a.edges.map(id => E.edge(id)).filter(Boolean).map(e => ({id: e.id, from: e.from, type: e.type, to: e.to, why: e.why, status: e.status}))}};
       if (url.searchParams.get('style') === 'young'){ const r = await reword(a, env, fetchImpl || fetch); out.reworded = r.text ? E.fill(r.text, a.labels) : null; out.rewording = r.reason; }
       return json(out, 200, {'Cache-Control': 'public, max-age=300'});
+    }
+    if (url.pathname === '/api/gap' && request.method === 'POST'){
+      let body = null; try { body = await request.json(); } catch (e) {}
+      return gap(body, env);
     }
     if (url.pathname === '/api/signal' && request.method === 'GET') return json({storing: !!env.DB});
     if (url.pathname === '/api/signal' && request.method === 'POST'){

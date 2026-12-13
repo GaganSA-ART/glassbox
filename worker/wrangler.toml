@@ -9,7 +9,7 @@ compatibility_date = "2026-11-01"
 [assets]
 directory = "../dist"
 binding = "ASSETS"
-run_worker_first = ["/mcp", "/api/ask", "/api/signal"]
+run_worker_first = ["/mcp", "/api/ask", "/api/signal", "/api/gap"]
 
 # Optional: anonymous learning signals. Create the database with
 #   npx wrangler d1 create glassbox-signals

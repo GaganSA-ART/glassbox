@@ -23,5 +23,18 @@ if (!(b.answer.focus || []).includes('study-methods-that-work')) fails.push(`stu
 if (served !== 1) fails.push(`meaning.json should be fetched once per worker, was fetched ${served} times`);
 const none = await (await handle(new Request('https://glassbox.page/api/ask?q=' + encodeURIComponent('Where does the periodic table fit?')), {})).json();
 if (!none.text) fails.push('without the site files the engine should still answer by name');
+/* Sent questions: scrubbed, counted per day, nothing else kept. Runs on node:sqlite, as D1 does on SQLite. */
+const {DatabaseSync} = await import('node:sqlite');
+const db = new DatabaseSync(':memory:');
+const DB = {prepare: sql => { const st = (...args) => ({run: async () => { db.prepare(sql).run(...args); return {success: true}; }}); const o = st(); o.bind = (...a) => st(...a); return o; }};
+const post = async (body, env) => { const r = await handle(new Request('https://glassbox.page/api/gap', {method: 'POST', body: JSON.stringify(body)}), env); return {status: r.status, body: await r.json()}; };
+const g1 = await post({q: 'What is a Zorbulon? email me sam@example.com', near: 'cells'}, {DB});
+await post({q: 'what is a zorbulon? email me sam@example.com', near: 'cells'}, {DB});
+const rows = db.prepare('SELECT * FROM gaps').all();
+if (!(g1.body.stored && rows.length === 1 && rows[0].n === 2 && !/@|example/.test(rows[0].q) && rows[0].q === rows[0].q.toLowerCase() && Object.keys(rows[0]).sort().join() === 'day,n,near,q'))
+  fails.push(`gap stored scrubbed and counted, nothing else: ${JSON.stringify(rows)}`);
+if ((await post({q: 'hi'}, {DB})).status !== 400) fails.push('a question of one word is refused');
+if ((await post({q: 'what is a zorbulon', near: 'not an id!'}, {DB})).status !== 200 || db.prepare("SELECT COUNT(*) c FROM gaps WHERE near = 'not an id!'").get().c) fails.push('a bad nearest id is dropped, not stored');
+if ((await post({q: 'what is a zorbulon'}, {})).body.stored !== false) fails.push('without a database it says nothing was stored');
 if (fails.length){ console.error(`api: ${fails.length} failed\n  ` + fails.join('\n  ')); process.exit(1); }
-console.log('api: answers by meaning, as the site does (4 checks pass)');
+console.log('api: answers by meaning, as the site does; sent questions are scrubbed and counted (8 checks pass)');

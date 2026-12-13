@@ -548,6 +548,31 @@ function traceSteps(a){
     return {id, color: T && T.color !== '#ffffff' ? T.color : '#3E62D6', dash: T && T.dash ? T.dash : []};
   });
 }
+/* When an answer misses, the reader may send the question so glassbox can cover it. Nothing is sent
+   unless they tap Send; the worker scrubs it and keeps no id or address (see privacy.html). */
+const gapSent = (() => { try { return new Set(JSON.parse(sessionStorage.getItem('glassbox.sent') || '[]')); } catch (e) { return new Set(); } })();
+const gapKey = q => q.trim().toLowerCase().replace(/\s+/g, ' ');
+function gapBox(q, a){
+  const sent = gapSent.has(gapKey(q));
+  return `<aside class="gapask${sent ? ' sent' : ''}" aria-live="polite">
+    <p class="gk">${a.ok ? 'Not what you asked?' : 'glassbox cannot answer this yet.'}</p>
+    <p class="gt">${sent ? 'Sent. Thank you.' : 'Send the question and it can be covered: questions are read each week, and a person checks every new idea before it appears.'}</p>
+    ${sent ? '' : `<button class="btn s gsend" type="button">Send this question</button><small>Only the words are sent. Please leave out your name and anything about you.</small>`}
+  </aside>`;
+}
+function wireGap(box, q, a){
+  const b = $('.gsend', box); if (!b) return;
+  b.addEventListener('click', async () => {
+    const el = b.closest('.gapask'); b.disabled = true; b.textContent = 'Sending…';
+    let ok = false;
+    try { const r = await fetch('/api/gap', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({q, near: (a.focus || [])[0] || ''})}); ok = r.ok; } catch (e) {}
+    if (ok){ gapSent.add(gapKey(q)); try { sessionStorage.setItem('glassbox.sent', JSON.stringify([...gapSent])); } catch (e) {} }
+    el.classList.toggle('sent', ok);
+    $('.gt', el).textContent = ok ? 'Sent. Thank you. glassbox gathers these each week, and a person checks every new idea before it appears.' : 'It could not be sent just now. Please try again later.';
+    if (ok){ b.remove(); $('small', el)?.remove(); } else { b.disabled = false; b.textContent = 'Send this question'; }
+  });
+}
+
 /* Two things typed into Find ("displacement and gradient descent") become a question about the route between them. */
 const ROUTE_SPLIT = /^\s*(?:how (?:is|are|does|do)\s+)?(.+?)\s+(?:and|to|with|vs\.?|versus|→|->)\s+(.+?)(?:\s+(?:connected|related|linked))?\s*\??\s*$/i;
 function routeQuestion(q){
@@ -578,8 +603,10 @@ function routeLens(box, q){
         <ol>${used.map(e => `<li><code>${esc(e.from)}</code> <span class="btype sm" style="--tc:${LTY(e.type).color}"><i class="${(LTY(e.type).dash || []).length ? 'dash' : ''}"></i>${esc(LTY(e.type).label)}</span> <code>${esc(e.to)}</code></li>`).join('')}</ol>
         <p>Every sentence above is put together from these links, their reasons and the definitions of the ideas they join. Nothing else is added.</p></details>` : ''}
     </article>
+    ${(!a.ok || a.partial) ? gapBox(q, a) : ''}
     ${a.path.length > 1 && C[a.path[a.path.length - 1]] ? `<div class="cta lcta"><a class="btn p" href="#dive/${a.path[a.path.length - 1]}">Fly to ${esc(nodeTitle(a.path[a.path.length - 1]))} <span class="ar">→</span></a></div>` : ''}
   </div>`;
+  wireGap(box, q, a);
   const at = atlasInst.page;
   if (at){ if (a.path.length > 1) at.trace(traceSteps(a)); else if (a.focus[0] && atlasParse(a.focus[0])) at.select(atlasParse(a.focus[0])); }
 }
