@@ -43,8 +43,8 @@ const homeStage = id => C[id].st;
 const stretch = st => G.journey.filter(id => homeStage(id) === st && !O.BASES[C[id].b].field);
 
 /* ---------- Shell ----------
-   glassbox is one map with three ways of seeing it, plus a page for every idea:
-   Fly (the home page), Subjects and Genome. */
+   glassbox is one map with two ways of seeing it, plus a page for every idea:
+   Fly (the home page) and Genome. School topics keep their own pages, reached from the ideas. */
 const views = {dive: $('#v-dive'), atlas: $('#v-atlas'), genome: $('#v-genome'), idea: $('#v-idea'), roots: $('#v-roots')};
 const bar = $('.bar');
 addEventListener('scroll', () => { bar.classList.toggle('solid', scrollY > 8); const lens = $('.lens'); if (lens) lens.classList.toggle('stuck', lens.getBoundingClientRect().top <= 57); }, {passive: true});
@@ -55,7 +55,7 @@ function legacy(name, a, b){
   if ((name === 'helix' || name === 'map' || name === 'dna') && C[a]) return `#dive/${a}`;
   if (name === 'turn' && O.stageById[a]) return `#genome/${a}`;
   if (name === 'journey') return '#genome';
-  if (name === 'ask') return a ? `#atlas/route/${encodeURIComponent(a)}` : '#atlas';
+  if (name === 'ask') return a ? `#atlas/route/${encodeURIComponent(a)}` : '#';
   if (['home', 'trail', 'dna', 'check', 'open', 'across', 'roots', 'helix', 'map', 'idea'].includes(name)) return '#';
   return null;
 }
@@ -66,6 +66,8 @@ function route(){
   hidePeek();
   if (!name || name === 'dive') return show('dive', () => renderDive(a || null));
   if (name === 'idea' && C[a]) return show('idea', () => withFull(a, () => renderIdea(a, b ? +b : null), views.idea));
+  /* Subjects is no longer a tab: a school topic or a route still opens its page, and the bare list goes home to Fly. */
+  if (name === 'atlas' && !a) return location.replace('#');
   if (name === 'atlas') return show('atlas', () => renderAtlas(a || null, b || null));
   if (name === 'genome') return show('genome', () => renderGenome(a && O.stageById[a] ? a : null));
   if (name === 'roots' && C[a]) return show('roots', () => renderRoots(a, b));
@@ -74,7 +76,7 @@ function route(){
 let current = null;
 function show(name, fn){
   Object.entries(views).forEach(([k, v]) => v.classList.toggle('on', k === name));
-  /* The bar names the three ways of seeing; the roots of an idea are part of Fly, and an idea page sits under none of them. */
+  /* The bar names the two ways of seeing; the roots of an idea are part of Fly, and an idea page sits under none of them. */
   const tab = name === 'roots' ? 'dive' : name;
   $$('.tabs a').forEach(a => { const on = a.dataset.v === tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   document.body.dataset.view = name;
@@ -429,9 +431,9 @@ function renderLens(sel, term){
   box.style.removeProperty('--c');
   $('.atlaspage', views.atlas) && $('.atlaspage', views.atlas).classList.toggle('picked', !!sel);
   if (!sel){ document.title = 'Subjects · glassbox'; box.innerHTML = introLens(); return; }
-  if (sel.kind === 'g'){ document.title = `${C[sel.id].t} · Subjects · glassbox`; fitInto(box, sel.id, term, {eyebrow: 'In the AI genome', school: schoolSection(sel.id)}); return; }
-  if (sel.kind === 's'){ document.title = `${WL.subjectById[sel.id].name} · Subjects · glassbox`; box.innerHTML = subjectLens(sel.id); return; }
-  document.title = `${WL.byId[sel.id].t} · Subjects · glassbox`;
+  if (sel.kind === 'g'){ document.title = `${C[sel.id].t} · glassbox`; fitInto(box, sel.id, term, {eyebrow: 'In the AI genome', school: schoolSection(sel.id)}); return; }
+  if (sel.kind === 's'){ document.title = `${WL.subjectById[sel.id].name} · glassbox`; box.innerHTML = subjectLens(sel.id); return; }
+  document.title = `${WL.byId[sel.id].t} · glassbox`;
   worldLens(box, sel.id);
 }
 const fieldOf = c => WL.FIELDS[WL.subjectById[c.s].field];
@@ -564,7 +566,7 @@ function routeLens(box, q){
   if (!E){ box.innerHTML = '<div class="wrap lenswrap"><p>The engine could not load.</p></div>'; return; }
   const a = E.ask(q);
   if (a.wantsMeaning && !meaningP){ const h = location.hash; loadMeaning(E).then(ok => { if (ok && location.hash === h) routeLens(box, q); }); }
-  document.title = `${q} · Subjects · glassbox`;
+  document.title = `${q} · glassbox`;
   const used = a.edges.map(id => E.edge(id)).filter(Boolean);
   const alts = a.alternatives.length > 1 ? `<div class="aalt"><span>${a.ok ? 'Did you mean another one?' : 'Closest matches'}</span>${a.alternatives.map(x => `<a href="#atlas/${x.id}" style="--rc:${nodeColor(x.id)}">${esc(x.title)}<small>${esc(x.subjectName || (x.type === 'idea' ? 'AI genome' : ''))}</small></a>`).join('')}</div>` : '';
   box.innerHTML = `<div class="wrap lenswrap routewrap">
@@ -590,7 +592,8 @@ function rootsOf(id){
   const levels = Object.keys(by).map(Number).sort((a, b) => b - a);
   levels.forEach(l => by[l].sort((a, b) => G.step[a] - G.step[b]));
   const school = new Map();
-  all.forEach(x => ((WL && WL.toGenome[x]) || []).forEach(d => { if (!school.has(d.w)) school.set(d.w, {w: d.w, to: x, why: d.why}); }));
+  /* A false friend only shares a name, so it is never where you first meet an idea */
+  all.forEach(x => ((WL && WL.toGenome[x]) || []).forEach(d => { if (d.type !== 'false' && !school.has(d.w)) school.set(d.w, {w: d.w, to: x, why: d.why}); }));
   const order = [...anc].sort((a, b) => G.level[a] - G.level[b] || G.step[a] - G.step[b]).concat(id);
   return {anc, all, by, levels, school: [...school.values()], order};
 }
@@ -1166,7 +1169,7 @@ function diveLocal(){
   if (!id || (el.dataset.id === id && el.dataset.topic === (dive.topic || ''))) return;
   el.dataset.id = id; el.dataset.topic = dive.topic || '';
   const c = C[id], under = G.req(id), over = G.leadsTo(id), doors = (diveDoors(id).doors || []).slice(0, 3);
-  const typed = Object.keys(O.LINKS).filter(t => t !== 'req').flatMap(t => [
+  const typed = Object.keys(O.LINKS).filter(t => t !== 'req' && t !== 'ref').flatMap(t => [
     ...((G.out[id] && G.out[id][t]) || []).map(x => ({x, label: O.LINKS[t].label, why: whyOf(id, x, t)})),
     ...((G.inc[id] && G.inc[id][t]) || []).map(x => ({x, label: O.LINKS[t].inverse, why: whyOf(x, id, t)}))]);
   const groups = {}; typed.forEach(e => { const g = groups[e.label] = groups[e.label] || new Map(); if (!g.has(e.x)) g.set(e.x, e.why); });
@@ -1174,14 +1177,46 @@ function diveLocal(){
   const idea = (x, why) => `<button class="lchip" data-dive="${x}" style="--c:${nodeColor(x)}"><i></i><span>${esc(nodeTitle(x))}${why ? `<small>${esc(why)}</small>` : ''}</span></button>`;
   const school = w => { const t = WL.byId[w], sj = WL.subjectById[t.s]; return `<button class="lchip" data-dive="${w}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span>${esc(t.t)}<small>${esc(sj.name)}</small></span></button>`; };
   const row = (cls, label, html, n, k) => n ? `<div class="lrow ${cls}"><small>${label}</small><div>${html}${more(n, k)}</div></div>` : '';
-  el.innerHTML = `<div class="lme" style="--c:${colorOf(id)}"><b>${esc(c.t)}</b><span>${esc(c.s)}</span>
-      <div class="lact"><a class="btn p" href="#idea/${id}">Read it <span class="ar">→</span></a>${G.ancestors(id).size > 2 ? `<a class="btn s" href="#roots/${id}">All ${G.level[id]} layers</a>` : ''}</div></div>
-    ${row('down', 'It stands on', under.slice(0, 5).map(x => idea(x, whyOf(id, x))).join(''), under.length, 5)}
+  const R = rootsOf(id), st = stageOf(id), subs = new Set(R.school.map(s => WL.byId[s.w].s));
+  const stat = (n, one, many) => `<span><em>${n}</em>${n === 1 ? one : many}</span>`;   // a figure over its words
+  el.innerHTML = `<div class="lme" style="--c:${colorOf(id)}"><div class="lk">Turn ${st.n} · ${esc(baseOf(id).name)}</div><b>${esc(c.t)}</b><span>${esc(c.s)}</span>
+      ${R.anc.length ? `<div class="lstat">${stat(R.anc.length, 'idea beneath', 'ideas beneath')}${stat(R.levels.length - 1, 'layer deep', 'layers deep')}${subs.size ? stat(subs.size, 'school subject', 'school subjects') : ''}</div>` : ''}</div>
+    ${diveStrata(id, R)}
     ${row('up', 'It opens the way to', over.slice(0, 5).map(x => idea(x, whyOf(x, id))).join(''), over.length, 5)}
     ${Object.entries(groups).map(([k, m]) => row('rel', esc(k), [...m].slice(0, 4).map(([x, w]) => idea(x, w)).join(''), m.size, 4)).join('')}
-    ${row('met', 'You met it at school as', doors.map(d => school(d.w)).join(''), doors.length, 3)}`;
+    ${R.school.length ? '' : row('met', 'You met it at school as', doors.map(d => school(d.w)).join(''), doors.length, 3)}`;
   el.scrollTop = 0;
   el.classList.remove('in'); void el.offsetWidth; el.classList.add('in');
+}
+/* The layers under an idea, drawn as strata in the ground: the layer it stands on first, each one
+   deeper and darker, down to bedrock, then the school topics where a learner first meets them.
+   Every idea is a door to fly to; a walk back up closes the column. */
+function diveStrata(id, R){
+  const n = R.levels.length - 1, CAP = 6, direct = new Set(G.req(id));
+  if (!n) return `<section class="strata none"><header><small>What it rests on</small></header><p>A starting point. Nothing in glassbox comes before it, so you can begin here.</p></section>`;
+  const chip = (x, why) => `<button class="schip${why ? ' why' : ''}" data-dive="${x}" style="--c:${colorOf(x)}" title="${esc(C[x].s)}"><i></i><span><b>${esc(C[x].t)}</b>${why.trim() ? `<small>${esc(why)}</small>` : ''}</span></button>`;
+  const layer = (l, k) => {
+    /* The ideas it builds on directly come first in their layer, each with the reason it needs them */
+    const xs = [...R.by[l]].sort((a, b) => direct.has(b) - direct.has(a)), first = k === 1, last = k === n && n > 1;
+    const name = first ? 'Just beneath' : last ? 'Bedrock' : `Layer ${k}`;
+    const note = last ? 'where it all starts' : `${xs.length} idea${xs.length === 1 ? '' : 's'}`;
+    const shown = xs.filter((x, j) => j < CAP || direct.has(x));
+    return `<li class="stratum${first ? ' near' : ''}${last ? ' bed' : ''}" style="--k:${k};--d:${(k / n).toFixed(3)}">
+      <span class="snum" aria-hidden="true">${String(k).padStart(2, '0')}</span>
+      <div class="sbody"><div class="slabel"><b>${name}</b><small>${note}</small></div>
+        <div class="schips">${shown.map(x => chip(x, direct.has(x) ? whyOf(id, x) || ' ' : '')).join('')}${xs.length > shown.length ? `<a class="smore" href="#roots/${id}">+${xs.length - shown.length} more</a>` : ''}</div></div></li>`;
+  };
+  const seen = new Set(), school = R.school.filter(s => { const sj = WL.byId[s.w].s; if (seen.has(sj)) return false; seen.add(sj); return true; }).slice(0, 8);
+  const ground = school.length ? `<li class="stratum ground" style="--k:${n + 1};--d:1">
+      <span class="snum" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 11h12M4 8.5l2-2.5 2 2.5M8 8.5l2.5-3 2.5 3"/></svg></span>
+      <div class="sbody"><div class="slabel"><b>At school</b><small>where you first meet these</small></div>
+        <div class="schips">${school.map(s => { const t = WL.byId[s.w], sj = WL.subjectById[t.s];
+          return `<button class="schip sch" data-dive="${s.w}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span><b>${esc(t.t)}</b><small>${esc(sj.name)}</small></span></button>`; }).join('')}</div></div></li>` : '';
+  return `<section class="strata" style="--c:${colorOf(id)};--n:${n + (school.length ? 1 : 0)}" aria-label="The layers it rests on">
+    <header><small>What it rests on</small><span>${direct.size ? `<i class="sdkey" aria-hidden="true"></i>boxed: needed directly` : 'Dig down one layer at a time'}</span></header>
+    <ol>${R.levels.slice(1).map((l, i) => layer(l, i + 1)).join('')}${ground}</ol>
+    <a class="swalk" href="#roots/${id}/walk"><span class="swring" aria-hidden="true"><i></i></span><span><b>Walk it up from the bottom</b>${R.order.length} steps, one idea at a time</span><span class="ar" aria-hidden="true">→</span></a>
+  </section>`;
 }
 function diveTrail(){
   const t = $('#dvTrail'); if (!t) return;

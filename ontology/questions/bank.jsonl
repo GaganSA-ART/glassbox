@@ -155,3 +155,10 @@
 {"id": "f-psych-23", "who": "Adult learner", "q": "Why do experts explain things badly?", "expect": {"ok": true, "focus": "curse-of-knowledge"}}
 {"id": "f-psych-24", "who": "Adult learner", "q": "Does a cold plunge improve your health?", "expect": {"ok": true, "focus": "cold-exposure"}}
 {"id": "f-psych-25", "who": "Adult learner", "q": "Do brain training games make you smarter?", "expect": {"ok": true, "focus": "brain-training"}}
+{"id": "w1212a", "who": "Year 10 pupil", "q": "how are fuels connected to the greenhouse effect", "expect": {"intent": "connect", "path": ["ch-fuels", "greenhouse"], "max_steps": 1}}
+{"id": "w1212b", "who": "Year 10 pupil", "q": "What do I need before momentum?", "expect": {"intent": "before", "focus": "momentum", "mentions": ["speed-velocity"]}}
+{"id": "w1212c", "who": "Year 12 pupil", "q": "What do I need before synaptic plasticity?", "expect": {"intent": "before", "focus": "synaptic-plasticity", "mentions": ["synapse"]}}
+{"id": "w1212d", "who": "Year 8 pupil", "q": "how are percentages connected to inflation", "expect": {"intent": "connect", "path": ["ma-percentages", "inflation"], "max_steps": 1}}
+{"id": "w1212e", "who": "Year 11 pupil", "q": "how are quadratics connected to projectile motion", "expect": {"intent": "connect", "path": ["ma-quadratics", "projectiles"], "max_steps": 1}}
+{"id": "w1212f", "who": "Year 11 pupil", "q": "DNA replication", "expect": {"focus": "dna-replication"}}
+{"id": "w1212g", "who": "Year 10 pupil", "q": "communicable diseases", "expect": {"focus": "bi-health"}}
