@@ -101,6 +101,13 @@ export async function signal(body, env){
 /* ---------- Router ---------- */
 export function makeHandler({E, graph, fetchImpl}){
   const nodeDoc = nodeIndex(graph);
+  /* Search by meaning, as on the site: data/meaning.json is one of the site's own files, so it is
+     read once per worker from the static assets rather than bundled (it is 5 MB). Without it the
+     engine still answers by name. */
+  let meaning = null;
+  const withMeaning = (env, url) => meaning || (meaning = !env.ASSETS ? Promise.resolve(false)
+    : env.ASSETS.fetch(new Request(new URL('/data/meaning.json', url))).then(r => r.ok ? r.json() : null)
+      .then(M => !!(M && E.useMeaning(M))).catch(e => { console.error('meaning not loaded:', e && e.message); meaning = null; return false; }));
   return async function handle(request, env = {}){
     const url = new URL(request.url);
     /* Account routes come first and never carry the open CORS headers: they use the session
@@ -118,6 +125,7 @@ export function makeHandler({E, graph, fetchImpl}){
     if (url.pathname === '/mcp'){
       if (request.method !== 'POST') return new Response('Use POST for MCP requests.', {status: 405, headers: {Allow: 'POST, OPTIONS', ...CORS}});
       let body; try { body = await request.json(); } catch (e) { return json({jsonrpc: '2.0', id: null, error: {code: -32700, message: 'Parse error'}}, 400); }
+      await withMeaning(env, url);
       const replies = (Array.isArray(body) ? body : [body]).map(m => rpc(E, graph, m)).filter(Boolean);
       if (!replies.length) return new Response(null, {status: 202, headers: CORS});
       return json(Array.isArray(body) ? replies : replies[0]);
@@ -125,6 +133,7 @@ export function makeHandler({E, graph, fetchImpl}){
     if (url.pathname === '/api/ask' && request.method === 'GET'){
       const q = (url.searchParams.get('q') || '').slice(0, 300).trim();
       if (!q) return json({error: 'Add a question: /api/ask?q=where does the periodic table fit'}, 400);
+      await withMeaning(env, url);
       const a = E.ask(q), text = E.toText(a);
       const out = {question: q, version: graph.version, text, answer: {intent: a.intent, ok: a.ok, focus: a.focus, path: a.path, blocks: a.blocks, labels: a.labels,
         alternatives: a.alternatives, followups: a.followups, trust: a.trust, trustNote: a.trustNote,

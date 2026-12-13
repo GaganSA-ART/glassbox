@@ -769,7 +769,11 @@ function renderIdea(id, depthArg){
   document.title = `${c.t} · glassbox`;
   const v = views.idea;
   v.style.setProperty('--c', st.color);
-  const rs = homeStage(id), rail = stretch(rs), rst = O.stageById[rs];
+  const rs = homeStage(id), rst = O.stageById[rs], fb = baseOf(id).field ? C[id].b : null;
+  /* An AI idea lists its turn. An idea from another field lists its own field in reading order:
+     no AI idea needs most of them, so their "turn" is only the last one, which says nothing. */
+  const rail = fb ? G.journey.filter(x => C[x].b === fb) : stretch(rs);
+  const railHead = fb ? {k: 'OTHER FIELD', h: O.BASES[fb].name, c: O.BASES[fb].color} : {k: `TURN ${rst.n}`, h: rst.title, c: rst.color};
   const req = G.req(id), opens = G.leadsTo(id);
   const typed = Object.keys(O.LINKS).filter(t => t !== 'req').flatMap(t => [
     ...(G.out[id][t] || []).map(x => ({t, x, label: O.LINKS[t].label, why: whyOf(id, x, t)})),
@@ -780,10 +784,11 @@ function renderIdea(id, depthArg){
   const prv = G.prevOf(id);
 
   v.innerHTML = `<div class="cpage">
-    <nav class="crail" aria-label="This stage" style="--c:${rst.color}">
-      <span class="k">TURN ${rst.n}</span><h4>${esc(rst.title)}</h4>
+    <nav class="crail" aria-label="${fb ? 'This field' : 'This stage'}" style="--c:${railHead.c}">
+      <span class="k">${railHead.k}</span><h4>${esc(railHead.h)}</h4>
       ${rail.map(x => `<a href="#idea/${x}" class="${x === id ? 'on' : ''}"${x === id ? ' aria-current="page"' : ''} style="--c:${colorOf(x)}"><i></i>${esc(C[x].t)}</a>`).join('')}
-      <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#genome/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
+      <div class="other">${fb ? Object.keys(O.BASES).filter(b => O.BASES[b].field && b !== fb && G.journey.some(x => C[x].b === b)).map(b => `<a href="#idea/${G.journey.find(x => C[x].b === b)}" style="--c:${O.BASES[b].color}"><i></i>${esc(O.BASES[b].name)}</a>`).join('')
+        : O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#genome/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
     </nav>
     <article class="cmain">
       <header class="chero" style="--hc:${colorOf(id)}">
@@ -825,6 +830,9 @@ function renderIdea(id, depthArg){
 
   const hero = $('.chero', v);
   fitTitle($('.htitle', v));
+  /* Long lists (a whole field) open scrolled to this idea, without moving the page. */
+  const railEl = $('.crail', v), railOn = railEl && $('a.on', railEl);
+  if (railOn) railEl.scrollTop = Math.max(0, railOn.offsetTop - railEl.clientHeight / 3);
   if (heroIO) heroIO.disconnect();
   if (hero && 'IntersectionObserver' in window){ heroIO = new IntersectionObserver(([e]) => hero.classList.toggle('off', !e.isIntersecting)); heroIO.observe(hero); }
 

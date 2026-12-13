@@ -21,6 +21,9 @@ const require = createRequire(import.meta.url);
 const GBE = require(path.join(ROOT, 'js/engine.js'));
 const graph = JSON.parse(fs.readFileSync(process.env.GLASSBOX_GRAPH || path.join(ROOT, 'api/v1/graph.json'), 'utf8'));
 const E = GBE.create(graph);
+/* Search by meaning, as on the site, when the repository's data/meaning.json is there. */
+const MEANING = process.env.GLASSBOX_MEANING || path.join(ROOT, 'data/meaning.json');
+try { if (fs.existsSync(MEANING)) E.useMeaning(JSON.parse(fs.readFileSync(MEANING, 'utf8'))); } catch (e) { console.error('meaning not loaded:', e.message); }
 
 const server = new Server(SERVER_INFO, {capabilities: {tools: {}, resources: {}}, instructions: INSTRUCTIONS});
 server.setRequestHandler(ListToolsRequestSchema, async () => ({tools: TOOLS}));
