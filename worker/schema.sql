@@ -12,3 +12,6 @@ CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, provider TEXT NOT NULL, s
 CREATE TABLE IF NOT EXISTS sessions (token TEXT PRIMARY KEY, user TEXT NOT NULL, expires INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS sessions_user ON sessions (user);
 CREATE TABLE IF NOT EXISTS progress (user TEXT PRIMARY KEY, state TEXT NOT NULL, updated INTEGER NOT NULL);
+
+-- Questions glassbox could not answer, sent only when a reader taps Send. Scrubbed words, the day, the nearest idea. No ids, no IP addresses.
+CREATE TABLE IF NOT EXISTS gaps (day TEXT NOT NULL, q TEXT NOT NULL, near TEXT NOT NULL DEFAULT '', n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, q));

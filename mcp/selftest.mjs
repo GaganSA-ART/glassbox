@@ -16,6 +16,8 @@ const expect = async (name, args, test, label) => {
 const tools = (await c.listTools()).tools.map(t => t.name);
 ['ask', 'find', 'get', 'connect', 'school_topics'].forEach(n => { if (!tools.includes(n)) fails.push(`missing tool ${n}`); });
 await expect('ask', {question: 'Where does the periodic table fit?'}, t => /Chemistry/.test(t) && /Links used: ch-periodic-table\//.test(t), 'grounded fit answer with its links');
+/* Search by meaning (data/meaning.json), as on the site: a question in a learner's own words finds the idea. */
+await expect('ask', {question: 'Is the ten percent of the brain myth true?'}, t => /ten percent of the brain/i.test(t.split('\n').slice(0, 3).join(' ')), 'answers by meaning, like the site');
 await expect('find', {query: 'vectors'}, t => /^vector · Vector/m.test(t), 'finds the idea');
 await expect('get', {id: 'gradient-descent'}, t => /Links in:/.test(t) && /\[draft\]/.test(t), 'node with typed links and trust');
 await expect('connect', {from: 'ph-displacement', to: 'gradient-descent'}, t => /Derivative/.test(t), 'route through the derivative');

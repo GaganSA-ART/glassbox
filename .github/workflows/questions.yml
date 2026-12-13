@@ -1,0 +1,52 @@
+# Each Saturday, before the weekly run: gather the questions readers sent because glassbox could not
+# answer them, and leave the often-asked ones on the learn/inbox branch for the weekly run to work on.
+#
+# The questions themselves stay in the private Cloudflare database. This public repository only ever
+# receives groups many people sent (3+ sends on 2+ days), scrubbed again; tools/learn/gaps.mjs decides.
+# Rows older than 90 days are deleted. Nothing here changes the map: the weekly run drafts the fixes
+# on its own branch and opens a pull request, and the owner merges it.
+#
+# Needs the same two secrets as the deploy (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID); the token
+# also needs "D1: Edit". The database name defaults to glassbox-signals; set the repository variable
+# D1_DATABASE if yours differs. Without the secrets the job says so and stops.
+name: questions
+on:
+  schedule:
+    - cron: '7 8 * * 6'   # Saturday 08:07 UTC; the weekly run starts at 10:23 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inbox:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      D1: ${{ vars.D1_DATABASE || 'glassbox-signals' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Secrets present
+        run: if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "No Cloudflare token, so no questions to gather."; exit 1; fi
+      - name: Export the last four weeks of questions
+        run: |
+          npx wrangler@4 d1 execute "$D1" --remote --command "CREATE TABLE IF NOT EXISTS gaps (day TEXT NOT NULL, q TEXT NOT NULL, near TEXT NOT NULL DEFAULT '', n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, q))"
+          npx wrangler@4 d1 execute "$D1" --remote --json --command "SELECT day, q, near, n FROM gaps WHERE day >= date('now','-28 days')" > "$RUNNER_TEMP/gaps.json"
+      - name: Ask them again and group them
+        run: node tools/learn/gaps.mjs "$RUNNER_TEMP/gaps.json" --out "$RUNNER_TEMP/inbox.json"
+      - name: Forget questions older than 90 days
+        run: npx wrangler@4 d1 execute "$D1" --remote --command "DELETE FROM gaps WHERE day < date('now','-90 days')"
+      - name: Leave the inbox on the learn/inbox branch
+        run: |
+          rm -f "$RUNNER_TEMP/gaps.json"
+          git config user.name "glassbox questions"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan learn-inbox
+          git rm -rq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp "$RUNNER_TEMP/inbox.json" gaps.json
+          printf '%s\n' "# Questions glassbox could not answer" "" "Written each Saturday by .github/workflows/questions.yml from main. Only questions many readers sent are listed; see tools/briefs/QUESTIONS.md on main for how the weekly run uses them." > README.md
+          git add gaps.json README.md && git commit -qm "Questions inbox, $(date -u +%F)"
+          git push -qf origin HEAD:learn/inbox

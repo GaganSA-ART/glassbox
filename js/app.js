@@ -62,7 +62,7 @@ function legacy(name, a, b){
 function route(){
   const raw = location.hash.replace(/^#\/?/, '');
   if (!/^dive(\/|$)/.test(raw)) diveHush();
-  const [name, a, b] = decodeURIComponent(raw).split('/');
+  const [name, a, b, c] = decodeURIComponent(raw).split('/');
   hidePeek();
   if (!name || name === 'dive') return show('dive', () => renderDive(a || null));
   if (name === 'idea' && C[a]) return show('idea', () => withFull(a, () => renderIdea(a, b ? +b : null), views.idea));
@@ -70,7 +70,7 @@ function route(){
   if (name === 'atlas' && !a) return location.replace('#');
   if (name === 'atlas') return show('atlas', () => renderAtlas(a || null, b || null));
   if (name === 'genome') return show('genome', () => renderGenome(a && O.stageById[a] ? a : null));
-  if (name === 'roots' && C[a]) return show('roots', () => renderRoots(a, b));
+  if (name === 'roots' && C[a]) return show('roots', () => renderRoots(a, b, c));
   location.replace(legacy(name, a, b) || '#');
 }
 let current = null;
@@ -548,6 +548,31 @@ function traceSteps(a){
     return {id, color: T && T.color !== '#ffffff' ? T.color : '#3E62D6', dash: T && T.dash ? T.dash : []};
   });
 }
+/* When an answer misses, the reader may send the question so glassbox can cover it. Nothing is sent
+   unless they tap Send; the worker scrubs it and keeps no id or address (see privacy.html). */
+const gapSent = (() => { try { return new Set(JSON.parse(sessionStorage.getItem('glassbox.sent') || '[]')); } catch (e) { return new Set(); } })();
+const gapKey = q => q.trim().toLowerCase().replace(/\s+/g, ' ');
+function gapBox(q, a){
+  const sent = gapSent.has(gapKey(q));
+  return `<aside class="gapask${sent ? ' sent' : ''}" aria-live="polite">
+    <p class="gk">${a.ok ? 'Not what you asked?' : 'glassbox cannot answer this yet.'}</p>
+    <p class="gt">${sent ? 'Sent. Thank you.' : 'Send the question and it can be covered: questions are read each week, and a person checks every new idea before it appears.'}</p>
+    ${sent ? '' : `<button class="btn s gsend" type="button">Send this question</button><small>Only the words are sent. Please leave out your name and anything about you.</small>`}
+  </aside>`;
+}
+function wireGap(box, q, a){
+  const b = $('.gsend', box); if (!b) return;
+  b.addEventListener('click', async () => {
+    const el = b.closest('.gapask'); b.disabled = true; b.textContent = 'Sending…';
+    let ok = false;
+    try { const r = await fetch('/api/gap', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({q, near: (a.focus || [])[0] || ''})}); ok = r.ok; } catch (e) {}
+    if (ok){ gapSent.add(gapKey(q)); try { sessionStorage.setItem('glassbox.sent', JSON.stringify([...gapSent])); } catch (e) {} }
+    el.classList.toggle('sent', ok);
+    $('.gt', el).textContent = ok ? 'Sent. Thank you. glassbox gathers these each week, and a person checks every new idea before it appears.' : 'It could not be sent just now. Please try again later.';
+    if (ok){ b.remove(); $('small', el)?.remove(); } else { b.disabled = false; b.textContent = 'Send this question'; }
+  });
+}
+
 /* Two things typed into Find ("displacement and gradient descent") become a question about the route between them. */
 const ROUTE_SPLIT = /^\s*(?:how (?:is|are|does|do)\s+)?(.+?)\s+(?:and|to|with|vs\.?|versus|→|->)\s+(.+?)(?:\s+(?:connected|related|linked))?\s*\??\s*$/i;
 function routeQuestion(q){
@@ -578,8 +603,10 @@ function routeLens(box, q){
         <ol>${used.map(e => `<li><code>${esc(e.from)}</code> <span class="btype sm" style="--tc:${LTY(e.type).color}"><i class="${(LTY(e.type).dash || []).length ? 'dash' : ''}"></i>${esc(LTY(e.type).label)}</span> <code>${esc(e.to)}</code></li>`).join('')}</ol>
         <p>Every sentence above is put together from these links, their reasons and the definitions of the ideas they join. Nothing else is added.</p></details>` : ''}
     </article>
+    ${(!a.ok || a.partial) ? gapBox(q, a) : ''}
     ${a.path.length > 1 && C[a.path[a.path.length - 1]] ? `<div class="cta lcta"><a class="btn p" href="#dive/${a.path[a.path.length - 1]}">Fly to ${esc(nodeTitle(a.path[a.path.length - 1]))} <span class="ar">→</span></a></div>` : ''}
   </div>`;
+  wireGap(box, q, a);
   const at = atlasInst.page;
   if (at){ if (a.path.length > 1) at.trace(traceSteps(a)); else if (a.focus[0] && atlasParse(a.focus[0])) at.select(atlasParse(a.focus[0])); }
 }
@@ -597,11 +624,11 @@ function rootsOf(id){
   const order = [...anc].sort((a, b) => G.level[a] - G.level[b] || G.step[a] - G.step[b]).concat(id);
   return {anc, all, by, levels, school: [...school.values()], order};
 }
-function renderRoots(id, mode){
+function renderRoots(id, mode, step){
   const v = views.roots;
   if (!C[id]){ v.innerHTML = '<div class="wrap"><p>Pick an idea first.</p></div>'; return; }
   const R = rootsOf(id), c = C[id];
-  if (mode === 'walk') return rootsWalk(id, R, 0);
+  if (mode === 'walk') return rootsWalk(id, R, step ? parseInt(step, 10) - 1 : 0);
   const bases = {}; R.all.forEach(x => { const b = baseOf(x).name; bases[b] = (bases[b] || 0) + 1; });
   const subs = [...new Set(R.school.map(s => WL.subjectById[WL.byId[s.w].s].name))];
   const node = x => `<button class="rn${x === id ? ' top' : ''}" data-rn="${x}" style="--c:${colorOf(x)}"><i></i><b>${esc(C[x].t)}</b><span>${esc(C[x].s)}</span></button>`;
@@ -673,7 +700,7 @@ function renderRoots(id, mode){
 function rootsMini(id, R, i){
   /* Rows squeeze as the trench deepens, so a deep idea still fits and its labels stay readable. */
   const x = R.order[i], W = innerWidth < 640 ? 360 : 640, rows = R.levels.length, rh = Math.max(14, Math.min(34, 280 / rows)), H = 48 + rows * rh, pos = {};
-  R.levels.forEach((l, k) => { const xs = R.by[l], y = 24 + k * rh; xs.forEach((n, j) => pos[n] = [W / 2 + (j - (xs.length - 1) / 2) * Math.min(92, (W - 80) / Math.max(1, xs.length)), y]); });
+  R.levels.forEach((l, k) => { const xs = R.by[l], y = 24 + k * rh; xs.forEach((n, j) => pos[n] = [W * .42 + (j - (xs.length - 1) / 2) * Math.min(92, (W - 80) / Math.max(1, xs.length)), y]); });
   const under = G.ancestors(x), done = new Set(R.order.slice(0, i));
   let lines = '', dots = '';
   R.all.forEach(a => G.req(a).forEach(b => { if (!pos[a] || !pos[b]) return;
@@ -682,38 +709,70 @@ function rootsMini(id, R, i){
   R.all.forEach(n => { const [cx, cy] = pos[n], cls = n === x ? 'now' : under.has(n) ? 'lit' : done.has(n) ? 'done' : '';
     dots += `<circle class="${cls}" cx="${cx}" cy="${cy}" r="${n === x ? 7 : n === id ? 6 : 4.5}" style="--c:${colorOf(n)}"/>`;
     if (n === x || n === id) dots += `<text x="${cx + 12}" y="${cy + 4}">${esc(C[n].t)}</text>`; });
-  return `<figure class="rmini" aria-label="Where ${esc(C[x].t)} sits in the trench under ${esc(C[id].t)}"><svg viewBox="0 0 ${W} ${H}">${lines}${dots}</svg><figcaption>${under.size ? `Lit: the ${under.size} idea${under.size === 1 ? '' : 's'} ${esc(C[x].t)} stands on` : `${esc(C[x].t)} is at the very bottom`}</figcaption></figure>`;
+  return `<figure class="rmini" aria-label="Where ${esc(C[x].t)} sits in the trench under ${esc(C[id].t)}"><svg viewBox="0 0 ${W} ${H}">${lines}${dots}</svg><figcaption>${under.size ? `Lit: the ${under.size} idea${under.size === 1 ? '' : 's'} ${esc(C[x].t)} stands on` : `${esc(C[x].t)} is where the climb starts: it stands on nothing else here`}</figcaption></figure>`;
 }
 const roots = {};
+/* The walk: one idea at a time, from the bottom of the trench up to the idea you started from.
+   Each step is the whole idea, read in place at your depth, so there is nothing to leave the walk
+   for. The step is in the address (#roots/<id>/walk/<n>), so Back, refresh and sharing all work. */
 function rootsWalk(id, R, i){
-  const v = views.roots, x = R.order[i], c = C[x], n = R.order.length;
+  const v = views.roots, n = R.order.length;
+  i = Math.max(0, Math.min(n - 1, Number.isFinite(i) ? i : 0));
+  const x = R.order[i], c = C[x];
+  /* Each step reads the whole idea, so fetch its text first; the next step's text starts loading now. */
+  const wait = needFull(x);
+  if (wait){ const h = location.hash; if (!$('.rwalkv', v)) v.innerHTML = '<div class="wrap"><p class="loadingw" aria-live="polite">Opening…</p></div>';
+    wait.then(() => { if (location.hash === h) rootsWalk(id, R, i); }); return; }
+  if (i + 1 < n) needFull(R.order[i + 1]);
   const next = R.order.slice(i + 1).find(y => G.req(y).includes(x)), why = next ? whyOf(next, x) : '';
+  const nextStep = i < n - 1 ? R.order[i + 1] : null;
   const fig = (T.IDEAFIGS && T.IDEAFIGS[x]) || (c.fig && T.FIGS[c.fig]);
   roots.at = x;
-  if (!fig) loadFig(x).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[x] && roots.at === x && location.hash === '#roots/' + id + '/walk') rootsWalk(id, R, i); });   // only the part that holds this step's figure
+  if (!fig) loadFig(x).then(() => { const f = T.IDEAFIGS && T.IDEAFIGS[x], box = $('.rvis .rfig', v); if (f && roots.at === x && box) box.innerHTML = f.svg; });
   const lay = R.levels.length - 1 - R.levels.indexOf(G.level[x]);
   const doors = ((WL && WL.toGenome[x]) || []).slice(0, 2).map(d => { const t = WL.byId[d.w]; return `${t.t} (${WL.subjectById[t.s].name})`; });
-  v.innerHTML = `<div class="rwalkv" style="--c:${colorOf(x)}">
-    <header><a class="rback" href="#roots/${id}">× Leave the walk</a><span>${i + 1} of ${n}</span></header>
-    <div class="rstrp" aria-hidden="true">${R.order.map((y, k) => `<i class="${k < i ? 'past' : k === i ? 'now' : ''}" style="--c:${colorOf(y)}"></i>`).join('')}</div>
-    <main class="rstep" key="${i}"><div class="rtext">
-      <div class="rkk">${x === id ? `The top · ${esc(baseOf(x).name)}` : `${lay === 0 ? 'The bottom' : `Climbing · layer ${lay} of ${R.levels.length - 1}`} · ${esc(baseOf(x).name)}`}</div>
-      <h1>${rootsWords(c.t)}</h1>
-      <p class="rsay">${rootsWords(c.s, 3)}</p>
-      ${doors.length ? `<p class="rmet"><b>You met this at school:</b> ${esc(doors.join('; '))}.</p>` : ''}
-      ${why && next ? `<p class="rnext"><b>Why ${esc(C[next].t)} needs it.</b> ${rootsWords(why, 6)}</p>` : x === id ? `<p class="rnext">${rootsWords(`That is the whole trench: ${n - 1} ideas, and now ${c.t} stands on all of them.`, 6)}</p>` : ''}
-      </div><div class="rvis">${fig ? `<figure class="rfig lightfig">${fig.svg}</figure>` : ''}${rootsMini(id, R, i)}</div>
-    </main>
-    <footer><button class="btn s" data-w="${i - 1}" ${i ? '' : 'disabled'}>← Back</button><a class="rread" href="#idea/${x}">Read it in full</a><button class="btn p" data-w="${i + 1}" ${i < n - 1 ? '' : 'disabled'}>${i < n - 1 ? 'Next' : 'Done'} →</button></footer>
+  const strip = `<div class="rstrp" aria-hidden="true">${R.order.map((y, k) => `<i class="${k < i ? 'past' : k === i ? 'now' : ''}" style="--c:${colorOf(y)}"></i>`).join('')}</div>`;
+  const stepUrl = k => `#roots/${id}/walk/${k + 1}`;
+  v.innerHTML = `<div class="rwalkv reading" style="--c:${colorOf(x)}">
+    <header class="rwtop"><a class="rback" href="#roots/${id}">× Leave the walk</a><span class="rcount">${i + 1} of ${n}</span></header>
+    ${strip}
+    <div class="rwbody" key="${i}">
+      <div class="rwhead">
+        <div class="rkk">${x === id ? `The top · ${esc(baseOf(x).name)}` : `${lay === 0 ? 'The bottom' : `Climbing · layer ${lay} of ${R.levels.length - 1}`} · ${esc(baseOf(x).name)}`}</div>
+        <h1>${rootsWords(c.t)}</h1>
+        <p class="rsay">${rootsWords(c.s, 3)}</p>
+        ${doors.length ? `<p class="rmet"><b>You met this at school:</b> ${esc(doors.join('; '))}.</p>` : ''}
+      </div>
+      <aside class="rvis"><figure class="rfig lightfig">${fig ? fig.svg : ''}</figure>${rootsMini(id, R, i)}</aside>
+      <div class="rdepth">
+        ${c.written ? lensHTML(S().depth, strip) : ''}
+        <div class="depth"></div>
+        ${c.real ? `<aside class="real" style="--rc:${colorOf(x)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
+        ${c.written && c.mixup ? `<div class="cards2"><div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div></div>` : ''}
+      </div>
+      <div class="rbridge">
+        ${why && next ? `<p class="rnext"><b>Why ${esc(C[next].t)} needs it.</b> ${esc(why)}</p>` : x === id ? `<p class="rnext">That is the whole trench: ${n - 1} ideas, and now ${esc(c.t)} stands on all of them.</p>` : ''}
+        <a class="rall" href="#idea/${x}">Everything ${esc(c.t)} connects to <span class="ar">→</span></a>
+      </div>
+    </div>
+    <footer class="rwbar">
+      <a class="btn s${i ? '' : ' off'}" ${i ? `href="${stepUrl(i - 1)}"` : 'aria-disabled="true"'}>← Back</a>
+      <span class="rnt">${nextStep ? `Next: <b>${esc(C[nextStep].t)}</b>` : `The top: <b>${esc(C[id].t)}</b>`}</span>
+      ${nextStep ? `<a class="btn p" href="${stepUrl(i + 1)}">Next →</a>` : `<a class="btn p" href="#idea/${id}">Done →</a>`}
+    </footer>
   </div>`;
-  scrollTo({top: 0, behavior: 'instant'});
   document.title = `${c.t} · walking up to ${C[id].t} · glassbox`;
-  const go = k => { if (k >= 0 && k < n) rootsWalk(id, R, k); };
-  v.onclick = e => { const b = e.target.closest('[data-w]'); if (b && !b.disabled) go(+b.dataset.w); };
+  const reader = depthReader(v, x, S().depth, {fig: false, top: 56});
+  const go = k => { if (k >= 0 && k < n) location.hash = stepUrl(k); };
   roots.key && removeEventListener('keydown', roots.key);
-  roots.key = e => { if (document.body.dataset.view !== 'roots' || !$('.rwalkv')) return; if (e.key === 'ArrowRight') go(i + 1); if (e.key === 'ArrowLeft') go(i - 1); };
+  roots.key = e => { if (document.body.dataset.view !== 'roots' || !$('.rwalkv') || e.target.closest('input,textarea')) return;
+    if (e.key === 'ArrowRight') go(i + 1); if (e.key === 'ArrowLeft') go(i - 1); if (/^[1-5]$/.test(e.key)) reader.set(+e.key, true); };
   addEventListener('keydown', roots.key);
-  let sx = null; v.ontouchstart = e => { sx = e.touches[0].clientX; }; v.ontouchend = e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 60) go(i + (dx < 0 ? 1 : -1)); sx = null; };
+  /* A clear sideways swipe moves a step; not on toys, code, tables, maths or the depth bar. */
+  let sx = null, sy = null;
+  v.ontouchstart = e => { if (e.target.closest('.toy,pre,.tbl,.math-d,.lens,figure')){ sx = null; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; };
+  v.ontouchend = e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; if (Math.abs(dx) > 80 && Math.abs(dy) < 40) go(i + (dx < 0 ? 1 : -1)); sx = null; };
+  v.onclick = null;
 }
 
 /* ---------- Where you have met an idea at school ---------- */
@@ -769,7 +828,11 @@ function renderIdea(id, depthArg){
   document.title = `${c.t} · glassbox`;
   const v = views.idea;
   v.style.setProperty('--c', st.color);
-  const rs = homeStage(id), rail = stretch(rs), rst = O.stageById[rs];
+  const rs = homeStage(id), rst = O.stageById[rs], fb = baseOf(id).field ? C[id].b : null;
+  /* An AI idea lists its turn. An idea from another field lists its own field in reading order:
+     no AI idea needs most of them, so their "turn" is only the last one, which says nothing. */
+  const rail = fb ? G.journey.filter(x => C[x].b === fb) : stretch(rs);
+  const railHead = fb ? {k: 'OTHER FIELD', h: O.BASES[fb].name, c: O.BASES[fb].color} : {k: `TURN ${rst.n}`, h: rst.title, c: rst.color};
   const req = G.req(id), opens = G.leadsTo(id);
   const typed = Object.keys(O.LINKS).filter(t => t !== 'req').flatMap(t => [
     ...(G.out[id][t] || []).map(x => ({t, x, label: O.LINKS[t].label, why: whyOf(id, x, t)})),
@@ -780,10 +843,11 @@ function renderIdea(id, depthArg){
   const prv = G.prevOf(id);
 
   v.innerHTML = `<div class="cpage">
-    <nav class="crail" aria-label="This stage" style="--c:${rst.color}">
-      <span class="k">TURN ${rst.n}</span><h4>${esc(rst.title)}</h4>
+    <nav class="crail" aria-label="${fb ? 'This field' : 'This stage'}" style="--c:${railHead.c}">
+      <span class="k">${railHead.k}</span><h4>${esc(railHead.h)}</h4>
       ${rail.map(x => `<a href="#idea/${x}" class="${x === id ? 'on' : ''}"${x === id ? ' aria-current="page"' : ''} style="--c:${colorOf(x)}"><i></i>${esc(C[x].t)}</a>`).join('')}
-      <div class="other">${O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#genome/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
+      <div class="other">${fb ? Object.keys(O.BASES).filter(b => O.BASES[b].field && b !== fb && G.journey.some(x => C[x].b === b)).map(b => `<a href="#idea/${G.journey.find(x => C[x].b === b)}" style="--c:${O.BASES[b].color}"><i></i>${esc(O.BASES[b].name)}</a>`).join('')
+        : O.TURNS.filter(x => x.id !== rs).map(x => `<a href="#genome/${x.id}" style="--c:${x.color}"><i></i>${x.n}. ${esc(x.title)}</a>`).join('')}</div>
     </nav>
     <article class="cmain">
       <header class="chero" style="--hc:${colorOf(id)}">
@@ -795,7 +859,7 @@ function renderIdea(id, depthArg){
         <div class="hq"><span class="k">Hold this question</span><p class="chook">${esc(c.q || baseOf(id).q)}</p></div>
       </header>
       ${c.written ? lensHTML(depth) : ''}
-      <div class="depth" id="depth"></div>
+      <div class="depth"></div>
       ${c.real ? `<aside class="real" style="--rc:${colorOf(id)}"><div class="k"><i aria-hidden="true"></i>Reality check</div><p>${MD.inline(c.real, ref)}</p></aside>` : ''}
       ${c.written ? `<div class="cards2"><div class="note"><div class="k">In one sentence</div><p>${MD.inline(c.say, ref)}</p></div>${c.mixup ? `<div class="note mix"><div class="k">Easy to mix up</div><p>${MD.inline(c.mixup, ref)}</p></div>` : ''}</div>` : ''}
       ${WL ? reachLine(id) : ''}
@@ -825,61 +889,74 @@ function renderIdea(id, depthArg){
 
   const hero = $('.chero', v);
   fitTitle($('.htitle', v));
+  /* Long lists (a whole field) open scrolled to this idea, without moving the page. */
+  const railEl = $('.crail', v), railOn = railEl && $('a.on', railEl);
+  if (railOn) railEl.scrollTop = Math.max(0, railOn.offsetTop - railEl.clientHeight / 3);
   if (heroIO) heroIO.disconnect();
   if (hero && 'IntersectionObserver' in window){ heroIO = new IntersectionObserver(([e]) => hero.classList.toggle('off', !e.isIntersecting)); heroIO.observe(hero); }
 
+  const reader = depthReader(v, id, depth, {
+    onSet: n => { depth = n; history.replaceState(null, '', `#idea/${id}/${n}`); current = 'idea' + location.hash; }});
+
+  // Swipe sideways on the text to change depth
+  let sx = null, sy = null;
+  const area = $('.depth', v);
+  area.addEventListener('touchstart', e => { if (e.target.closest('.toy,pre,.tbl,.math-d')) { sx = null; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
+  area.addEventListener('touchend', e => {
+    if (sx === null) return;
+    const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 70 && Math.abs(dy) < 45) reader.set(reader.depth() + (dx < 0 ? 1 : -1), true);
+    sx = null;
+  });
+  onkeydown = e => {
+    if (document.body.dataset.view !== 'idea' || e.target.closest('input,textarea')) return;
+    if (/^[1-5]$/.test(e.key)) reader.set(+e.key, true);
+  };
+
+}
+
+/* The five depths of one idea, read in place: the depth bar, the text, the figure and toy, the check
+   and the step down. The idea page and the walk both read through this, so an idea reads the same
+   wherever you meet it. opts.fig: false when the page already shows the figure beside the text;
+   opts.onSet(n): after the reader changes depth; opts.top: how far below the top the bar sticks. */
+function depthReader(root, id, depth, opts = {}){
+  const c = C[id], box = $('.depth', root), top = opts.top || 56;
   const paint = (n, animate) => {
     depth = n;
-    const box = $('#depth');
     if (!c.written){
       box.innerHTML = `<div class="prose d2"><p>${esc(c.s)}</p></div><div class="soonbox"><b>The five depths for this idea are being written.</b>Its place in the genome is fixed: you can already see what it builds on, what makes it real on the other strand, and what it opens. Writing arrives turn by turn.</div>`;
       return;
     }
     const d = c.d[n], D = O.DEPTHS[n - 1];
-    const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), fig = fig0 && n <= 3 ? fig0 : null;
-    if (!fig0 && n <= 3) loadFig(id).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[id] && location.hash.startsWith('#idea/' + id) && depth === n) paint(n); });
+    const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), fig = opts.fig !== false && fig0 && n <= 3 ? fig0 : null;
+    if (opts.fig !== false && !fig0 && n <= 3) loadFig(id).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[id] && box.isConnected && depth === n) paint(n); });
     box.innerHTML = `<div class="prose d${n}">${md(d.body)}</div>
       ${fig ? `<figure class="figbox lightfig" style="margin:6px 0 26px"><header><b>${esc(fig.title)}</b></header>${fig.svg}</figure>` : ''}
-      ${toy ? `<div class="toybox lightfig"><header><b>${esc(toy.title)}</b><span>Hands on</span></header><div class="toy" id="toy"></div></div>` : ''}
+      ${toy ? `<div class="toybox lightfig"><header><b>${esc(toy.title)}</b><span>Hands on</span></header><div class="toy"></div></div>` : ''}
       ${d.check ? checkHTML(d.check, id + ':' + n) : ''}
       ${n < 5 ? `<button class="deeper" data-go="${n + 1}"><span><small>Go one level deeper · ${O.DEPTHS[n].who}</small><b>${O.DEPTHS[n].name}</b></span><span class="ar">↓</span></button>`
               : `<div class="deeper" style="border-style:solid;cursor:default"><span><small>Depth 5 of 5</small><b>This is the frontier. The open questions here are still being worked on.</b></span></div>`}`;
-    if (toy) toy.fn($('#toy'));
+    if (toy) toy.fn($('.toy', box));
     wireCheck(box, id + ':' + n, d.check);
-    $('.deeper[data-go]', box)?.addEventListener('click', () => setDepth(n + 1, true));
-    $$('.lstep').forEach(b => { const on = +b.dataset.d === n; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
-    const th = $('.lthumb'); if (th) th.style.transform = `translateX(${(n - 1) * 100}%)`;
-    const who = $('.lwho'); if (who) who.innerHTML = `<em>${D.who}</em><span>${D.hint}</span>`;
+    $('.deeper[data-go]', box)?.addEventListener('click', () => set(n + 1, true));
+    $$('.lstep', root).forEach(b => { const on = +b.dataset.d === n; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+    const th = $('.lthumb', root); if (th) th.style.transform = `translateX(${(n - 1) * 100}%)`;
+    const who = $('.lwho', root); if (who) who.innerHTML = `<em>${D.who}</em><span>${D.hint}</span>`;
     if (animate){ box.classList.remove('swap'); void box.offsetWidth; box.classList.add('swap'); }
   };
-  const setDepth = (n, scrollUp) => {
+  const set = (n, scrollUp) => {
     if (n < 1 || n > 5 || n === depth) return;
     store.set('depth', n); paint(n, true);
-    history.replaceState(null, '', `#idea/${id}/${n}`); current = 'idea' + location.hash;
-    if (scrollUp){ const lens = $('.lens'); const y = lens.getBoundingClientRect().top + scrollY - 56; if (scrollY > y) scrollTo({top: y, behavior: reduce() ? 'auto' : 'smooth'}); }
+    if (opts.onSet) opts.onSet(n);
+    if (scrollUp){ const lens = $('.lens', root); if (lens){ const y = lens.getBoundingClientRect().top + scrollY - top; if (scrollY > y) scrollTo({top: y, behavior: reduce() ? 'auto' : 'smooth'}); } }
   };
-  $$('.lstep').forEach(b => b.addEventListener('click', () => setDepth(+b.dataset.d, true)));
+  $$('.lstep', root).forEach(b => b.addEventListener('click', () => set(+b.dataset.d, true)));
   paint(depth, false);
-
-  // Swipe sideways on the text to change depth
-  let sx = null, sy = null;
-  const area = $('#depth');
-  area.addEventListener('touchstart', e => { if (e.target.closest('.toy,pre,.tbl,.math-d')) { sx = null; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
-  area.addEventListener('touchend', e => {
-    if (sx === null) return;
-    const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-    if (Math.abs(dx) > 70 && Math.abs(dy) < 45) setDepth(depth + (dx < 0 ? 1 : -1), true);
-    sx = null;
-  });
-  onkeydown = e => {
-    if (document.body.dataset.view !== 'idea' || e.target.closest('input,textarea')) return;
-    if (/^[1-5]$/.test(e.key)) setDepth(+e.key, true);
-  };
-
+  return {set, depth: () => depth};
 }
 
-function lensHTML(depth){
-  return `<div class="lens"><div class="ltrack" role="tablist" aria-label="Depth">
+function lensHTML(depth, top = ''){
+  return `<div class="lens">${top}<div class="ltrack" role="tablist" aria-label="Depth">
     <div class="lthumb" style="transform:translateX(${(depth - 1) * 100}%)"></div>
     ${O.DEPTHS.map(d => `<button class="lstep${d.n === depth ? ' on' : ''}" role="tab" aria-selected="${d.n === depth}" data-d="${d.n}" title="${d.name}: ${d.hint}"><span class="bar5">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= d.n ? 'f' : ''}"></i>`).join('')}</span><b class="ln">${d.name}</b><b class="ls">${['Picture', 'Plainly', 'How', 'Deeper', 'Frontier'][d.n - 1]}</b></button>`).join('')}
   </div><div class="lwho"></div></div>`;

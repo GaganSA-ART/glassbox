@@ -25,7 +25,7 @@ const base = process.argv[2];
     await p.goto(base + '/#roots/attention/walk'); await p.waitForTimeout(2000);
     const w1 = await p.evaluate(() => ({step: (document.querySelector('.rwalkv header span') || {}).textContent, mini: !!document.querySelector('.rmini svg circle.now')}));
     t(/^1 of \d+$/.test(w1.step || '') && w1.mini, `${label} walk starts at the bottom with its mini map (${w1.step})`);
-    await p.click('.rwalkv footer [data-w="1"]', {timeout: 3000}).catch(() => {}); await p.waitForTimeout(400);
+    await p.click('.rwalkv footer a.btn.p', {timeout: 3000}).catch(() => {}); await p.waitForTimeout(400);
     const w2 = await p.evaluate(() => (document.querySelector('.rwalkv header span') || {}).textContent);
     t(/^2 of /.test(w2 || ''), `${label} Next climbs one step (${w2})`);
     await p.waitForSelector('.rfig svg', {timeout: 8000}).then(() => t(true, `${label} walk shows the step's figure`)).catch(() => t(false, `${label} walk shows the step's figure`));

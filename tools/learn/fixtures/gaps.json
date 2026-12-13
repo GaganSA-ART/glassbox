@@ -1,0 +1,10 @@
+[{"results": [
+ {"day": "2026-12-01", "q": "what is a mitochondrion", "near": "cells", "n": 2},
+ {"day": "2026-12-03", "q": "what is a mitochondrion?", "near": "cells", "n": 1},
+ {"day": "2026-12-03", "q": "whats a mitochondrion", "near": "", "n": 1},
+ {"day": "2026-12-02", "q": "my name is sam and i go to st marys why is my teacher mean", "near": "", "n": 1},
+ {"day": "2026-12-02", "q": "email me at sam@example.com about photosynthesis", "near": "", "n": 3},
+ {"day": "2026-12-04", "q": "how does compound interest work", "near": "compound-growth", "n": 2},
+ {"day": "2026-12-05", "q": "how does compound interest work", "near": "compound-growth", "n": 2},
+ {"day": "2026-12-05", "q": "what is a blorptangle", "near": "", "n": 3}
+]}]

@@ -942,6 +942,12 @@ body.palopen{overflow:hidden}
 .atrust{display:flex;align-items:flex-start;gap:9px;color:var(--tx3);font-size:14px;margin:18px 0 0;line-height:1.55}
 .atrust svg{width:17px;height:17px;flex:0 0 auto;margin-top:2px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
 .atrust a{color:var(--tx2)}
+.gapask{max-width:780px;margin:0 0 30px;padding:18px 20px;border:1px solid var(--line2);border-radius:var(--r);background:var(--ink2)}
+.gapask .gk{margin:0 0 4px;font-weight:600;color:var(--tx)}
+.gapask .gt{margin:0 0 14px;color:var(--tx2);font-size:15px;line-height:1.6}
+.gapask.sent .gt{margin:0}
+.gapask small{display:block;margin-top:10px;color:var(--tx3);font-size:13px;line-height:1.5}
+.gapask .gsend{min-height:44px}
 .aused{margin:22px 0 0;border-top:1px solid var(--line);padding-top:14px}
 .aused summary{cursor:pointer;color:var(--tx3);font-size:13.5px;list-style:none}
 .aused summary::before{content:'＋';margin-right:8px;font-size:12px}
