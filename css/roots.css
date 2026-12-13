@@ -3,7 +3,7 @@
 .rback{display:inline-flex;align-items:center;min-height:44px;color:var(--tx2);text-decoration:none;font-size:.92rem}
 .rback:hover{color:var(--tx)}
 .rhead{max-width:760px;margin:0 auto 34px;text-align:center}
-.rhead h1{font:600 clamp(2.4rem,6vw,4.2rem)/1.04 var(--serif);margin:10px 0 12px;letter-spacing:-.01em}
+.rwhead h1{font:600 clamp(2.4rem,6vw,4.2rem)/1.04 var(--serif);margin:10px 0 12px;letter-spacing:-.01em}
 .rlede{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--tx2);margin:0 0 18px;line-height:1.5}
 .rbases{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:22px}
 .rbases span{font-size:.8rem;color:var(--tx2);border:1px solid var(--line2);border-radius:999px;padding:6px 12px}
@@ -57,26 +57,41 @@
 .rclose{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;color:var(--tx2);font-size:1.5rem;cursor:pointer}
 .roots-in .dvring{--c:#ffb86b}
 
-/* The walk */
-.rwalkv{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;max-width:860px;margin:0 auto;padding:18px 22px 22px;background:radial-gradient(ellipse 70% 40% at 50% 0%,color-mix(in srgb,var(--c) 14%,transparent),transparent)}
-.rwalkv header{display:flex;justify-content:space-between;align-items:center;color:var(--tx3);font-size:.85rem}
-.rstrp{display:flex;gap:4px;margin:6px 0 0}
+/* The walk: one reading view. Each step is the whole idea, read in place, with Back and Next always
+   at hand and the climb's progress pinned above the text. */
+.rwalkv{max-width:760px;margin:0 auto;padding:76px 20px 0;background:radial-gradient(ellipse 70% 30% at 50% 0%,color-mix(in srgb,var(--c) 12%,transparent),transparent 70%)}
+.rwtop{display:flex;justify-content:space-between;align-items:center;color:var(--tx3);font-size:.85rem}
+.rwtop .rback{min-height:44px;display:inline-flex;align-items:center;color:var(--tx2);text-decoration:none}
+.rstrp{display:flex;gap:4px;margin:4px 0 0}
 .rstrp i{flex:1;height:3px;border-radius:3px;background:var(--line2);transition:background .4s}
 .rstrp i.past{background:color-mix(in srgb,var(--c) 70%,transparent)}
 .rstrp i.now{background:var(--c);box-shadow:0 0 10px var(--c)}
-.rstep{flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0;animation:rstep .5s var(--ease)}
-@keyframes rstep{from{opacity:0;transform:translateY(24px)}}
-.rstep h1{font:600 clamp(2.6rem,8vw,5rem)/1.02 var(--serif);margin:12px 0 18px;letter-spacing:-.015em}
-.rsay{font-size:clamp(1.15rem,2.8vw,1.5rem);line-height:1.5;color:var(--tx);margin:0 0 22px;max-width:36ch}
-.rfig{margin:0 0 22px;padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--ink2)}
+.lens .rstrp{margin:0 0 10px}
+.rwalkv:has(.lens .rstrp) > .rstrp{display:none}
+.rwbody{display:grid;grid-template-columns:minmax(0,1fr);padding:22px 0 8px;animation:rstep .5s var(--ease)}
+@keyframes rstep{from{opacity:0;transform:translateY(18px)}}
+.rwhead{order:1}
+.rvis{display:contents}
+.rfig{order:2;margin:0 0 26px;padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--ink2)}
+.rfig:empty{display:none}
 .rfig svg{width:100%;height:auto;display:block}
-.rmet{color:var(--tx2);font-size:.95rem;margin:0 0 14px}
+.rdepth{order:3;min-width:0}
+.rbridge{order:4;margin:28px 0 6px}
+.rmini{order:5}
+.rwhead h1{font:600 clamp(2.5rem,9vw,4.4rem)/1.03 var(--serif);margin:10px 0 16px;letter-spacing:-.015em}
+.rsay{font-size:clamp(1.15rem,2.8vw,1.4rem);line-height:1.5;color:var(--tx);margin:0 0 18px;max-width:38ch}
+.rmet{color:var(--tx2);font-size:.95rem;margin:0 0 22px}
 .rmet b{color:var(--tx)}
-.rnext{font-size:1.02rem;line-height:1.6;color:var(--tx2);max-width:56ch;margin:0;padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--c) 8%,transparent)}
+.rnext{font-size:1.02rem;line-height:1.6;color:var(--tx2);margin:0 0 14px;padding:16px 18px;border-radius:14px;background:color-mix(in srgb,var(--c) 9%,transparent)}
 .rnext b{color:var(--tx)}
-.rwalkv footer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
-.rwalkv footer .btn{min-height:48px}
-.rread{color:var(--tx2);font-size:.9rem;min-height:44px;display:inline-flex;align-items:center}
+.rall{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--tx2);font-size:.92rem;text-decoration:none}
+.rall:hover{color:var(--tx)}
+.rwbar{position:sticky;bottom:0;z-index:30;display:flex;align-items:center;gap:12px;margin:18px -20px 0;padding:10px 20px calc(10px + env(safe-area-inset-bottom));
+  background:color-mix(in srgb,var(--ink) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.rwbar .btn{min-height:48px;flex:none}
+.rwbar .btn.off{opacity:.35;pointer-events:none}
+.rnt{flex:1;min-width:0;text-align:center;font-size:.85rem;color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rnt b{color:var(--tx2);font-weight:600}
 body[data-view=roots] .rwalkv ~ *{display:none}
 
 @media (max-width:640px){
@@ -88,12 +103,11 @@ body[data-view=roots] .rwalkv ~ *{display:none}
   .rsheet{right:8px;left:8px;bottom:8px;width:auto}
 }
 @media (prefers-reduced-motion:reduce){
-  .rwd,.rstep,.rsheet{animation:none;opacity:1;transform:none;filter:none}
+  .rwd,.rwbody,.rsheet{animation:none;opacity:1;transform:none;filter:none}
   .rlayer{opacity:1;transform:none;transition:none}
   .rlines path{transition:none}
 }
 .rsch{background:var(--ink)}
-.rwalkv{padding-top:76px}
 .rmini{margin:0 0 20px;padding:12px 14px 10px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--ink2) 70%,transparent)}
 .rmini svg{width:100%;height:auto;display:block;max-height:300px}
 .rmini path{fill:none;stroke:var(--line2);stroke-width:1.2}
@@ -109,9 +123,13 @@ body[data-view=roots] .rwalkv ~ *{display:none}
 @keyframes rpulse{50%{r:9}}
 @media (prefers-reduced-motion:reduce){.rmini path.lit{animation:none;stroke-dashoffset:0}.rmini circle.now{animation:none}}
 @media (min-width:1000px){
-  .rwalkv{max-width:1240px}
-  .rstep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
-  .rstep h1{font-size:clamp(2.6rem,4.6vw,4.4rem)}
+  .rwalkv{max-width:1180px;padding:80px 40px 0}
+  .rwbody{grid-template-columns:minmax(0,680px) minmax(0,1fr);column-gap:56px;align-items:start;padding-top:30px}
+  .rwhead{grid-column:1;grid-row:1}
+  .rdepth{grid-column:1;grid-row:2}
+  .rbridge{grid-column:1;grid-row:3}
+  .rvis{display:grid;gap:14px;grid-column:2;grid-row:1 / span 3;position:sticky;top:76px;align-self:start}
+  .rvis .rfig,.rvis .rmini{margin:0}
   .rvis .rmini svg{max-height:220px}
+  .rwbar{margin:18px 0 0;padding-left:0;padding-right:0}
 }
-@media (min-width:1000px){ .rwalkv{height:100dvh;min-height:0;padding-bottom:18px} .rstep{padding:12px 0;min-height:0} .rvis{display:grid;gap:14px;max-height:calc(100dvh - 230px)} .rvis .rfig{margin:0} .rvis .rmini{margin:0} .rvis .rmini svg{max-height:170px} }

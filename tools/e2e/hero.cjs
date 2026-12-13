@@ -40,8 +40,8 @@ const base = process.argv[2];
         if (!h1 || h1.textContent !== c.t){ bad.push(c.id + ' did not render'); continue; }
         n++; const r = h1.getBoundingClientRect(), s = parseFloat(getComputedStyle(h1).fontSize); min = Math.min(min, s);
         if (h1.scrollWidth > h1.clientWidth + 1 || r.right > innerWidth) bad.push(c.t + ' ' + Math.round(s) + 'px'); }
-      return {bad: bad.slice(0, 8), n: bad.length, seen: n, min: Math.round(min)}; });
-    t(!fit.n && fit.seen === 1560, `${label} all ${fit.seen} idea titles fit without overflow (smallest ${fit.min}px) ${fit.n ? JSON.stringify(fit.bad) : ''}`);
+      return {bad: bad.slice(0, 8), n: bad.length, seen: n, total: GBO.concepts.length, min: Math.round(min)}; });
+    t(!fit.n && fit.seen === fit.total, `${label} all ${fit.seen} idea titles fit without overflow (smallest ${fit.min}px) ${fit.n ? JSON.stringify(fit.bad) : ''}`);
     // a starting point (nothing before it) and an idea from another field still render
     for (const id of ['information', 'entropy-physics']){
       await p.goto(base + '/#idea/' + id); await p.waitForTimeout(1500);
