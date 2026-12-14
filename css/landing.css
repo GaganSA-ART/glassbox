@@ -1,0 +1,61 @@
+/* The landing: what glassbox offers, shown before it is explained.
+   A real path from a school topic to an idea in AI draws itself step by step, then the next one. */
+.dvpick{align-items:flex-start;padding-top:max(88px,min(14vh,128px))}
+.dvpickin{width:min(800px,100%)}
+.dvpickin>p:not(.dveye){max-width:36em;margin-bottom:20px}
+
+/* The moving path */
+.jny{--jw:min(1060px,calc(100vw - 32px));position:relative;left:50%;width:var(--jw);margin:4px 0 22px calc(var(--jw) / -2);min-height:118px}
+.jbox{transition:opacity .38s var(--ease),transform .38s var(--ease)}
+.jny.out .jbox{opacity:0;transform:translateY(-4px)}
+.jtrack{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 4px}
+.jstep{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.jn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 15px 8px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 32%,var(--line2));
+  background:#fff;color:var(--tx);font:500 14.5px/1.2 var(--sans);cursor:pointer;box-shadow:0 1px 2px rgba(20,24,31,.04),0 8px 22px -16px rgba(20,24,31,.3);
+  animation:jin .5s var(--ease) both;animation-delay:calc(var(--k) * 420ms + 150ms);transition:transform .25s var(--ease),border-color .2s}
+.jn:hover,.jn:focus-visible{transform:translateY(-2px);border-color:var(--c)}
+.jn:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.jn i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 18%,transparent)}
+.jn small{font:600 9.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-left:2px}
+.jn.school{border-style:dashed;background:color-mix(in srgb,var(--c) 7%,#fff)}
+.jn.end{font-weight:600;border-color:var(--c);background:color-mix(in srgb,var(--c) 10%,#fff);
+  animation:jin .5s var(--ease) both,jglow 2.6s ease-in-out infinite;animation-delay:calc(var(--k) * 420ms + 150ms),calc(var(--k) * 420ms + 700ms)}
+/* The link between two steps draws itself before the next idea appears */
+.jar{position:relative;flex:none;width:26px;height:12px}
+.jar::before{content:'';position:absolute;left:3px;right:5px;top:50%;height:1.5px;margin-top:-.75px;border-radius:2px;background:linear-gradient(90deg,var(--line2),var(--tx3));
+  transform-origin:left;animation:jdraw .3s var(--ease) both;animation-delay:calc(var(--k) * 420ms + 400ms)}
+.jar::after{content:'';position:absolute;right:4px;top:50%;width:6px;height:6px;margin-top:-3px;border-top:1.5px solid var(--tx3);border-right:1.5px solid var(--tx3);transform:rotate(45deg);
+  animation:jfade .2s both;animation-delay:calc(var(--k) * 420ms + 620ms)}
+.jcap{margin:14px auto 0;max-width:40em;font-size:14.5px;line-height:1.5;color:var(--tx2);animation:jfade .5s var(--ease) both;animation-delay:calc(var(--n) * 420ms + 100ms)}
+.jcap b{color:var(--tx);font-weight:600}
+.jcap a{white-space:nowrap;margin-left:4px;color:var(--accent);font-weight:500;text-decoration:none}
+.jcap a:hover{text-decoration:underline}
+.jdots{display:flex;justify-content:center;gap:2px;margin-top:6px}
+.jdots button{display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer}
+.jdots i{display:block;width:6px;height:6px;border-radius:3px;background:var(--line2);transition:width .3s var(--ease),background .3s}
+.jdots button[aria-selected=true] i{width:20px;background:var(--tx)}
+@keyframes jin{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes jdraw{from{transform:scaleX(0)}to{transform:none}}
+@keyframes jfade{from{opacity:0}to{opacity:1}}
+@keyframes jglow{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 0%,transparent),0 8px 22px -16px rgba(20,24,31,.3)}50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--c) 14%,transparent),0 8px 22px -16px rgba(20,24,31,.3)}}
+
+/* Three promises: what you can do here */
+.promises{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0 6px;padding:0;text-align:left}
+.promises li{padding:16px 18px 18px;border-radius:18px;border:1px solid var(--line2);background:rgba(255,255,255,.92);box-shadow:0 1px 2px rgba(20,24,31,.03);
+  animation:arise .5s var(--ease) both;animation-delay:calc(.25s + var(--i) * 90ms)}
+.promises svg{display:block;width:22px;height:22px;margin:0 0 10px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.promises b{display:block;font:600 1.02rem/1.25 var(--serif);margin:0 0 5px;color:var(--tx)}
+.promises span{display:block;font-size:.86rem;line-height:1.5;color:var(--tx2)}
+
+@media (prefers-reduced-motion:reduce){
+  .jn,.jn.end,.jar::before,.jar::after,.jcap,.promises li{animation:none}
+  .jbox{transition:none}
+}
+@media (max-width:700px){
+  .promises{grid-template-columns:1fr;gap:8px}
+  .promises li{display:grid;grid-template-columns:22px 1fr;gap:2px 12px;padding:14px 16px}
+  .promises svg{grid-row:span 2;margin:2px 0 0}
+  .jn{font-size:14px;min-height:38px;padding:7px 13px 7px 10px}
+  .jar{width:20px}
+  .jny{min-height:170px}
+}
