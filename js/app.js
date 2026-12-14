@@ -1238,8 +1238,8 @@ function diveHud(now){
   const r = Math.max(30, Math.min(90, p.px * 2.4)), a = reduce() ? 0 : now / 60 % 360, col = stageOf(dive.id).color;
   const st = stageOf(dive.id), bc = baseOf(dive.id);
   let out = `<g transform="translate(${p.x.toFixed(1)},${p.y.toFixed(1)})" style="--c:${col}">
-    <circle class="r1" r="${r}"/><circle class="r2" r="${(r * 1.32).toFixed(1)}" transform="rotate(${a})"/>
-    <circle class="r3" r="${(r * 1.62).toFixed(1)}" transform="rotate(${-a * 0.6})"/>
+    ${dive.map.halo ? '' : `<circle class="r1" r="${r}"/><circle class="r2" r="${(r * 1.32).toFixed(1)}" transform="rotate(${a})"/>
+    <circle class="r3" r="${(r * 1.62).toFixed(1)}" transform="rotate(${-a * 0.6})"/>`}
     <path class="tk" d="M${-r * 1.9} 0h${r * 0.22}M${r * 1.68} 0h${r * 0.22}M0 ${-r * 1.9}v${r * 0.22}M0 ${r * 1.68}v${r * 0.22}"/>
     <text class="tag" x="${(r * 1.75).toFixed(1)}" y="${(-r * 1.2).toFixed(1)}">T${String(st.n).padStart(2, '0')} · ${esc(bc.short || bc.name).toUpperCase()}</text></g>`;
   const doors = $$('#dvDoors .dvdoor');
