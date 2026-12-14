@@ -12,6 +12,10 @@ Pick your subject in the Atlas, open a topic and read its links into AI. For eac
 
 Year ranges come from the national curriculum and the IGCSE and IB courses, not from any one school's plan. If yours differs, say so.
 
+## If you write a page
+
+Every idea has a page at five depths, written in `content/`. Read `docs/writing-style.md` first: one image carried through all five depths, one move per paragraph, definitions you can picture, and every number checked. The page on *Entropy in physics* is the worked example.
+
 ## If you write code
 
 Everything is generated from `ontology/` (see `ontology/README.md`). Run `npm run check` before you open a pull request; it validates the store, compiles the site's data and runs the question bank. Commit the regenerated `data/` and `api/` with your change.
