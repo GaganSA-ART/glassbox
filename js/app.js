@@ -214,7 +214,7 @@ function findAll(q){
   q = norm(q); if (!q) return [];
   const out = new Map();
   const add = (key, score, r) => { const cur = out.get(key); if (!cur || cur.score < score) out.set(key, {...r, score}); };
-  const score = (t, q) => t === q ? 100 : t.startsWith(q) ? 82 : (' ' + t).includes(' ' + q) ? 70 : t.includes(q) ? 55 : (q.length > 4 && t.length > 3 && q.includes(t)) ? 50 : 0;
+  const score = (t, q) => t === q ? 100 : t.startsWith(q) ? 82 : (' ' + t).includes(' ' + q) ? 70 : t.includes(q) ? 55 : (q.length > 4 && t.length > 3 && (' ' + q + ' ').includes(' ' + t + ' ')) ? 50 : 0;   // a whole word only: no mode inside model
   if (WL) WL.concepts.forEach(c => {
     let best = score(norm(c.t), q), term = null;
     c.aka.forEach(a => { const sc = score(norm(a), q) - 2; if (sc > best){ best = sc; term = a; } });
@@ -1252,35 +1252,65 @@ function diveHud(now){
 }
 function divePicker(){
   const pk = $('#dvPick'); pk.hidden = false; document.title = 'glassbox · nothing you learn is wasted'; $('.dive').classList.add('picking');
-  const card = k => { if (C[k]){ const st = stageOf(k); return `<button class="dvpc" data-dive="${k}" style="--c:${colorOf(k)}"><i></i><span><b>${esc(C[k].t)}</b><small>Turn ${st.n} · ${esc(baseOf(k).name)}</small></span></button>`; }
-    const t = WL.byId[k], sj = WL.subjectById[t.s]; return `<button class="dvpc" data-dive="${k}" style="--c:${WL.FIELDS[sj.field].color}"><i></i><span><b>${esc(t.t)}</b><small>${esc(sj.name)} · <span class="nw">${yearsOf(t)}</span></small></span></button>`; };
+  /* One row for an idea or a school topic: a coloured dot, its name, where it sits, and what kind it is */
+  const meta = k => { if (C[k]){ const st = stageOf(k); return {t: C[k].t, m: `Turn ${st.n} · ${baseOf(k).name}`, c: colorOf(k), kind: 'In AI'}; }
+    const t = WL.byId[k], sj = WL.subjectById[t.s]; return {t: t.t, m: `${sj.name} · ${yearsOf(t)}`, c: WL.FIELDS[sj.field].color, kind: 'At school'}; };
+  const row = (k, cls = 'lprow') => { const x = meta(k); return `<button class="${cls}" data-dive="${k}" style="--c:${x.c}"><i></i><span><b>${esc(x.t)}</b><small>${esc(x.m)}</small></span><em>${x.kind}</em><span class="ar" aria-hidden="true">→</span></button>`; };
   pk.onscroll = () => bar.classList.toggle('solid', pk.scrollTop > 8);
-  const promise = (icon, title, line, k) => `<li style="--i:${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg><b>${title}</b><span>${line}</span></li>`;
-  pk.innerHTML = `<div class="dvpickin">
-    <p class="dveye">A free, open map of AI</p>
-    <h1>Nothing you learn is wasted.</h1>
-    <p>Every idea behind AI rests on something you meet at school. glassbox shows you the path, one layer at a time, and every step says why.</p>
-    <div class="jny" id="jny" aria-live="polite"></div>
-    <form class="dvsearch" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="Fractions, backprop, ChatGPT…" aria-label="Dive into"><ul id="dvRes" role="listbox"></ul></form>
-    <ol class="promises">
-      ${promise('<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>', 'Start from what you know', 'Type anything from a lesson, from fractions to the periodic table, and fly to where it leads.', 0)}
-      ${promise('<path d="M4 6h16M6 11h12M8 16h8M10 21h4"/>', 'See every layer', 'Each idea shows what it stands on, down to school, and what it opens next. Every link gives its reason.', 1)}
-      ${promise('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="2"/>', 'Read at your depth', 'Up to five depths for each idea, from a first look to the research frontier, each with a moving figure.', 2)}
-    </ol>
-    <div class="dvrow"><small>Start from school</small><div>${DIVE_START.kids.filter(k => WL && WL.byId[k]).map(card).join('')}</div></div>
-    <div class="dvrow"><small>Go straight into the engine</small><div>${DIVE_START.deep.filter(k => C[k]).map(card).join('')}</div></div>
+  const step = (n, title, line) => `<li><span>${n}</span><b>${title}</b><p>${line}</p></li>`;
+  pk.innerHTML = `<div class="dvpickin lp">
+    <section class="lphero">
+      <div class="lpcopy">
+        <p class="dveye">A free, open map of AI</p>
+        <h1>Nothing you learn is wasted.</h1>
+        <p class="lpsub">Every idea behind AI rests on something you meet at school. glassbox shows you the path, one layer at a time, and every step says why.</p>
+        <form class="dvsearch lpsearch" autocomplete="off" role="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input name="q" placeholder="Search a lesson or an AI idea" aria-label="Search a lesson or an AI idea" role="combobox" aria-expanded="false" aria-controls="dvRes" aria-autocomplete="list">
+          <button type="button" class="lpclear" aria-label="Clear" hidden><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button>
+          <ul id="dvRes" role="listbox" aria-label="Matches"></ul>
+        </form>
+        <p class="lptry"><span>Try</span>${['ma-fractions', 'ch-periodic-table', 'backprop', 'attention', 'rlhf'].filter(k => diveResolve(k)).map(k => `<button data-dive="${k}">${esc(meta(k).t)}</button>`).join('')}</p>
+      </div>
+      <aside class="jny" id="jny" aria-label="A real path from school to AI"></aside>
+    </section>
+    <section class="lphow" aria-label="How glassbox works"><ol>
+      ${step('01', 'Start from what you know', 'Type anything from a lesson, from fractions to the periodic table, and the map flies you to where it leads.')}
+      ${step('02', 'See every layer', 'Each idea shows what it stands on, down to school, and what it opens next. Every link gives its reason.')}
+      ${step('03', 'Read at your depth', 'Up to five depths for each idea, from a first look to the research frontier, each with a moving figure.')}
+    </ol></section>
+    <section class="lpstart">
+      <div><h2>Start from school</h2><div class="lplist">${DIVE_START.kids.filter(k => WL && WL.byId[k]).map(k => row(k)).join('')}</div></div>
+      <div><h2>Start from AI</h2><div class="lplist">${DIVE_START.deep.filter(k => C[k]).map(k => row(k)).join('')}</div></div>
+    </section>
     <p class="dvfoot">${G.ids.length.toLocaleString('en-GB')} ideas and ${WL ? WL.concepts.length : 0} school topics, joined by links that each say why they hold. Everything here is an AI-assisted draft until a teacher has checked it. Free and <a href="https://github.com/GaganSA-ART/glassbox" target="_blank" rel="noopener">open source</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
   </div>`;
-  const f = $('form', pk), inp = f.q, ul = $('#dvRes', pk);
+  const f = $('form', pk), inp = f.q, ul = $('#dvRes', pk), clr = $('.lpclear', f);
+  let res = [], at = -1;
+  /* Names first when they match a whole word; then matches by meaning; then looser name matches */
+  const find = q => {
+    const named = findAll(q).filter(r => r.kind !== 's'), E = eng(), sp = E && E.find ? E.find(q).map(x => x.id) : [];
+    const words = q.trim().split(/\s+/).length, strong = words > 1 ? 82 : 66;   // for a phrase, one matching word is not enough to beat meaning
+    return [...new Set([...named.filter(r => r.score >= strong).map(r => r.id), ...sp, ...named.map(r => r.id)])].filter(k => diveResolve(k)).slice(0, 7);
+  };
+  const close = () => { ul.innerHTML = ''; at = -1; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
+  const mark = () => { $$('li', ul).forEach((li, k) => { li.classList.toggle('on', k === at); li.setAttribute('aria-selected', k === at); });
+    if (at >= 0){ inp.setAttribute('aria-activedescendant', 'dvr' + at); $('#dvr' + at).scrollIntoView({block: 'nearest'}); } else inp.removeAttribute('aria-activedescendant'); };
   const hits = () => {
-    const q = inp.value.trim(); if (!q){ ul.innerHTML = ''; return []; }
-    let res = findAll(q).filter(r => r.kind !== 's').map(r => r.kind === 'w' ? r.id : r.id).filter(k => diveResolve(k));
-    if (!res.length){ const E = eng(); const sp = E && E.find ? E.find(q) : []; res = sp.map(x => x.id).filter(k => diveResolve(k)); }
-    ul.innerHTML = res.slice(0, 6).map(k => `<li>${card(k)}</li>`).join('') || `<li class="none">Nothing found for “${esc(q)}”. Try one word.</li>`;
-    return res;
+    const q = inp.value.trim(); clr.hidden = !q; if (!q){ res = []; close(); return res; }
+    res = find(q); at = res.length ? 0 : -1;
+    ul.innerHTML = res.map((k, j) => `<li id="dvr${j}" role="option">${row(k, 'lprow lpres')}</li>`).join('') || `<li class="none">Nothing found for “${esc(q)}”. Try a single word, such as <i>fractions</i> or <i>attention</i>.</li>`;
+    inp.setAttribute('aria-expanded', 'true'); mark(); return res;
   };
   inp.addEventListener('input', hits);
-  f.addEventListener('submit', e => { e.preventDefault(); const r = hits(); if (r[0]) location.hash = '#dive/' + r[0]; });
+  inp.addEventListener('focus', () => { if (inp.value.trim()) hits(); });
+  inp.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){ if (!res.length) return; e.preventDefault(); at = (at + (e.key === 'ArrowDown' ? 1 : -1) + res.length) % res.length; mark(); }
+    else if (e.key === 'Escape'){ if (ul.innerHTML){ e.preventDefault(); close(); } }
+  });
+  clr.addEventListener('click', () => { inp.value = ''; hits(); inp.focus(); });
+  f.addEventListener('submit', e => { e.preventDefault(); const r = res.length ? res : hits(); const k = r[at >= 0 ? at : 0]; if (k) location.hash = '#dive/' + k; });
+  pk.addEventListener('pointerdown', e => { if (!e.target.closest('.lpsearch')) close(); });
   setTimeout(() => { if (!matchMedia('(hover: none)').matches) inp.focus({preventScroll: true}); }, 60);
   journeys($('#jny', pk));
 }
@@ -1308,16 +1338,19 @@ function journeys(host){
   if (!list.length){ host.remove(); return; }
   const still = reduce(); let i = 0, held = false, chosen = false;
   /* The dots are built once, so a reader's focus stays put; only the path and its caption are redrawn */
-  host.innerHTML = `<div class="jbox"></div><div class="jdots" role="tablist" aria-label="Paths from school to AI">${list.map((x, k) => `<button role="tab" data-j="${k}" aria-label="${esc(WL.byId[x.t].t)} to ${esc(C[x.g].t)}"><i></i></button>`).join('')}</div>`;
-  const box = $('.jbox', host), dots = $$('.jdots button', host);
+  host.innerHTML = `<header class="jtop"><span>A real path in the map</span><span class="jcount" aria-live="polite"></span></header><div class="jbox"></div>
+    <div class="jdots" role="tablist" aria-label="Paths from school to AI">${list.map((x, k) => `<button role="tab" data-j="${k}" aria-label="${esc(WL.byId[x.t].t)} to ${esc(C[x.g].t)}"><i></i></button>`).join('')}</div>`;
+  const box = $('.jbox', host), dots = $$('.jdots button', host), count = $('.jtop .jcount', host);
+  /* The path climbs like the layers on an idea: school at the bottom, the AI idea at the top */
   const paint = () => {
     clearTimeout(timer);
     if (!alive()) return;
     const j = list[i], tp = WL.byId[j.t], sj = WL.subjectById[tp.s], col = WL.FIELDS[sj.field].color, n = j.p.length;
-    const step = (x, k) => `<span class="jstep"><span class="jar" style="--k:${k}" aria-hidden="true"></span><button class="jn${k === n - 1 ? ' end' : ''}" data-dive="${x}" style="--k:${k + 1};--c:${colorOf(x)}"><i></i>${esc(C[x].t)}${k === n - 1 ? '<small>In AI</small>' : ''}</button></span>`;
-    box.innerHTML = `<div class="jtrack${still ? ' still' : ''}" style="--n:${n + 1}">
-        <button class="jn school" data-dive="${j.t}" style="--k:0;--c:${col}"><i></i>${esc(tp.t)}<small>${esc(sj.name)}</small></button>${j.p.map(step).join('')}</div>
-      <p class="jcap" style="--n:${n + 1}">From <b>${esc(tp.t)}</b> in ${esc(sj.name)} to <b>${esc(lc(C[j.g].t))}</b>, in ${n} step${n === 1 ? '' : 's'}. <a href="#dive/${j.g}">Fly this path <span class="ar">→</span></a></p>`;
+    const rung = (x, k, cls, label, sub) => `<li class="jr${cls}" style="--k:${k};--c:${x}"><i aria-hidden="true"></i><button data-dive="${label[0]}"><b>${esc(label[1])}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</button>${cls.includes('school') ? '<em>At school</em>' : cls.includes('end') ? '<em>In AI</em>' : ''}</li>`;
+    box.innerHTML = `<ol class="jladder${still ? ' still' : ''}" style="--n:${n + 1}">
+        ${rung(col, 0, ' school', [j.t, tp.t], sj.name)}${j.p.map((x, k) => rung(colorOf(x), k + 1, k === n - 1 ? ' end' : '', [x, C[x].t], k === n - 1 ? baseOf(x).name : '')).join('')}</ol>
+      <p class="jcap" style="--n:${n + 1}">From <b>${esc(tp.t)}</b> in ${esc(sj.name)} to <b>${esc(lc(C[j.g].t))}</b>. <a href="#dive/${j.g}">Fly this path <span class="ar">→</span></a></p>`;
+    count.textContent = `${n} step${n === 1 ? '' : 's'}`;
     dots.forEach((d, k) => d.setAttribute('aria-selected', k === i));
     if (!still && !chosen) timer = setTimeout(next, 150 + (n + 1) * 420 + 4200);   // draw it, then let it be read
   };
