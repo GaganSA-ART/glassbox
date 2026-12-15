@@ -836,7 +836,8 @@ function renderIdea(id, depthArg){
       return;
     }
     const d = c.d[n], D = O.DEPTHS[n - 1];
-    const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), fig = fig0 && n <= 3 ? fig0 : null;
+    const toy = c.toy && T.TOYS[c.toy], fig0 = (c.fig && T.FIGS[c.fig]) || (T.IDEAFIGS && T.IDEAFIGS[id]), stepped = !!(window.GBX && GBX.FIGS[id] && /^:::\s*steps/m.test(c.d[n].body)),
+      fig = fig0 && n <= 3 && !stepped ? fig0 : null;   // a step-through figure replaces the looping one at its depth
     if (!fig0 && n <= 3) loadFig(id).then(() => { if (T.IDEAFIGS && T.IDEAFIGS[id] && location.hash.startsWith('#idea/' + id) && depth === n) paint(n); });
     box.innerHTML = `<div class="prose d${n}">${md(d.body)}</div>
       ${fig ? `<figure class="figbox lightfig" style="margin:6px 0 26px"><header><b>${esc(fig.title)}</b></header>${fig.svg}</figure>` : ''}
@@ -845,6 +846,7 @@ function renderIdea(id, depthArg){
       ${n < 5 ? `<button class="deeper" data-go="${n + 1}"><span><small>Go one level deeper · ${O.DEPTHS[n].who}</small><b>${O.DEPTHS[n].name}</b></span><span class="ar">↓</span></button>`
               : `<div class="deeper" style="border-style:solid;cursor:default"><span><small>Depth 5 of 5</small><b>This is the frontier. The open questions here are still being worked on.</b></span></div>`}`;
     if (toy) toy.fn($('#toy'));
+    const steps = $('.steps', box); if (steps && window.GBX) GBX.mount(steps, id);   // a step-through figure, where the idea has one
     wireCheck(box, id + ':' + n, d.check);
     $('.deeper[data-go]', box)?.addEventListener('click', () => setDepth(n + 1, true));
     $$('.lstep').forEach(b => { const on = +b.dataset.d === n; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
