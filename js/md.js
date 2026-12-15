@@ -1,5 +1,5 @@
 /* glassbox · a small, strict renderer for the writing format.
-   Paragraphs, - lists, 1. lists, | tables |, ``` code ```, $$display$$ and $inline$ maths,
+   Paragraphs, - lists, 1. lists, | tables |, ``` code ```, $$display$$ and $inline$ maths, ### step titles in ::: steps runs,
    **bold**, *italic*, `code`, and [[id]] / [[id|text]] references to other ideas. MIT. */
 (() => {
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -63,6 +63,11 @@ function render(src, refFn = (id, t) => esc(t || id)){
       }
       out.push(ordered ? `<ol>${items.join('')}</ol>` : `<ul>${items.join('')}</ul>`); continue;
     }
+    /* A run of steps (::: steps ... :::), each starting with ### title. Read as headed paragraphs;
+       a page with a step-through figure turns the run into one (js/explore.js). */
+    if (/^:::\s*steps\s*$/.test(ln.trim())){ flush(); out.push('<div class="steps">'); i++; continue; }
+    if (/^:::\s*$/.test(ln.trim())){ flush(); out.push('</div>'); i++; continue; }
+    if (/^### /.test(ln)){ flush(); out.push(`<h3>${inline(ln.slice(4).trim(), refFn)}</h3>`); i++; continue; }
     if (!ln.trim()){ flush(); i++; continue; }
     para.push(ln.trim()); i++;
   }
