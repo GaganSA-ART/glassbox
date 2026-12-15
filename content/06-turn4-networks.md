@@ -478,40 +478,46 @@ Open: predicting which abilities will appear at which scale, and making very lon
 @@ embedding
 say: An embedding is a learned list of numbers for a thing, placed so that similar things end up close together.
 mixup: An embedding is not a definition. Its individual numbers usually mean nothing on their own; the meaning is in the distances and directions between embeddings. And embeddings learn the biases of their data along with everything else.
-real: Google's word2vec (Mikolov and colleagues, 2013) learned vectors of 300 numbers for three million words and phrases from about 100 billion words of news text. Arithmetic on them worked: king minus man plus woman landed nearest to queen. In 2016 Bolukbasi and colleagues showed the same arithmetic also produced stereotypes, pairing man with computer programmer and woman with homemaker, and proposed ways to reduce it.
+real: Google's word2vec method (Mikolov and colleagues, 2013) was used to release vectors of 300 numbers for three million words and phrases, learned from about 100 billion words of news text. Arithmetic on them worked: once the starting words were left out, king minus man plus woman landed nearest to queen. In 2016 Bolukbasi and colleagues showed the same arithmetic also produced stereotypes, pairing man with computer programmer and woman with homemaker, and proposed ways to reduce it.
 
 ## 1
-Picture a school canteen where everyone chooses where to sit. Best friends sit side by side. The football team clusters at one table, the chess club at another. Even without knowing anyone's name, you could learn a lot from the seating plan: who is close to whom.
+Picture a school canteen at lunch, seen from above. Nobody has a name badge, but you could learn a great deal from the seating plan alone. Best friends sit side by side. The football team fills one table, the chess club another. Two people who always sit together probably have something in common.
 
-An **embedding** gives every word, picture or song a seat, as a position in an imaginary space. The positions are learned so that things used in similar ways sit close together: "cat" near "dog", "Paris" near "London", far from "spoon".
+An **embedding** gives every word, picture or song a seat like that, as a point in an imaginary space. Nobody assigns the seats. They are learned, by watching how things are used, so that things used in similar ways end up close together: *cat* near *dog*, *Paris* near *London*, and both a long way from *spoon*.
 
-Once things have positions, a computer can do something that used to be hard: tell which things are similar, just by measuring distance.
+Once everything has a seat, a computer can do something that used to be very hard. It can tell which things are alike just by measuring the distance between them. A music app does this when it plays you a song you have never heard but will probably like: it sits near the songs you already play.
+
+The seating plan has a second trick. Directions mean something too. Walk from *man* to *woman*, then take the same walk starting from *king*, and you end up close to *queen*. The canteen has a direction for *female*, another for *royal*, and many more no one has names for.
 
 ?? In an embedding, what does it mean when two words sit close together?
-- They have the same number of letters.
-- *They tend to be used in similar ways, so their meanings are related.
-- They were added to the dictionary at the same time.
-- One is the opposite of the other.
->> Closeness in an embedding reflects similar use, which usually means related meaning.
+- They are spelled alike.
+- *They tend to be used in similar ways.
+- They are the same length.
+- They were added at the same time.
+>> Seats are learned from use, so neighbours are words that appear in similar company.
 
 ## 2
-An **embedding** is a [[vector]], typically of a few hundred to a few thousand numbers, assigned to each item: a word, a token, a picture, a product. The vectors start random and are adjusted during training until their positions are useful for the task.
+An **embedding** is a [[vector]], typically a few hundred to a few thousand numbers, assigned to each item: a word, a [[tokens|token]], a picture, a product, a user. The vectors start as random numbers and are adjusted during training until their positions help with the task.
 
-- **Similar things, nearby vectors**, measured by cosine [[similarity]].
-- **Directions can carry meaning**: moving from "man" to "woman" is roughly the same step as from "king" to "queen".
-- **Lookup**: in a model, an embedding layer is a table with one row per item ([[representation]]).
+Why should usage give meaning? Because of an old idea in linguistics: words that keep the same company tend to mean similar things ([[distributional-meaning]]). *Coffee* and *tea* turn up beside *cup*, *hot* and *drink*, so a model that predicts neighbouring words is pushed to give them nearby seats. Nobody tells it that both are drinks.
 
-**Where they are used.** Every language model starts by turning [[tokens]] into embeddings ([[word-vectors]]). Search engines use them to find documents with the same meaning even when the words differ ([[vector-search]]). Music and video apps use them to recommend things similar to what you liked ([[recommenders]]).
+Closeness is usually measured by the angle between two vectors, called cosine similarity ([[similarity]]): 1 when they point the same way, 0 when they are at right angles, below 0 when they point apart. In real embeddings, unrelated words usually score a little above 0. *Distance tells you how alike two things are. Direction tells you in what way they differ.*
 
-?? How is the similarity of two embeddings usually measured?
-- By comparing their first numbers only.
-- *By the cosine of the angle between them.
-- By counting how many numbers they share.
-- By the length of the longer one.
->> Cosine similarity compares direction, ignoring length: 1 means pointing the same way.
+Watch for the *dictionary mistake*: the idea that each number stands for something, like *number 7 = furriness*. Usually no single number means anything on its own. The meaning lives in the geometry: which points are near, which directions are shared. Rotate the whole space and nothing important changes.
+
+And remember that the seating plan copies its canteen. Embeddings learn from human text, so they learn human biases too, such as linking some jobs with one sex ([[data-bias]]).
+
+**Where they are used.** Every language model begins by turning tokens into embeddings ([[word-vectors]]). Search engines use them to find documents with the same meaning even when the words differ ([[vector-search]]). Music, video and shopping apps use them to recommend things near what you liked ([[recommenders]]).
+
+?? What does cosine similarity measure between two embeddings?
+- The difference in their lengths.
+- *The angle between them: how closely they point the same way.
+- How many numbers they share.
+- How often the words appear.
+>> Cosine similarity is 1 for vectors pointing the same way and falls as the angle between them grows.
 
 ## 3
-**A two-number toy.** Real embeddings have hundreds of numbers, but two are enough to see the idea:
+**Seats you can check by hand.** Real embeddings have hundreds of numbers, but two are enough to see every step.
 
 | Word | Vector |
 |---|---|
@@ -519,19 +525,31 @@ An **embedding** is a [[vector]], typically of a few hundred to a few thousand n
 | dog | (0.8, 0.9) |
 | car | (−0.7, 0.2) |
 
-Cosine similarity is $\cos\theta = \dfrac{a \cdot b}{|a|\,|b|}$.
+Cosine similarity ([[similarity]]) is $\cos\theta = \dfrac{a \cdot b}{|a|\,|b|}$: multiply matching numbers and add, then divide by both lengths.
 
-- cat and dog: $a \cdot b = 0.72 + 0.72 = 1.44$; $|a| = |b| = \sqrt{1.45} \approx 1.204$; cosine $\approx 1.44 / 1.45 \approx 0.99$. Almost the same direction.
-- cat and car: $a \cdot b = -0.63 + 0.16 = -0.47$; $|car| = \sqrt{0.53} \approx 0.728$; cosine $\approx -0.47 / 0.877 \approx -0.54$. Pointing away.
+**Cat and dog.** $a \cdot b = 0.9 \times 0.8 + 0.8 \times 0.9 = 1.44$. Both lengths are $\sqrt{0.81 + 0.64} = \sqrt{1.45} \approx 1.204$, so $\cos\theta = 1.44 / 1.45 \approx 0.99$. The angle between them is under 7 degrees: neighbours.
 
-**Analogy by arithmetic.** If the step from "man" to "woman" is a consistent direction $d$, then $\text{king} + d$ should land near "queen". In good embeddings it often does, though less neatly than the famous example suggests.
+**Cat and car.** $a \cdot b = 0.9 \times (-0.7) + 0.8 \times 0.2 = -0.47$. The length of *car* is $\sqrt{0.49 + 0.04} \approx 0.728$, so $\cos\theta = -0.47 / (1.204 \times 0.728) \approx -0.54$. About 122 degrees apart: far ends of the canteen.
 
-?? Which pair is most similar in the toy table?
-- cat and car
-- dog and car
-- *cat and dog
-- All pairs are equally similar.
->> cat and dog have a cosine of about 0.99; cat and car about −0.54.
+**Search by hand.** A new word, *kitten*, arrives with the vector (0.85, 0.75). Work out its cosine with each stored word and sort: cat 1.00, dog 0.99, car −0.54. The nearest seat is *cat*, then *dog*, and *car* is nowhere near. That small sort is exactly what a search engine does when it finds documents by meaning, only over millions of vectors with hundreds of numbers each.
+
+**Walking in a direction.** Now give four words two numbers each, the first for *royal* and the second for *female*. In real embeddings no direction comes labelled like this, but it makes the arithmetic plain:
+
+| Word | Vector |
+|---|---|
+| man | (0, 0) |
+| woman | (0, 1) |
+| king | (1, 0) |
+| queen | (1, 1) |
+
+The walk from *man* to *woman* is $(0, 1) - (0, 0) = (0, 1)$. Add it to *king*: $(1, 0) + (0, 1) = (1, 1)$, exactly *queen*. In real embeddings the walk lands *near* queen rather than on it, and the famous result holds only if you leave the starting words out of the search, since the nearest point to *king + woman − man* is often *king* itself.
+
+?? Using the table, what is cos θ between *dog* (0.8, 0.9) and *car* (−0.7, 0.2), roughly?
+- 0.99
+- 0.5
+- *−0.43
+- −1
+>> $0.8 \times (-0.7) + 0.9 \times 0.2 = -0.38$, divided by $1.204 \times 0.728 \approx 0.877$, gives about −0.43.
 
 ## 4
 An embedding layer is a learned table: row $i$ is the vector for item $i$.
@@ -544,35 +562,43 @@ vecs = emb(ids)                           # shape (3, 768)
 sim = F.cosine_similarity(vecs[0], vecs[1], dim=0)
 ```
 
-Looking up row $i$ is the same as multiplying a one-hot vector by the table, so the table is trained by [[backprop|backpropagation]] like any other weights.
+Looking up row $i$ is the same sum as multiplying a vector of zeros with a single 1 at position $i$ by the table, so the table is trained by [[backprop|backpropagation]] like any other weights. A 50,000 by 768 table already holds 38.4 million parameters.
 
-**Where the training signal comes from.**
+**Where the seats come from.** Every method moves pairs that belong together closer and pushes other pairs apart. They differ in what counts as belonging together:
 
-- **Predict the neighbours** (word2vec's skip-gram): a word's vector is trained to predict the words around it.
-- **Pull matches together, push others apart** ([[contrastive]]): used for search and for matching images with captions.
-- **As part of a bigger model**: a language model's token embeddings are trained along with everything else.
+- **Neighbouring words.** Word2vec takes a word and tries to predict the words around it. Each correct neighbour pulls the two vectors together; a few random words, drawn as negative examples, are pushed away.
+- **Matching pairs.** Contrastive training takes pairs that should match, such as a photo and its caption, and pulls them together while pushing apart every mismatched pair in the batch. CLIP learned a shared space for pictures and text this way ([[clip]]).
+- **The task itself.** Inside a language model, the token table is trained along with everything else, simply because good seats make the next word easier to predict ([[next-token]]).
 
-**Practical notes.** Normalise vectors to length 1 so that a dot product equals cosine similarity. Millions of vectors are searched with approximate nearest-neighbour indexes rather than one by one ([[indexing]]). More dimensions capture more distinctions but cost memory: a table of 50,000 tokens by 768 numbers already holds 38.4 million parameters.
+**Searching millions of seats.** Comparing a query with every stored vector is too slow at scale, so search systems use approximate nearest-neighbour indexes, which build a map of the space and check only the promising regions ([[indexing]]). They trade a little accuracy for speed: an index may miss a few true neighbours in return for answering in milliseconds.
 
-?? Why can an embedding table be trained by backpropagation?
-- It cannot; embeddings are fixed.
-- *Looking up a row is the same as multiplying a one-hot vector by the table, which is an ordinary differentiable operation.
-- Because embeddings are always two-dimensional.
-- Because the table is copied from a dictionary.
->> The lookup is a matrix multiplication in disguise, so gradients flow into the rows that were used.
+**The trade-offs.** More numbers per vector capture finer distinctions but cost memory: a million vectors of 768 numbers at 4 bytes each take about 3 gigabytes. Normalising every vector to length 1 makes the dot product equal the cosine, which simplifies search. Some newer embeddings are trained so that the first 64 or 256 numbers still work on their own, letting one system choose its own balance of size and accuracy.
+
+?? Why do search systems use approximate nearest-neighbour indexes?
+- They are more accurate than checking every vector.
+- *Checking every stored vector is too slow at scale, so they check only promising regions and accept missing a few.
+- They make the vectors shorter.
+- They remove bias from embeddings.
+>> They trade a little accuracy for a very large gain in speed.
 
 ## 5
-**The idea behind it.** The distributional hypothesis, associated with Harris (1954) and Firth (1957), holds that words appearing in similar contexts have similar meanings. Embeddings turn that into geometry.
+**1950s: the idea.** The linguists Zellig Harris (1954) and J. R. Firth (1957) argued that words used in similar contexts have similar meanings. For decades this was a principle without a practical method; embeddings turned it into geometry.
 
-**From fixed to contextual.** Word2vec (2013) and GloVe (Pennington and colleagues, 2014) give each word one vector, so "bank" gets the same vector beside a river and in a city. ELMo and BERT (both 2018) produced contextual embeddings, a different vector for each use, computed by a network reading the whole sentence. Inside a [[transformer]], every layer refines each token's vector using its context.
+**2003: words get vectors.** Bengio and colleagues trained a neural network to predict the next word using a learned vector for each word. Because similar words got similar vectors, the network could handle word combinations it had never seen.
 
-**Across kinds of data.** CLIP (Radford and colleagues, 2021) trained images and captions into one shared space, so text can find pictures and pictures can find text ([[multimodal]]).
+**2013 and 2014: cheap and good.** Word2vec (Mikolov and colleagues) made training so cheap that vectors could be learned from 100 billion words, and showed that directions could carry analogies. GloVe (Pennington and colleagues) reached similar vectors from a table of word co-occurrence counts.
 
-**What directions mean.** The "linear representation hypothesis" proposes that many concepts correspond to directions in a model's internal space, which interpretability researchers can find and even use to steer behaviour ([[steering]]). How far that holds is an open question, as is how to remove harmful biases without removing the knowledge that comes with them.
+**2016 to 2020: the arguments.** Bolukbasi and colleagues showed that the same arithmetic reproduced stereotypes and proposed removing a *gender direction*. Gonen and Goldberg (2019) found the bias was still recoverable from the neighbours after that removal. Nissim and colleagues (2020) argued that the famous analogy results were overstated, since they depend on excluding the input words from the answer. Both debates continue.
 
-?? What is the difference between word2vec and contextual embeddings such as BERT's?
-- Contextual embeddings use fewer numbers.
-- *Word2vec gives each word one fixed vector; contextual models give a different vector for each use, depending on the sentence.
-- Word2vec works only for pictures.
-- There is no difference.
->> "Bank" by a river and "bank" in a city get different contextual vectors, but the same word2vec vector.
+**2018: one vector per use.** Word2vec gives *bank* one vector, whether beside a river or in a city. ELMo and BERT produced contextual embeddings: a different vector for each use, computed by a network reading the whole sentence. Inside a [[transformer]], every layer refines each token's vector using its neighbours ([[attention]]).
+
+**2021: one space for many kinds of data.** CLIP (Radford and colleagues) trained 400 million picture-caption pairs into one space, so words can find pictures and pictures can find words ([[multimodal]]).
+
+**Directions inside models.** The *linear representation hypothesis* proposes that many concepts a model uses correspond to directions in its internal space. Researchers have found directions for truthfulness, sentiment and topic, and can add them to steer a model's behaviour ([[steering]]). How far the hypothesis holds is open, and so is how to remove harmful bias without removing the knowledge that travels with it.
+
+?? What did Gonen and Goldberg find about removing a gender direction from word embeddings?
+- It removed all bias completely.
+- *The bias could still be recovered from which words sat near each other.
+- It made the embeddings useless.
+- It only worked for verbs.
+>> Removing one direction hid the bias on one measure, but the neighbourhoods still carried it.
