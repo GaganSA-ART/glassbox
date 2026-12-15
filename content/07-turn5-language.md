@@ -4,41 +4,49 @@ mixup: A token is not a word. A long word may be several tokens, a space usually
 real: Petrov and colleagues (2023) measured how many tokens the same text needs in different languages, using 17 tokenisers. The gap reached 15 times in some cases. With the tokeniser used by ChatGPT at the time, they worked out that Arabic speakers would pay about three times more than English speakers for the same content, because services charge per token, and the extra tokens also make answers slower and use up more of the model's memory.
 
 ## 1
-Imagine building every word from a box of Lego bricks. Very common words, like "the" or "and", are a single brick. Longer or rarer words are built from a few bricks: "un" + "believ" + "able".
+Imagine building every word in English from a box of Lego bricks. The box cannot hold a brick for every word that exists, so it is packed cleverly. Very common words, like *the* or *and*, get a brick of their own. Rarer words are built from a few common pieces: *un* + *believ* + *able*. And if all else fails, there are tiny single-letter bricks, so any word at all can be built.
 
-A language model reads text the same way. Before it does anything else, it cuts the text into **tokens**, its bricks, and swaps each one for a number from its list. The list, called the vocabulary, usually holds somewhere between thirty thousand and a few hundred thousand tokens.
+A language model reads text this way. Before it does anything else, it cuts the text into **tokens**, its bricks, and swaps each one for a number from its list. The list is called the vocabulary, and it usually holds somewhere between thirty thousand and a few hundred thousand pieces.
 
-So a model never sees letters or words directly. It sees a row of numbers, such as 464, 3797, 3332, and learns which numbers tend to follow which.
+So a model never sees letters, or even words. It sees a row of numbers, something like 464, 3797, 3332, and everything it learns, it learns about those numbers and the order they come in.
 
-?? Why do models use pieces of words rather than whole words?
-- Because whole words are too short.
-- *A fixed set of pieces can build any word, including new or rare ones, without an impossibly long list.
-- Because computers cannot store words.
-- Because pieces are always one letter long.
->> Common words get their own piece; rare words are assembled from smaller ones, so nothing is ever unreadable.
+This explains some odd behaviour. Ask a chatbot how many letters are in a word and it may get it wrong, because it was never shown the letters, only the bricks. It is like counting the studs on a Lego model you can only see from a distance.
+
+?? Why might a language model miscount the letters in a word?
+- It cannot count at all.
+- *It sees the word as a few token pieces, not as individual letters.
+- Letters are removed before training.
+- It only reads numbers written as digits.
+>> The model receives token numbers, so the letters inside each piece are hidden from it.
 
 ## 2
-**Tokenisation** turns text into a sequence of integers in three steps: split the text into pieces using the vocabulary, look up each piece's number, and hand the numbers to the model, which turns each into an [[embedding]].
+**Tokenisation** turns text into a list of whole numbers in three steps: cut the text into pieces that are in the vocabulary, look up each piece's number, and hand the numbers to the model, which turns each one into an [[embedding]].
 
-Why pieces of words?
+**Why pieces, and not words or letters?** It is a balance between two costs.
 
-- **Letters only**: sequences become very long, and the model must learn spelling before meaning.
-- **Whole words only**: the list would need millions of entries and would still meet words it has never seen.
-- **Subword pieces**: the compromise. Frequent words are one token; rare words split into a few.
+- **Whole words** would need an enormous vocabulary and still fail on every new name, typo or made-up word.
+- **Single letters** need only a tiny vocabulary, but every text becomes four or five times longer, and the model must work much harder to see that *c*, *a* and *t* make a cat.
+- **Pieces** sit between: common words stay whole and short, rare words are built from parts, and nothing is ever impossible to write.
 
-**Why it matters to users.** Models read, remember and charge by the token. A [[context|context window]] of 200,000 tokens holds roughly 150,000 English words. Prices, speed and length limits are all counted in tokens, and languages that the tokeniser splits into more pieces cost more ([[cost]], [[multilingual]]).
+*Too big a vocabulary wastes memory. Too small a vocabulary wastes length.*
 
-?? A service charges per token. Why might a sentence in one language cost more than the same sentence in English?
-- Because some languages are harder to think about.
-- *The tokeniser may split that language into many more tokens for the same meaning.
-- Because English words are shorter.
-- Because translation is extra.
->> The vocabulary was built mostly from English text, so other languages are often cut into more, smaller pieces.
+Watch for the *token-is-a-word mistake*. *Hello* and *␣Hello* with a space before it are usually different tokens. *Unbelievable* may be three. A number like 2,048 might be one token or four, depending on the tokeniser. Rules of thumb exist: in English, one token is roughly three quarters of a word. But they hold only for English, and only roughly.
+
+**Why it matters to anyone using AI.** Models read, remember and charge by the token. A [[context|context window]] of 200,000 tokens holds roughly 150,000 English words. Prices, speed and length limits are all counted in tokens. Languages that the tokeniser splits into more pieces cost more and fit less, which is a real fairness problem ([[cost]], [[multilingual]]). The vocabulary is fixed before training starts by a separate program, the [[tokeniser]], and cannot easily be changed afterwards: new tokens can be added, but their embeddings must then be trained.
+
+?? Why do most tokenisers use word pieces rather than whole words?
+- Whole words are harder to type.
+- *Pieces keep the vocabulary manageable while still being able to build any word, including new ones.
+- Pieces make every text longer.
+- Models cannot learn whole words.
+>> Common words stay whole, rare ones are assembled from parts, and nothing falls outside the vocabulary.
 
 ## 3
-**Building a vocabulary by hand: byte-pair encoding.** Start from single letters and repeatedly merge the most frequent neighbouring pair ([[tokeniser]]).
+**Packing the Lego box by hand: byte-pair encoding.** Start with single letters, then repeatedly find the pair of neighbouring pieces that appears most often and glue it into a new piece ([[tokeniser]]).
 
-Training text: "low" 5 times, "lower" 2 times, "newest" 6 times, "widest" 3 times.
+Training text: *low* 5 times, *lower* 2 times, *newest* 6 times, *widest* 3 times.
+
+First count every neighbouring pair, weighting each word by how often it appears. *e+s* appears in *newest* and *widest*: $6 + 3 = 9$. So does *s+t*: also 9. *w+e* appears in *lower* and *newest*: $2 + 6 = 8$. *l+o* and *o+w* each appear $5 + 2 = 7$ times. The winner, by a tie broken alphabetically, is *e+s*.
 
 | Merge | Pair | Times it appears | New piece |
 |---|---|---|---|
@@ -47,16 +55,18 @@ Training text: "low" 5 times, "lower" 2 times, "newest" 6 times, "widest" 3 time
 | 3 | l + o | 7 (low 5, lower 2) | lo |
 | 4 | lo + w | 7 | low |
 
-Now a word the tokeniser never saw, "lowest", splits neatly into **low + est**, two meaningful pieces. Real tokenisers run tens of thousands of merges on billions of words, and work on raw bytes so that any text, emoji included, can be encoded.
+Notice what merge 1 did to the counts. Once *e* and *s* are glued, *w+e* in *newest* no longer exists, so its count drops from 8 to 2. Each merge changes the next.
 
-**Quirks you can see.** Because a model sees pieces rather than letters, tasks such as counting the letters in a word or reversing it can be surprisingly hard for it, and numbers may be split in odd places.
+After four merges, a word the tokeniser never saw, *lowest*, splits neatly into **low + est**: two meaningful pieces, two tokens instead of six letters. The vocabulary has learned the endings of English without anyone teaching it grammar.
 
-?? Using the merges in the table, how is "lowest" split?
+**Counting tokens.** The phrase *the newest lowest* is 17 letters and spaces. With these four merges it becomes 11 pieces: *t, h, e,* a space, *n, e, w, est,* a space, then *low, est*. Our tiny tokeniser never saw *the*, so it is still spelled out letter by letter. Real tokenisers run tens of thousands of merges over billions of words, so a common word like *the* becomes a single token.
+
+?? After the four merges above, how would the unseen word *lowest* be split?
 - l + o + w + e + s + t
-- lowe + st
 - *low + est
-- lowest, as one token
->> The merges built "low" and "est" as pieces, so the unseen word splits into those two.
+- lo + west
+- lowest as one piece
+>> The merges built *low* and *est*, so the new word is covered by those two pieces.
 
 ## 4
 ```python
@@ -67,37 +77,49 @@ print(len(ids), ids)
 print([enc.decode([i]) for i in ids])        # the pieces, spaces attached
 ```
 
-**Design choices.**
+**Bytes, not letters.** Modern tokenisers start from the 256 possible bytes rather than from letters. Every piece of text in any language, emoji included, is a sequence of bytes, so the box always contains a brick small enough to build anything. A rare Chinese character might become three byte tokens; *the* stays one.
 
-- **Byte-level** tokenisers start from the 256 possible bytes, so no input is ever unknown.
-- **Vocabulary size** trades sequence length against the size of the embedding table: 100,000 tokens with 4,096 numbers each is 410 million parameters in the table alone.
-- **Special tokens** mark structure: start of text, end of turn, a tool call.
-- **Numbers**: splitting digits one by one, as some tokenisers do, helps arithmetic.
+**Rules before merging.** Most tokenisers first split text at spaces and punctuation, so a piece never spans two words, and many split numbers in a set way. Llama's first tokeniser broke every number into single digits, so 2,048 became separate tokens for 2, 0, 4 and 8. That keeps arithmetic consistent: the model always sees digits in the same positions. Others group digits in threes.
 
-**Practical habits.** Count tokens, not characters, when you budget cost or fit text into a context. Watch for invisible differences: " Hello" with a leading space is usually a different token from "Hello".
+**Choosing the vocabulary size.** GPT-2 used 50,257 tokens; the tokeniser above has about 100,000; Llama 3 uses about 128,000. Trade-offs:
 
-?? Why do byte-level tokenisers never meet an unknown character?
-- They delete characters they do not know.
-- *Every piece of text is made of bytes, and all 256 bytes are in the vocabulary.
-- They only accept English.
-- They use a dictionary of every word in every language.
->> Anything can fall back to its individual bytes, so nothing is ever unreadable.
+- **Bigger vocabulary**: shorter sequences, so more text fits in context and each answer takes fewer steps; better coverage of other languages. But a bigger embedding table, and rare tokens that are seen too few times to learn well.
+- **Smaller vocabulary**: a smaller table and well-trained tokens. But longer sequences, so attention costs more, since its work grows with the square of the length ([[attention]]).
+
+**Tokens that are not text.** Every vocabulary also reserves a few special tokens that never appear in ordinary writing: one that marks the end of a text, and in chat models others that mark where a user's message starts and where the model's reply begins. That is how a model knows whose turn it is, and when to stop.
+
+**Practical habits.** Count tokens, not characters, when you budget cost or fit text into a context. Watch for invisible differences: a leading space, a capital letter or a different kind of quotation mark can change the tokens and, occasionally, the answer.
+
+?? What is one cost of a much larger vocabulary?
+- Every text becomes longer.
+- *The embedding table grows, and rare tokens get too little training.
+- The model can no longer read numbers.
+- It stops working on English.
+>> Bigger vocabularies shorten sequences but need a bigger table, and tokens that seldom appear are learned poorly.
 
 ## 5
-**Where it came from.** Byte-pair encoding began as a data-compression method (Gage, 1994). Sennrich, Haddow and Birch (2016) adapted it to translation so that rare words could be built from pieces. Google's WordPiece (2012, then in its 2016 translation system) and SentencePiece (Kudo and Richardson, 2018), which treats the space as an ordinary symbol, are close relatives.
+**1994: a compression trick.** Philip Gage described byte-pair encoding as a way to compress files, replacing common pairs of bytes with single unused bytes. It had nothing to do with language.
 
-**Fairness.** Petrov and colleagues (2023) showed that tokenisers treat languages very unequally, which affects cost, speed and how much text fits in context, and argued for tokenisers designed to be fair across languages.
+**2012 and 2016: words from pieces.** Schuster and Nakajima's WordPiece, built for Japanese and Korean voice search, learned a vocabulary of word pieces. In 2016 Sennrich, Haddow and Birch adapted byte-pair encoding to translation, so that rare words and names could be built from pieces instead of being replaced by an *unknown* marker. Google's translation system adopted word pieces the same year.
 
-**Without tokens?** Models that read raw bytes avoid tokenisers altogether, at the price of much longer sequences. ByT5 (Xue and colleagues, 2022) showed it can work; Meta's Byte Latent Transformer (2024) groups bytes into patches of varying size, spending more computation where the text is harder to predict.
+**2018: SentencePiece.** Kudo and Richardson treated the space as an ordinary symbol, so the same method works for languages written without spaces, such as Japanese, and text can be turned back into exactly the original. Many of today's models use it or something close.
 
-Open: whether future models will drop fixed vocabularies, and how tokenisation shapes what models find easy or hard.
+**2019: bytes as the base.** GPT-2 ran byte-pair encoding over bytes rather than letters, so it never met a character it could not write. Most large models have followed.
 
-?? What was byte-pair encoding originally invented for?
-- Teaching children to read.
-- *Compressing data.
-- Translating between languages.
-- Encrypting messages.
->> Gage described it in 1994 as a compression method; it was adapted for language models two decades later.
+**2023: tokens nobody trained.** Rumbelow and Watkins found tokens in the vocabulary shared by GPT-2 and GPT-3, such as an online username, that made GPT-3 models behave strangely: asked to repeat them, the models produced evasions or unrelated words. Their likely explanation is that these strings were common in the text used to build the vocabulary but almost absent from the text used to train the model. It was the rare-token trade-off from the previous depth, seen in the wild.
+
+**2023: who pays.** Petrov and colleagues measured how unequally tokenisers treat languages, with some needing many times more tokens than English for the same text, and argued for tokenisers designed to be fair across languages ([[multilingual]]).
+
+**2022 and 2024: no tokens at all?** Models that read raw bytes avoid a fixed vocabulary, at the price of much longer sequences. ByT5 (Xue and colleagues, 2022) showed it can work. Meta's Byte Latent Transformer (2024) groups bytes into patches of varying size, spending more computation where the next byte is harder to predict.
+
+Still argued: how much tokenisation explains models' trouble with spelling, counting and arithmetic, and whether better tokenisers or none at all is the answer. Open: whether future models will keep a fixed vocabulary.
+
+?? What did byte-pair encoding start out as, in 1994?
+- A way to translate languages.
+- *A method for compressing files.
+- A spelling checker.
+- A neural network.
+>> Philip Gage designed it to compress data; it was adapted to language over twenty years later.
 
 @@ next-token
 say: A language model does one thing: given some text, it gives a probability to every possible next token.
@@ -106,63 +128,75 @@ toy: nexttoken
 real: Claude Shannon measured how predictable English is in 1951, by asking people to guess the next letter of a passage one letter at a time. From how often they guessed right, he estimated that printed English carries only about 0.6 to 1.3 bits of information per letter, far below the roughly 4.7 bits it would carry if the 26 letters and the space were equally likely. Language is highly predictable, and modern language models are machines built to exploit exactly that.
 
 ## 1
-Your friend says, "I'm so hungry I could eat a…" and you already know the next word. You have heard enough sentences to guess well.
+Finish this: *The cat sat on the…* You thought *mat* before you could stop yourself. Perhaps *sofa* or *floor* came next. You did not think *moon*.
 
-A language model plays this game, and nothing else. Given some text, it lists every token it knows and gives each one a chance of coming next: "horse" very likely, "sandwich" fairly likely, "piano" very unlikely.
+You have read enough sentences to have a feel for what usually comes next. That feel is not a single answer. It is a spread of hunches, strong for some words, weak for others, and close to nothing for most.
 
-To write, it picks one of the likely words, adds it to the text, and plays the game again with the longer text. Word by word, an answer appears. Try it above: change the temperature and watch the chances change.
+A language model plays exactly this game, and nothing else. Given some text, it goes through every token it knows, tens of thousands of them, and gives each one a chance of coming next: *mat* 44 in a hundred, *sofa* 24, *floor* 18, *moon* about 1.
 
-?? How does a language model write a whole answer?
-- It looks the answer up in a database.
-- *It predicts one next token, adds it to the text, and repeats.
-- It writes all the words at once.
-- It copies the most similar web page.
->> Writing is the next-token game played over and over, each time on the text so far.
+To write, it picks one of the likely tokens, adds it to the end of the text, and plays the game again with the longer text. *The cat sat on the mat*, then *and*, then *purred*. Word by word, an essay, a poem or a working program appears, each piece chosen by the same game.
+
+The surprise is how much the game asks for. To guess the next word of a chemistry lesson, it helps to know chemistry. To guess the next line of a proof, it helps to follow the proof. Try the toy above: change the temperature and watch the chances spread out or pile up.
+
+?? How does a language model write a long answer?
+- It plans the whole answer first, then writes it out.
+- *It predicts one token, adds it to the text, and predicts again, over and over.
+- It copies a stored answer.
+- It writes the last word first.
+>> Generation is the next-token game repeated, each new token joining the text the model reads next.
 
 ## 2
-Given the text so far, a model outputs one score (a **logit**) for every token in its vocabulary. [[softmax|Softmax]] turns the scores into a probability [[distribution]]:
+Given the text so far, a model gives one score, called a **logit**, to every token in its vocabulary ([[tokens]]). [[softmax|Softmax]] turns the scores into probabilities that add up to 1, a [[distribution]]:
 
 $$P(\text{token } i \mid \text{text}) = \frac{e^{z_i}}{\sum_j e^{z_j}}$$
 
-**Training.** Show the model real text. At every position, it predicts the next token; the [[loss]] is [[cross-entropy]], minus the log of the probability it gave to the token that actually came next. Make that loss small across trillions of tokens and you have [[pretraining]].
+Raising $e$ to each score makes every number positive and stretches the gaps, so a token scored a little higher becomes noticeably more likely.
 
-**Writing.** Choose a token from the distribution ([[sampling]]), append it, predict again.
+**Learning the game.** Show the model real text. At every position, it predicts the next token, then sees what actually came. The [[loss]] is [[cross-entropy]]: minus the logarithm of the probability it gave to the real next token. Give the real token probability 1 and the loss is 0; give it 0.01 and the loss is 4.6. Make that loss small across trillions of tokens and you have [[pretraining]].
 
-- **Greedy**: always take the most likely token. Safe, often repetitive.
-- **Temperature**: divide the scores by a temperature $T$ before softmax. $T < 1$ sharpens the distribution; $T > 1$ flattens it.
-- **Top-p**: sample only from the smallest set of tokens whose probabilities add up to $p$, such as 90%.
+**Playing the game.** To write, choose a token from the probabilities ([[sampling]]), append it and predict again. A setting called **temperature** divides every score before softmax: below 1 it sharpens the spread towards the favourite, above 1 it flattens it towards variety.
 
-?? What happens to the probabilities when the temperature is lowered below 1?
-- They all become equal.
-- *The most likely token becomes even more likely, and unlikely ones fade.
-- The model writes in a different language.
-- Nothing changes.
->> Dividing scores by a small number stretches the gaps between them, so softmax favours the top choice more.
+Watch for the *autocomplete mistake*: thinking that because the task is simple, what the model learns must be shallow. The task is simple to state, but there is no limit to how much doing it well can demand. *The rule is small. What it takes to follow it well is not.*
+
+And watch for the opposite mistake. A model trained only on this game has learned what text tends to say, not what is true. When the likeliest continuation and the truth part company, it will write the likely thing fluently ([[hallucination]]). That is why later training stages, such as [[fine-tuning]] and [[rlhf]], add other goals on top.
+
+?? What is the training loss when the model gave the real next token a probability of 1?
+- 1
+- *0
+- Infinity
+- 0.5
+>> Cross-entropy is minus the log of the probability, and the log of 1 is 0.
 
 ## 3
-**Working the toy's numbers.** After "The cat sat on the", suppose the scores are: mat 3.1, sofa 2.5, floor 2.2, roof 1.3, keyboard 1.1, moon −0.6.
+**Working the toy's numbers.** After *The cat sat on the*, suppose the scores are: mat 3.1, sofa 2.5, floor 2.2, roof 1.3, keyboard 1.1, moon −0.6.
 
-At temperature 1: $e^{3.1} \approx 22.2$, $e^{2.5} \approx 12.2$, $e^{2.2} \approx 9.0$, $e^{1.3} \approx 3.7$, $e^{1.1} \approx 3.0$, $e^{-0.6} \approx 0.55$. They add up to about 50.6.
+**Step 1, make them positive.** $e^{3.1} \approx 22.2$, $e^{2.5} \approx 12.2$, $e^{2.2} \approx 9.0$, $e^{1.3} \approx 3.7$, $e^{1.1} \approx 3.0$, $e^{-0.6} \approx 0.55$. They add up to about 50.6.
 
-| Token | Probability at T = 1 | at T = 0.5 |
-|---|---|---|
-| mat | 0.44 | 0.66 |
-| sofa | 0.24 | 0.20 |
-| floor | 0.18 | 0.11 |
-| roof | 0.07 | 0.02 |
-| keyboard | 0.06 | 0.01 |
-| moon | 0.01 | 0.0004 |
+**Step 2, divide by the total.** *mat* gets $22.2 / 50.6 \approx 0.44$, and so on down the table.
 
-**The training loss.** If the real next word was "sofa", the loss at that position is $-\ln 0.24 \approx 1.42$. Had it been "mat", $-\ln 0.44 \approx 0.83$. Training nudges the weights so that real next tokens get higher probability.
+**Step 3, try a temperature.** At temperature 0.5, double every score before step 1. At 2, halve them.
 
-**Perplexity** is $e^{\text{average loss}}$: roughly how many equally likely choices the model is torn between ([[perplexity]]).
+| Token | T = 0.5 | T = 1 | T = 2 |
+|---|---|---|---|
+| mat | 0.66 | 0.44 | 0.30 |
+| sofa | 0.20 | 0.24 | 0.22 |
+| floor | 0.11 | 0.18 | 0.19 |
+| roof | 0.02 | 0.07 | 0.12 |
+| keyboard | 0.01 | 0.06 | 0.11 |
+| moon | 0.0004 | 0.01 | 0.05 |
 
-?? If the model gives the real next token a probability of 0.24, what is the loss at that position?
-- 0.24
-- *About 1.42
-- 0.76
-- 24
->> Cross-entropy loss is minus the natural log of the probability given to the right token: −ln 0.24 ≈ 1.42.
+Notice what sampling means. At temperature 1 the model writes *mat* only 44 times in 100. The other 56 times it writes something else, which is why the same question can get different answers. Low temperature makes the model cautious and repetitive; high temperature makes it adventurous and, past a point, odd. At 2, *moon* comes up about one time in twenty.
+
+**Step 4, score the guess.** If the real next word was *sofa*, the loss is $-\ln 0.24 \approx 1.42$. Had it been *mat*, $-\ln 0.44 \approx 0.82$. Training nudges the weights so that real next tokens get higher probability, which lowers the average loss.
+
+**Step 5, read it as choices.** **Perplexity** is $e$ raised to the average loss ([[perplexity]]). An average loss of 1.42 gives $e^{1.42} \approx 4.1$: the model is as unsure as if it were choosing fairly among about four words. A loss of 0.82 gives about 2.3. Lower perplexity means better prediction.
+
+?? At temperature 2, which happens to the probabilities in the table?
+- They become more concentrated on mat.
+- *They spread out, so unlikely tokens such as moon become more likely.
+- They all become zero.
+- Nothing changes.
+>> Halving every score shrinks the gaps between them, so softmax spreads the probability more evenly.
 
 ## 4
 ```python
@@ -180,32 +214,49 @@ ids = torch.cat([ids, next_id], dim=-1)
 loss = F.cross_entropy(model(ids[:, :-1]).flatten(0, 1), ids[:, 1:].flatten())
 ```
 
-**Every position in parallel.** In training, the model predicts the token after every position of a passage in a single pass. A mask stops each position from seeing the tokens after it ([[causal-mask]]). That parallelism is a large part of why [[transformer|transformers]] train so efficiently.
+**Training reads in parallel.** In training, the model predicts the token after every position of a passage in a single pass: one passage of 2,000 tokens gives 2,000 predictions to learn from. A mask stops each position from seeing the tokens after it ([[causal-mask]]). That parallelism is a large part of why [[transformer|transformers]] train so efficiently.
 
-**Writing is sequential.** At generation time each new token depends on the last, so tokens come out one at a time. Caching the work already done for earlier tokens makes this fast ([[kv-cache]]).
+**Writing is one step at a time.** At generation time each new token depends on the one before, so a 500-token answer needs 500 passes through the model, one after another. Caching the work already done for earlier tokens makes each pass cheap ([[kv-cache]]), but the steps cannot be done all at once. This is why answers appear word by word, and why speed is measured in tokens per second.
 
-?? Why can training predict every position of a passage at once, while writing must go one token at a time?
-- Training uses a different model.
-- *In training the real text is already known, so all positions can be predicted together behind a mask; in writing, each token depends on the one just chosen.
-- Writing is deliberately slowed down.
-- Training only predicts the last token.
->> The mask lets each position see only its past, so known text can be processed in parallel.
+**How to choose from the spread.** Each method trades safety against variety:
+
+- **Greedy**: always take the top token. Predictable, but prone to loops, repeating the same phrase.
+- **Temperature**: reshape the spread, as in the table.
+- **Top-k**: keep only the $k$ likeliest tokens. Simple, but a fixed $k$ is too many when the model is sure and too few when it is not.
+- **Top-p**, or nucleus sampling: keep the smallest set of tokens whose probabilities add up to $p$, as in the code. The set shrinks when the model is confident and grows when it is unsure.
+
+**Guessing ahead to save time.** Speculative decoding lets a small, fast model draft several tokens, then has the large model check them all in one parallel pass, keeping the ones it agrees with. The result follows the large model's own probabilities exactly, only faster.
+
+?? Why does writing a long answer take longer than reading the same text in training?
+- The model is larger when writing.
+- *Each new token depends on the previous one, so they must be produced one after another.
+- Writing uses a different vocabulary.
+- Training skips most of the text.
+>> In training all positions are predicted together; in writing, each step needs the token chosen at the step before.
 
 ## 5
-**Prediction is compression.** Shannon's work linked predicting text with compressing it: a model that assigns high probability to what comes next can encode text in few bits. Delétang and colleagues (2024) showed large language models compress text, and even images and audio, better than standard compressors, when the model's own size is not counted.
+**1948 and 1951: language as prediction.** Claude Shannon founded information theory with a model of English built from letter and word statistics, then measured how well people predict the next letter. He showed that prediction and compression are the same problem seen from two sides: whatever predicts text well can store it in few bits ([[information]], [[compression]]).
 
-**From counts to networks.** Early models counted word sequences ([[n-grams]]). Bengio and colleagues (2003) introduced a neural network that predicted the next word from learned word vectors, so it could generalise to word combinations it had never seen.
+**1980s to 2000s: counting.** For decades the best models counted how often short runs of words appeared ([[n-grams]]). They powered speech recognition and translation, but could not generalise to word combinations they had never counted.
 
-**Is predicting one token enough?** Critics argue that next-token training produces fluent text without reliable planning or grounding in the world; supporters point to the reasoning that emerges at scale. Variations train models to predict several tokens ahead at once (Gloeckle and colleagues, 2024), which helped on some coding tasks.
+**2003: a network plays the game.** Bengio and colleagues trained a neural network to predict the next word from learned word vectors ([[embedding]]), so similar words could share what they had learned.
+
+**2018 to 2020: the game at scale.** OpenAI's GPT (2018) and GPT-2 (2019) showed that a transformer trained only on next-token prediction could then answer questions and summarise without being trained for those tasks. GPT-3 (2020) could pick up a new task from a few examples in its prompt ([[in-context]]).
+
+**2020 to 2023: the argument.** Bender and Koller (2020) argued that a model trained on text alone cannot learn meaning, because it never connects words to the world. Bender and colleagues (2021) warned against mistaking fluent text for understanding. On the other side, Li and colleagues (2023) trained a model only on lists of moves in the board game Othello and found it had built an internal picture of the board, which they could read and edit. Both sides have evidence, and the question of what next-token prediction can and cannot produce is still open.
+
+**2024: prediction is compression, shown.** Delétang and colleagues showed that large language models compress text, and even images and audio, better than standard compression programs, when the model's own size is not counted, just as Shannon's link predicts.
+
+**Beyond one token.** Gloeckle and colleagues (2024) trained models to predict several tokens ahead at once, which helped on some coding tasks. Other work asks whether models plan ahead internally even when trained one token at a time.
 
 Open: how much understanding next-token prediction can produce, and what a model must represent about the world to predict text well.
 
-?? What did Shannon estimate about printed English?
-- Every letter is equally likely.
-- *It carries only about 0.6 to 1.3 bits per letter, so it is highly predictable.
-- It cannot be predicted at all.
-- It carries exactly 26 bits per letter.
->> People guessed the next letter so often that most of each letter's information was already implied by the text before it.
+?? What did Li and colleagues find inside a model trained only on Othello moves?
+- Nothing but word statistics.
+- *An internal representation of the board that they could read and change.
+- A copy of the rules written as text.
+- A list of every game ever played.
+>> The model was never shown the board, yet it built a picture of it in order to predict legal moves.
 
 @@ language-model
 say: A language model is a neural network trained to predict the next token; run it again and again, feeding its own words back in, and it writes.
@@ -326,35 +377,39 @@ toy: lookup
 real: In 2016 Google switched Google Translate to a neural system, GNMT: a deep network of eight encoder and eight decoder layers that used attention to line up each output word with the input words it depended on. In side-by-side judgements on simple sentences, human raters found it made about 60% fewer translation errors than the phrase-based system it replaced.
 
 ## 1
-Read this: "The trophy didn't fit in the suitcase because it was too big." What does "it" mean? You know straight away: the trophy. To work that out, you glanced back at "trophy" and "suitcase" and decided which one mattered for "it".
+Read this: *The trophy didn't fit in the suitcase because it was too big.* What was too big? The trophy. You knew without trying.
 
-**Attention** gives a model the same ability. For each word, it looks at the other words in the text, gives each one a score for how relevant it is right now, and gathers information mostly from the relevant ones.
+Now change one word: *The trophy didn't fit in the suitcase because it was too small.* Now *it* is the suitcase. A word at the very end of the sentence reached back and changed what a word in the middle meant.
 
-Every word does this, all at the same time, in every layer of the model. It is how a model keeps track of who did what to whom, even across long passages. The toy above shows the core trick: a soft lookup that blends what it finds.
+To get this right, you glanced back over the sentence and asked which earlier word *it* belonged with. You weighed the trophy and the suitcase, leaned hard towards one, kept a little of the other in mind, and read *it* in that light.
 
-?? In "The trophy didn't fit in the suitcase because it was too big", what does attention help the model do?
-- Count the words.
-- *Work out which earlier word "it" refers to by weighing how relevant each one is.
-- Translate the sentence.
-- Find the longest word.
->> Attention lets "it" draw information mostly from "trophy", the word that matters here.
+**Attention** gives a language model the same habit. For every word, it looks back at the other words, decides how much each one matters right now, and builds a new version of the word out of what it found. After attention, *it* is no longer a bare pronoun. It carries a little of *trophy* inside it.
+
+Picture a room where every word can hear every other word, and each chooses whom to listen to. That is attention. A model runs this room for every word at once, then runs it again, dozens of times, which is how it keeps track of who did what to whom across a whole page. The toy above shows the trick at its smallest: a lookup that blends instead of choosing.
+
+?? In *The trophy didn't fit in the suitcase because it was too small*, which word should *it* draw most of its information from?
+- trophy
+- *suitcase
+- fit
+- because
+>> Something too small to hold the trophy must be the suitcase, so attention should weight *suitcase* most.
 
 ## 2
-**Attention** is a [[soft-lookup|soft lookup]]. Each token's vector is turned into three vectors ([[qkv]]):
+**Attention** is a [[soft-lookup|soft lookup]]. An ordinary lookup fetches exactly one item. A soft lookup fetches a blend of every item, weighted by how well each matches what you asked for.
 
-- a **query**: what this token is looking for,
-- a **key**: what this token can offer to others,
-- a **value**: the information it passes on.
+To run that lookup, each [[tokens|token]] makes three vectors from its own numbers ([[qkv]]):
 
-For each token, its query is compared with every key by a dot product ([[similarity]]). [[softmax|Softmax]] turns the scores into weights that add up to 1. The output is the weighted average of the values.
+- a **query**: what this token is looking for;
+- a **key**: how this token describes itself to others;
+- a **value**: what this token hands over if it is chosen.
 
-$$\text{Attention}(Q, K, V) = \operatorname{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d}}\right) V$$
+In the trophy sentence, picture *it* holding up a query that roughly asks *which object here could be too big?*, while *trophy* and *suitcase* each hold up a key. That picture is a helpful story, not a fact about any particular model: nobody writes these questions. Each vector is made by multiplying the token's numbers by a table of weights, and training shapes the tables until the questions are useful.
 
-Dividing by $\sqrt{d}$, where $d$ is the length of the vectors, stops the scores growing so large that softmax picks just one token.
+The lookup then runs in three moves. Compare the query with every key, giving a score for each ([[similarity]]). Turn the scores into weights that add up to 1 ([[softmax]]). Add up the values, each multiplied by its weight. *The query decides what to look for, the keys decide who gets found, and the values decide what gets passed on.*
 
-- **Self-attention**: tokens attend to tokens in the same text.
-- **Masked**: when writing, each token may only look backwards ([[causal-mask]]).
-- **Multi-head**: several attentions run side by side, each free to track a different kind of relationship ([[multi-head]]).
+Watch for the *spotlight mistake*. Attention never picks one word and ignores the rest. Apart from words that are deliberately masked out, every weight is above zero, so every word contributes something. When attention seems to pick, it is only because one weight has grown close to 1.
+
+Why it mattered: before attention, language networks read a sentence one word at a time and had to squeeze everything into a single running memory, so early words faded by the end ([[seq2seq]]). Attention links any two words in one step, however far apart they sit. Three variations matter: **self-attention**, where tokens attend within the same text; **masked** attention, where each token may only look backwards ([[causal-mask]]); and **multi-head** attention, where several lookups run side by side, each free to track a different kind of relation ([[multi-head]]).
 
 ?? In attention, what are the weights used for?
 - To choose which layer to run.
@@ -364,130 +419,164 @@ Dividing by $\sqrt{d}$, where $d$ is the length of the vectors, stops the scores
 >> The weights say how much each token's value counts in the blend.
 
 ## 3
-**Attention by hand.** One query and two tokens, each with a key and a value, in two dimensions ($d = 2$):
+**Attention by hand.** Take three earlier words, *trophy*, *suitcase* and *the*, each with a key and a value of just two numbers ($d = 2$). Real models use 64 or 128 numbers per head, but two are enough to see every step.
 
-- query $q = (1, 0)$
-- "trophy": key $(1, 0)$, value $(10, 0)$
-- "suitcase": key $(0, 1)$, value $(0, 10)$
+| Word | Key | Value |
+|---|---|---|
+| trophy | (2, 0) | (10, 0) |
+| suitcase | (0, 2) | (0, 10) |
+| the | (0, 0) | (0, 0) |
 
-**Scores**: $q \cdot k_{\text{trophy}} = 1$, $q \cdot k_{\text{suitcase}} = 0$. Divide by $\sqrt{2}$: $0.71$ and $0$.
+In the *too big* sentence, suppose *it* makes the query $q = (2, 1)$.
 
-**Weights**: $e^{0.71} \approx 2.03$ and $e^0 = 1$, so the weights are $2.03 / 3.03 \approx 0.67$ and $0.33$.
+**1. Score.** Multiply matching numbers and add (the dot product): trophy $2 \times 2 + 1 \times 0 = 4$, suitcase $2 \times 0 + 1 \times 2 = 2$, the $0$. Divide each by $\sqrt{2} \approx 1.41$: the scores become $2.83$, $1.41$ and $0$.
 
-**Output**: $0.67 \times (10, 0) + 0.33 \times (0, 10) = (6.7, 3.3)$, mostly trophy, a little suitcase.
+**2. Weigh.** Raise $e$ to each score: $e^{2.83} \approx 16.9$, $e^{1.41} \approx 4.1$, $e^{0} = 1$. They add up to $22.0$, so the weights are $0.77$, $0.19$ and $0.05$. Together they make 1.
 
-**Why the cost grows fast.** Every token compares itself with every other: a text of $n$ tokens needs $n^2$ scores. Doubling the length quadruples the work, which is why long contexts are expensive.
+**3. Blend.** $0.77 \times (10, 0) + 0.19 \times (0, 10) + 0.05 \times (0, 0) \approx (7.7, 1.9)$. The new *it* is mostly trophy, with a trace of suitcase.
 
-?? If the query matched both keys equally, what would the weights be?
-- 1 and 0
-- *0.5 and 0.5
-- 0.67 and 0.33
-- 2 and 2
->> Equal scores give equal softmax weights, so the output would be an even blend.
+**Now change one word.** In the *too small* sentence the word *small* shifts the query to $q = (1, 2)$. Run the same three steps and the scores swap: trophy $1.41$, suitcase $2.83$. The weights become $0.19$, $0.77$ and $0.05$, and the blend is about $(1.9, 7.7)$: mostly suitcase. One word changed the question, and the answer tipped the other way.
+
+**Two lessons hidden in the sums.** First, *the* got a weight of $0.05$ although it offered nothing: the spotlight mistake in numbers. Second, the division by $\sqrt{d}$ matters. Without it the weights here would be $0.87$, $0.12$ and $0.02$, already sharper. With 128 numbers per key, dot products grow large, softmax gives almost all the weight to one word, and learning slows to a crawl because the other words stop receiving any signal.
+
+**Why long texts cost so much.** Every word scores itself against every other word, so a text of $n$ tokens needs $n^2$ scores. A thousand tokens need a million; a hundred thousand tokens need ten billion, in every head of every layer ([[long-context]]).
+
+?? If the query matched both *trophy* and *suitcase* equally, say $q = (1, 1)$, how would their two weights compare?
+- trophy would get all the weight
+- *They would be equal, about 0.45 each, with a little left over for the third word.
+- suitcase would get all the weight
+- both would be zero
+>> Equal scores give equal softmax weights. Here they come to about 0.45 each, and *the* keeps about 0.11.
 
 ## 4
+**The whole layer in one line.** Stack every token's query into a matrix $Q$, and likewise the keys into $K$ and values into $V$. Then
+
+$$\text{Attention}(Q, K, V) = \operatorname{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d}}\right) V$$
+
+where $Q = XW_Q$, $K = XW_K$ and $V = XW_V$. Here $X$ holds the token vectors and the three $W$ tables are the learned weights. $QK^{\top}$ is the whole table of scores from the hand example, computed in one go, which is exactly the kind of sum a [[gpu]] does well.
+
 ```python
 import numpy as np
 def attention(Q, K, V, causal=True):
     d = Q.shape[-1]
-    scores = Q @ K.T / np.sqrt(d)                    # (n, n)
+    scores = Q @ K.T / np.sqrt(d)                    # (n, n) table of scores
     if causal:                                       # no peeking ahead
         scores += np.triu(np.full(scores.shape, -1e9), k=1)
     w = np.exp(scores - scores.max(-1, keepdims=True))
-    w /= w.sum(-1, keepdims=True)                    # softmax per row
-    return w @ V                                     # (n, d)
+    w /= w.sum(-1, keepdims=True)                    # softmax along each row
+    return w @ V                                     # (n, d) blended values
 ```
 
-In a model, $Q = XW_Q$, $K = XW_K$ and $V = XW_V$, where $X$ holds the token vectors and the three matrices are learned. Multi-head attention splits the vectors into, say, 32 heads of 128 numbers, runs attention in each, and joins the results.
+**Masking** sets the score for every later word to minus infinity, so its weight becomes exactly 0. That is what lets a model learn to write: in training it cannot cheat by looking at the word it is meant to predict.
 
-**Making it fast.**
+**Many heads.** A model with vectors of 4,096 numbers, such as Llama 2's 7-billion-parameter version, splits them into 32 heads of 128 numbers. Each head runs its own lookup with its own tables, and the results are joined. One head might lean on the previous word, another on the subject of the sentence; the model is not told which.
 
-- **KV cache**: when writing, keys and values of earlier tokens are stored, so each new token computes only its own ([[kv-cache]]).
-- **FlashAttention**: computes exact attention in tiles that fit in the chip's fast memory, avoiding the huge $n \times n$ table in slow memory ([[flash-attention]]).
-- **Grouped-query attention**: several query heads share one key and value head, shrinking the cache.
+**The real cost is memory.** When a model writes, it stores every earlier token's keys and values so it does not recompute them ([[kv-cache]]). For that 7-billion-parameter model the store holds 2 (keys and values) × 32 layers × 4,096 numbers × 2 bytes, about half a megabyte per token. A 4,096-token conversation needs 2 gigabytes just for this cache. Three trade-offs follow:
+
+- **Share keys and values.** In grouped-query attention, several query heads share one key and value head. Llama 2's 70-billion-parameter model uses 8 key-value heads for 64 query heads, shrinking the cache eightfold for a small cost in quality.
+- **Keep it exact but smarter.** FlashAttention computes exactly the same result in tiles that fit in the chip's small fast memory, never writing the full $n \times n$ table to slow memory ([[flash-attention]]). Faster, and nothing is lost.
+- **Approximate.** Sparse or linear attention skip most scores to escape the $n^2$ cost. They are cheaper, but usually lose some quality, which is why most leading models still keep exact attention and engineer around its cost.
 
 ?? Why does a KV cache speed up writing?
 - It skips the attention step entirely.
 - *Keys and values for earlier tokens are kept, so each new token only has to compute its own.
 - It stores the final answer in advance.
 - It lowers the temperature.
->> Without the cache, every new token would recompute the keys and values for the whole text.
+>> Without the cache, every new token would recompute the keys and values for the whole text so far.
 
 ## 5
-**Origins.** Bahdanau, Cho and Bengio (2014) added attention to translation networks, letting the decoder look back over all the input words instead of squeezing the sentence into one fixed vector ([[seq2seq]]). Vaswani and colleagues (2017) built a model from attention alone, the [[transformer]].
+**2014: a way round the bottleneck.** Translation networks of the time read a whole sentence into one fixed-size vector, then wrote the translation from that vector alone, and quality fell away on long sentences. Bahdanau, Cho and Bengio let the writing network look back over every input word at each step, with learned weights. Attention was born as an add-on to recurrent networks, and long sentences stopped falling apart ([[seq2seq]]).
 
-**What heads learn.** Olsson and colleagues (2022) identified "induction heads", pairs of attention heads that spot a repeated pattern and copy what came after it last time, and linked them to models' ability to learn from examples in the prompt. Ramsauer and colleagues (2020) showed that attention's update matches retrieval in a modern form of Hopfield network, an old model of associative memory ([[hopfield-attention]]).
+**2017: attention on its own.** Vaswani and colleagues removed the recurrence and built a model from attention and small feed-forward networks alone, the [[transformer]]. Because every position could now be processed at once, training became far faster on parallel hardware, and that speed was a major reason today's large models became affordable.
 
-**Beyond quadratic cost.** Many methods approximate attention to scale linearly with length. State-space models such as Mamba (Gu and Dao, 2023) drop attention for a recurrent design with selective memory, and hybrids mix the two ([[ssm]]).
+**2019: do the weights explain anything?** Jain and Wallace showed that very different attention weights could often give the same prediction, and argued that weights should not be read as explanations. Wiegreffe and Pinter replied that this depends on how explanation is defined and tested. Both sides agree on the practical point: a high weight shows where information flowed, not why the model decided. The argument is still live.
 
-Open: how to use very long contexts reliably, since models often miss information buried in the middle of long inputs.
+**2020 and 2022: what heads do.** Ramsauer and colleagues showed that one attention update matches retrieval in a modern Hopfield network, an old model of memory that recalls a whole pattern from a part of it ([[hopfield-attention]]). Olsson and colleagues found induction heads, pairs of heads that spot a repeat in the text and copy what followed it last time, and tied them to a model's ability to learn from examples in its prompt ([[in-context]]).
 
-?? What did Bahdanau, Cho and Bengio's 2014 attention fix in translation networks?
-- They made training cheaper by removing layers.
-- *The decoder no longer had to rely on one fixed vector for the whole sentence; it could look back at every input word.
-- They removed the need for vocabularies.
-- They made models able to see images.
->> Attention let each output word draw on the most relevant input words directly.
+**2023: long but forgetful.** Liu and colleagues found that models use information at the start and end of a long input far better than information in the middle. A model can attend to every token without attending well to every token.
+
+**2023 onwards: challengers.** State-space models such as Mamba (Gu and Dao) replace attention with a recurrent memory that chooses what to keep, at a cost that grows only in step with length ([[ssm]]). Several recent models mix the two, keeping a few attention layers for precise recall.
+
+Open: whether exact attention will stay the heart of language models, or become one tool among several, and how to make long contexts reliable rather than merely long.
+
+?? What problem did Bahdanau, Cho and Bengio's 2014 attention solve?
+- It made training cheaper by removing layers.
+- *The writing network no longer had to rely on one fixed vector for the whole sentence; it could look back at every input word.
+- It removed the need for vocabularies.
+- It let models see images.
+>> Attention let each output word draw on the most relevant input words directly, so long sentences no longer lost their beginnings.
 
 @@ transformer
 say: The transformer stacks attention and small feed-forward networks, layer after layer, and is the design behind nearly every major language model.
-mixup: "Transformer" names a design, not a product. GPT, Claude, Gemini, Llama and BERT are all built from transformer blocks but differ in size, data and training. (The T in GPT stands for transformer.)
-real: The transformer was introduced in 2017 by eight researchers working at Google, in the paper "Attention Is All You Need", by Vaswani and colleagues. Their larger model trained in three and a half days on eight graphics processors and set new records for English-to-German and English-to-French translation, at a small fraction of the training cost of earlier best systems. Within a few years the design spread from translation to almost every kind of AI, from chatbots to image generators to predicting the shapes of proteins.
+mixup: Transformer names a design, not a product. GPT, Gemini, Llama and BERT are all built from transformer blocks, and so, it is widely understood, is Claude, though Anthropic has not published its design. They differ in size, data and training. (The T in GPT stands for transformer.)
+real: The transformer was introduced in 2017 by eight authors from Google Brain, Google Research and the University of Toronto, in the paper Attention Is All You Need, by Vaswani and colleagues. Their larger model trained in three and a half days on eight graphics processors and set new records for English-to-German and English-to-French translation, at a small fraction of the training cost of earlier best systems. Within a few years the design spread from translation to almost every kind of AI, from chatbots to image generators to predicting the shapes of proteins.
 
 ## 1
-Imagine a team editing an essay in rounds. In each round, two things happen. First, every sentence looks at all the other sentences to see how they connect. Then each sentence is polished on its own. After many rounds, the essay is far clearer than the first draft.
+Picture a tall building where every floor has the same layout. A line of people walks in on the ground floor, one person for each word of a sentence, and each carries a card covered in notes about their word.
 
-A **transformer** works on text the same way. It turns each token into a list of numbers, then passes them through many identical blocks. In each block, **attention** lets every token gather what it needs from the others, then a small network refines each token on its own. Stack dozens of these blocks and the numbers come to represent grammar, facts and meaning.
+On every floor, two things happen. First, everyone meets in one room and listens to the others: *it* learns that it probably means the trophy, *bank* learns whether there is a river nearby. Then each person goes to a desk alone and thinks over what they heard, adding more notes to their card. Then they all climb to the next floor and do it again.
 
-At the end, the last token's numbers are turned into a prediction of the next token.
+Nobody ever throws a card away. Each floor only adds notes, so by the top the cards hold everything the building worked out: grammar, facts, who did what. At the top, the last person's card is read out as a guess for the next word.
 
-?? What are the two things each transformer block does?
-- Translate, then summarise.
-- *Let tokens gather information from each other with attention, then refine each token with a small network.
-- Count the words, then sort them.
-- Save the text, then delete it.
->> Mixing between tokens (attention) and processing within each token (the feed-forward network), repeated block after block.
+That building is a **transformer**. The meeting room is [[attention]]; the desks are small networks; the floors are called layers or blocks. Large language models are this building with dozens of floors and cards of thousands of numbers, but the floor plan is the same as in the 2017 original.
+
+?? On each floor of the transformer, what happens first?
+- Each word thinks alone.
+- *All the words share information with each other.
+- The sentence is translated.
+- The building chooses the next word.
+>> Attention comes first, so each word can gather what it needs from the others; then each word is processed on its own.
 
 ## 2
-A **transformer** is a [[network]] built from identical blocks:
+A **transformer** is a [[network]] built from identical blocks stacked one on top of another:
 
-1. **Embed**: tokens become vectors ([[embedding]]), with information about word order added ([[positions]]).
-2. **Blocks**, repeated $N$ times. Each has:
-   - **[[attention]]**: tokens exchange information;
-   - **a feed-forward network** ([[ffn]]): each token is processed on its own, by the same small network;
-   - **[[residual|skip connections]]** around both, and **[[normalisation]]**, so very deep stacks train well.
-3. **Output**: the final vectors are turned into scores over the vocabulary.
+1. **Embed.** Each token becomes a vector ([[embedding]]), the card of notes. Information about each token's place in the text is added ([[positions]]), because attention on its own cannot tell *dog bites man* from *man bites dog*: shuffle the words and every blend comes out the same.
+2. **Blocks**, repeated many times. Each has an **attention** step, where tokens exchange information, and a **feed-forward** step ([[ffn]]), where the same small network processes each token on its own. **Skip connections** add each step's result back onto the card rather than replacing it ([[residual]]), and **normalisation** keeps the numbers in a steady range ([[normalisation]]). Together these make stacks of a hundred blocks trainable, where without them even a few dozen would stall.
+3. **Read out.** The final vector of each position is turned into a score for every token in the vocabulary, and those scores become the [[next-token]] prediction.
 
-**Why it won.** Earlier language networks ([[sequence-nets]]) read text one token at a time, which is slow to train. A transformer processes all positions of a passage at once in training, which suits [[gpu|GPUs]] perfectly, and attention connects distant words directly.
+*Attention moves information between tokens. The feed-forward network works on what each token now holds.* Every block alternates the two.
 
-**Three families.** Encoder-only (BERT) reads text to understand it; decoder-only (GPT, Claude, Llama) writes text; encoder-decoder (the original, and T5) maps one text to another.
+Watch for the *bigger-brain mistake*: the idea that a frontier model is a different kind of machine from a small one. GPT-2's smallest model and today's largest systems share this floor plan. They differ mainly in the number of floors, the width of the cards, the data and the training that follows.
 
-?? Why do transformers train faster than earlier recurrent networks?
-- They have fewer parameters.
-- *They process every position of a passage at once instead of one token after another.
-- They skip backpropagation.
-- They only train on short sentences.
->> Parallel processing over positions fits GPUs well, so far more text can be trained on per hour.
+**Why it won.** Earlier language networks ([[sequence-nets]]) read text one token at a time, so training could not be spread across many processors at once. A transformer handles every position of a passage together in training, which suits [[gpu|GPUs]] perfectly, and attention joins distant words in a single step.
+
+**Three families.** Encoder-only models such as BERT read text to understand it. Decoder-only models such as GPT and Llama write text, one token after another. Encoder-decoder models, like the original and T5, map one text to another, as in translation.
+
+?? Why does a transformer need position information added to its tokens?
+- To make the vocabulary smaller.
+- *Attention on its own treats the tokens as an unordered set, so word order would be lost.
+- To speed up the feed-forward network.
+- To stop the model from overfitting.
+>> Without positions, *dog bites man* and *man bites dog* would give the same blends.
 
 ## 3
-**Where the parameters are.** Take a block with vectors of $d = 768$ numbers:
+**Counting the building by hand.** Take GPT-2's smallest model: 12 floors, cards of $d = 768$ numbers, a vocabulary of 50,257 tokens and room for 1,024 positions. Every one of its 124 million parameters can be found with school arithmetic.
 
-- **Attention**: four $d \times d$ matrices (query, key, value, output) $= 4d^2 \approx 2.36$ million.
-- **Feed-forward**: up to $4d$ and back, $2 \times d \times 4d = 8d^2 \approx 4.72$ million.
-- **Per block**: about $12d^2 \approx 7.08$ million.
+**Attention, per floor.** Four tables of $768 \times 768$, for queries, keys, values and the output: $4 \times 768^2 = 2{,}359{,}296$ weights, plus $4 \times 768 = 3{,}072$ biases. About 2.36 million.
 
-Twelve blocks: about 85 million. Add the token embedding table, 50,257 tokens × 768 ≈ 38.6 million, and the position table, and you reach about 124 million: GPT-2's smallest model.
+**Feed-forward, per floor.** The card is widened to $4 \times 768 = 3{,}072$ numbers and narrowed back: two tables of $768 \times 3{,}072$, which is $8 \times 768^2 = 4{,}718{,}592$, plus $3{,}072 + 768$ biases. About 4.72 million.
 
-Two lessons: most of a transformer's parameters sit in the feed-forward networks, and parameters grow with the square of the width.
+**Normalisation, per floor.** Two layers with 2 × 768 numbers each: 3,072.
 
-**Compute rule of thumb.** Training costs about $6 \times \text{parameters} \times \text{tokens}$ arithmetic operations ([[flops]]). A 124-million-parameter model on 10 billion tokens: $6 \times 1.24 \times 10^{8} \times 10^{10} \approx 7.4 \times 10^{18}$.
+| Part | Parameters |
+|---|---|
+| One floor (attention, feed-forward, normalisation) | 7,087,872 |
+| Twelve floors | 85,054,464 |
+| Token table, 50,257 × 768 | 38,597,376 |
+| Position table, 1,024 × 768 | 786,432 |
+| Final normalisation | 1,536 |
+| **Total** | **124,439,808** |
 
-?? Which part of a standard transformer block holds most of its parameters?
-- The attention mask.
-- *The feed-forward network.
-- The normalisation layers.
-- The output scores.
->> About 8d² of the block's 12d² parameters are in the feed-forward network.
+Three things fall out of the table. Within each floor, the desks hold twice as many parameters as the meeting room: two thirds of the block. Every table grows with the square of the width, so doubling $d$ makes each floor four times bigger. And in a small model the token table is a third of everything; in large models it becomes a small share, because the floors grow and the vocabulary does not.
+
+**What the building weighs and costs.** At 4 bytes a number, 124 million parameters take about 500 megabytes. A common rule says training costs about $6 \times \text{parameters} \times \text{tokens}$ operations ([[flops]]): for 10 billion tokens, $6 \times 1.24 \times 10^{8} \times 10^{10} \approx 7.5 \times 10^{18}$. Writing costs about $2 \times \text{parameters}$ operations per token, roughly 250 million for each word it produces.
+
+?? If you doubled the width $d$ from 768 to 1,536 and kept 12 floors, roughly how would the parameters in the floors change?
+- They would stay the same.
+- They would double.
+- *They would grow about four times.
+- They would halve.
+>> Each floor's tables are about $12 d^2$, so doubling $d$ multiplies them by four.
 
 ## 4
 ```python
@@ -500,41 +589,50 @@ class Block(nn.Module):
         self.ffn = nn.Sequential(nn.Linear(d, 4 * d), nn.GELU(), nn.Linear(4 * d, d))
     def forward(self, x, mask):
         h = self.n1(x)
-        x = x + self.attn(h, h, h, attn_mask=mask, need_weights=False)[0]  # mix between tokens
-        return x + self.ffn(self.n2(x))                                     # refine each token
+        x = x + self.attn(h, h, h, attn_mask=mask, need_weights=False)[0]  # the meeting room
+        return x + self.ffn(self.n2(x))                                     # the desks
 ```
 
-This is the "pre-norm" arrangement most models use: normalise, transform, add back.
+Read the two `x = x + ...` lines as the card. Each step reads a normalised copy and adds its notes back. Researchers call the card the **residual stream**: a shared channel every attention head and every feed-forward network reads from and writes to. This arrangement, normalising before each step rather than after, is called pre-norm, and it is what lets very deep stacks train steadily.
 
-**What modern models change.**
+**What modern models change, and why.** The floor plan has held since 2017, but most parts have been refined:
 
-- **Positions**: rotary position embeddings (RoPE) rotate queries and keys by position ([[positions]]).
-- **Feed-forward**: gated variants (SwiGLU).
-- **Mixture of experts**: many feed-forward networks per block, with each token routed to a few, so total parameters grow without every token paying for them ([[moe]]).
-- **Attention**: grouped-query attention and long-context tricks.
+- **Positions by rotation.** Instead of adding a position table, rotary embeddings turn each query and key by an angle that depends on position, so attention sees how far apart two words are ([[positions]]). With some extra tuning, it can also be stretched to texts longer than those seen in training.
+- **A cheaper normaliser.** RMSNorm skips one step of layer normalisation and works as well in practice.
+- **Gated desks.** Feed-forward layers with a gate (SwiGLU) let one half of the layer decide how much of the other half passes through, which trains to slightly better quality for the same cost.
+- **Shared keys and values.** Grouped-query attention shrinks the memory needed while writing ([[kv-cache]]).
+- **Many desks, few used.** A [[moe|mixture of experts]] replaces one feed-forward network with many and sends each token to only a few. Mixtral 8x7B has about 47 billion parameters but uses about 13 billion for each token, so it holds more knowledge for the same work per word.
 
-?? What does a mixture-of-experts block do?
-- Uses several attention masks at once.
-- *Has many feed-forward networks and sends each token to only a few of them.
-- Trains several separate models and averages them.
-- Removes the feed-forward network.
->> The model can hold many more parameters while each token uses only a fraction of them.
+**The trade-offs.** Depth against width: more floors give more steps of reasoning in sequence, wider cards hold more per step, and both are limited by memory and by how well the stack trains. Context against cost: attention's work grows with the square of the text length. Dense against sparse: a mixture of experts saves computation per token but needs memory for all its experts at once.
+
+?? In a mixture-of-experts transformer, what is saved?
+- The memory needed to store the model.
+- *Computation per token, because each token uses only a few of the feed-forward experts.
+- The need for attention.
+- The training data.
+>> All experts must still be stored, but each token runs through only a few of them.
 
 ## 5
-**Spread.** BERT (Devlin and colleagues, 2018) used the encoder for understanding text; the GPT series used the decoder for writing. The Vision Transformer (Dosovitskiy and colleagues, 2020) cut images into patches and treated them like tokens ([[vit]]). AlphaFold 2 (2021) used attention-based blocks to predict protein structures ([[protein-folding]]). Speech, music, robot control and weather forecasting followed.
+**2017: one floor plan for translation.** Vaswani and colleagues built the transformer for translation, and its larger model trained in three and a half days on eight graphics processors. What changed was speed of training: dropping step-by-step reading made the design fit parallel hardware.
 
-**Why does it work so well?** Partly engineering: it is easy to train in parallel and scales smoothly with data and compute ([[scaling]]). Partly flexibility: attention can learn to route information in many ways. Interpretability research is mapping the circuits inside, from induction heads to features stored in superposition ([[interpretability]]).
+**2018: read first, then specialise.** BERT (Devlin and colleagues) used the encoder half, trained to fill in hidden words, and then adapted it to many tasks with little extra data. OpenAI's first GPT used the decoder half, trained to predict the next word. Together they made [[pretraining]] on raw text, then [[fine-tuning]], the standard recipe.
 
-**Challengers.** Attention's cost grows with the square of the length. State-space models and other recurrent designs run in linear time, and hybrids that mix them with attention are being tried at scale ([[ssm]]).
+**2020: size as a strategy.** GPT-3, with 175 billion parameters, could do new tasks from a few examples in its prompt, with no retraining. The same year Kaplan and colleagues measured how loss falls smoothly as parameters, data and compute grow ([[scaling]]). In 2022 Hoffmann and colleagues, with the Chinchilla model, showed that many large models had been trained on too little data, and that parameters and training tokens should grow roughly together.
+
+**2020 and 2021: beyond words.** The Vision Transformer cut pictures into patches and treated them as tokens ([[vit]]). AlphaFold 2 used attention-based blocks to predict the shapes of proteins with accuracy close to laboratory methods for many of them ([[protein-folding]]). The same floor plan now handles speech, music, weather forecasting and robot control.
+
+**2021 onwards: looking inside.** Elhage and colleagues described the residual stream as a shared channel and began tracing circuits through it; later work found that models pack more features into it than they have numbers, by overlapping them ([[interpretability]]). Why the design works so well is still argued: part is engineering, since it trains in parallel and scales smoothly, and part may be that attention can learn to route information in almost any pattern.
+
+**Challengers.** Because attention's cost grows with the square of the length, state-space models such as Mamba run in time that grows only in step with length. Hybrids such as AI21's Jamba (2024) mix the two kinds of layer in one model ([[ssm]]).
 
 Open: whether the transformer is the lasting design or a stepping stone, and how to make it learn from far less data, as people do.
 
-?? What did the Vision Transformer do to apply transformers to images?
-- Turned images into sound.
-- *Cut images into patches and treated each patch like a token.
-- Used only convolution layers.
-- Described each image in words first.
->> Once an image is a sequence of patch vectors, the same transformer blocks can process it.
+?? What did Hoffmann and colleagues' Chinchilla work show about large transformers?
+- That attention is unnecessary.
+- *That many had been trained on too little data for their size.
+- That smaller vocabularies work better.
+- That transformers cannot handle images.
+>> They found that parameters and training tokens should grow roughly together, and many earlier models were undertrained.
 
 @@ pretraining
 say: Pretraining teaches a model to predict the next token across a vast amount of text, and it is where nearly all of the model's knowledge and skill comes from.

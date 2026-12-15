@@ -21,11 +21,19 @@ glassbox explains one idea at a time, at five depths, to readers from twelve to 
 - Every number is checked by calculation or against a source. Where experts disagree, say so in a sentence.
 - No hype, no rhetorical questions as filler, no closing summary that repeats the page.
 
-## What each depth is for
-1. **Picture it.** The thread's image and the idea in one sentence. No jargon, no symbols.
-2. **Say it plainly.** The exact definition in everyday words, the mistake to avoid, and why it matters.
-3. **How it works.** A worked example small enough to do by hand, using the thread's image where possible.
-4. **Under the hood.** The maths, how it is measured or computed, the trade-offs and where AI uses it.
-5. **The frontier.** Landmark papers, what is still argued, and where the field and AI meet.
+## The depth contract
+Each depth must take the reader further down than the one before. A depth that only restates the last one in harder words has failed, however correct it is.
 
-The page on *Entropy in physics* (`content/602-ring2.md`) is the worked example of this guide.
+1. **Picture it** (at least 150 words). The thread's image, the idea in one sentence a twelve-year-old could repeat, and one example of where it shows up in their life. No symbols.
+2. **Say it plainly** (at least 250 words). The exact definition in everyday words, what it is made of, the named mistake and its correction, and why it mattered: what was hard before this idea existed. Links to the ideas it rests on.
+3. **How it works** (at least 220 words of prose, plus the working). A worked example small enough to do by hand, with real numbers carried through every step in a table or a chain of sums, using the thread's image. End by saying what the sums revealed that the words alone did not.
+4. **Under the hood** (at least 250 words of prose, plus maths or code). How it is really built or computed, at real-world scale, with at least two trade-offs and the reason each choice is made. Every design choice names the problem it fixes.
+5. **The frontier** (at least 300 words, and never shorter than depth 2). At least three dated landmarks, each saying what it changed, not just who wrote it. At least one live disagreement, with both sides stated fairly. End with what is still open.
+
+Every depth from 2 to 5 links onward to at least one other idea, and the thread comes back at least once in depths 3 to 5.
+
+`python3 tools/audit-depth.py` (or `npm run audit:depth`) scores every page against the parts of this contract a script can check, and lists the thinnest pages first. It cannot judge whether a page keeps one thread or reads well; that is the reviewer's job.
+
+The pages on *Attention*, *Transformer*, *Gradient descent*, *Embedding*, *Tokens* and *Next-token prediction* were rewritten to this contract and are worked examples alongside *Entropy in physics*.
+
+The page on *Entropy in physics* (`content/602-ring2.md`) is the first worked example of this guide.

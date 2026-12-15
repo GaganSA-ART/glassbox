@@ -835,70 +835,77 @@ toy: descent
 real: Almost every modern AI model, from image classifiers to large language models, is trained by a variant of gradient descent. GPT-3's largest model was trained on about 300 billion tokens in batches of about 3.2 million tokens, which works out to on the order of 100,000 downhill steps, each nudging all 175 billion parameters at once.
 
 ## 1
-You are on a hillside at night with a torch that only lights the ground at your feet. You want to reach the bottom of the valley.
+You are on a hillside at night with a torch that lights only the ground at your feet. Somewhere below is the bottom of the valley, and you want to get there.
 
-A simple plan: look at which way the ground slopes, take one small step downhill, then look again. Repeat until the ground feels flat.
+You cannot see the valley, so you cannot walk straight to it. But you can feel which way the ground tilts under your boots. So you take one small step in the steepest downhill direction, stop, feel the slope again, and take another. Step by step, the ground grows flatter, until it feels level and you stop.
 
-That is **gradient descent**. The hill is the model's error. Each step makes the model a little less wrong. Most AI systems you have heard of learned this way, one small step at a time, many thousands or millions of times.
+That is **gradient descent**. The hillside is how wrong a model is. Each step changes the model a little so that it is a little less wrong. Nearly every AI system you have heard of learned this way, from photo apps to chatbots, by taking many thousands of these small steps, often millions.
+
+Two things can go wrong on the hill, and both matter later. Take steps that are too small and you will still be walking at dawn. Take steps that are too big and you leap clean over the valley floor and land on the far slope, perhaps higher than where you started. The whole art of gradient descent is choosing the size of the step.
 
 ?? Why take small steps rather than one giant leap?
-- Big steps are illegal.
+- Big steps are not allowed.
 - *The slope only tells you about the ground nearby; a giant leap could overshoot the valley.
 - Small steps reach the top faster.
 - The torch only works on small steps.
->> The gradient is local information; big jumps can land somewhere worse.
+>> The gradient is local information, so a big jump can land somewhere worse.
 
 ## 2
 **Gradient descent** is the method most models use to [[fitting|fit]] their [[parameters]]. It repeats one rule:
 
 $$\theta \leftarrow \theta - \eta\, \nabla L(\theta)$$
 
-- $\theta$: the parameters.
-- $\nabla L$: the [[gradient]] of the [[loss]], pointing uphill.
-- $\eta$: the [[learning-rate]], how big a step to take.
+In words: look at the [[gradient]] of the [[loss]], which points uphill; step the other way; make the step $\eta$ times as long. Here $\theta$ stands for all the parameters at once and $\eta$ is the [[learning-rate]]. The gradient has one number for each parameter, so every parameter moves at once, each by its own amount, in the direction that lowers the loss fastest from where you stand.
 
-Each step moves every parameter a little in the direction that reduces the loss fastest. Repeat until the loss stops falling.
+The torch is the important part of the picture. The gradient describes the slope only at the current point. It says nothing about the valley as a whole, which is why the method moves in small steps and checks again.
 
-Three things can go wrong:
+Watch for the *straight-to-the-bottom mistake*: the idea that gradient descent works out the answer. It does not solve anything. It only follows the local slope, so where it ends depends on where it starts and how it steps. Three things can go wrong:
 
-- **Steps too big**: the loss bounces around or blows up.
+- **Steps too big**: the loss bounces about or blows up.
 - **Steps too small**: progress is painfully slow.
-- **Bumpy landscape**: it can settle in a dip that is not the lowest point.
+- **A bumpy landscape**: it can settle in a dip that is not the lowest point, or crawl across a long flat plateau.
 
-Because the gradient can be computed for enormous models, this simple rule scales from a two-parameter [[line]] to models with hundreds of billions of parameters.
+Why it matters: gradients can be computed for models of any size by [[backprop|backpropagation]], at about the cost of running the model a few times. So one simple rule scales from fitting a straight [[line]] with two numbers to training models with hundreds of billions of them. *The gradient tells you which way is down. The learning rate decides how much you trust it.*
 
 ?? In the update rule, why is the gradient subtracted rather than added?
 - To make the parameters smaller.
 - *The gradient points uphill, and we want the loss to go down.
 - Adding is slower.
 - It is a convention with no effect.
->> Subtracting steps downhill, reducing the loss.
+>> Subtracting steps downhill, so the loss falls.
 
 ## 3
-**A worked run.** Fit $\hat y = wx$ to points $(1,2), (2,4), (3,6)$; the best $w$ is 2. Loss: mean squared error ([[mse]]). Its derivative: $\frac{dL}{dw} = \frac{2}{3}\sum (wx_i - y_i)x_i$.
+**A walk you can do by hand.** Fit the line $\hat y = wx$ to three points, $(1, 2)$, $(2, 4)$ and $(3, 6)$. The right answer is $w = 2$. The loss is the mean squared error ([[mse]]):
 
-Start at $w = 0$ with $\eta = 0.1$:
+$$L(w) = \tfrac{1}{3}\left[(w - 2)^2 + (2w - 4)^2 + (3w - 6)^2\right] = \tfrac{14}{3}(w - 2)^2$$
 
-| Step | w | dL/dw | Loss |
+so its slope is $\frac{dL}{dw} = \frac{28}{3}(w - 2) \approx 9.33\,(w - 2)$.
+
+Start in the dark at $w = 0$ with $\eta = 0.1$:
+
+| Step | w | Slope | Loss |
 |---|---|---|---|
-| 0 | 0.00 | −18.67 | 18.67 |
-| 1 | 1.87 | −1.24 | 0.08 |
-| 2 | 1.99 | −0.08 | 0.0004 |
+| 0 | 0.000 | −18.67 | 18.67 |
+| 1 | 1.867 | −1.24 | 0.083 |
+| 2 | 1.991 | −0.083 | 0.0004 |
+| 3 | 1.999 | −0.006 | 0.000002 |
 
-It converges in a few steps. With $\eta = 0.2$ it overshoots: $w$ jumps to 3.73, back to about 0.5, and only slowly settles. With $\eta = 0.25$ every bounce lands further out and training diverges. Try it in the toy above.
+Three steps and it is there. Now look at why. Each step changes the distance from the answer by a fixed factor: $1 - 9.33\eta$.
 
-**Three versions:**
+- With $\eta = 0.1$ the factor is $0.067$: the gap shrinks fifteenfold each step.
+- With $\eta = 0.2$ it is $-0.87$: the sign flips, so $w$ jumps to 3.73, back to 0.50, to 3.30, to 0.87, bouncing from slope to slope and closing in only slowly.
+- With $\eta = 0.25$ it is $-1.33$: each bounce lands further out, at 4.67, then −1.56, then 6.74. Training diverges.
 
-- **Batch**: gradient from all the data each step. Accurate, slow per step.
-- **Stochastic** ([[sgd]]): gradient from one example. Noisy, cheap.
-- **Mini-batch**: from a few dozen to millions of examples. The standard compromise, and a perfect fit for parallel hardware ([[gpu]]).
+**The edge of the cliff.** The factor stays between −1 and 1 only while $\eta < 2 / 9.33 \approx 0.214$. The number 9.33 is the curvature of this valley, how sharply its sides bend ([[hessian]]). Steeper valleys need smaller steps. For a valley shaped like this one, a parabola, the safe limit is exactly 2 divided by the curvature; for curved landscapes it holds near the bottom. Remember that limit: it comes back at the frontier.
 
-?? In the worked run, what happens with a learning rate of 0.25?
-- It converges faster.
-- *Each step overshoots further, so training diverges.
-- It stays at zero.
-- It finds w = 4.
->> The step is too large for this valley's steepness, so each bounce lands further from the answer.
+**Three ways to measure the slope.** **Batch**: use all the data for each step; accurate, slow. **Stochastic** ([[sgd]]): use one example; noisy but cheap. **Mini-batch**: use a few dozen to a few million examples; the standard compromise, and a perfect fit for parallel hardware ([[gpu]]).
+
+?? For this valley, which learning rate would make training diverge?
+- 0.05
+- 0.1
+- 0.2
+- *0.3
+>> The safe limit is about 0.214. At 0.3 the factor is $1 - 9.33 \times 0.3 = -1.8$, so each bounce lands further out.
 
 ## 4
 ```python
@@ -906,13 +913,13 @@ import numpy as np
 x = np.array([1., 2., 3.]); y = 2 * x
 w, lr = 0.0, 0.1
 for step in range(20):
-    grad = 2 * np.mean((w*x - y) * x)
+    grad = 2 * np.mean((w * x - y) * x)
     w -= lr * grad
 
 # The same loop in PyTorch, as used for real models
 import torch
 model = torch.nn.Linear(10, 1)
-opt = torch.optim.SGD(model.parameters(), lr=1e-2, momentum=0.9)
+opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=0.1)
 for xb, yb in loader:
     opt.zero_grad()
     loss = torch.nn.functional.mse_loss(model(xb), yb)
@@ -920,12 +927,14 @@ for xb, yb in loader:
     opt.step()                  # take the step
 ```
 
-**What real training adds** ([[optimisers]]):
+**What real training adds** ([[optimisers]]), each a fix for one way the walk goes wrong:
 
-- **Momentum**: keep a running average of past gradients, like a ball rolling, to speed through narrow valleys and damp zigzags.
-- **Adaptive step sizes** (Adam, AdamW): a separate effective step for each parameter, based on its gradient history.
-- **Schedules**: warm up the learning rate, then decay it ([[learning-rate]]).
-- **Stopping**: watch validation loss and stop or save at its best ([[early-stopping]]).
+- **Momentum** fixes zigzags. In a long narrow valley the slope points mostly across the valley, not along it, so plain steps bounce from side to side. Keeping a running average of recent gradients, like a heavy ball rolling, cancels the side-to-side part and builds speed along the floor.
+- **Adaptive steps** fix uneven slopes. Adam and AdamW keep, for every parameter, a running average of its gradient and of its squared gradient, and divide one by the square root of the other. Parameters with steady, small gradients get relatively bigger steps; jumpy ones get smaller steps. The usual settings average over roughly the last 10 and the last 1,000 steps.
+- **Schedules** fix the start and the end. Training often begins with a short warm-up, raising the learning rate from near zero while the optimiser's averages settle, then lowers it slowly so the final steps can settle into the valley floor ([[learning-rate]]).
+- **Stopping** fixes going too far: watch the loss on held-back data and keep the model from its best point ([[early-stopping]]).
+
+**The trade-offs.** Bigger batches give cleaner slopes and use hardware well, but past a point they buy little: the noise of small batches can even help, by shaking the model out of sharp, narrow dips. Larger learning rates train faster but sit closer to the edge from the hand example. AdamW stores two extra numbers for every parameter, so the optimiser alone can need twice the memory of the model's weights.
 
 ?? What does momentum add to plain gradient descent?
 - Random noise.
@@ -935,22 +944,26 @@ for xb, yb in loader:
 >> Like a rolling ball, it builds speed in directions the gradient keeps pointing.
 
 ## 5
-**Origins.** Cauchy proposed gradient descent in 1847 for solving systems of equations. Robbins and Monro (1951) gave the stochastic version and conditions on step sizes for convergence. Polyak (1964) introduced momentum, and Nesterov (1983) an accelerated method with optimal rates for smooth convex problems.
+**1847: Cauchy.** Augustin-Louis Cauchy proposed stepping downhill to solve systems of equations in astronomy. The rule on this page is his, almost unchanged.
 
-**Theory.** For convex problems ([[convexity]]), gradient descent provably finds the minimum, with rates depending on smoothness and curvature. Neural network losses are not convex, yet gradient descent reliably finds good solutions; explanations include over-parameterisation (many good minima, connected by low-loss paths) and the benign geometry of wide networks, studied through the neural tangent kernel (Jacot and colleagues, 2018).
+**1951: noise is allowed.** Robbins and Monro showed that steps based on noisy measurements still reach the answer, if the steps shrink at the right rate. That was the early theory behind using one example or a small batch at a time, which is how models now train on billions of examples ([[sgd]]).
 
-**Edge of stability.** Cohen and colleagues (2021) observed that full-batch training drives the sharpness of the loss up until it hovers near the stability limit set by the learning rate, $2/\eta$, rather than staying safely below it as classical analysis assumed.
+**1964 and 1983: faster walking.** Polyak introduced momentum, the heavy ball. Nesterov found a variant that looks a step ahead and proved it reaches the bottom of smooth bowl-shaped valleys as fast as any method that uses only gradients can.
 
-**At scale,** each step is a coordinated computation across thousands of accelerators: gradients are computed in parallel on different data and averaged ([[parallelism]], [[data-parallel]]).
+**2014: Adam.** Kingma and Ba combined momentum with per-parameter step sizes. Loshchilov and Hutter's AdamW (2017) fixed how it handles weight decay, and AdamW became the default for training large language models.
 
-Open: why such a simple local rule finds solutions that generalise so well in such complex landscapes.
+**Why does it work at all?** For bowl-shaped problems ([[convexity]]) gradient descent provably finds the lowest point. A neural network's landscape is nothing like a bowl, yet the method reliably finds good solutions. Proposed reasons include the sheer number of parameters, which seems to leave many good valleys joined by low paths, and the simple behaviour of very wide networks studied through the neural tangent kernel (Jacot and colleagues, 2018). None of these is a full explanation.
 
-?? Who first proposed gradient descent?
-- Geoffrey Hinton, 1986.
-- *Augustin-Louis Cauchy, 1847.
-- Isaac Newton, 1687.
-- Frank Rosenblatt, 1958.
->> The idea is almost two centuries old; scale and automatic differentiation made it the engine of modern AI.
+**2021: living on the edge.** Remember the safe limit from the hand example: the curvature must stay below $2/\eta$. Cohen and colleagues found that real networks trained with full batches drive their curvature up until it reaches that limit, then hover at or just above it, bouncing at the edge instead of settling safely below it. Classical theory said this should fail. It does not, and why is still being worked out.
+
+Open: why such a simple local rule finds solutions that generalise so well in such complicated landscapes, and whether better optimisers can cut the cost of training large models substantially.
+
+?? What did Cohen and colleagues find about the curvature during real training?
+- It falls to zero.
+- *It rises until it sits near the stability limit of 2 divided by the learning rate, and hovers there.
+- It doubles every step.
+- It does not depend on the learning rate.
+>> They called this the edge of stability: training sits right at the limit that classical analysis said to avoid.
 
 @@ learning-rate
 say: The learning rate sets how big each downhill step is: too big and training blows up, too small and it crawls.
