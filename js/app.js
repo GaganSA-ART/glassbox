@@ -964,11 +964,28 @@ const DIVE_START = {
 };
 const dive = {map: null, id: null, topic: null, beats: [], i: 0, playing: true, trail: [], untick: null, speaking: false, built: false};
 const diveVoiceOn = () => !!S().voice;
+/* Does an idea's title name the same thing as a school topic's? True when every word of the shorter
+   title is in the longer one (words matched on their first six letters, so radioactivity meets
+   radioactive) and they share at least half of the longer title. */
+const NAME_STOP = new Set('the of and a an in on to for with how why what is are it its as at by from'.split(' '));
+const nameWords = s => new Set(String(s || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(w => w && !NAME_STOP.has(w)).map(w => w.slice(0, 6)));
+function namesMatch(a, b){
+  const A = nameWords(a), B = nameWords(b); if (!A.size || !B.size) return false;
+  let shared = 0; A.forEach(w => { if (B.has(w)) shared++; });
+  const small = Math.min(A.size, B.size);
+  return shared === small && shared / Math.max(A.size, B.size) >= 0.5 && (shared >= 2 || small === 1);
+}
+/* Which AI idea a school topic flies to. If one of the topic's linked ideas is named like the topic
+   (the periodic table and The periodic table of the elements), that is the idea. Otherwise the
+   strongest kind of link wins, and among those the idea that opens the most beneath it. */
 const diveResolve = key => {
   if (!key) return null;
   if (C[key]) return {id: key, topic: null};
   const t = WL && WL.byId[key]; if (!t) return null;
-  const first = (t.b || []).filter(b => C[b[0]] && b[1] !== 'false').sort((a, b) => TYPE_ORDER.indexOf(a[1]) - TYPE_ORDER.indexOf(b[1]) || G.descendants(b[0]).size - G.descendants(a[0]).size)[0];
+  const linked = (t.b || []).filter(b => C[b[0]] && b[1] !== 'false');
+  const byStrength = (a, b) => TYPE_ORDER.indexOf(a[1]) - TYPE_ORDER.indexOf(b[1]) || G.descendants(b[0]).size - G.descendants(a[0]).size;
+  const named = linked.filter(b => namesMatch(t.t, C[b[0]].t)).sort(byStrength)[0];
+  const first = named || linked.sort(byStrength)[0];
   return first ? {id: first[0], topic: key} : null;
 };
 const joinWords = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
