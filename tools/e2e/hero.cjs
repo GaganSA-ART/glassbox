@@ -29,7 +29,7 @@ const base = process.argv[2];
     if (label === '390') t(tap.length && tap.every(x => x >= 44), `390 hero links are at least 44px tall to tap (${tap.join(', ')})`);
     // the field pauses once the hero has scrolled away, and the depth bar still sticks
     await p.evaluate(() => scrollTo({top: 1400, behavior: 'instant'})); await p.waitForTimeout(600);
-    const off = await p.evaluate(() => { const f = document.querySelector('svg.hfield'), l = document.querySelector('.lens'); return {paused: f ? getComputedStyle(f).animationPlayState : 'missing', stuck: !!l && l.classList.contains('stuck')}; });
+    const off = await p.evaluate(() => { const f = document.querySelector('svg.hfield'), l = document.querySelector('#rdhead'); return {paused: f ? getComputedStyle(f).animationPlayState : 'missing', stuck: !!l && Math.abs(l.getBoundingClientRect().top) < 2 && document.body.classList.contains('rdstuck')}; });   // the depth bar is now #rdhead, stuck at the top while the site bar steps aside (was .lens.stuck)
     t(off.paused === 'paused' && off.stuck, `${label} field pauses off screen (${off.paused}); depth bar still sticks (${off.stuck})`);
     t(!reqs.some(u => /hero|field/i.test(u)), `${label} no extra files fetched for the hero`);
     t(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth) <= 0, `${label} no sideways scroll`);
