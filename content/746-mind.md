@@ -1111,7 +1111,7 @@ A rough 95% range is the score plus or minus about 2 SEM, so ±9 points. A repor
 ## 4
 **Under the hood (specialist).**
 
-**Test construction.** Modern tests such as the Wechsler scales (WAIS for adults, WISC for children) and the Stanford-Binet have ten to fifteen subtests spanning verbal comprehension, visual-spatial skills, fluid reasoning, working memory and processing speed. Subtests are combined into index scores and an overall score. Norms come from samples of a couple of thousand people stratified to match census data, and are updated every 15 to 20 years.
+**Test construction.** Modern tests such as the Wechsler scales (WAIS for adults, WISC for children) and the Stanford-Binet have ten to fifteen subtests spanning verbal comprehension, visual-spatial skills, fluid reasoning, working memory and processing speed. Subtests are combined into index scores and an overall score. Norms come from samples of a couple of thousand people stratified to match census data, and are updated roughly every 10 to 20 years.
 
 **Psychometric standards.**
 

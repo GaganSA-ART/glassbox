@@ -162,3 +162,9 @@
 {"id": "w1212e", "who": "Year 11 pupil", "q": "how are quadratics connected to projectile motion", "expect": {"intent": "connect", "path": ["ma-quadratics", "projectiles"], "max_steps": 1}}
 {"id": "w1212f", "who": "Year 11 pupil", "q": "DNA replication", "expect": {"focus": "dna-replication"}}
 {"id": "w1212g", "who": "Year 10 pupil", "q": "communicable diseases", "expect": {"focus": "bi-health"}}
+{"id": "w1219a", "who": "Year 9 pupil", "q": "how is sonar connected to animal behaviour", "expect": {"intent": "connect", "path": ["bi-behaviour", "ph-echoes"], "max_steps": 1}}
+{"id": "w1219b", "who": "Year 10 pupil", "q": "how are satellite images connected to the electromagnetic spectrum", "expect": {"intent": "connect", "path": ["gg-satellites", "ph-spectrum"], "max_steps": 2, "mentions": ["em-spectrum-bands"]}}
+{"id": "w1219c", "who": "Year 12 pupil", "q": "What do I need before chemical bonds?", "expect": {"intent": "before", "focus": "chemical-bonds", "mentions": ["electron-shells"]}}
+{"id": "w1219d", "who": "Year 12 pupil", "q": "What do I need before falsification?", "expect": {"intent": "before", "focus": "falsification", "mentions": ["problem-of-induction"]}}
+{"id": "w1219e", "who": "Year 11 pupil", "q": "how is the Renaissance connected to perspective drawing", "expect": {"intent": "connect", "path": ["hi-renaissance", "linear-perspective"], "max_steps": 1}}
+{"id": "w1219f", "who": "Curious adult", "q": "can AI find security vulnerabilities in software", "expect": {"focus": "ai-flaw-finding"}}

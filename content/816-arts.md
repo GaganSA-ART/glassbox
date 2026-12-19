@@ -304,7 +304,7 @@ Now check the rules. Every interval is consonant. It starts and ends on an octav
 - Use mainly stepwise motion; follow a leap by a step in the opposite direction.
 - Do not approach a perfect interval by similar motion (hidden or direct fifths and octaves).
 - Never move in parallel perfect fifths or octaves.
-- Treat a dissonance as a controlled event: it must be prepared, sounded, and resolved by step.
+- Treat a dissonance as a controlled event: a passing or neighbour note is approached and left by step, and a suspension is also prepared, held over from a consonance, and resolved down by step.
 - Keep voices from crossing, and keep neighbouring upper voices within an octave of each other.
 
 **Invertible counterpoint.** If two voices can swap places, so that the lower becomes the higher, intervals invert. Counting interval numbers (a unison is 1, an octave is 8), an interval of number $n$ becomes $9 - n$. Thirds become sixths and fifths become fourths. That is why a composer writing a fugue must check the subject against its countersubject both ways.
