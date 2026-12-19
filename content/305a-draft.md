@@ -1767,7 +1767,7 @@ For real data use `method="ward"` (with Euclidean distance) as a default, or `"a
 
 **Choosing a cut.** Look for a large gap in the merge heights, then cut inside it. Check clusters with the silhouette score, and check that they make sense to a person.
 
-**Speed.** The standard algorithm takes about $O(n^2)$ memory and up to $O(n^3)$ time; clever methods bring time to about $O(n^2)$ (fastcluster, Müllner, 2011). Beyond tens of thousands of points, reduce the data first, for instance by running k-means with many clusters and building the tree over the centres.
+**Speed.** The standard algorithm takes about $O(n^2)$ memory and up to $O(n^3)$ time; clever methods bring time to about $O(n^2)$ (Müllner, 2011; his fastcluster library, 2013). Beyond tens of thousands of points, reduce the data first, for instance by running k-means with many clusters and building the tree over the centres.
 
 **Practical advice.**
 
@@ -1786,7 +1786,7 @@ For real data use `method="ward"` (with Euclidean distance) as a default, or `"a
 >> Single linkage uses only the nearest pair, so a thin bridge of points is enough to merge clusters.
 
 ## 5
-**Older than machine learning.** Sokal and Michener (1958) used average linkage (UPGMA) to build trees of species from similarities, and Ward (1963) proposed his criterion. The method became the standard way to draw family trees of genes and species, and Eisen and colleagues (1998) brought it to gene-expression data.
+**Older than machine learning.** Sokal and Michener (1958) used average linkage (UPGMA) to build trees of species from similarities, and Ward (1963) proposed his criterion. The method became a common way to draw trees of genes and species, later joined by methods built for evolution such as neighbour-joining and maximum likelihood, and Eisen and colleagues (1998) brought it to gene-expression data.
 
 **A principled objective.** For years there was no clear question that hierarchical clustering answered. Dasgupta (2016) proposed a cost function for trees, rewarding trees that split dissimilar points high up and keep similar points together, and showed how to analyse algorithms against it. This started a line of work with approximation guarantees.
 

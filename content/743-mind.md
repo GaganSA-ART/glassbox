@@ -957,7 +957,7 @@ What is still unknown: exactly how brains build a stable 3D scene from changing,
 @@ descriptive-stats-psych
 say: Averages, spreads and graphs squeeze a group's scores into a few numbers and a picture, and a good summary shows both the middle and how much people differ.
 mixup: An average is not what a typical person scores, and it says nothing about how much people differed. Two groups can share the same average and look completely different.
-real: In 1973 the statistician Francis Anscombe published four small sets of paired numbers that have exactly the same average, the same spread, the same correlation and the same best-fit line. Yet when plotted, one is a neat cloud, one is a curve, one is a perfect line spoiled by a single point, and one is a column with a single outlier. He used them to argue that you should always graph your data, not rely on summary numbers alone.
+real: In 1973 the statistician Francis Anscombe published four small sets of paired numbers whose averages, spreads, correlations and best-fit lines agree to two or three decimal places. Yet when plotted, one is a neat cloud, one is a curve, one is a perfect line spoiled by a single point, and one is a column with a single outlier. He used them to argue that you should always graph your data, not rely on summary numbers alone.
 
 ## 1
 Suppose a class of five students take a test, and their scores are 12, 13, 14, 15 and 60 out of 100. Add them and divide by five, and you get 22.8. Yet no student scored near 22.8. Four did much worse and one did far better. The number is true, but it hides the story.
