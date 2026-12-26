@@ -13,7 +13,7 @@
 {"id": "q09", "who": "Year 9 pupil", "q": "what connects coordinates to chatgpt", "expect": {"intent": "connect", "path": ["ma-coordinates", "rlhf"], "mentions": ["vector"]}}
 {"id": "q10", "who": "Year 7 pupil", "q": "how are neurons in biology related to neural networks", "expect": {"intent": "connect", "path": ["bi-neurons", "network"], "max_steps": 3}}
 {"id": "q11", "who": "Teacher", "q": "what does physics connect to", "expect": {"intent": "subject"}}
-{"id": "q12", "who": "Year 4 pupil", "q": "photosynthesis", "gap": true, "expect": {"ok": false}}
+{"id": "q12", "who": "Year 4 pupil", "q": "photosynthesis", "expect": {"focus": "photosynthesis"}}
 {"id": "q13", "who": "Anyone", "q": "what is a flibbertigibbet", "expect": {"ok": false}}
 {"id": "q14", "who": "Year 10 pupil", "q": "I'm studying differentiation", "expect": {"intent": "fit", "focus": "ma-differentiation", "mentions": ["derivative"]}}
 {"id": "q15", "who": "Year 13 pupil", "q": "What do I need to know before transformers?", "expect": {"intent": "before", "focus": "transformer", "mentions": ["attention"]}}
@@ -162,3 +162,8 @@
 {"id": "w1212e", "who": "Year 11 pupil", "q": "how are quadratics connected to projectile motion", "expect": {"intent": "connect", "path": ["ma-quadratics", "projectiles"], "max_steps": 1}}
 {"id": "w1212f", "who": "Year 11 pupil", "q": "DNA replication", "expect": {"focus": "dna-replication"}}
 {"id": "w1212g", "who": "Year 10 pupil", "q": "communicable diseases", "expect": {"focus": "bi-health"}}
+{"id": "w1226a", "who": "Year 9 pupil", "q": "how is the industrial revolution connected to economies of scale", "expect": {"intent": "connect", "path": ["hi-industrial", "economies-of-scale"], "max_steps": 1}}
+{"id": "w1226b", "who": "Year 10 pupil", "q": "what does binary search have to do with exponentials", "expect": {"intent": "connect", "path": ["cs-search-sort", "ma-exponentials"], "max_steps": 1}}
+{"id": "w1226c", "who": "Engineer", "q": "What do I need before answers with a fixed shape?", "expect": {"intent": "before", "focus": "structured-output", "mentions": ["prompt", "data-formats"]}}
+{"id": "w1226d", "who": "Engineer", "q": "what is the difference between mixture of experts and routing between models", "expect": {"intent": "connect", "path": ["moe", "model-routing"], "max_steps": 1, "edge_types": ["confused-with"]}}
+{"id": "w1226e", "who": "Year 10 pupil", "q": "coronary heart disease", "expect": {"focus": "noncommunicable-disease"}}
