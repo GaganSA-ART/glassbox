@@ -46,5 +46,11 @@
   "name": "New fields, December 2026",
   "role": "seed",
   "note": "Maths, engineering, medicine and health, history and arts ideas added in December 2026 with AI assistance, from the fields-2026-12 proposals. Not yet reviewed by a teacher or subject expert."
+ },
+ {
+  "id": "weekly-2027-01",
+  "name": "Weekly improvement runs, January 2027",
+  "role": "seed",
+  "note": "Links and updates added by weekly scheduled runs in January 2027 with AI assistance. Not yet reviewed by a teacher or subject expert."
  }
 ]
