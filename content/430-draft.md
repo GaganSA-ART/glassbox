@@ -486,10 +486,10 @@ counts = Counter("mississippi")              # a dictionary specialised for coun
 @@ floating-point
 say: Computers store fractions as a sign, an exponent and a limited number of digits, so most decimals are stored only approximately, and tiny rounding errors can grow in long calculations.
 mixup: Floating-point numbers are not exact decimals with a few spare digits. $0.1$ cannot be stored exactly in binary at all. And the gaps between neighbouring numbers get wider as the numbers get bigger, so adding a small number to a big one can do nothing.
-real: On 25 February 1991, during the Gulf War, a US Patriot missile battery at Dhahran in Saudi Arabia failed to intercept an incoming Scud missile, which hit a barracks and killed 28 American soldiers. A later US government report traced the failure to the system's clock: it counted time in tenths of a second, 0.1 cannot be stored exactly in binary, and the small error added up over about 100 hours of continuous running to roughly a third of a second, enough to put the tracking window more than half a kilometre off.
+real: On 25 February 1991, during the Gulf War, a US Patriot missile battery at Dhahran in Saudi Arabia failed to intercept an incoming Scud missile, which hit a barracks and killed 28 American soldiers. A later US government report traced the failure to the system's clock: it counted time in tenths of a second in a fixed-length binary register, 0.1 cannot be stored exactly in binary, and the small error added up over about 100 hours of continuous running to roughly a third of a second, enough to put the tracking window more than half a kilometre off.
 
 ## 1
-Try dividing a pizza fairly among three people in a number system that only has tenths. One third is 0.3333..., and no matter how many threes you write down, you never get exactly one third. You can get very close, and for most purposes close is fine. But if you add up three of your "thirds" you get 0.9999, not 1.
+Try dividing a pizza fairly among three people using decimals, where each digit counts tenths, then hundredths, then thousandths. One third is 0.3333..., and no matter how many threes you write down, you never get exactly one third. You can get very close, and for most purposes close is fine. But if you add up three of your "thirds" you get 0.9999, not 1.
 
 Computers have the same problem, but with halves instead of tenths. They store numbers in binary, and some simple-looking numbers, such as 0.1, repeat forever in binary just as one third does in decimal. So the computer keeps only as many binary digits as it has room for and rounds the rest.
 
@@ -567,7 +567,7 @@ def softmax_stable(z):
 **Rules that save you.**
 
 - **Compare with a tolerance**, not `==` (`math.isclose`, `np.allclose`).
-- **Subtract the maximum** before an exponential, and use `logsumexp` for sums of exponentials. In 16-bit, `exp(12)` already overflows to infinity ([[softmax]]).
+- **Subtract the maximum** before an exponential, and use `logsumexp` for sums of exponentials. In float16, `exp(12)` already overflows to infinity ([[softmax]]).
 - **Accumulate in higher precision.** Adding many small numbers is safer in 32 bits even when the inputs are 16-bit. Compensated (Kahan) summation reduces error further.
 - **Order matters.** Floating-point addition is not associative, so parallel sums can differ slightly from run to run, one reason exact reproducibility is hard on GPUs ([[determinism]]).
 

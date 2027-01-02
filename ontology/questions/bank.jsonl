@@ -162,3 +162,7 @@
 {"id": "w1212e", "who": "Year 11 pupil", "q": "how are quadratics connected to projectile motion", "expect": {"intent": "connect", "path": ["ma-quadratics", "projectiles"], "max_steps": 1}}
 {"id": "w1212f", "who": "Year 11 pupil", "q": "DNA replication", "expect": {"focus": "dna-replication"}}
 {"id": "w1212g", "who": "Year 10 pupil", "q": "communicable diseases", "expect": {"focus": "bi-health"}}
+{"id": "w0102a", "who": "Year 9 pupil", "q": "how is rounding connected to quantisation", "expect": {"intent": "connect", "path": ["ma-estimation", "quantisation"], "max_steps": 1}}
+{"id": "w0102b", "who": "Year 12 student", "q": "is a jailbreak the same as prompt injection", "expect": {"intent": "connect", "path": ["jailbreaks", "prompt-injection"], "edge_types": ["confused-with"]}}
+{"id": "w0102c", "who": "Year 12 student", "q": "how does mechanics in maths connect to forces in physics", "expect": {"intent": "connect", "path": ["ma-mechanics", "ph-forces"], "max_steps": 1}}
+{"id": "w0102d", "who": "Year 13 student", "q": "how is entropy connected to compression", "expect": {"intent": "connect", "path": ["ph-entropy", "cs-compression"], "edge_types": ["same-maths"]}}

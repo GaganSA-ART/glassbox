@@ -579,7 +579,7 @@ def invoice_total(items, is_member):
     return apply_bulk_discount(after_member)
 
 def apply_member_discount(total, is_member):
-    return total * 0.9 if is_member else total
+    return total - total * 0.1 if is_member else total
 
 def apply_bulk_discount(total):
     return total - 5 if total > 100 else total
@@ -590,10 +590,12 @@ def apply_bulk_discount(total):
 | Step | Before | After |
 |---|---|---|
 | Subtotal | $30 \times 2 + 20 \times 3 = 120$ | 120 |
-| Member discount | $120 - 12 = 108$ | $120 \times 0.9 = 108$ |
+| Member discount | $120 - 12 = 108$ | $120 - 12 = 108$ |
 | Over 100? | yes: $108 - 5 = 103$ | yes: 103 |
 
-Same result: 103. Run a few more cases (a non-member; a total of exactly 100; an empty list). A **characterisation test** records what the old code does today, even if you are unsure it is right, so that refactoring cannot change it by accident.
+Same result: 103. The discount line is copied exactly on purpose. Writing `total * 0.9` looks like the same thing but is not: for a total of 13 it gives 11.700000000000001 where the old line gives 11.7, because 0.1 and 0.9 are not exact in binary ([[floating-point]]). For the same reason the example keeps prices in whole numbers, since on Python 3.12 and later `sum()` adds decimals more carefully than a `+=` loop and can differ in the last digit.
+
+Run a few more cases (a non-member; a total of exactly 100; an empty list). A **characterisation test** records what the old code does today, even if you are unsure it is right, so that refactoring cannot change it by accident.
 
 **The rhythm.** Change one small thing. Run the tests. If green, continue; if red, undo that one step. Small steps mean a failure always points to the last thing you did.
 
@@ -622,7 +624,7 @@ Same result: 103. Run a few more cases (a non-member; a total of exactly 100; an
 | Giant if/elif chain on a type | Replace with separate classes or a lookup table |
 | A change in one place forces changes in many | Move code so related things sit together |
 
-**Seams in machine learning code.** Typical trouble spots: notebooks that mix data loading, training and plotting; configuration scattered through the code; and model-specific logic repeated per project. Refactoring splits them into functions with clear inputs and outputs, so that data preparation, training and evaluation can each be tested ([[ml-tests]], [[train-serve-skew]]).
+**Trouble spots in machine learning code.** Typical ones: notebooks that mix data loading, training and plotting; configuration scattered through the code; and model-specific logic repeated per project. Refactoring splits them into functions with clear inputs and outputs, so that data preparation, training and evaluation can each be tested ([[ml-tests]], [[train-serve-skew]]).
 
 **At scale.** Wright and colleagues (2013) described ClangMR, Google's tool for automated, large-scale refactoring of C++ across a huge codebase: a change is written once as a program, applied everywhere, and verified by the existing tests. Tools like this show the pattern: **automate the mechanical edit, rely on tests to check it, keep humans reviewing.**
 
